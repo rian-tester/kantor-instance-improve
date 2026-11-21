@@ -1,0 +1,137 @@
+{
+  "putaran": 2,
+  "cakupan": "penuh",
+  "gambar_dibuka": [
+    "slide-01.png", "slide-02.png", "slide-03.png", "slide-04.png", "slide-05.png", "slide-06.png",
+    "hp-01.png", "hp-02.png", "hp-03.png", "hp-04.png", "hp-05.png", "hp-06.png",
+    "strip-01.png", "strip-02.png", "strip-03.png", "strip-04.png", "strip-05.png", "strip-06.png",
+    "kontak.png", "grid.png"
+  ],
+  "render_sha256": {
+    "grid.png": "c20b6a85ecb75607433ba2767753b25554e4500bf24dbc00bbf1a4a60b0e17eb",
+    "hp-01.png": "05aec72d424e4a78818b2babf54662cf1596e0731356acd37bbda6a54ebd910a",
+    "hp-02.png": "d274c3d487dd141da74786f05f686c66809d0a3c6c2bc3e6d0401ba33b084ad5",
+    "hp-03.png": "4edc1bd35e22ef81f07c326ec12dcea0026d50c7923c1ad2182c054ff4ce83bc",
+    "hp-04.png": "f91192d384d1536a7ede1397a77762bbdc01d0a85a553867184fd94df5ea87c8",
+    "hp-05.png": "fc61a608255aa1c5abb7fbde24fec6fbab490add9d33287836938a852c2060f6",
+    "hp-06.png": "72b83664fc98ce4c4861cbf1768ad989eb00fa636bc4fcafe302f3e3cbbaa687",
+    "kontak.png": "3b04782db698420c9ccb113749d18a81748afdcda5a9428693b40d57fd6a004c",
+    "slide-01.png": "01c0e675ceaf9489ecb8a9459ff64fc6824de097115729b42c1137eb2ade2b4c",
+    "slide-02.png": "88d6dd61af343cc1e28b8ec3ba5ca8ce686d580a5070e67ed843b42b26b73cf3",
+    "slide-03.png": "56fc029ed0d824f2f3a7ac5a026d0fd24d4522faed4828a913876a8dc8018afb",
+    "slide-04.png": "ab9bafa9650915cdc26c1fa89182c3db395acf5f665419165163cc8d1a5266fb",
+    "slide-05.png": "14c0452690fa37a56163ead9e86158b31fbb20b9caa968601805fda47d82e1ec",
+    "slide-06.png": "43365aa492a7097c199269101024c32851cafded0b54128c113f4d66c4cc89b5",
+    "strip-01.png": "2aacda11305dfd9b8823af25e3241a0234d1e362d0cc8caa80794ceb47259cd5",
+    "strip-02.png": "12a27448a5da2cdacae64b8e17808317b0d221460b55dcec8729a2cb5a90c585",
+    "strip-03.png": "62bbb66de765c3d8351cea4f806869f7f0388de4d26b69cc3324b7c5cbe83bf2",
+    "strip-04.png": "ebfe682427079b4960e82f7a0aebba4b109c2d27a888aff2a7e2f1f676bdf805",
+    "strip-05.png": "2abb894b7e4020cfb7140707a4bdfbc5adb8bb00e81439b0592fae93aafed0fc",
+    "strip-06.png": "a673f28943876896b86e2ee2fad4e1b28985db2d61f5fda6b09f79dabd6e3a18"
+  },
+  "skor": {
+    "hierarki": 4,
+    "kebaca_hp": 4,
+    "ritme": 3,
+    "konsistensi": 4,
+    "orisinal": 3,
+    "brand": 4,
+    "gerak": 4,
+    "craft": 3
+  },
+  "alasan": {
+    "hierarki": "Tiap slide satu jangkar judul 96 px, pendukung 40 px jelas lebih kecil. Slide 2: '40,7 ribu' di slab gelap bersama bintang besar dan label 'bintang di GitHub.', terhubung objek dan menang lewat kontras kuning-di-gelap walau 96 px setara judul; sistem hanya punya 96/60/40/28, jadi keputusan Desainer memadai. Catatan kecil: judul tiga baris di slide 2 masih bersaing ringan dengan angka.",
+    "kebaca_hp": "hp-01..06: judul, isi 40 px, kode slide 3 (satu baris, mono 40 px) dan label sumber terbaca tanpa zoom. grid.png: judul cover dan kata kuning 'template' terbaca; sub cover 40 px kecil di grid tapi bukan jangkar. Sub cover 40 px (sama dengan isi) memadai untuk HP.",
+    "ritme": "Perbaikan nyata: cover kini penuh (terminal selebar kolom + tiga kartu besar + lockup), slide 3/4/5 sudah beda komposisi (kode di bawah isi / ilustrasi di atas judul / ilustrasi di tengah). Lima tipe, cover-ke-slide 2 kontras kuat, penutup krem membayar 'jalur tanpa pasang'. Namun cover_stop_scroll tetap false: judul tak menyebut Phaser, ilustrasi masih bar abstrak tanpa objek yang bikin orang asing berhenti. Aturan: satu 'tidak' membatasi ritme maksimal 3.",
+    "konsistensi": "Margin 72, wordmark kiri atas, nomor kanan atas, label sumber kiri bawah satu baris di y~1260, kuning satu frasa per slide, skala 96/40/28 stabil. Detail kecil: slide 4 ilustrasi mulai y130, hanya ~30 px dari wordmark (lebih rapat dari slide lain); slide 6 label sumber berbagi baris dengan lockup.",
+    "orisinal": "Motif sudah patuh maksimal dua slide: jendela berbilah 1 dan 3, kartu template/wajah 1 dan 5, centang 4 dan 5, lockup 1 dan 6. Metafora wizard terminal sesuai isi. Tetap 3 karena cover_stop_scroll false: ilustrasi dan judul cover masih terasa generik tutorial, bar abstrak tanpa label masih terkesan template UI (slide 4, kartu slide 1/5).",
+    "brand": "Lockup late30 di cover dan penutup, wordmark kiri atas, kuning/pink/krem sesuai token, ikon wajah piksel dan blok game jadi dunia late30 di slide 1, 5, 6. Tanpa footer masih ketahuan late30. Motif tidak lagi berulang. Catatan kecil: lockup slide 6 sekitar 440 px dan masih sebaris dengan label sumber, belum 'besar' seperti permintaan sistem; ajakan penutup generik.",
+    "gerak": "Strip: slide 1 teks masuk, terminal, kartu, kabel, lockup berurutan; slide 3 kode terketik dengan bilah progres; slide 4 kontrol formulir muncul satu per satu lalu bilah unduh terisi dan centang; slide 5 kartu keluar ke kotak lalu centang; slide 6 blok jatuh di lantai. Teks diam setelah masuk, gerak mengarahkan mata, cover paling kaya. Catatan: loop 5,5 dtk belum terbukti karena strip bukan MP4; strip-02 slab kosong di 0 dtk (masuk dari kosong, wajar).",
+    "craft": "Craft maksimal 3: bahasa_alami masih false (naskah beku) - slide 5 'Kebanyakan ada versi JavaScript dan TypeScript, yaitu JavaScript dengan aturan yang lebih ketat.' ambigu; slide 6 'tau' tidak baku dan 'Follow atau repost ... biar yang lain tau juga!' generik; slide 1 'Ada juga jalur tanpa pasang.' kaku; slide 4 isi mengulang judul. Visual rapi: kode satu baris, jarak judul-isi slide 2 dan 3 sudah wajar, tidak ada teks terpotong, QC mesin 0 temuan, fakta 40,7 ribu/MIT/npm create cocok riset. Sebagian kecil visual: slide 3 separuh bawah terminal kosong dengan bilah hitam tanpa makna; slide 4 ilustrasi menempel wordmark."
+  },
+  "pertanyaan_wajib": {
+    "logo": true,
+    "dunia_brand": true,
+    "brand_tanpa_footer": true,
+    "cover_grid": true,
+    "cover_stop_scroll": false,
+    "cover_janji": true,
+    "fakta_bersumber": true,
+    "jangkar_tiap_slide": true,
+    "penutup_payoff_brand": true,
+    "empat_tipe": true,
+    "suara_konsisten": true,
+    "motif_maks_dua": true,
+    "bahasa_alami": false,
+    "cek_bahasa_nol": true,
+    "angka_banding_jelas": true,
+    "teks_sesuai_naskah": true,
+    "sumber_satu_baris": true,
+    "post_brand": true
+  },
+  "bukti_wajib": {
+    "logo": "Slide 1: wordmark 'late30_studio' kiri atas dan lockup kubus+'late30' kiri bawah (y~1180-1260). Slide 6: wordmark kiri atas dan lockup merah di bidang krem kanan bawah.",
+    "dunia_brand": "Cover: terminal, kartu template dengan wajah piksel, lockup. Penutup: bilah alamat, blok game berbentuk tangga, tanda plus, lantai pink, lockup.",
+    "brand_tanpa_footer": "Slide 6 tanpa label 'README Phaser, 20 Nov 2026' masih terbaca late30 dari lockup 'late30' dan wordmark kiri atas; slide 1 sama.",
+    "cover_grid": "grid.png: tiga cover; judul 'Satu perintah, lalu pilih template game-mu' dengan 'template' kuning terbaca, terminal dan tiga kartu terbaca; sub kecil.",
+    "cover_stop_scroll": "Slide 1: judul tidak menyebut Phaser, hanya di sub 40 px ('Template Phaser itu rangka game siap pakai.'). Ilustrasi terminal + kartu bar sudah penuh dan rapi, tapi tetap abstrak; orang asing melihat tutorial umum, bukan alasan berhenti. Sebagian hanya bisa lewat naskah (nama Phaser di judul).",
+    "cover_janji": "Slide 1 menjanjikan satu perintah lalu pilih template; dibayar slide 3-5 dan jalur tanpa pasang dibayar slide 6 'Coba Phaser Sandbox.'",
+    "fakta_bersumber": "Slide 2: '40,7 ribu bintang di GitHub', MIT, sumber 'GitHub, 20 Nov 2026'; slide 3 'npm create @phaserjs/game@latest' dari README; cocok dengan hasil/2026-11-20-riset-repo-T-27.md (dibaca di putaran 1 dan konsisten dengan naskah beku yang sama).",
+    "jangkar_tiap_slide": "Slide 1-6: judul 96 px membawa kalimat terpenting; slide 2 plus angka 40,7 ribu di slab.",
+    "penutup_payoff_brand": "Slide 6: 'Belum mau pasang apa-apa? Coba Phaser Sandbox.' membayar 'jalur tanpa pasang' slide 1, dunia game terlihat, lockup late30. Kelemahan ringan: ajakan 'Follow atau repost ...' generik (teks).",
+    "empat_tipe": "Cover (1), fakta kuning (2), poin visual (3, 4), poin dengan ilustrasi di atas isi (5), penutup krem-gelap (6): lima tipe.",
+    "suara_konsisten": "'kamu', 'pilihanmu', 'game-mu' dipakai; tidak ada 'gak'. Catatan teks: 'tau' di slide 6 tidak baku sementara 'mengunduh' baku.",
+    "motif_maks_dua": "Jendela berbilah pin: slide 1 dan 3. Kartu template + wajah piksel: slide 1 dan 5. Centang: slide 4 dan 5. Lockup: slide 1 dan 6. Slide 6 pakai bilah alamat (bukan jendela berbilah) dan tanpa wajah/centang. Tiap motif maksimal dua.",
+    "bahasa_alami": "False. Slide 5 'yaitu JavaScript dengan aturan yang lebih ketat' ambigu; slide 1 'Ada juga jalur tanpa pasang.' kaku; slide 4 isi 'Kamu menjawab beberapa pertanyaan...' mengulang judul; slide 6 'tau'. Semua di naskah beku, perlu v3 lewat Satpam.",
+    "cek_bahasa_nol": "Desainer melaporkan di hasil/desain-T-27-20261125-revisi-2.md: cek-bahasa [] dan cek-naskah lolos. Kritikus tidak punya shell dan tidak menjalankan ulang; Sari wajib menjalankan python3 alat/cek-bahasa.py pada naskah v2.",
+    "angka_banding_jelas": "Slide 2 '40,7 ribu' di slab bersama bintang dan 'bintang di GitHub.'; tidak ada banding.",
+    "teks_sesuai_naskah": "qc.json teks_render slide 1-6 sama dengan hasil/naskah-T-27-20261125-v2.json (SHA 99cf7ffb...). Cocok per slide; kode slide 3 sekarang satu baris.",
+    "sumber_satu_baris": "Slide 2-6: label mono 28 px satu baris kiri bawah, qc.json sumber baris 1; terbaca di hp-02..06.",
+    "post_brand": "Terbaca sebagai post late30: wordmark, palet gelap-kuning-pink, lockup di cover dan penutup, ilustrasi gaya game."
+  },
+  "masalah": [
+    {
+      "slide": 1,
+      "berat": true,
+      "masalah": "cover_stop_scroll masih false: judul 'Satu perintah, lalu pilih template game-mu' tidak menyebut Phaser; 'Phaser' hanya di sub 40 px yang kecil di grid.png. Ilustrasi kartu (wajah/lingkaran/segitiga + bar) rapi tapi tetap abstrak.",
+      "perbaikan": "TEKS (naskah beku, lewat v3/Satpam): judul menyebut Phaser, mis. 'Satu perintah, game Phaser-mu siap'. Visual yang bisa dikerjakan Desainer tanpa ganti kata: kartu tengah ganti lingkaran jadi sprite wajah piksel lebih besar (sekitar 110 px) dan beri kartu kiri/kanan tampilan adegan game (blok/lantai pink) agar terbaca 'game', bukan UI generik."
+    },
+    {
+      "slide": 6,
+      "berat": false,
+      "masalah": "Lockup (x~550-990, sekitar 440 px) masih sebaris dengan label sumber 'README Phaser, 20 Nov 2026' di y~1260; penutup terasa padat di kanan bawah, belum 'lockup besar'. Gelap atas (y0-960) padat, krem hanya ~390 px.",
+      "perbaikan": "Lockup lebar 520 px rata kiri margin 72, y 1150-1250; label sumber pindah ke bawahnya di y~1290 satu baris. Ajakan 40 px tetap di y~1000-1090."
+    },
+    {
+      "slide": 4,
+      "berat": false,
+      "masalah": "Ilustrasi formulir mulai y~130, hanya ~30 px dari wordmark 'late30_studio' (y~85); lebih rapat daripada slide lain (jangkar judul y~160). Bilah pink + centang di y~600-670 hampir menempel kartu ketiga.",
+      "perbaikan": "Geser blok formulir ke y~170, kartu tinggi dikurangi 8 px, jarak ke bilah pink 28 px; judul dan isi turun ~30 px (isi tetap berakhir sebelum y~1180)."
+    },
+    {
+      "slide": 3,
+      "berat": false,
+      "masalah": "Separuh bawah terminal krem kosong (y~960-1080) lalu bilah hitam penuh lebar y~1082-1096 tanpa makna jelas; tiga garis abu hanya pengisi.",
+      "perbaikan": "Pangkas tinggi terminal ke y 630-1060 atau jadikan bilah hitam kursor kuning kecil; atau naikkan teks kode ke tengah kartu."
+    },
+    {
+      "slide": 2,
+      "berat": false,
+      "masalah": "Judul tiga baris 96 px (y160-455) dan angka '40,7 ribu' 96 px (y~840-930) setara; mata menyebar dua titik. Dinilai memadai karena sistem hanya punya tingkat 96, slab gelap menyelamatkan.",
+      "perbaikan": "Opsional: judul dipendekkan ke dua baris lewat naskah; tidak wajib untuk visual."
+    },
+    {
+      "slide": 1,
+      "berat": false,
+      "masalah": "Gerak: loop 5,5 dtk belum terbukti karena strip bukan MP4; strip-02 slab kosong di 0 dtk.",
+      "perbaikan": "Pastikan keadaan akhir tampil saat still 3 dtk dan buat MP4 uji loop sebelum klaim gerak penuh."
+    },
+    {
+      "slide": 5,
+      "berat": true,
+      "masalah": "TEKS SAJA (naskah beku; jangan jadikan alasan skor visual turun dua kali): 'Kebanyakan ada versi JavaScript dan TypeScript, yaitu JavaScript dengan aturan yang lebih ketat.' ambigu dan kaku; juga slide 1 'Ada juga jalur tanpa pasang.', slide 4 isi mengulang judul, slide 6 'tau' dan 'Follow atau repost ... biar yang lain tau juga!' generik.",
+      "perbaikan": "Naskah v3 lewat Satpam: slide 5 'Kebanyakan ada versi JavaScript dan TypeScript. TypeScript itu JavaScript dengan aturan yang lebih ketat.'; slide 1 'Ada juga jalur tanpa perlu pasang apa-apa.'; slide 6 'tahu' dan ajakan berbentuk pertanyaan/tindakan konkret; slide 4 isi tambah info baru. Desainer jangan mengubah kata."
+    }
+  ],
+  "lolos": false
+}

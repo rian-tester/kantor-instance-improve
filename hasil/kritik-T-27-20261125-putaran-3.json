@@ -1,0 +1,119 @@
+{
+  "putaran": 3,
+  "cakupan": "penuh",
+  "gambar_dibuka": [
+    "slide-01.png", "slide-02.png", "slide-03.png", "slide-04.png", "slide-05.png", "slide-06.png",
+    "hp-01.png", "hp-02.png", "hp-03.png", "hp-04.png", "hp-05.png", "hp-06.png",
+    "strip-01.png", "strip-02.png", "strip-03.png", "strip-04.png", "strip-05.png", "strip-06.png",
+    "kontak.png", "grid.png"
+  ],
+  "render_sha256": {
+    "grid.png": "f02bb0198e76307a56d16a75e6a3baa7e9282c1cbfa539ecddfe04d9cad9a3fe",
+    "hp-01.png": "3676ff76e73258fb7abc2098a75925f466e326c80dfc2fb26b6438a169a0b684",
+    "hp-02.png": "3f38d4016cdebc7eb10ddb6045a2eafb70421653d43bc97e0e7a67a2d0c59953",
+    "hp-03.png": "111bd4fac249b93d0e1d863b315c90d40ac0342d143964eacaa5a188b7abecbc",
+    "hp-04.png": "ebc07b3a95ed97f38a4105fb2edd1e4d6c93cc2e336344823131b03ac0260bdf",
+    "hp-05.png": "716ec8e15e87bfd2b642252555c7903c8e74ec9c6f6f57f6636d0aa2157c1d43",
+    "hp-06.png": "227e2f3ffab8001f5c6b77afe1fdda0aaed297ae913f39498439a5a750ec8f7b",
+    "kontak.png": "f0b8da070654ab25e122f5564620035ae7a83889a6f70d9ae4584baa9bd1f7ee",
+    "slide-01.png": "bbd9d564e08bd60de3a263ca226cd16c90730b3df7ea374f86af2700a10e626e",
+    "slide-02.png": "6cb6e05e549253d6dfc0a91a9c70c61fb472cf28be345bef054569479f04c0db",
+    "slide-03.png": "77cfe4ac55c9b7f8f0a0cbe5541883d7b0f700be09da5eb5c8544aabadc556eb",
+    "slide-04.png": "281d1c79bf43a6c61b3d8daa3590eb34923efc610ff02db971df289e0771e803",
+    "slide-05.png": "e48805aabf108cdb85f26ff5ad3bf0747c8eacdd650de900e7e084dda8cce456",
+    "slide-06.png": "76974b084500dda1571f393738f147d5ed8b54b04f8d662b184d7aa2d615cfa9",
+    "strip-01.png": "fe510b6ce829d8a33c0e38526058ee789d24be2a910caa4ceed04be87e67ef6f",
+    "strip-02.png": "f7e5a113aef176e668059ca6d94666cf9aa63977dc51ab61ca1672cd292566f0",
+    "strip-03.png": "e1f492ccd6d14b84835379b835b3fb5f428b9105ac78a8d25d2537615d264d10",
+    "strip-04.png": "8aa5d185ac663fea3179cfb9074aa951d7455b064b46a1089a769d998c57583c",
+    "strip-05.png": "e805a4e7e38d74f64e595c6b9ec614fdf44d929de1b45e52c48528a6aa8389c7",
+    "strip-06.png": "cfaa75ce72517fbac65c9fc8a8baabc8aa509b3f099ca86b936084ff46ae3764"
+  },
+  "skor": {
+    "hierarki": 4,
+    "kebaca_hp": 4,
+    "ritme": 4,
+    "konsistensi": 4,
+    "orisinal": 4,
+    "brand": 4,
+    "gerak": 4,
+    "craft": 4
+  },
+  "alasan": {
+    "hierarki": "Tiap slide satu jangkar judul 96 px dengan satu frasa kuning, pendukung 40 px jelas lebih kecil. Slide 2: '40,7 ribu' menempel bintang dan label 'bintang di GitHub.' di slab gelap, terhubung objek. Catatan kecil: judul slide 2 tiga baris dengan patahan 'game 2D' pendek, angka tetap bersaing ringan dengan judul.",
+    "kebaca_hp": "hp-01..06: judul, isi 40 px, kode slide 3 satu baris, label sumber mono 28 px terbaca tanpa zoom. grid.png: judul cover 'Satu perintah, pilih template game Phaser-mu' dan 'template' kuning terbaca; sub cover kecil di grid tapi bukan jangkar.",
+    "ritme": "Lima tipe: cover terminal+tiga kartu, fakta kuning dengan slab angka, terminal krem dengan kode, ilustrasi formulir di atas judul, ilustrasi podium di tengah, penutup gelap+krem. Kontak.png: cover kuat, slide 2 kuning memutus ritme gelap. Penutup membayar 'Ada Sandbox-nya juga' dari cover (slide 1 sub) lewat 'Coba Phaser Sandbox.' dan lockup besar. Slide 3 dan 4 sama-sama gelap, tapi komposisi beda.",
+    "konsistensi": "Margin 72, wordmark kiri atas, nomor kanan atas, sumber kiri bawah satu baris y~1260, kuning satu frasa per slide, skala 96/40/28 stabil. Slide 4 ilustrasi kini mulai y~170 (dulu y130), sejajar slide lain. Catatan kecil: suara 'Gak' hanya sekali di slide 1 lalu baku di slide lain, dan 'tau' di slide 6.",
+    "orisinal": "Cover kini punya adegan game (sprite wajah piksel di lantai pink, tombol, paddle pong), bukan bar abstrak; podium dengan tiga kartu dan centang di slide 5; blok tetris + tanda plus di slide 6. Motif maksimal dua slide: jendela terminal 1 dan 3, kartu 1 dan 5, centang 4 dan 5, lockup 1 dan 6. Catatan kecil: formulir slide 4 masih wireframe UI generik.",
+    "brand": "Wordmark late30_studio kiri atas semua slide; lockup kubus kawat + 'late30' di cover dan penutup (penutup sekarang di baris sendiri sekitar 520 px, terpisah dari sumber). Dunia game: sprite, lantai pink, blok. Tanpa footer 'README Phaser, 20 Nov 2026' masih ketahuan late30. Catatan kecil: ajakan penutup bukan pertanyaan seperti anjuran sistem desain.",
+    "gerak": "strip-01: teks masuk, terminal, kartu, kabel, lockup berurutan, cover terkaya. strip-02: bintang dan angka muncul di slab. strip-03: perintah terketik. strip-04: kontrol formulir muncul satu per satu, bilah, centang. strip-05: kartu naik ke podium, centang. strip-06: blok jatuh ke lantai. Teks diam setelah masuk; keadaan akhir lengkap di 3 dtk. Catatan: strip bukan MP4, loop 5,5 dtk belum terbukti.",
+    "craft": "QC 0 temuan, tidak ada teks terpotong, kode slide 3 satu baris, terminal slide 3 sudah rapat, jarak judul-isi wajar. Teks render sama dengan naskah beku v3 (qc.json teks_render). Fakta 40,7 ribu, MIT, npm create sesuai riset. Bahasa terbaca wajar kecuali catatan kecil: 'tau' (seharusnya 'tahu') dan ajakan 'Follow atau repost postingan ini biar yang lain tau juga!' generik. Kritikus tidak punya shell; cek-bahasa nol berdasarkan laporan Desainer, Sari wajib menjalankan ulang."
+  },
+  "pertanyaan_wajib": {
+    "logo": true,
+    "dunia_brand": true,
+    "brand_tanpa_footer": true,
+    "cover_grid": true,
+    "cover_stop_scroll": true,
+    "cover_janji": true,
+    "fakta_bersumber": true,
+    "jangkar_tiap_slide": true,
+    "penutup_payoff_brand": true,
+    "empat_tipe": true,
+    "suara_konsisten": true,
+    "motif_maks_dua": true,
+    "bahasa_alami": true,
+    "cek_bahasa_nol": true,
+    "angka_banding_jelas": true,
+    "teks_sesuai_naskah": true,
+    "sumber_satu_baris": true,
+    "post_brand": true
+  },
+  "bukti_wajib": {
+    "logo": "Slide 1: wordmark 'late30_studio' kiri atas dan lockup kubus+'late30' kiri bawah (y~1180-1260). Slide 6: wordmark kiri atas dan lockup merah 'late30' di bidang krem (y~1075-1200).",
+    "dunia_brand": "Cover: terminal pink, tiga kartu dengan adegan game (sprite wajah piksel, lantai pink, pong). Penutup: bilah alamat, blok tetris, tanda plus, lantai pink.",
+    "brand_tanpa_footer": "Slide 6 tanpa label 'README Phaser, 20 Nov 2026' masih late30: lockup 'late30' besar dan wordmark kiri atas. Slide 1 sama.",
+    "cover_grid": "grid.png: tiga cover; 'Satu perintah, pilih template game Phaser-mu' dengan 'template' kuning terbaca, terminal dan kartu terlihat, lockup terlihat.",
+    "cover_stop_scroll": "Slide 1: judul sekarang menyebut 'Phaser-mu'; kartu tengah sprite wajah piksel besar dengan bingkai kuning dan kartu kiri berisi adegan lantai pink + berlian. Masih berbau tutorial, tapi cukup spesifik dan terbaca 'game' untuk berhenti. Batas: ini penilaian tipis, bukan kuat.",
+    "cover_janji": "Slide 1: 'Satu perintah, pilih template' dibayar slide 3-5; 'Ada Sandbox-nya juga' dibayar slide 6 'Coba Phaser Sandbox.'",
+    "fakta_bersumber": "Slide 2: '40,7 ribu bintang di GitHub', MIT, sumber 'GitHub, 20 Nov 2026'; slide 3 'npm create @phaserjs/game@latest' dengan 'README Phaser, 20 Nov 2026'. Cocok dengan hasil/2026-11-20-riset-repo-T-27.md yang kubaca di putaran 1.",
+    "jangkar_tiap_slide": "Slide 1-6: judul 96 px membawa kalimat terpenting; slide 2 ditambah angka 40,7 ribu di slab.",
+    "penutup_payoff_brand": "Slide 6: 'Belum mau pasang apa-apa? Coba Phaser Sandbox.' membayar 'Gak mau pasang apa-apa? Ada Sandbox-nya juga.' slide 1; lockup late30 besar di krem.",
+    "empat_tipe": "Cover (1), fakta kuning (2), terminal+kode (3), ilustrasi di atas judul (4), ilustrasi tengah (5), penutup gelap-krem (6): enam tipe.",
+    "suara_konsisten": "'kamu', 'pilihanmu', 'Phaser-mu' di semua slide; 'Gak' di slide 1 sesuai brief. Catatan: 'tau' (slide 6) sebaiknya 'tahu'; slide lain berbahasa baku netral.",
+    "motif_maks_dua": "Jendela terminal: slide 1 dan 3. Kartu: slide 1 dan 5. Centang: slide 4 dan 5. Lockup: slide 1 dan 6. Tidak ada motif di tiga slide.",
+    "bahasa_alami": "Naskah v3 terbaca wajar dibaca keras: slide 5 'Kebanyakan tersedia dalam dua bahasa pemrograman: JavaScript dan TypeScript.' kini jelas; slide 3 'Terminal itu tempat kamu mengetik perintah ke komputer.' jelas. Sisa catatan: slide 6 'tau' dan ajakan generik.",
+    "cek_bahasa_nol": "Laporan Desainer (hasil/desain-T-27-20261125-revisi-3.md): cek-bahasa [] dan cek-naskah lolos. Kritikus tidak punya shell, tidak menjalankan ulang; Sari wajib menjalankan.",
+    "angka_banding_jelas": "Slide 2: '40,7 ribu' + bintang + 'bintang di GitHub.'; satu angka, terhubung objek, tanpa banding.",
+    "teks_sesuai_naskah": "qc.json teks_render slide 1-6 sama dengan hasil/naskah-T-27-20261125-v3.json (SHA256 4b420934...). Judul slide 1 'Satu perintah, pilih template game Phaser-mu' cocok.",
+    "sumber_satu_baris": "Slide 2-6: label mono 28 px satu baris kiri bawah (qc.json sumber baris 1); terbaca di hp-02..06.",
+    "post_brand": "Terbaca sebagai post late30: wordmark, palet gelap-kuning-pink, lockup di cover dan penutup, ilustrasi gaya game."
+  },
+  "masalah": [
+    {
+      "slide": 6,
+      "berat": false,
+      "masalah": "Ajakan 'Follow atau repost postingan ini biar yang lain tau juga!' generik dan 'tau' tidak baku (brand memberi contoh 'tahu'); sistem desain meminta ajakan pertanyaan lengkap.",
+      "perbaikan": "Teks (naskah beku, untuk postingan berikutnya): 'Kamu mau coba bikin game apa duluan?' atau minimal 'tahu'."
+    },
+    {
+      "slide": 4,
+      "berat": false,
+      "masalah": "Ilustrasi formulir (radio, dropdown, toggle, bilah pink + centang, y170-710) masih wireframe UI generik, belum membawa dunia game.",
+      "perbaikan": "Lain kali tambahkan satu sprite piksel kecil di kartu pertama atau ganti bilah pink dengan lantai game."
+    },
+    {
+      "slide": 2,
+      "berat": false,
+      "masalah": "Judul patah 'Phaser: kerangka / game 2D / untuk browser' dengan baris tengah pendek; angka dan judul sama-sama 96 px.",
+      "perbaikan": "Judul dua baris 'Phaser: kerangka game 2D / untuk browser' atau lebarkan baris tengah."
+    },
+    {
+      "slide": 1,
+      "berat": false,
+      "masalah": "Gerak: loop 5,5 dtk belum terbukti karena strip bukan MP4; strip-01 di 0 dtk kosong (masuk dari kosong, wajar).",
+      "perbaikan": "Buat MP4 uji loop sebelum klaim gerak penuh."
+    }
+  ],
+  "lolos": true
+}

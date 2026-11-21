@@ -1,0 +1,137 @@
+{
+  "putaran": 3,
+  "cakupan": "penuh",
+  "gambar_dibuka": [
+    "slide-01.png", "slide-02.png", "slide-03.png", "slide-04.png", "slide-05.png", "slide-06.png",
+    "hp-01.png", "hp-02.png", "hp-03.png", "hp-04.png", "hp-05.png", "hp-06.png",
+    "strip-01.png", "strip-02.png", "strip-03.png", "strip-04.png", "strip-05.png", "strip-06.png",
+    "kontak.png", "grid.png"
+  ],
+  "render_sha256": {
+    "grid.png": "d0e0fb748dbccd416a0fbae71fe2b756f346963c8359063c2920c47442563215",
+    "hp-01.png": "6a6bbab222e9311465134c3c0056e39a2475731fb0a7fd4dd53d2ff99a5302ac",
+    "hp-02.png": "87ebb42176fc9d86185d3ed679c4865cb281eeb2b861199894b324d2198eff16",
+    "hp-03.png": "53ca8669d5fac3eb114409f2ccd2219644278fc5a18ebb463e1330ef48e9ae34",
+    "hp-04.png": "fdf32fe874a11ef2f80a88592256dfd38fddf93409322de590d73015cd9b7761",
+    "hp-05.png": "575f8fc251a0b1f531418f5ddd04157fdd1550da214e1e2a9b7b2af1c9f29404",
+    "hp-06.png": "042d900b1b93a61383dbee929f5c9f9175e254927761614cfc37bb972a8bbeac",
+    "kontak.png": "027b1dfc83f83771d98c226d055325c68a09f89b836e787696df7635ce56b497",
+    "slide-01.png": "8ef973460e42d1c262e8725cb5f35442d42f1faf0cec9dfafbb8472b696e7e9b",
+    "slide-02.png": "1e9e6d1903f324137fbd3214cfdd49411b6fa8d1d4fa24615226a17079907af0",
+    "slide-03.png": "bcd5f34cdc3eeefe894bbec756edc035231c98a71ed3c06186b87d1dc5ad27a2",
+    "slide-04.png": "c270420fefa3f162bd4d258d556691c0000bfba64331691ac6a5316d3b05b8f7",
+    "slide-05.png": "c55956bf159e2e7bff49aba46b1e19fa9801b558903036826f20fec0a0ba7b97",
+    "slide-06.png": "2f0686c74af895ace8af9d6e1570896ef143d7045a347a576260dede3f58a58f",
+    "strip-01.png": "caa921fffc099e427fd0e9b21d956c749a323b7aafb69745bfc4ab4ab6ade990",
+    "strip-02.png": "5ccc3abf0bdf7c9aafe9b33b76ac617faba6b206900b45dc94025eaff6121435",
+    "strip-03.png": "61de3391625d7a2899868ef41de72f0a1500cf9b40d8fad462518e7be9b64ef4",
+    "strip-04.png": "20f569611729ff96b5bef8697b3d4cee48cc95f6b3ae9b33af858f888bbc89ab",
+    "strip-05.png": "948cef71863829662da2883783bb0c6ee9473127746a67fcf2d97b7ecace6f58",
+    "strip-06.png": "d94c1953f0875bbc346b50aa764d0ca9771579aaba41a83329848d8fd9181eb0"
+  },
+  "skor": {
+    "hierarki": 4,
+    "kebaca_hp": 4,
+    "ritme": 3,
+    "konsistensi": 4,
+    "orisinal": 3,
+    "brand": 3,
+    "gerak": 4,
+    "craft": 3
+  },
+  "alasan": {
+    "hierarki": "Slide 1: angka '3' emas raksasa (x560-910, y185-610) dan judul 96 px jelas jadi dua titik masuk yang saling menjelaskan ('Catat 3 angka'), pendukung 40 px tunduk. Slide 3 angka '1' terikat 'Hal'/'dari 3'/titik progres dan judul. Slide 6 panel emas berat tapi di bawah judul. Catatan kecil: rumus ikon slide 5 tanpa label, tapi isi menjelaskan 'Uang masuk dikurangi uang keluar'.",
+    "kebaca_hp": "hp-01..06 dan grid.png terbaca tanpa zoom; cover di grid: angka 3 emas dan judul putih terbaca di thumbnail. Catatan kecil: wordmark slide 2-5 sekitar 14 px di hp, isi slide 4 dan 5 lima baris.",
+    "ritme": "Cover kini bermassa dan punya satu elemen kuat (angka 3). Enam tipe tampil: cover, poin ikon (2), angka raksasa (3), langkah (4), rumus (5), penutup panel emas (6). Slide 2 dan 4 sudah beda (ikon bawah vs ikon atas). Tapi penutup belum membayar 'dunia' cover secara kuat, slide 3 sisi kanan kosong (x420-1008, y200-520), slide 4 celah kosong ~200 px (y650-850) tampak tak disengaja, slide 2 koin lepas tunggal (x540-650, y1115-1150) ambigu. Skor 3, belum 4.",
+    "konsistensi": "Margin 72, garis emas 140x8, titik progres 1-2-3, ikon kiri rata x72 (slide 2, 4, 5 terkonfirmasi), koin emas di slide 2 dan 5, suara gak/kamu/uangmu stabil. Detail kecil: slide 4 ikon dompet 276 px wide vs slide 5 sekitar 205 px; angka '1' slide 3 bergeser ke x180 padahal 'Hal' di x72, jadi tidak menempel margin.",
+    "orisinal": "Naik dari putaran 2 karena angka '3' raksasa dan sudut warung/toko tiap malam spesifik; motif sama maksimal dua slide. Tetapi ilustrasi tetap ikon sederhana stok (koin, dompet, panah, buku catatan); tidak ada maskot semut astronot atau elemen yang hanya dimiliki autoaja. Layout isi (judul + garis + paragraf redup) masih terasa template. Skor 3.",
+    "brand": "Wordmark 'autoaja.agency' 56 px di slide 1 dan 6 dengan 'aja' emas, palet navy dan emas, panel ajakan emas di penutup. Tetapi tanpa maskot, tanpa logo asli, hex perkiraan; bila wordmark ditutup, slide 1 dan 6 tetap bisa kartu tips siapa pun. Buku catatan di cover dan penutup lebih mirip motif tema, bukan dunia produk autoaja. Maksimal 3.",
+    "gerak": "strip-01: frame 0 hanya bidang navy2 kosong, angka 3 digambar (frame 0.4-0.8), buku geser masuk, lalu diam sejak 1.5 detik, frame 3 dan 5.5 identik. Cover jadi slide dengan gerak paling bermakna. Strip-02: koin jatuh bertahap membentuk tumpukan, strip-05: rumus muncul berurutan, strip-06: centang satu-satu, teks menetap setelah masuk. Masuk jelas, gerak mengarahkan mata, loop utuh. Catatan kecil: slide 3 dan 4 hanya teks naik. Strip bukan bukti MP4 sudah dibuat. Skor 4.",
+    "craft": "Teks PNG identik dengan qc.json teks_render dan naskah final (6 slide, termasuk 'Hal n dari 3' dan n/6); naskah tidak diubah, cek-naskah lolos menurut Desainer, qc 0 temuan. Yang menahan: fakta_bersumber tidak (qc.json sumber [] di semua slide); baris yatim 'tiap jenis.' (slide 4, y1135-1190) dan 'sisa ini.' (slide 5, y1130-1185) masih ada; slide 5 'dikurangi' dua kali dalam satu kalimat berat dibaca keras; rumus ikon tanpa label. Skor 3."
+  },
+  "pertanyaan_wajib": {
+    "logo": true,
+    "dunia_brand": false,
+    "brand_tanpa_footer": false,
+    "cover_grid": true,
+    "cover_stop_scroll": true,
+    "cover_janji": true,
+    "fakta_bersumber": false,
+    "jangkar_tiap_slide": true,
+    "penutup_payoff_brand": false,
+    "empat_tipe": true,
+    "suara_konsisten": true,
+    "motif_maks_dua": true,
+    "bahasa_alami": true,
+    "cek_bahasa_nol": true,
+    "angka_banding_jelas": true,
+    "teks_sesuai_naskah": true,
+    "sumber_satu_baris": true,
+    "post_brand": false
+  },
+  "bukti_wajib": {
+    "logo": "Slide 1 dan 6: wordmark teks 'autoaja.agency' (aja emas) 56 px kiri atas. Teks, bukan logo asli.",
+    "dunia_brand": "Slide 1: buku catatan putih + angka 3 emas. Slide 6: buku catatan terbuka dengan centang emas. Keduanya motif tema umum, bukan produk atau maskot autoaja. Jawab tidak.",
+    "brand_tanpa_footer": "Wordmark slide 1 dan 6 ditutup: tersisa buku catatan, angka 3 emas, judul putih di navy. Bisa dipakai brand lain.",
+    "cover_grid": "grid.png dan hp-01.png: angka 3 emas dan judul 'Uang jualan ke mana? Catat 3 angka.' terbaca di 412 px.",
+    "cover_stop_scroll": "Slide 1: angka 3 emas 350x425 px berdampingan dengan buku catatan, plus judul berupa pertanyaan 'Uang jualan ke mana?' yang kena ke pemilik warung. Cukup kuat untuk berhenti; ini lolos tipis, bukan lolos kuat, karena ilustrasi buku tetap generik.",
+    "cover_janji": "Slide 1: 'Catat 3 angka', 'biar kelihatan ke mana uangmu pergi.' Dibayar slide 3-5 (masuk, keluar, sisa) dan slide 6 'ke situ uangmu pergi'.",
+    "fakta_bersumber": "Slide 1-6: tidak ada sumber. qc.json sumber [] di semua slide; naskah saran praktis tanpa klaim eksternal. Keputusan owner/Penulis belum ada.",
+    "jangkar_tiap_slide": "1 'Uang jualan ke mana? Catat 3 angka.'; 2 'Jualan ramai, tapi uang terasa gak ada?'; 3 '1' + 'Uang masuk hari ini'; 4 'Uang keluar hari ini'; 5 'Sisa hari ini'; 6 'Besok pagi, lihat angka keluar dulu'.",
+    "penutup_payoff_brand": "Slide 6: 'ke situ uangmu pergi' dan panel emas 'Dari tiga angka tadi, mana yang paling sering kelupaan kamu catat?' membayar janji isi. Brand hanya wordmark dan buku catatan, tidak nyambung ke dunia autoaja. Jawab tidak.",
+    "empat_tipe": "Cover (1), poin ikon (2), angka raksasa dan progres (3), langkah teks dan ikon (4), rumus ikon (5), penutup panel ajakan (6): enam tipe.",
+    "suara_konsisten": "Slide 2 'gak', slide 1/2/6 'uangmu', 'kamu'. Tidak ada 'tidak', 'saja', 'lu', 'Anda'.",
+    "motif_maks_dua": "Angka raksasa slide 1 dan 3 (angka '1' versi lain); buku slide 1 dan 6; koin slide 2 dan 5; panah slide 2 dan 4; dompet slide 4 dan 5. Tidak ada motif di tiga slide.",
+    "bahasa_alami": "Dibaca keras wajar: 'Jualan ramai, tapi uang terasa gak ada?'. Agak berat: slide 5 'Coba cocokkan: uang di laci dan rekening malam ini, dikurangi uang pagi tadi, harusnya sama dengan sisa ini.' Naskah tidak diubah.",
+    "cek_bahasa_nol": "Berdasarkan hasil/satpam-T-08-20261110-ulang-2.md dan klaim Desainer cek-naskah lolos, SHA naskah 9f78ff9f...; tidak saya jalankan ulang. Sari wajib konfirmasi hash naskah sama.",
+    "angka_banding_jelas": "Slide 3 angka '1' terikat 'Hal' dan 'dari 3'. Slide 5 rumus ikon dijelaskan isi 'Uang masuk dikurangi uang keluar'. Ikon tanpa label tapi tidak memutus hierarki.",
+    "teks_sesuai_naskah": "Teks PNG slide 1-6 identik dengan qc.json teks_render, termasuk 'Catat per jenis, jadi satu baris tiap jenis.' dan 'harusnya sama dengan sisa ini.'",
+    "sumber_satu_baris": "Tidak ada label sumber, jadi tidak ada yang patah; ya karena tidak ada pelanggaran, bukan karena ada sumber.",
+    "post_brand": "Palet navy-emas dan wordmark ada, angka 3 khas, tapi tanpa maskot atau logo asli; masih kartu tips umum, belum post yang langsung dikenali sebagai autoaja."
+  },
+  "masalah": [
+    {
+      "slide": 1,
+      "berat": true,
+      "masalah": "Brand belum terwujud di cover: hanya wordmark teks 'autoaja.agency' dan buku catatan generik; tanpa maskot/logo. Tutup wordmark dan tidak ketahuan milik siapa.",
+      "perbaikan": "Taruh maskot semut astronot/logo asli (aset owner dari Drive png asset via node alat/drive.mjs unduh) ~300 px di bidang x72-1008, y164-664 menggantikan buku catatan; angka 3 tetap. Tanpa aset ini brand tertahan 3."
+    },
+    {
+      "slide": 6,
+      "berat": true,
+      "masalah": "Penutup tanpa dunia brand: bidang atas (x72-1008, y160-410) berisi buku catatan terbuka + centang, tidak khas autoaja; brand_tanpa_footer tidak.",
+      "perbaikan": "Ganti ilustrasi atas dengan maskot memegang buku (aset owner) atau tambah logo di panel emas x104, y1180; bila aset tidak ada, laporkan ke owner bahwa brand tertahan 3."
+    },
+    {
+      "slide": 4,
+      "berat": false,
+      "masalah": "Celah kosong ~200 px antara ikon dompet+panah (y480-645) dan isi (y858) terasa tidak disengaja; baris yatim 'tiap jenis.' (y1135-1190).",
+      "perbaikan": "Naikkan blok isi ke y700 atau besarkan ikon ke tinggi 300 px; lebar kolom isi 560 px agar patah 'Catat per jenis, / jadi satu baris tiap jenis.'"
+    },
+    {
+      "slide": 5,
+      "berat": false,
+      "masalah": "Rumus koin - dompet = cakram emas (x72-969, y345-555) tanpa label; baris yatim 'sisa ini.' (y1130-1185); ikon berhenti x969, bukan 1008.",
+      "perbaikan": "Label tiga kata 36 px ('masuk', 'keluar', 'sisa') di bawah ikon butuh naskah baru lewat Penulis dan Satpam; Desainer cukup lebarkan kolom isi supaya 'sisa ini.' ikut baris atasnya."
+    },
+    {
+      "slide": 3,
+      "berat": false,
+      "masalah": "Angka '1' di x180, 'Hal' di x72: 1 tidak menempel margin kiri; sisi kanan angka (x520-1008, y200-520) kosong.",
+      "perbaikan": "Geser 'Hal 1 dari 3' menempel kiri bawah angka, atau naikkan angka ke 520 px tinggi agar mengisi lebar; jangan tambah ikon."
+    },
+    {
+      "slide": 2,
+      "berat": false,
+      "masalah": "Koin lepas tunggal (x540-650, y1115-1150) tanpa hubungan jelas dengan panah dan tumpukan; panah berakhir di ruang kosong (x910, y1120).",
+      "perbaikan": "Gambar koin lepas jatuh dari ujung panah (di bawah x910) atau hapus; ikon sama arah dengan panah."
+    },
+    {
+      "slide": 6,
+      "berat": false,
+      "masalah": "Fakta bersumber tidak ada di mana pun (qc.json sumber [] semua slide); craft tertahan 3.",
+      "perbaikan": "Keputusan owner: tambah satu fakta bersumber via Penulis dan Satpam (label sumber satu baris 28 px), atau terima craft 3 dan catat di laporan."
+    }
+  ],
+  "lolos": false
+}

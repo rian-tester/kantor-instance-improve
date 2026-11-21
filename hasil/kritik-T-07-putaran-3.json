@@ -1,0 +1,125 @@
+{
+  "putaran": 3,
+  "cakupan": "diam",
+  "gambar_dibuka": [
+    "slide-01.png", "slide-02.png", "slide-03.png", "slide-04.png", "slide-05.png", "slide-06.png",
+    "hp-01.png", "hp-02.png", "hp-03.png", "hp-04.png", "hp-05.png", "hp-06.png",
+    "strip-01.png", "strip-02.png", "strip-03.png", "strip-04.png", "strip-05.png", "strip-06.png",
+    "kontak.png", "grid.png"
+  ],
+  "render_sha256": {
+    "grid.png": "1455d03f072f16eb9913c3573b34d855ef9ac62ad98192c07abc4530896133b6",
+    "hp-01.png": "f96c1251f927fa26340d2f83f879d84c93794ec0d336d90f7e977c6a6ff03647",
+    "hp-02.png": "5fdf4700bdb18c3e70c52095a619532b57128b487df1bfa462c4032adfc102f1",
+    "hp-03.png": "30bbf5eb3137fc505df543526db10c7670af7082fc4d511415bb7240bc9963d7",
+    "hp-04.png": "5423ba115ebfa22fd6aec907994046016daa4cb39d32388d010c020d8ab91d3b",
+    "hp-05.png": "ef55d0f2e02114605298843956f1fe4064a5f32836d12a876e6f4fd4495eab11",
+    "hp-06.png": "53e2a391935457aba7a5dbafc9d13ca6b78dbc2ec4149f4580b00144c21d1cda",
+    "kontak.png": "bcb8976134cc6aefddac368da51de99caeb941577d686512739243198896e3c7",
+    "slide-01.png": "d282eff1f484f5729692996249b260435c2c2f5f32a43298510392c0d087ef39",
+    "slide-02.png": "01eae8887c68b38ec00fb4ef44b0ef582f78acb0884fde6402aff6e45f82ac8f",
+    "slide-03.png": "fd91a9cc28ea7c4aa82795f5b59f12acacc88b983e72dabb3c7f89e938f8890f",
+    "slide-04.png": "b45d9af9d8c7a9006c6b803379fe4f98e070ba27cee20d654f125b39b8a678fb",
+    "slide-05.png": "6d99bb3b1197f2ba49a3ef47de823b8e584a822eda39015847da1bbdbaef69ae",
+    "slide-06.png": "1d93c82fa8b5226ba6bce63fb9b5e94bb9a25b9ecd4bb1fb23e59dfebbd690a3",
+    "strip-01.png": "9d6ead777aaa4536fde45632a44ce56f1beb3bfd07043e852c4ee9fb83c72716",
+    "strip-02.png": "c49893346397bc09246511262e3d61af3d6236a11cf31b0887b72e1a94a393e0",
+    "strip-03.png": "21ee4353aef19d524520d20773b0f58d430b3789c33edae5716477c182739a60",
+    "strip-04.png": "eab6bf13644996e62894e1033ed7a8d535cd45e928e2a9d2b318dacc4a63b669",
+    "strip-05.png": "70e46cb8b698e6e1fc3bb3817b19db7fc2faff9f5678cbb71d5f2be983fa14a7",
+    "strip-06.png": "4db6a594dc482541576b28b83c415e736fe3e863d44f3af0336773ef99c959f3"
+  },
+  "skor": {
+    "hierarki": 4,
+    "kebaca_hp": 4,
+    "ritme": 4,
+    "konsistensi": 4,
+    "orisinal": 3,
+    "brand": 4,
+    "gerak": 1,
+    "craft": 4
+  },
+  "alasan": {
+    "hierarki": "Judul 96 px jadi jangkar di slide 1-6 dan pendukung jelas lebih kecil. Slide 3 sudah diperbaiki: bingkai piksel kini y140-560 (tinggi sekitar 420) dan judul 'Layarnya sendiri cuma 2D' naik ke y620-800. Bingkai merah masih lebih terang dari judul, tapi mata turun ke judul dan tidak berebut. Cover: judul 'Game 3D bisa digambar dari segitiga' di kartu bawah, bola jadi titik terang kedua yang membantu, bukan menyaingi. Catatan kecil saja.",
+    "kebaca_hp": "hp-01..06 terbaca tanpa zoom. Cover di grid.png dan hp-01.png: judul, bola merah besar dan lockup 'late30' jelas. Catatan kecil: isi 32 px dan label sumber mono sekitar 11 px di HP, slide 5 paling padat tapi tetap terbaca.",
+    "ritme": "Lima tipe: cover node plus bola besar, poin plus mesh, poin plus blok piksel, bidang kuning penuh diagram, banding dua node, penutup terbelah gelap/krem. Cover sekarang lebih kuat dari putaran 2: bola sekitar 275 px di jendela yang lebih lebar dari jendela lockup (perbaikan yang diminta), plus matahari berpendar. Penutup membayar janji cover (dua cara, dipakai bareng) dan membawa lockup besar plus bola berpantulan. Catatan kecil: slide 2 dan 3 sama struktur dan tiga slide gelap berurutan (2,3 lalu kuning di 4).",
+    "konsistensi": "Margin 72, wordmark kiri atas, nomor kanan atas, label sumber satu baris mono y sekitar 1260, kisi titik, palet #11131A/#FF3B5C/#FFC93C, skala huruf stabil di enam slide. Suara 'kamu' dan 'gak' (slide 5); tidak ada aja/saja atau lu. Catatan kecil: wordmark 'late30_studio' di header vs 'late30' di lockup (wajar, wordmark dan logo).",
+    "orisinal": "Kerangka sistem (jendela node ala editor graph berkabel, sesuai arah 1 Graph) spesifik dan motif maksimal dua slide. Cover dan penutup kini punya bola shaded sungguhan. Tapi tiga dari enam slide memakai ilustrasi sederhana mirip ikon pustaka: gunung low-poly (slide 2), piramida piksel (slide 3), ikon kamera dan matahari di garis lantai (slide 4). Acuan owner (tangkapan Unreal, rapat, kotak solid) belum terasa; hasilnya rapi tapi masih aman dan agak template. Owner sudah menerima ilustrasi buatan sendiri sebagai final, jadi ini bukan masalah berat (tidak ada fakta salah, teks salah, atau kontras buruk), melainkan batas mutu yang diketahui. Skor tetap 3 sesuai kalibrasi (instruksi generik / ornamen generik); saya tidak menaikkannya hanya karena owner menerima.",
+    "brand": "Cover: wordmark 'late30_studio', lockup kubus kawat plus huruf piksel 'late30' di node pink, bola 3D dengan matahari kuning. Penutup: lockup 'late30' besar (sekitar 520 px) plus bola dengan bayangan dan pantulan. Ditutup footer pun tetap ketahuan ini late30 dari lockup di slide 1 dan 6. Dunia graph/3D hadir di slide 1, 5, 6. Catatan kecil: rasa lebih bersih daripada acuan reels.",
+    "gerak": "qc.json: gerak false di 6/6 slide. strip-01..06 membuka enam frame identik di 0, 0.4, 0.8, 1.5, 3, 5.5 detik; tidak ada gerak masuk, cover tidak bergerak. Statis, skor 1. Keputusan owner 08/11: carousel statis diterima, jadi gerak dicatat 1 tapi tidak jadi syarat cakupan diam.",
+    "craft": "Verifikasi PNG: janda 'per detik.' slide 6 sudah hilang, baris terakhir kini 'rate bagus, yaitu jumlah gambar per detik.' Slide 4: panah kini sampai ke tepi matahari (kepala panah sekitar 880,610 dekat matahari 912,580), ada bola merah kecil shaded dengan bayangan di lantai, sehingga 'pantulan dan bayangannya' punya wujud; kekurangan kecil: sinar memantul di titik lantai kosong, bola ada di sampingnya, bayangan bola sangat tipis, pantulan tidak digambar. Cover: bayangan bola berakhir sekitar x645 di dalam jendela (tepi x670), tidak terpotong, jadi klaim Desainer soal bayangan terpotong tidak terbukti di PNG; ruang kosong kartu cover sudah jauh berkurang. Slide 3: ada ruang kosong sekitar y1050-1240 antara paragraf dan sumber; tidak mengganggu baca. Slide 6: baris 'frame / rate bagus' memecah istilah 'frame rate' antar baris di judul dan paragraf; detail kecil. Bahasa: wajar dibaca keras; 'Hitungannya lebih berat dari rasterization' sedikit baku ('daripada' lebih lazim) tapi tidak terdengar terjemahan. Teks PNG sama dengan naskah final (qc.json teks_render dicocokkan dengan hasil/naskah-T-07-final.json), cek-bahasa nol dari satpam-T-07-ulang-3.md. Sumber satu baris terbaca. Craft 4 dengan catatan kecil di atas."
+  },
+  "pertanyaan_wajib": {
+    "logo": true,
+    "dunia_brand": true,
+    "brand_tanpa_footer": true,
+    "cover_grid": true,
+    "cover_stop_scroll": true,
+    "cover_janji": true,
+    "fakta_bersumber": true,
+    "jangkar_tiap_slide": true,
+    "penutup_payoff_brand": true,
+    "empat_tipe": true,
+    "suara_konsisten": true,
+    "motif_maks_dua": true,
+    "bahasa_alami": true,
+    "cek_bahasa_nol": true,
+    "angka_banding_jelas": true,
+    "teks_sesuai_naskah": true,
+    "sumber_satu_baris": true,
+    "post_brand": true
+  },
+  "bukti_wajib": {
+    "logo": "Slide 1: lockup kubus kawat plus 'late30' di node pink kanan atas (x740-980, y390-445) dan wordmark 'late30_studio' kiri atas. Slide 6: lockup 'late30' merah/hitam kiri bawah bidang krem (y1000-1115) dan wordmark kiri atas.",
+    "dunia_brand": "Slide 1: jendela editor dengan bola merah shaded, matahari berpendar, kabel penghubung ke node judul. Slide 6: bola yang sama dengan sumber cahaya, bayangan dan pantulan di kanan lockup. Dunia 3D/graph di cover dan penutup.",
+    "brand_tanpa_footer": "Slide 6 tanpa label sumber dan wordmark kecil: lockup besar kubus kawat plus huruf piksel 'late30' dan bola merah tetap menunjukkan late30. Slide 1 sama dengan lockup di node kanan.",
+    "cover_grid": "grid.png dan hp-01.png: 'Game 3D bisa digambar dari segitiga' terbaca, bola merah besar dengan pendar kuning jadi titik terang; lockup 'late30' terbaca. Cover lolos grid.",
+    "cover_stop_scroll": "Slide 1: bola merah sekitar 275 px bershading dengan highlight, matahari berpendar, kontras gelap/merah/kuning (x75-670, y190-570). Lebih kuat dari putaran 2. Jawaban ya dengan catatan: tata letaknya masih susunan jendela UI, jadi kuat-sedang, bukan kuat sekali.",
+    "cover_janji": "Slide 1: 'Lalu cahayanya? Kamu akan tahu dua cara menggambarnya dan kenapa keduanya dipakai bareng.' Dibayar slide 3 (rasterization), 4 (ray tracing), 6 (dipakai bareng: kualitas tinggi, frame rate bagus). Fakta terkuat penutup (gabungan keduanya) dijanjikan cover.",
+    "fakta_bersumber": "Slide 2-6 label 'NVIDIA Developer, Ray Tracing, dibaca 8 Nov 2026'. Dukungan klaim dibaca dari hasil/satpam-T-07-ulang-3.md ('Klaim slide 3 dan 5 bersumber S1: ya'); saya tidak mengambil ulang halaman itu. Atribusi 'Menurut NVIDIA' di slide 6. Batas bukti ada di caption naskah.",
+    "jangkar_tiap_slide": "Judul 96 px: slide 1 'Game 3D bisa digambar dari segitiga'; 2 'Objek 3D dibentuk dari segitiga'; 3 'Layarnya sendiri cuma 2D'; 4 'Ray tracing menelusuri jalur cahaya'; 5 'Rasterization vs ray tracing: mana yang lebih berat?'; 6 'Dipakai bareng: kualitas tinggi, frame rate bagus'. Slide 3 ilustrasi masih lebih besar secara visual tapi judul tetap jangkar kedua yang jelas (catatan kecil).",
+    "penutup_payoff_brand": "Slide 6: judul membayar janji cover, ajakan 'Kalau game kamu punya opsi ray tracing, pernah coba menyalakannya?' merah tebal, lockup 'late30' besar dan bola dengan pantulan.",
+    "empat_tipe": "Cover (1), poin plus mesh (2), poin plus blok piksel (3), kuning diagram (4), banding dua node (5), penutup terbelah (6): lima tipe.",
+    "suara_konsisten": "'Kamu akan tahu' (slide 1), 'gak seberat' (slide 5), 'game kamu' (slide 6). Tidak ada aja/saja, lu, Anda, atau 'tidak' bercampur (qc.json teks_render dibaca).",
+    "motif_maks_dua": "Segitiga: slide 2 (mesh) dan 3 (blok piksel) = dua. Bola 3D: slide 1, 4 (bola kecil), 6 = tiga kemunculan; bola kecil slide 4 adalah objek diagram, bukan motif dekor, tapi sebaiknya dicatat Sari. Node plus kabel: slide 1 dan 5. Lockup: slide 1 dan 6. Dihitung ya dengan catatan; jika bola dihitung ketat tiga slide, motif_maks_dua jadi tidak dan brand/orisinal maksimal 3.",
+    "bahasa_alami": "Slide 3 'Warnanya ikut menyesuaikan cahaya yang mengenainya.' dan slide 5 'Hitungannya tetap berat, tapi gak seberat ray tracing.' wajar dibaca keras. 'Hitungannya lebih berat dari rasterization' sedikit baku tapi bukan terjemahan.",
+    "cek_bahasa_nol": "hasil/satpam-T-07-ulang-3.md: cek-bahasa pada hasil/naskah-T-07-final.json = [] (nol temuan), SHA256 naskah 9de68af8...61a1. Saya tidak punya Bash dan tidak menjalankan ulang; Sari konfirmasi.",
+    "angka_banding_jelas": "Tidak ada angka. Banding slide 5 berjudul 'Rasterization vs ray tracing: mana yang lebih berat?', dua node sama tinggi, jawaban di chip kuning 'lebih berat'.",
+    "teks_sesuai_naskah": "Teks PNG slide 1-6 dibaca dan dicocokkan dengan hasil/naskah-T-07-final.json dan qc.json teks_render: judul, isi, label sumber, nomor n/6 identik. Slide 1 tanpa sumber sesuai naskah.",
+    "sumber_satu_baris": "Slide 2-6 label 'NVIDIA Developer, Ray Tracing, dibaca 8 Nov 2026' satu baris mono, tidak patah di hp-02..06, kecil (sekitar 11 px di HP) tapi terbaca.",
+    "post_brand": "Wordmark piksel, kubus kawat, node berkabel, bola 3D, palet gelap/pink/kuning konsisten; terbaca sebagai post late30_studio, bukan catatan kaki. Batas bukti ada di caption."
+  },
+  "masalah": [
+    {
+      "slide": 2,
+      "berat": false,
+      "masalah": "Ilustrasi 2 (gunung low-poly), 3 (piramida piksel) dan 4 (ikon kamera/matahari di garis lantai) buatan sendiri dan generik; rasa acuan owner (tangkapan Unreal, rapat, kapital) belum terasa. Orisinal 3. Bukan masalah berat: owner sudah memutuskan ilustrasi buatan sendiri final; fakta, teks, kontras tidak terpengaruh.",
+      "perbaikan": "Jika owner mau naik ke 4: pakai satu tangkapan editor milik owner di slide 2 atau 3, atau tambah satu segitiga disorot kuning di mesh slide 2 dan bidang bayangan sungguhan di slide 4."
+    },
+    {
+      "slide": 4,
+      "berat": false,
+      "masalah": "Sinar memantul di titik lantai kosong (sekitar 500,935) sementara bola merah ada di samping (x675-750); bayangan bola tipis, pantulan yang disebut teks tidak digambar.",
+      "perbaikan": "Geser titik pantul ke permukaan bola atau pindahkan bola ke titik pantul; pertebal bayangan; bila perlu perbesar diagram."
+    },
+    {
+      "slide": 6,
+      "berat": false,
+      "masalah": "Judul 'frame / rate bagus' dan paragraf 'frame / rate bagus' memecah istilah frame rate di antara dua baris.",
+      "perbaikan": "Gunakan spasi tak terpisah antara 'frame' dan 'rate' (teks tidak berubah) atau lebarkan paragraf sekitar 900 px."
+    },
+    {
+      "slide": 3,
+      "berat": false,
+      "masalah": "Ruang kosong sekitar y1050-1240 antara paragraf dan label sumber; komposisi bawah terasa longgar.",
+      "perbaikan": "Naikkan bingkai ilustrasi ke tinggi 480 px atau turunkan judul dan paragraf sekitar 60 px."
+    },
+    {
+      "slide": 1,
+      "berat": false,
+      "masalah": "Gerak 0/6 slide (strip identik). Dicatat skor 1; owner sudah menerima carousel statis sehingga dikecualikan dari cakupan diam, tapi tetap menahan standar Ale penuh.",
+      "perbaikan": "Hanya bila owner mau standar penuh: gerak masuk ringan untuk cover (kabel tersambung, bola dan cahaya masuk), teks diam setelah masuk."
+    }
+  ],
+  "lolos": false
+}

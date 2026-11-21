@@ -1,0 +1,8 @@
+Kamu bisa nyuruh AI bikin scene tiga D di Blender, cukup lewat ketikan.
+Ini repo GitHub namanya blender em-si-pi, dan bintangnya tiga puluh lima ribu lebih.
+Jadi Claude bisa pegang Blender langsung, tanpa kamu klik satu-satu.
+Pasangnya dua perintah di terminal, tempat ngetik perintah: satu buat Claude Code, satu buat add-on Blender.
+Lalu di Blender, nyalain add-on-nya dan klik tombol Start server.
+Habis itu tinggal ngetik, misalnya bikin scene dungeon dengan naga yang jaga pot emas.
+Inti pakainya gak butuh API key, tapi generator model tiga D seperti Meshy butuh key, dan paket Meshy berbayar.
+Follow atau repost postingan ini biar yang lain tau juga!

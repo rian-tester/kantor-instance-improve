@@ -1,0 +1,24 @@
+{
+  "task": "T-29",
+  "putaran": 1,
+  "diperiksa": ["hasil/video-T-29-20261127.mp4 (tidak diputar, angka teknis dari laporan)", "video/src/T29.tsx", "video/naskah-T-29.json", "hasil/naskah-T-29-20261127.md", "hasil/video-T-29-f*.png (10 still, sebagian versi lama)"],
+  "cakupan": "frame diam + kode + angka laporan; gerak MP4, audio, kontak 360px belum dinilai",
+  "skor": {
+    "hook": 4,
+    "payoff_bergerak_nyata": 4,
+    "interaktif": 4,
+    "satu_dunia_kamera": 4,
+    "fakta_label_menurut_IGN": 4,
+    "kredit_klip": 4,
+    "keterbacaan_HP_360": 3,
+    "zona_aman": 4,
+    "ritme_frame_beku": 3,
+    "audio_vs_layar": "belum dinilai"
+  },
+  "masalah_berat": [
+    "Adegan 7: aksi layar (frame 1141-1217) lebih cepat dari VO 36,9-43,56 dtk, lalu diam ±3,2 dtk (1217-1312)",
+    "Adegan 5: chip 'menu cat' tidak cocok dengan f850 (kaleng cat); NAIL/SCREW prompt asli ±25 px"
+  ],
+  "lolos": false,
+  "verdik": "BELUM LOLOS"
+}

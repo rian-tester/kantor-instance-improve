@@ -1,0 +1,64 @@
+{
+ "status": "tayang",
+ "sidik": "d93ed7234076d5388bd52f050ae0b0a7055fd25263bc3819823630259f76c26e",
+ "disetujui": "2026-11-14T01:56:49.335Z",
+ "waktuTayang": "2026-11-15T12:00:00.000Z",
+ "dimajuin": false,
+ "token": "4d22b534c070b95228bd7a6c5d522517dc03",
+ "media": [
+  {
+   "file": "hasil/carousel-T-14-20261115-v3/slide-01.png",
+   "sha": "675040ef073dda8e654262661db685de90b88e784a1050372e779a35e7239709",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/4d22b534c070b95228bd7a6c5d522517dc03/1.png"
+  },
+  {
+   "file": "hasil/carousel-T-14-20261115-v3/slide-02.png",
+   "sha": "21bec95b6f476a3a996e0352245cad216400358c078e48e7360c113db44f7804",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/4d22b534c070b95228bd7a6c5d522517dc03/2.png"
+  },
+  {
+   "file": "hasil/carousel-T-14-20261115-v3/slide-03.png",
+   "sha": "11f4cbb701a53b38e73639551a7035398fd25110fd3435e302d26a7f8b8ea63b",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/4d22b534c070b95228bd7a6c5d522517dc03/3.png"
+  },
+  {
+   "file": "hasil/carousel-T-14-20261115-v3/slide-04.png",
+   "sha": "ca0e50d2f28183e05969feea4fcc3158bb340624c6b3016f9fa187c81582e62a",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/4d22b534c070b95228bd7a6c5d522517dc03/4.png"
+  },
+  {
+   "file": "hasil/carousel-T-14-20261115-v3/slide-05.png",
+   "sha": "e0caff22a2d2dd1cf834e232af7d2ab9091cc42d910bc0784051a8c585f4a242",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/4d22b534c070b95228bd7a6c5d522517dc03/5.png"
+  },
+  {
+   "file": "hasil/carousel-T-14-20261115-v3/slide-06.png",
+   "sha": "313adee6dc3f25124f2cc60fd46b54670face293642e74d37ed7c461d357d154",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/4d22b534c070b95228bd7a6c5d522517dc03/6.png"
+  },
+  {
+   "file": "hasil/carousel-T-14-20261115-v3/slide-07.png",
+   "sha": "1f05063d4e1fb12205f1700a83bd187c83eb064eaf03920f95436d54313ad5b5",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/4d22b534c070b95228bd7a6c5d522517dc03/7.png"
+  }
+ ],
+ "jadwal": [
+  {
+   "akunId": "6af0288bfc43f81b786740b4",
+   "platform": "instagram",
+   "username": "late30_studio",
+   "scheduleId": "6af7bfe1af1096e66d47288f",
+   "status": "tayang",
+   "postId": "18506132920099319",
+   "tayangPada": "2026-11-15T12:06:07.514Z"
+  }
+ ],
+ "diperbarui": "2026-11-15T12:06:07.515Z"
+}

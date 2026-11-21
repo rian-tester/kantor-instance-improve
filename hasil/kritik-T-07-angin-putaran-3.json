@@ -1,0 +1,120 @@
+{
+  "cakupan": "diam",
+  "putaran": 3,
+  "gambar_dibuka": [
+    "slide-01.png","slide-02.png","slide-03.png","slide-04.png","slide-05.png","slide-06.png","slide-07.png",
+    "hp-04.png","hp-07.png","strip-01.png","kontak.png","grid.png"
+  ],
+  "skor": {
+    "hierarki": 4,
+    "kebaca_hp": 4,
+    "ritme": 4,
+    "konsistensi": 4,
+    "orisinal": 4,
+    "brand": 4,
+    "gerak": 1,
+    "craft": 4
+  },
+  "alasan": {
+    "hierarki": "Tiap slide satu judul 96 px sebagai fokus pertama (S1 'Kenapa angin di Ghost of Tsushima nunjukin arah?' dengan 'angin' kuning; S6 'cari jalan'; S7 'abaikan'), isi 32 px dan sumber mono jelas lebih kecil. Cover: judul menang atas ilustrasi. Banding S4 punya penanda dua kartu sama tinggi dengan label 'Ikon dan kompas: mata ke layar' vs 'Angin: mata ke dunia'. Catatan kecil: S3 judul 'Lalu Jason Connell bertanya' hanya teaser; S7 ajakan kuning agak bersaing dengan isi tapi tunduk pada judul.",
+    "kebaca_hp": "hp-04 dan hp-07 (412 px): judul, isi, label kartu S4, ajakan kuning S7 dan sumber terbaca tanpa zoom. Cover di grid.png dan kontak.png: judul tiga baris dan lockup 'late30' terbaca, subjudul hanya tekstur di sel kecil (bukan teks kunci). Catatan kecil: sumber abu di latar gelap (S3 sampai S6) tipis; ikon tiga panel S5 kecil di HP.",
+    "ritme": "Tujuh tipe: cover adegan arah, fakta kuning penuh, pertanyaan+gelembung, banding dua kartu, tiga panel tempat, peta lurus vs berkelok, penutup gelap/krem terbelah. Skala dan warna latar berganti (gelap, kuning, krem). S3-S5 mirip urutan judul-ilustrasi-isi tapi isi ilustrasi berbeda dan S6 membalik urutan. Cover di grid lebih lemah dari S2 kuning tapi tetap berhenti-mata (panah kuning besar + judul). Penutup membayar janji cover (bebas gak mengikuti, Yotei) dan punya lockup merah besar; bukan layout kembar.",
+    "konsistensi": "Margin 72 px, wordmark kiri atas, nomor kanan atas, sumber mono satu baris format sama di S2-S7, kisi titik dan token warna stabil, bukit bergerigi menjadi detail khas S2/S3/S4 dan nada landai di S1/S5. 'kamu' dan 'gak' konsisten, tidak ada 'tidak/anda'. Catatan kecil: register kata kerja campur (S1 'nunjukin', S2/S6 'menunjuk', S7 'menunjukkan'; S3 judul 'bertanya' vs isi 'nanya').",
+    "orisinal": "Sudut spesifik (angin sebagai penunjuk arah, partikel ikut tempat, lurus vs berkelok). Perbaikan putaran 3 terverifikasi dari PNG: daun hanya S1 dan S5; titik partikel hanya S1 dan S5 (S2 kini tanpa serpihan; S3 tanpa titik; S7 tanpa pita bertitik); panah/penanda tujuan besar hanya S1 (panah+pin) dan S6 (panah+belah ketupat); S7 tanpa chevron, kini garis merah lurus vs garis gelap berbelok ke cincin, makna 'boleh gak mengikuti' terbaca. Ilustrasi buatan sendiri diterima owner; S2 coretan angin cukup khas, S3 siluet dan S4 mata+kompas masih agak ikon umum. Sisa: lingkaran panah dua arah kecil (sekitar 36 px) di celah kartu S4 dan jarum kompas di ikon S4 tetap motif panah, serta garis putus kuning pandangan mata S4; ini detail kecil, bukan ornamen yang diulang sebagai tema.",
+    "brand": "Wordmark late30_studio di tujuh slide; lockup kubus kawat + 'late30' di cover (y1180-1260) dan besar merah di krem pada penutup (y1060-1180). Tanpa footer, cover dan penutup tetap ketahuan late30; kartu berkop mirip node di S4 menambah rasa editor/graph, kuning-gelap-merah-krem dan kisi titik konsisten. Catatan jujur: rasa studio 3D/graph di cover hanya datang dari lockup, ilustrasinya peta panah umum; 4 yang pas-pasan, bukan 5.",
+    "gerak": "Statis. qc.json animasi gerak=false di tujuh slide, strip-01.png berisi enam bingkai identik. Dicatat 1 sesuai keputusan owner (cakupan diam); strip bukan bukti MP4.",
+    "craft": "qc.json total_temuan 0, galat_halaman kosong. Teks di PNG tujuh slide sama dengan teks_render qc.json (dan naskah final yang lolos Satpam); 'Yotei' bermakron benar di S1 dan S7. Label sumber satu baris. Kontras aman, teks tidak di atas foto. Bahasa wajar dibaca keras ('Lalu art director Jason Connell nanya ... bisa gak partikel ... jadi penunjuk arah buat quest, alias misi yang lagi kamu kejar?'). Catatan kecil: S7 kanan atas agak kosong, garis merah berhenti di x772 tanpa penanda; 'Pembuatnya' di sub-hook cover samar sampai S7; ilustrasi S3 dua siluet generik."
+  },
+  "render_sha256": {
+    "grid.png": "59ce38b6e2d36e3a90a37e9d789a68e4f8fa14108e274cdbb9134e05fc249c11",
+    "hp-01.png": "9395e753fbaf1eb202e5c505830f16edcf3b39b7b1b52d457b2baae078a9f095",
+    "hp-02.png": "a9fb45a2cecf22f4b81a7ae73059bf71b4961f6b11fdfe3e427fb8fd0d2fed19",
+    "hp-03.png": "941741a85c4175f9b2e997da963337c997b60b5167bc00ab5e96cf45fb38ee7f",
+    "hp-04.png": "4bb08d08f1c8e974861ebda4e33bdb6d957e505a51941e36504fe7e456c202cc",
+    "hp-05.png": "34b8f100da1125544bc7a9afbce4e6c3a60c68ae96974c5e74539a06e77a9719",
+    "hp-06.png": "e437b8ad49db6714782f3785d8bdddec2f918fae195481f830a6e12576dc7db7",
+    "hp-07.png": "705df382d3b573d7d5c89668732523de86aee7ace32cfc64287c19738abea033",
+    "kontak.png": "793573f5ac06bf425b8f90af063c73dfc094ced888935fff0a794264c391d967",
+    "slide-01.png": "5b1068720bcde7d4303d7d6e1c4b18cd57223fc3020a63b2e6ed7dbb2ad4bebe",
+    "slide-02.png": "6b6bf2d0e0cf81783c08c46f5fe3fd5ab38c7f9e28666d4ebf203e1e635e192a",
+    "slide-03.png": "244f143c505e69c3bf82acdd23f05ab4a67a136169d340fc9ad6f10fbb88cd2d",
+    "slide-04.png": "e2463366cef3cf609c0d6e4388408eb388a04a3169a677c2b59e58bf281e882c",
+    "slide-05.png": "1cff7d1a4eb2d1eaaa840ea1f6140cf8147524d0283db25a4f4dd1d5d71966f5",
+    "slide-06.png": "3a436921965d0c025a44ddeea320aa1e75b5c348d9347a7888300e5a25e3f075",
+    "slide-07.png": "aa15c209b00ab0ee8e99975c057c934dcad92eca69408f39954599e183e358f4",
+    "strip-01.png": "a6cc184568ed0c2bc493a24f7167cf23d7b8ea72d433f522297602edae8fb458",
+    "strip-02.png": "ac59bbb4baa049c5b51be82390b61ada15f041c4a99349a19c183d7bc239c731",
+    "strip-03.png": "fa13dcc257d5d8cf4dad7642603c351da80eb7dc91da20689da678eae8aef930",
+    "strip-04.png": "82e9d81fded43dc56db224f1ce453298c16385ae6557c16d825a74cb61c53d3c",
+    "strip-05.png": "e36e617e095ce197f59e6a816cb0b99c0ede64b0312d9f0a0434624faa2b192b",
+    "strip-06.png": "957466054313efb25eb2213be31b149e2835d106de3044c5edc5028696af1677",
+    "strip-07.png": "177f0baa5435689d232da2673006ca482459c30b16d53944e25e9807f0850e67"
+  },
+  "pertanyaan_wajib": {
+    "logo": true,
+    "dunia_brand": true,
+    "brand_tanpa_footer": true,
+    "cover_grid": true,
+    "cover_stop_scroll": true,
+    "cover_janji": true,
+    "fakta_bersumber": true,
+    "jangkar_tiap_slide": true,
+    "penutup_payoff_brand": true,
+    "empat_tipe": true,
+    "suara_konsisten": true,
+    "motif_maks_dua": true,
+    "bahasa_alami": true,
+    "cek_bahasa_nol": true,
+    "angka_banding_jelas": true,
+    "teks_sesuai_naskah": true,
+    "sumber_satu_baris": true,
+    "post_brand": true
+  },
+  "bukti_wajib": {
+    "logo": "Slide 1: wordmark 'late30_studio' kiri atas dan lockup kubus kawat + 'late30' (y1180-1260). Slide 7: wordmark kiri atas dan lockup besar merah di bidang krem (y1060-1180).",
+    "dunia_brand": "Cover: lockup kubus kawat dalam gelap berkisi titik. Penutup: lockup besar. Dunia game dev lewat topik dan kartu berkop node di slide 4. Tipis tapi ada.",
+    "brand_tanpa_footer": "Tanpa label sumber dan nomor, slide 1 dan 7 tetap menampilkan lockup 'late30' dan wordmark mono; kuning/gelap/kisi titik konsisten di slide 2-6.",
+    "cover_grid": "grid.png dan kontak.png: 'Kenapa angin di Ghost of Tsushima nunjukin arah?' tiga baris terbaca, 'angin' kuning, panah kuning besar di atas, lockup terbaca. Subjudul hanya tekstur di sel kecil.",
+    "cover_stop_scroll": "Slide 1: adegan panah kuning putus-putus, pin, daun, titik; judul menyebut game dan menanyakan hal spesifik. Cukup menghentikan pembaca yang kenal game; ilustrasi vektor sendiri, bukan 5.",
+    "cover_janji": "Cover: 'Angin awalnya bukan fitur navigasi. Pembuatnya bilang kamu boleh gak mengikutinya, dan timnya melanjutkannya di Ghost of Yotei.' Dibayar slide 2 dan slide 7 (Nate Fox, bebas gak mengikuti, Yotei).",
+    "fakta_bersumber": "Label slide 2, 3, 5, 6: PlayStation Blog, Matt Vainio, 12 Jan 2021; slide 4: Game Informer, Jason Connell, 20 Mei 2021; slide 7: COGconnected, Nate Fox, 24 Jul 2025. Saya tidak membuka ulang sumber; mengandalkan catatan Satpam sebelumnya. Catatan: slide 6 'Jadi angin memberi arah, bukan rute' parafrase simpulan.",
+    "jangkar_tiap_slide": "Judul 96 px tiap slide: S1 pertanyaan inti, S2 'Awalnya angin bukan buat menunjuk arah', S3 'Lalu Jason Connell bertanya' (teaser, paling lemah), S4 'Ke mana mata pemain melihat?', S5 'Bentuk partikelnya ikut tempat', S6 'Angin menunjuk, kamu yang cari jalan', S7 'Angin cuma petunjuk, boleh kamu abaikan'.",
+    "penutup_payoff_brand": "Slide 7: 'Angin cuma petunjuk, boleh kamu abaikan', Nate Fox bebas gak mengikutinya, Yotei, ajakan kuning 'Game apa yang pernah menuntun kamu lewat petunjuk halus?', visual garis lurus vs berbelok, lockup besar. Fakta terkuat dijanjikan cover.",
+    "empat_tipe": "Tujuh tipe: cover (1), fakta kuning (2), pertanyaan+siluet (3), banding dua kartu (4), tiga panel (5), peta (6), penutup terbelah (7).",
+    "suara_konsisten": "'kamu' dan 'gak' di slide 1, 2, 3, 7; tidak ada 'tidak/anda/lu'. Catatan kecil: 'bertanya' (judul S3) vs 'nanya' (isi S3); 'nunjukin' vs 'menunjuk/menunjukkan'. Itu register kata kerja, bukan campuran gak/tidak.",
+    "motif_maks_dua": "Diverifikasi di PNG. Daun: S1 dan S5. Titik partikel: S1 dan S5 (S2, S3, S7 bersih). Panah/penanda berkepala besar: S1 dan S6; S7 tanpa chevron. Dijawab ya dengan catatan jujur: lingkaran panah dua arah kecil di celah kartu S4 (sekitar 36 px) dan jarum kompas di ikon S4 adalah panah ketiga yang diakui Desainer; saya nilai sebagai penanda banding, bukan motif tema, tetapi hapus atau ganti tanda '=' / 'vs' lebih aman. Garis putus pandangan mata S4 bukan partikel.",
+    "bahasa_alami": "S2: 'Kata Matt Vainio, artis efek visual di Sucker Punch, awalnya tim gak berniat bikin sistem angin ...'. S3: 'Lalu art director Jason Connell nanya ke Matt Vainio dan seorang engineer: bisa gak partikel (...) jadi penunjuk arah buat quest ...?'. S7: 'kamu bebas gak mengikutinya'. Terbaca seperti orang bicara. Catatan kecil: 'Pembuatnya' samar, 'boleh gak mengikutinya' agak baku.",
+    "cek_bahasa_nol": "Mengandalkan catatan Satpam (hasil/satpam-T-07-angin-ulang-2.md): cek-bahasa nol pada naskah final SHA dd0aee3e... Saya tanpa Bash dan tidak menjalankan ulang.",
+    "angka_banding_jelas": "Tidak ada angka. Banding S4 dijelaskan dua kartu berlabel; S6 garis kuning lurus vs merah berkelok dijelaskan judul dan isi; S7 garis merah lurus vs gelap berbelok didukung judul.",
+    "teks_sesuai_naskah": "Teks PNG slide 1-7 sama dengan teks_render qc.json dan naskah final (termasuk 'Yotei' bermakron). Tidak ada teks baru di gambar. Hash naskah tidak saya hitung ulang; mengandalkan Satpam.",
+    "sumber_satu_baris": "Label mono satu baris di S2-S7, terpanjang 'PlayStation Blog, Matt Vainio, 12 Jan 2021'; terbaca di hp-04 dan hp-07. qc.json baris=1 semua.",
+    "post_brand": "Terbaca sebagai post late30: lockup besar di cover dan penutup, kuning/gelap/kisi titik, wordmark tiap slide; sumber satu baris kecil."
+  },
+  "masalah": [
+    {
+      "slide": 4,
+      "berat": false,
+      "masalah": "Lingkaran merah dengan panah dua arah (x520-560, y535-570) di celah antar kartu masih panah ketiga; kompas di ikon kecil.",
+      "perbaikan": "Ganti dengan teks mono 'vs' 22 px atau hapus; biarkan dua kartu sejajar sebagai penanda banding."
+    },
+    {
+      "slide": 7,
+      "berat": false,
+      "masalah": "Garis merah lurus berhenti di x772 tanpa penanda, sementara garis gelap berbelok berujung cincin; kanan atas bidang gelap kosong.",
+      "perbaikan": "Beri ujung merah cincin kecil atau potong miring; geser ajakan kuning ke kolom lebih lebar bila perlu."
+    },
+    {
+      "slide": 3,
+      "berat": false,
+      "masalah": "Judul 'bertanya' vs isi 'nanya'; dua siluet generik padahal teks menyebut dua orang (Matt Vainio dan engineer) plus Connell.",
+      "perbaikan": "Penulis: samakan register lewat Satpam ulang; Desainer: tambah siluet ketiga."
+    },
+    {
+      "slide": 1,
+      "berat": false,
+      "masalah": "Sub-hook 'Pembuatnya bilang kamu boleh gak mengikutinya' samar; di grid.png cover masih kalah menahan mata dibanding slide 2 kuning.",
+      "perbaikan": "Penulis: sebut Nate Fox bila disetujui Satpam; Desainer: besarkan panah kuning cover sekitar 20 persen."
+    }
+  ],
+  "lolos": false
+}

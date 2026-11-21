@@ -1,0 +1,18 @@
+{
+  "judul": "Unity 7 gak bawa bahasa baru, kata Unity",
+  "caption": "Unity bilang Unity 7 adalah lanjutan langsung Unity 6, dengan rencana CoreCLR, .NET 10, C# 14, dan reload yang hanya memuat yang perlu. Semua ini pernyataan dan rencana Unity di blognya, belum kami uji sendiri, dan jadwal Preview Desember bisa berubah. Kamu lagi pakai Unity versi berapa? Sumber: Unity blog, 21/7/2026, https://unity.com/blog/unite-seoul-keynote-2026-recap #Unity #Unity7 #GameDev #IndieDev #Unity6",
+  "media": [
+    "hasil/carousel-T-14-20261115-v3/slide-01.png",
+    "hasil/carousel-T-14-20261115-v3/slide-02.png",
+    "hasil/carousel-T-14-20261115-v3/slide-03.png",
+    "hasil/carousel-T-14-20261115-v3/slide-04.png",
+    "hasil/carousel-T-14-20261115-v3/slide-05.png",
+    "hasil/carousel-T-14-20261115-v3/slide-06.png",
+    "hasil/carousel-T-14-20261115-v3/slide-07.png"
+  ],
+  "akun": ["instagram:@late30_studio"],
+  "waktu": "2026-11-15 19:00",
+  "task": "T-14",
+  "labelAI": false,
+  "catatan": "Naskah lolos Satpam putaran 3 (satu sumber: Unity blog, 21/7/2026). Kritikus 3 putaran, v3 BELUM LOLOS: hierarki 3, kebaca HP 4, ritme 4, konsistensi 4, orisinal 4, brand 4, gerak 1, craft 3. Sisa: slide 2 banding kode tanpa label Unity 6/Unity 7, slide 6 legenda, 'Menurut Unity' 4x. Batas 3 putaran habis, v3 diserahkan apa adanya. Usulan 19.00 WIB hari tayang, belum ada data performa per jam."
+}

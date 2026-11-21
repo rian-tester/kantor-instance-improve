@@ -1,0 +1,26 @@
+{
+ "status": "batal",
+ "sidik": "6b5ac7a36b234d3acea7fac45ec4f1f3a3b51234b71249111f2a8103dde93645",
+ "disetujui": "2026-11-20T04:40:00.937Z",
+ "waktuTayang": "2026-11-23T12:00:00.000Z",
+ "dimajuin": false,
+ "token": "1559bd5892001274a8ce49f6088f4834976a",
+ "media": [
+  {
+   "file": "hasil/video-T-26-20261123.mp4",
+   "sha": "2b99684c12d2f73d361d8e9a705ea2052adf045fda0c4704e4f7fd3b0e501920",
+   "mime": "video/mp4",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/1559bd5892001274a8ce49f6088f4834976a/1.mp4"
+  }
+ ],
+ "jadwal": [
+  {
+   "akunId": "6af0288bfc43f81b786740b4",
+   "platform": "instagram",
+   "username": "late30_studio",
+   "scheduleId": "6affcf21857c4e011095a5de",
+   "status": "batal"
+  }
+ ],
+ "diperbarui": "2026-11-20T06:07:37.935Z"
+}

@@ -1,0 +1,195 @@
+{
+  "jumlah_slide": 6,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 18,
+      "teks_render": "late30_studio\n\nKetahuan musuh, kamu belum kalah\n\nKata developernya, begini 007 First Light bikin kamu bisa balik sembunyi.\n\n1/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 28,
+      "teks_render": "late30_studio\n\nDi HITMAN, masuk mode tempur sama saja gagal\n\nItu kata Laurine Deschamps dari IO Interactive. Mode tempur: saat kamu harus bertarung langsung.\n\nWccftech, 30 Apr 2026\n\n2/6",
+      "sumber": [
+        {
+          "teks": "Wccftech, 30 Apr 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 28,
+      "teks_render": "late30_studio\n\nTim 007 First Light gak mau stealth terasa lambat\n\nStealth itu main sembunyi-sembunyi. Makanya prinsip mereka: ketahuan seharusnya gak berarti game selesai.\n\nWccftech, 30 Apr 2026\n\n3/6",
+      "sumber": [
+        {
+          "teks": "Wccftech, 30 Apr 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 21,
+      "teks_render": "late30_studio\n\nDua cara utama untuk lolos dari ketahuan\n\nKamu bisa mengelabui musuh (bluffing) atau langsung bertarung.\n\nWccftech, 30 Apr 2026\n\n4/6",
+      "sumber": [
+        {
+          "teks": "Wccftech, 30 Apr 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 5,
+      "kata": 36,
+      "teks_render": "late30_studio\n\nGadget stealth vs gadget tempur\n\nStealth: retas gadget untuk mematikan kamera atau melewati penjaga.\n\nTempur: flash mine dan gadget tempur lain untuk langsung menjatuhkan musuh.\n\nAda gadget untuk dua gaya\n\nWccftech, 30 Apr 2026\n\n5/6",
+      "sumber": [
+        {
+          "teks": "Wccftech, 30 Apr 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 6,
+      "kata": 30,
+      "teks_render": "late30_studio\n\nKata developernya, kalau musuh cepat dikalahkan, kamu bisa balik ke stealth.\n\nWaktu ketahuan di game stealth, kamu biasanya ulang dari checkpoint atau lanjut bertarung?\n\nWccftech, 30 Apr 2026\n\n6/6",
+      "sumber": [
+        {
+          "teks": "Wccftech, 30 Apr 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 5,
+      "gerak": false,
+      "strip": "strip-05.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 6,
+      "gerak": false,
+      "strip": "strip-06.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "4af7221779ae24542ba368dcb460453dd39786e4921a2c3f78bd53b5332e7f02",
+    "hp-01.png": "da51911c79cfe3a176f43106fd67ad9ecce3b0a7cc95ea0b780f9ef0fb3f2b80",
+    "hp-02.png": "a179b1b45054ca6c520fcccc409e1d5c35a3e816d6f39cbb5859114cda5e748a",
+    "hp-03.png": "e46a7eb65d398c5a347e2a414caffbd23ea50086102c3d3c614fd6f922801493",
+    "hp-04.png": "efe4b56427e47f0fcfadf18fe970991bd74480505da28ba92a22306d5b396e4d",
+    "hp-05.png": "7840a1873932f3fed2e05cc4e335cb1b81973650b1b7e445013072b7df2caf9c",
+    "hp-06.png": "e03cce26c50bcdbead33489db3dabb35c6910c226dbd1cd688be4f584d6c27d4",
+    "kontak.png": "bc967e52ddba3bf5f7653da17efe853aabbd8760b58c3cb6e9653a21daec2eaf",
+    "slide-01.png": "5dbc450c40c46230db4c4e368ef50c28f2cd12fcfc8b4792b04141c20d554727",
+    "slide-02.png": "275bdc44679ad409ad9ab44641c49e4327a58cf4df28811e32fd2738dfa75189",
+    "slide-03.png": "d041ba0dcba8f4c48eb7500a04fcfd785c6bd50264642f532908a1a764f7df53",
+    "slide-04.png": "d47a01f784afa6da9ba6d6b7b4ef9d00a21146a752c856d925aaf0ba05c2ef0a",
+    "slide-05.png": "f0aedeb3aee7dac54ff8d7c304f86f6dd5d9a48231de6ca13300c5de2fba9463",
+    "slide-06.png": "0a22c5203ad585d9e448b9523f3fc6fc845ed4d899eb9711a91ac915e1795cb4",
+    "strip-01.png": "012c1e368679b7ab3fcc0045aefb2c1007d05d78e5fe3e5fcaa8545ff42c584a",
+    "strip-02.png": "e139a6a159c8b34524d4f9e4396c29c28a1efa4320f21f0c181c187e866cb448",
+    "strip-03.png": "8ae9790b84e3d7f1c8aaec77158712c85a047179887aecb757196471260142b3",
+    "strip-04.png": "2c28edb2254c1acc05cb914276534b85e7cf98b6b751e2a7ae6ab25885453085",
+    "strip-05.png": "6713082d1d6a86f0e2e510c995015e61377d08fadee8466cf4c9225c6e14773e",
+    "strip-06.png": "878afabbfb66bb601d6d118b99a585334cf2950f6070fc8f9a9cdd114cf1f78b"
+  },
+  "total_temuan": 0
+}

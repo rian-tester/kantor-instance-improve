@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><title>late30_studio T-14: Unity 7, apa kata Unity (arah Graph)</title>
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL (sistem: brand/sistem-desain-late30.md, arah Graph): layar editor gelap-teknis. Ide pemersatu:
+"RENCANA vs BUKTI". Tiap slide menggambar satu rencana Unity sebagai node/ikon/garis, dan semuanya belum
+"tercentang": cover = empat node rencana yang menyatu ke satu target; penutup = kotak centang yang masih kosong.
+Semua ilustrasi buatan sendiri (data-placeholder), tanpa logo Unity, tangkapan layar atau materi pihak lain.
+Gambar tidak memuat teks baru: ikon, panah, tanda sama dengan, kutip dan stempel dibentuk dari path SVG.
+Teks persis hasil/naskah-T-14-20261115-v3.json (SHA256 3021f1fe3e4b17fed25981503fa84ed6280088f37e85a540b68dda6f4498dd5f).
+Judul slide 2 dan 5 tetap menempel di atas isi yang mengatribusikan ("Kata CEO Unity", "Menurut Unity").
+
+Peran per slide (tipe | jangkar | motif):
+1 cover       | "Unity 7 gak bawa bahasa baru, kata Unity" 96 px | empat node rencana + kabel ke satu target, lockup (node+kabel #1)
+2 kutipan     | "Gak ada bahasa baru" 96 px + kutipan "no new language..." 40 px | bidang kuning; dua blok kode identik dengan tanda sama dengan (motif: blok kode)
+3 angka/lencana | "Rencananya C# 14, .NET 10": dua lencana di dalam judul | lapisan platform (runtime, pustaka, kompiler, alat) (motif: lapisan)
+4 sebelum/sesudah | "Reload-nya dijanjikan lebih ringan" + dua node sama tinggi | kisi 3x3 menyala semua vs satu; kabel + panah (node+kabel #2)
+5 penanda     | "Tanpa breaking changes" 96 px | bidang krem; stempel larangan di atas kotak retak (motif: stempel)
+6 garis waktu | "Preview Desember, rilis penuh Q1" 96 px | garis waktu dua titik, Preview garis putus (motif: garis waktu)
+7 penutup     | "Sampai Preview keluar, ini masih janji" 96 px + ajakan 40 px | gelap atas, krem bawah; dua kotak centang kosong + lockup terang (motif: lockup)
+Tipe dipakai: cover, kutipan, lencana, sebelum-sesudah, penanda, garis waktu, penutup (7). Motif sama maksimal dua slide:
+node+kabel (1, 4), bidang kuning (2), bidang krem (5, 7). Kabel/pin berkepala hanya di slide 1 dan 4.
+Tingkat ukuran: 96 / 40 / 32 / 28. Gerak: tidak ada (statis, cakupan diam; tidak mengaku lolos aspek gerak).
+Font: Liberation Sans + DejaVu Sans Mono dari sistem lewat local().
+-->
+<style>
+@font-face{font-family:'Liberation Sans';font-weight:400;src:local('Liberation Sans'),local('LiberationSans')}
+@font-face{font-family:'Liberation Sans';font-weight:700;src:local('Liberation Sans Bold'),local('LiberationSans-Bold')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:400;src:local('DejaVu Sans Mono'),local('DejaVuSansMono')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:700;src:local('DejaVu Sans Mono Bold'),local('DejaVuSansMono-Bold')}
+:root{--g:#11131A;--k:#F5F2EA;--p:#FF3B5C;--y:#FFC93C;--n:#1A1D27;--l:#3A4054;--t:#B9B6AD}
+.slide{background-color:var(--g);color:var(--k);font-family:'Liberation Sans',sans-serif;font-weight:700}
+.dots{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:radial-gradient(circle,#2B2F3D 2.5px,transparent 3px);background-size:54px 54px;background-position:27px 27px}
+.abs{position:absolute}
+.wm{position:absolute;left:72px;top:68px;margin:0;font:700 28px/36px 'DejaVu Sans Mono',monospace;display:flex;align-items:center;gap:14px}
+.wm i{width:18px;height:18px;background:var(--y);display:block}
+.no{position:absolute;right:72px;top:68px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;color:var(--t)}
+.src{position:absolute;left:72px;bottom:72px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;color:var(--t);white-space:nowrap}
+h1,h2{margin:0;font-weight:700;letter-spacing:-.5px}
+.j{font-size:96px;line-height:104px;text-wrap:balance}
+.ns{margin:0;font:700 40px/52px 'Liberation Sans',sans-serif;text-wrap:balance}
+.ib{margin:0;font:400 32px/48px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.y{color:var(--y)}
+.pk{color:var(--p)}
+.node{position:absolute;background:var(--n);border:3px solid var(--l);border-radius:22px;overflow:hidden}
+.kop{height:46px;background:var(--p);display:flex;align-items:center;padding:0 18px}
+.kop.y{background:var(--y)}
+.pn{width:24px;height:24px;display:block}
+.chip{background:var(--g);color:var(--y);border-radius:6px;padding:0 12px}
+.lc{background:var(--y);color:var(--g);border-radius:14px;padding:0 18px}
+.lp{background:var(--p);color:var(--g);border-radius:14px;padding:0 18px}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="pin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="#FFC93C" stroke="#11131A" stroke-width="4"/></symbol>
+<g id="kubus"><polygon fill="#FF3B5C" points="-43.3,-25 0,0 0,50 -43.3,25"/><polygon fill="#FF3B5C" points="43.3,-25 43.3,25 0,50 0,0"/><path stroke="#11131A" stroke-width="2.4" fill="none" d="M-43.3 -25L0 0L43.3 -25M0 0V50"/><polygon points="0,-46 34.64,-26 0,-6 -34.64,-26" fill="none" stroke="#11131A" stroke-width="10.5" stroke-linejoin="bevel"/><polygon points="0,-46 34.64,-26 0,-6 -34.64,-26" fill="none" stroke="#FFC93C" stroke-width="6" stroke-linejoin="bevel"/><rect x="-5" y="-51" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/><rect x="29.64" y="-31" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/><rect x="-5" y="-11" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/><rect x="-39.64" y="-31" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/></g>
+<g id="lockup"><use href="#kubus" transform="translate(75 78) scale(1.2)"/><g transform="translate(168 25)"><g fill="none" stroke-width="18" stroke-linejoin="miter" stroke-linecap="butt"><path stroke="#F5F2EA" transform="translate(0 0)" d="M9 0V100"/><path stroke="#F5F2EA" transform="translate(32 0)" d="M9 39H45V91H9V65H45"/><path stroke="#F5F2EA" transform="translate(106 0)" d="M21 0V91H50M0 39H44"/><path stroke="#F5F2EA" transform="translate(170 0)" d="M9 65H51V39H9V91H51"/><path stroke="#FFC93C" transform="translate(250 0)" d="M6.00 9.00L33.00 9.00L45.00 21.00L45.00 38.00L33.00 50.00L45.00 62.00L45.00 79.00L33.00 91.00L6.00 91.00M20.00 50.00L33.00 50.00"/><path stroke="#FFC93C" transform="translate(318 0)" d="M21.00 9.00L33.00 9.00L45.00 21.00L45.00 79.00L33.00 91.00L21.00 91.00L9.00 79.00L9.00 21.00Z"/></g></g></g>
+<g id="lockupT"><g transform="translate(75 78) scale(1.2)"><polygon fill="#E0203F" points="-43.3,-25 0,0 0,50 -43.3,25"/><polygon fill="#E0203F" points="43.3,-25 43.3,25 0,50 0,0"/><path stroke="#F5F2EA" stroke-width="2.4" fill="none" d="M-43.3 -25L0 0L43.3 -25M0 0V50"/><polygon points="0,-46 34.64,-26 0,-6 -34.64,-26" fill="none" stroke="#11131A" stroke-width="10.5" stroke-linejoin="bevel"/><polygon points="0,-46 34.64,-26 0,-6 -34.64,-26" fill="none" stroke="#FFC93C" stroke-width="6" stroke-linejoin="bevel"/><rect x="-5" y="-51" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/><rect x="29.64" y="-31" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/><rect x="-5" y="-11" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/><rect x="-39.64" y="-31" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/></g><g transform="translate(168 25)"><g fill="none" stroke-width="18" stroke-linejoin="miter" stroke-linecap="butt"><path stroke="#11131A" transform="translate(0 0)" d="M9 0V100"/><path stroke="#11131A" transform="translate(32 0)" d="M9 39H45V91H9V65H45"/><path stroke="#11131A" transform="translate(106 0)" d="M21 0V91H50M0 39H44"/><path stroke="#11131A" transform="translate(170 0)" d="M9 65H51V39H9V91H51"/><path stroke="#E0203F" transform="translate(250 0)" d="M6.00 9.00L33.00 9.00L45.00 21.00L45.00 38.00L33.00 50.00L45.00 62.00L45.00 79.00L33.00 91.00L6.00 91.00M20.00 50.00L33.00 50.00"/><path stroke="#E0203F" transform="translate(318 0)" d="M21.00 9.00L33.00 9.00L45.00 21.00L45.00 79.00L33.00 91.00L21.00 91.00L9.00 79.00L9.00 21.00Z"/></g></g></g>
+</defs></svg>
+
+<!-- ============ SLIDE 1: COVER ============ -->
+<section class="slide" id="s1">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <!-- PLACEHOLDER: empat node rencana (bahasa, platform, reload, kompatibilitas) disambung kabel ke satu target; buatan sendiri -->
+ <div class="node" data-placeholder="empat-rencana" style="left:72px;top:120px;width:936px;height:490px">
+  <svg viewBox="0 0 930 484" width="930" height="484" style="display:block" aria-hidden="true">
+   <g fill="none" stroke="#FFC93C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M105 300V390M345 300V390M585 300V390M825 300V390"/>
+    <path d="M105 390H850"/>
+   </g>
+   <g transform="translate(10 40)">
+    <rect width="190" height="230" rx="18" fill="#1A1D27" stroke="#3A4054" stroke-width="3"/>
+    <path d="M0 18A18 18 0 0 1 18 0H172A18 18 0 0 1 190 18V44H0Z" fill="#FF3B5C"/>
+    <use href="#pin" x="18" y="10" width="24" height="24"/>
+    <g transform="translate(95 140)" fill="none" stroke="#F5F2EA" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M-30 -30L-62 0L-30 30M30 -30L62 0L30 30"/><path d="M12 -44L-12 44" stroke="#FFC93C"/></g>
+   </g>
+   <g transform="translate(250 40)">
+    <rect width="190" height="230" rx="18" fill="#1A1D27" stroke="#3A4054" stroke-width="3"/>
+    <path d="M0 18A18 18 0 0 1 18 0H172A18 18 0 0 1 190 18V44H0Z" fill="#FF3B5C"/>
+    <use href="#pin" x="18" y="10" width="24" height="24"/>
+    <g transform="translate(95 140)" fill="none" stroke="#F5F2EA" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -44L52 -18L0 8L-52 -18Z"/><path d="M-52 4L0 30L52 4" stroke="#FFC93C"/><path d="M-52 26L0 52L52 26"/></g>
+   </g>
+   <g transform="translate(490 40)">
+    <rect width="190" height="230" rx="18" fill="#1A1D27" stroke="#3A4054" stroke-width="3"/>
+    <path d="M0 18A18 18 0 0 1 18 0H172A18 18 0 0 1 190 18V44H0Z" fill="#FF3B5C"/>
+    <use href="#pin" x="18" y="10" width="24" height="24"/>
+    <g transform="translate(95 142)" fill="none" stroke="#F5F2EA" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M44 -8A44 44 0 1 0 28 30"/><path d="M52 -42V-6H16" stroke="#FFC93C"/></g>
+   </g>
+   <g transform="translate(730 40)">
+    <rect width="190" height="230" rx="18" fill="#1A1D27" stroke="#3A4054" stroke-width="3"/>
+    <path d="M0 18A18 18 0 0 1 18 0H172A18 18 0 0 1 190 18V44H0Z" fill="#FF3B5C"/>
+    <use href="#pin" x="18" y="10" width="24" height="24"/>
+    <g transform="translate(95 144)" fill="none" stroke="#F5F2EA" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -50L44 -32V4C44 30 20 44 0 54C-20 44 -44 30 -44 4V-32Z"/><path d="M-18 4L-4 18L22 -14" stroke="#FFC93C"/></g>
+   </g>
+   <g fill="#FFC93C" stroke="#11131A" stroke-width="5"><circle cx="105" cy="290" r="12"/><circle cx="345" cy="290" r="12"/><circle cx="585" cy="290" r="12"/><circle cx="825" cy="290" r="12"/></g>
+   <path d="M880 352L918 390L880 428L842 390Z" fill="#FFC93C" stroke="#11131A" stroke-width="7" stroke-linejoin="round"/>
+   <circle cx="880" cy="390" r="9" fill="#11131A"/>
+  </svg></div>
+ <div class="abs" style="left:72px;top:650px;width:936px"><h1 class="j" style="margin:0">Unity 7 gak bawa <span class="y">bahasa baru</span>, kata Unity</h1>
+ <p class="ns" style="margin:24px 0 0">Empat rencana Unity 7, dan kapan Preview-nya keluar.</p></div>
+ <svg class="abs" style="left:72px;top:1170px" width="373" height="100" viewBox="0 0 560 150" aria-hidden="true"><use href="#lockup"/></svg>
+ <p class="no" data-kecil>1/7</p>
+</section>
+
+<!-- ============ SLIDE 2: KUTIPAN (bidang kuning; blok kode identik) ============ -->
+<section class="slide" id="s2" style="background-color:#FFC93C;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Gak ada <span class="chip">bahasa baru</span></h1>
+ <!-- PLACEHOLDER: dua blok kode identik (kode lama = kode baru) dan tanda kutip; buatan sendiri, tanpa teks -->
+ <div class="abs" data-placeholder="blok-kode" style="left:72px;top:430px;width:936px;height:480px;background:#11131A;border-radius:22px;overflow:hidden">
+  <svg viewBox="0 0 936 480" width="936" height="480" style="display:block" aria-hidden="true">
+   <g>
+    <rect x="36" y="40" width="336" height="270" rx="16" fill="#1A1D27" stroke="#3A4054" stroke-width="3"/>
+    <rect x="36" y="40" width="336" height="40" rx="16" fill="#3A4054"/><rect x="36" y="64" width="336" height="16" fill="#3A4054"/>
+    <g fill="#B9B6AD"><rect x="64" y="112" width="120" height="16" rx="8"/><rect x="92" y="148" width="200" height="16" rx="8"/><rect x="92" y="184" width="150" height="16" rx="8"/><rect x="92" y="220" width="230" height="16" rx="8"/><rect x="64" y="256" width="60" height="16" rx="8"/></g>
+   </g>
+   <g>
+    <rect x="564" y="40" width="336" height="270" rx="16" fill="#1A1D27" stroke="#FFC93C" stroke-width="3"/>
+    <rect x="564" y="40" width="336" height="40" rx="16" fill="#FFC93C"/><rect x="564" y="64" width="336" height="16" fill="#FFC93C"/>
+    <g fill="#F5F2EA"><rect x="592" y="112" width="120" height="16" rx="8"/><rect x="620" y="148" width="200" height="16" rx="8"/><rect x="620" y="184" width="150" height="16" rx="8"/><rect x="620" y="220" width="230" height="16" rx="8"/><rect x="592" y="256" width="60" height="16" rx="8"/></g>
+   </g>
+   <g fill="#FFC93C"><rect x="418" y="148" width="100" height="18" rx="9"/><rect x="418" y="196" width="100" height="18" rx="9"/></g>
+   <g fill="#FF3B5C" transform="translate(36 366)"><path d="M0 72V30Q0 0 34 0V20Q18 22 18 40H34V72Z"/><path d="M52 72V30Q52 0 86 0V20Q70 22 70 40H86V72Z"/></g>
+   <g fill="#F5F2EA"><rect x="140" y="378" width="560" height="18" rx="9"/><rect x="140" y="420" width="400" height="18" rx="9" opacity=".6"/></g>
+  </svg></div>
+ <p class="ns abs" style="left:72px;top:960px;width:936px;text-wrap:pretty">Kata CEO Unity, Unity 7 adalah “direct continuation of Unity 6”, lanjutan langsung, dengan <span class="chip">“no new language to learn”</span>.</p>
+ <p class="src" data-sumber data-kecil style="color:#11131A">Unity blog, 21/7/2026</p>
+ <p class="no" data-kecil style="color:#11131A">2/7</p>
+</section>
+
+<!-- ============ SLIDE 3: LENCANA (dua lencana di dalam judul + lapisan platform) ============ -->
+<section class="slide" id="s3">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Rencananya <span class="lc">C# 14</span>, <span class="lp">.NET 10</span></h1>
+ <!-- PLACEHOLDER: empat lapisan platform (runtime, pustaka, kompiler, alat) sebagai ikon tanpa teks; buatan sendiri -->
+ <div class="node" data-placeholder="lapisan-platform" style="left:72px;top:500px;width:936px;height:420px">
+  <svg viewBox="0 0 930 414" width="930" height="414" style="display:block" aria-hidden="true">
+   <g>
+    <rect x="30" y="32" width="870" height="76" rx="14" fill="#11131A" stroke="#3A4054" stroke-width="3"/><rect x="30" y="32" width="12" height="76" fill="#FF3B5C"/>
+    <path d="M78 52L116 70L78 88Z" fill="#FFC93C" stroke="#FFC93C" stroke-width="6" stroke-linejoin="round"/>
+    <g fill="#B9B6AD"><rect x="170" y="62" width="420" height="16" rx="8"/></g>
+   </g>
+   <g>
+    <rect x="30" y="122" width="870" height="76" rx="14" fill="#11131A" stroke="#3A4054" stroke-width="3"/><rect x="30" y="122" width="12" height="76" fill="#FF3B5C"/>
+    <g fill="#F5F2EA"><rect x="76" y="144" width="14" height="32" rx="3"/><rect x="98" y="140" width="14" height="40" rx="3"/><rect x="120" y="146" width="14" height="30" rx="3" transform="rotate(-14 127 161)"/></g>
+    <g fill="#B9B6AD"><rect x="170" y="152" width="320" height="16" rx="8"/></g>
+   </g>
+   <g>
+    <rect x="30" y="212" width="870" height="76" rx="14" fill="#11131A" stroke="#3A4054" stroke-width="3"/><rect x="30" y="212" width="12" height="76" fill="#FF3B5C"/>
+    <g fill="none" stroke="#FFC93C" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M76 236L98 250L76 264M106 236L128 250L106 264"/></g>
+    <g fill="#B9B6AD"><rect x="170" y="242" width="500" height="16" rx="8"/></g>
+   </g>
+   <g>
+    <rect x="30" y="302" width="870" height="76" rx="14" fill="#11131A" stroke="#3A4054" stroke-width="3"/><rect x="30" y="302" width="12" height="76" fill="#FF3B5C"/>
+    <g fill="none" stroke="#F5F2EA" stroke-width="8" stroke-linecap="round"><circle cx="97" cy="340" r="15"/><path d="M97 312V322M97 358V368M69 340H79M115 340H125"/></g>
+    <g fill="#B9B6AD"><rect x="170" y="332" width="260" height="16" rx="8"/></g>
+   </g>
+  </svg></div>
+ <p class="ib abs" style="left:72px;top:960px;width:936px">Menurut Unity, Unity 7 akan memakai .NET 10 dan C# 14. .NET itu platform berisi runtime, pustaka, kompiler, dan alat.</p>
+ <p class="src" data-sumber data-kecil>Unity blog, 21/7/2026</p>
+ <p class="no" data-kecil>3/7</p>
+</section>
+
+<!-- ============ SLIDE 4: SEBELUM/SESUDAH (dua node sama tinggi + kabel + panah) ============ -->
+<section class="slide" id="s4">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Reload-nya dijanjikan <span class="y">lebih ringan</span></h1>
+ <p class="ib abs" style="left:72px;top:490px;width:936px">Reload itu memuat ulang kode setelah kamu edit. Menurut Unity, nantinya hanya yang perlu dimuat ulang.</p>
+ <!-- PLACEHOLDER kiri: kisi 3x3, semua sel menyala (seluruh domain) -->
+ <div class="node" data-placeholder="reload-semua" style="left:72px;top:650px;width:420px;height:560px"><div class="kop"><svg class="pn"><use href="#pin"/></svg></div>
+  <div style="padding:24px 28px 0"><h2 class="ns" style="min-height:156px">Sekarang: seluruh domain dimuat ulang</h2></div>
+  <svg viewBox="0 0 414 330" width="414" height="296" style="display:block;margin-top:8px" aria-hidden="true">
+   <g fill="#FF3B5C" stroke="#11131A" stroke-width="4">
+    <rect x="62" y="20" width="84" height="84" rx="12"/><rect x="165" y="20" width="84" height="84" rx="12"/><rect x="268" y="20" width="84" height="84" rx="12"/>
+    <rect x="62" y="123" width="84" height="84" rx="12"/><rect x="165" y="123" width="84" height="84" rx="12"/><rect x="268" y="123" width="84" height="84" rx="12"/>
+    <rect x="62" y="226" width="84" height="84" rx="12"/><rect x="165" y="226" width="84" height="84" rx="12"/><rect x="268" y="226" width="84" height="84" rx="12"/>
+   </g></svg></div>
+ <!-- PLACEHOLDER kanan: kisi 3x3, hanya satu sel menyala (hanya yang perlu) -->
+ <div class="node" data-placeholder="reload-perlu" style="left:588px;top:650px;width:420px;height:560px"><div class="kop y"><svg class="pn"><use href="#pin"/></svg></div>
+  <div style="padding:24px 28px 0"><h2 class="ns" style="min-height:156px">Rencana Unity: hanya yang perlu</h2></div>
+  <svg viewBox="0 0 414 330" width="414" height="296" style="display:block;margin-top:8px" aria-hidden="true">
+   <g fill="#2B2F3D" stroke="#11131A" stroke-width="4">
+    <rect x="62" y="20" width="84" height="84" rx="12"/><rect x="165" y="20" width="84" height="84" rx="12"/><rect x="268" y="20" width="84" height="84" rx="12"/>
+    <rect x="62" y="123" width="84" height="84" rx="12"/><rect x="268" y="123" width="84" height="84" rx="12"/>
+    <rect x="62" y="226" width="84" height="84" rx="12"/><rect x="165" y="226" width="84" height="84" rx="12"/><rect x="268" y="226" width="84" height="84" rx="12"/>
+   </g>
+   <rect x="165" y="123" width="84" height="84" rx="12" fill="#FFC93C" stroke="#11131A" stroke-width="4"/></svg></div>
+ <!-- kabel + panah arah antar node -->
+ <svg class="abs" style="left:492px;top:650px" width="96" height="46" viewBox="0 0 96 46" aria-hidden="true">
+  <path d="M0 23H96" stroke="#FFC93C" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="48" cy="23" r="22" fill="#FFC93C" stroke="#11131A" stroke-width="4"/>
+  <path d="M36 23H58M51 14L60 23L51 32" fill="none" stroke="#11131A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+ </svg>
+ <p class="src" data-sumber data-kecil>Unity blog, 21/7/2026</p>
+ <p class="no" data-kecil>4/7</p>
+</section>
+
+<!-- ============ SLIDE 5: PENANDA (bidang krem, stempel larangan atas kotak retak) ============ -->
+<section class="slide" id="s5" style="background-color:#F5F2EA;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Tanpa <span style="color:#C41835">breaking changes</span></h1>
+ <!-- PLACEHOLDER: stempel larangan (cincin + garis miring) di atas kotak proyek yang retak; buatan sendiri -->
+ <svg class="abs" data-placeholder="stempel" style="left:240px;top:410px" width="600" height="560" viewBox="0 0 600 560" aria-hidden="true">
+  <g transform="rotate(-8 300 280)">
+   <g fill="none" stroke="#11131A" stroke-width="18" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="190" y="170" width="220" height="220" rx="20"/>
+    <path d="M300 170L270 230L320 270L280 330L300 390"/>
+   </g>
+   <circle cx="300" cy="280" r="232" fill="none" stroke="#E0203F" stroke-width="32"/>
+   <path d="M136 116L464 444" stroke="#F5F2EA" stroke-width="52" stroke-linecap="butt"/>
+   <path d="M136 116L464 444" stroke="#E0203F" stroke-width="32" stroke-linecap="butt"/>
+  </g></svg>
+ <p class="ib abs" style="left:72px;top:1010px;width:936px">Breaking changes itu perubahan yang bikin proyek lama gak jalan. Menurut Unity, Unity 7 gak membawanya.</p>
+ <p class="src" data-sumber data-kecil style="color:#4A4C57">Unity blog, 21/7/2026</p>
+ <p class="no" data-kecil style="color:#4A4C57">5/7</p>
+</section>
+
+<!-- ============ SLIDE 6: GARIS WAKTU (dua titik, Preview garis putus) ============ -->
+<section class="slide" id="s6">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Preview Desember, <span class="y">rilis penuh</span> Q1</h1>
+ <p class="ib abs" style="left:72px;top:420px;width:936px">Menurut Unity, Preview keluar Desember. Rilis penuh ditargetkan kuartal pertama tahun depan. Fitur dan jadwal bisa berubah tanpa pemberitahuan.</p>
+ <!-- PLACEHOLDER: garis waktu dua titik; node Preview garis putus (belum final), node rilis penuh utuh; jarak bukan skala -->
+ <div class="node" data-placeholder="garis-waktu" style="left:72px;top:650px;width:936px;height:330px">
+  <svg viewBox="0 0 930 324" width="930" height="324" style="display:block" aria-hidden="true">
+   <rect x="46" y="36" width="210" height="130" rx="16" fill="#1A1D27" stroke="#FFC93C" stroke-width="5" stroke-dasharray="14 10"/>
+   <path d="M76 70H150M76 100H196M76 130H130" stroke="#FFC93C" stroke-width="10" stroke-linecap="round"/>
+   <rect x="590" y="36" width="210" height="130" rx="16" fill="#11131A" stroke="#3A4054" stroke-width="3"/>
+   <path d="M590 52A16 16 0 0 1 606 36H784A16 16 0 0 1 800 52V70H590Z" fill="#FF3B5C"/>
+   <path d="M620 104H760M620 134H720" stroke="#F5F2EA" stroke-width="10" stroke-linecap="round"/>
+   <path d="M151 166V236M695 166V236" stroke="#3A4054" stroke-width="5"/>
+   <path d="M50 250H151" stroke="#FFC93C" stroke-width="8" stroke-linecap="round"/>
+   <path d="M151 250H640" stroke="#FFC93C" stroke-width="8" stroke-linecap="round" stroke-dasharray="4 20"/>
+   <path d="M740 250H880" stroke="#FF3B5C" stroke-width="8" stroke-linecap="round" stroke-dasharray="4 20" opacity=".7"/>
+   <circle cx="151" cy="250" r="26" fill="#FFC93C" stroke="#11131A" stroke-width="7"/>
+   <path d="M695 214L731 250L695 286L659 250Z" fill="#FF3B5C" stroke="#11131A" stroke-width="7" stroke-linejoin="round"/>
+   <circle cx="695" cy="250" r="9" fill="#11131A"/>
+  </svg></div>
+ <p class="ns abs" style="left:72px;top:1020px;width:936px"><span class="y" style="white-space:nowrap">Desember: Preview,</span> <span class="pk" style="white-space:nowrap">Q1: rilis penuh,</span> <span style="white-space:nowrap">jadwal bisa berubah</span></p>
+ <p class="src" data-sumber data-kecil>Unity blog, 21/7/2026</p>
+ <p class="no" data-kecil>6/7</p>
+</section>
+
+<!-- ============ SLIDE 7: PENUTUP (gelap atas, krem bawah, kotak centang kosong + lockup terang) ============ -->
+<section class="slide" id="s7">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <div class="abs" style="left:72px;top:150px;width:936px"><h1 class="j" style="margin:0">Sampai Preview keluar, ini masih <span class="y">janji</span></h1>
+ <p class="ib" style="margin:24px 0 0"><span style="display:block;max-width:900px;text-wrap:pretty">Tanpa bahasa baru dan tanpa breaking changes: itu pernyataan Unity, belum kami uji sendiri. Buktinya baru ada saat Preview keluar.</span> <span style="display:block;margin-top:16px;font:700 40px/52px 'Liberation Sans',sans-serif;color:#FFC93C;text-wrap:pretty">Kamu pakai Unity versi berapa?</span></p></div>
+ <div class="abs" style="left:0;top:820px;width:1080px;height:530px;background:var(--k);color:var(--g)">
+  <!-- PLACEHOLDER: dua kotak centang kosong (dua pernyataan Unity, belum terbukti); buatan sendiri -->
+  <svg class="abs" data-placeholder="kotak-centang" style="left:72px;top:28px" width="936" height="190" viewBox="0 0 936 190" aria-hidden="true">
+   <rect x="6" y="14" width="60" height="60" rx="10" fill="none" stroke="#11131A" stroke-width="8" stroke-dasharray="16 12"/>
+   <rect x="110" y="36" width="520" height="16" rx="8" fill="#11131A"/><rect x="110" y="62" width="300" height="16" rx="8" fill="#11131A" opacity=".35" transform="translate(0 -4)"/>
+   <rect x="6" y="114" width="60" height="60" rx="10" fill="none" stroke="#11131A" stroke-width="8" stroke-dasharray="16 12"/>
+   <rect x="110" y="136" width="440" height="16" rx="8" fill="#11131A"/><rect x="110" y="162" width="260" height="16" rx="8" fill="#11131A" opacity=".35" transform="translate(0 -4)"/>
+  </svg>
+  <svg class="abs" style="left:56px;top:320px" width="560" height="150" viewBox="0 0 560 150" aria-hidden="true"><use href="#lockupT"/></svg>
+ </div>
+ <p class="no" data-kecil>7/7</p>
+</section>
+</html>

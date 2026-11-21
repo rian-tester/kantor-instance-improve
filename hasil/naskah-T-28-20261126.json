@@ -1,0 +1,38 @@
+{
+  "brand": "autoaja.agency",
+  "caption": "Markup dan margin itu beda hitungannya: naikin harga 30% dari modal, margin kotornya sekitar 23% dari harga jual. Angka di video cuma contoh hitungan sendiri, belum dikurangi ongkos, biaya lain, dan pajak, bukan tarif marketplace atau untung nyata. Rumusnya dari Majoo, Pegadaian, dan BigSeller. Follow atau repost postingan ini biar yang lain tau juga! #umkm #hargajual #markup #margin #autoaja",
+  "slide": [
+    {
+      "teks": ["Naikin harga 30%, untungmu cuma 23%."],
+      "sumber": ""
+    },
+    {
+      "teks": ["Contoh hitungan", "Modal Rp100.000", "Harga jual +30% = Rp130.000"],
+      "sumber": ""
+    },
+    {
+      "teks": ["Contoh hitungan", "Untung kotor Rp30.000 dari harga Rp130.000 = 23%"],
+      "sumber": ""
+    },
+    {
+      "teks": ["Markup = untung ÷ modal", "Margin = untung ÷ harga jual", "Sumber: Majoo 24/6/2026 dan Pegadaian 21/7/2026"],
+      "sumber": "Sumber: Majoo 24/6/2026 dan Pegadaian 21/7/2026"
+    },
+    {
+      "teks": ["Contoh hitungan", "Mau margin 30%? Harga = modal ÷ 0,7", "Rp100.000 ÷ 0,7 = Rp142.857", "Hitungan turunan dari rumus margin (Majoo, 24/6/2026)"],
+      "sumber": "Hitungan turunan dari rumus margin (Majoo, 24/6/2026)"
+    },
+    {
+      "teks": ["Contoh hitungan, potongan 20% (bukan tarif marketplace)", "Mau terima bersih Rp130.000: Rp130.000 ÷ 0,8 = Rp162.500", "Cara salah: Rp130.000 + 20% = Rp156.000, setelah potongan cuma Rp124.800", "Sumber: BigSeller, 8/9/2026"],
+      "sumber": "Sumber: BigSeller, 8/9/2026"
+    },
+    {
+      "teks": ["Coba hitung satu produkmu", "Tulis modal dan harga jualnya di nota.", "Margin = (harga - modal) ÷ harga"],
+      "sumber": ""
+    },
+    {
+      "teks": ["autoaja.agency", "Follow atau repost postingan ini biar yang lain tau juga!"],
+      "sumber": ""
+    }
+  ]
+}

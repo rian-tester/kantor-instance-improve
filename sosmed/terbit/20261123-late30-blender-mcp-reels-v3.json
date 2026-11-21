@@ -1,0 +1,10 @@
+{
+  "judul": "AI bikin scene 3D lewat ketikan (repo blender-mcp, reels)",
+  "caption": "AI bisa bikin scene 3D di Blender lewat repo blender-mcp (MIT, 35,1 ribu bintang per 20/11/2026). Paket lamanya bernama blender-mcp, sekarang mcp-for-blender. Pasang untuk Claude Code: claude mcp add blender uvx mcp-for-blender, lalu uvx mcp-for-blender install-addon. Butuh Blender 3.0+, Python 3.10+, dan uv dari installer resmi. Inti tanpa API key, tapi Meshy butuh paket berbayar. Hati-hati, README bilang socket add-on tanpa autentikasi dan bisa menjalankan Python sembarang. Ini integrasi pihak ketiga, bukan buatan Blender (README). Cuplikan demo: YouTube @ahujasid95 (video \"Blender MCP Demo: Using a reference image\", ditaut di README repo). Sumber: github.com/ahujasid/blender-mcp (MIT, (c) 2025 Siddharth Ahuja). Follow atau repost postingan ini biar yang lain tau juga! #blender #3d #gamedev #opensource #late30studio",
+  "media": ["hasil/video-T-26-20261123-v3.mp4"],
+  "akun": ["instagram:@late30_studio"],
+  "waktu": "2026-11-23 19:00",
+  "task": "T-26",
+  "labelAI": true,
+  "catatan": "Pengganti rencana lama (dibatalkan owner 20/11). Isi sama dengan v2 setelah perbaikan Pemeriksa video (putaran 2 lolos dengan catatan), ditambah kredit demo jadi akun YouTube @ahujasid95 sesuai keputusan owner soal izin. Reels 46,8 dtk, 1080x1920, 30 fps, -13,86 LUFS, peak -3,9 dBTP (diukur video/cek-hasil.mjs). Suara digenerate AI (ElevenLabs v3 lewat fal), jadi labelAI true. Kredit di adegan 6 dan kartu penutup sudah kulihat di frame. BELUM DINILAI siapa pun: audio/lafal ('Claude', 'em-si-pi'), pan adegan 6, 5 cut di dalam demo. Tonton dan dengarkan dulu sebelum setuju. Usulan 19.00 WIB hari tayang (Sen 23/11)."
+}

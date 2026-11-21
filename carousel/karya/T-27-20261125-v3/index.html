@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><title>late30_studio T-27 v3: tips repo Phaser (arah Graph)</title>
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL (sistem: brand/sistem-desain-late30.md "Graph"; logo: lockup v4), revisi 3:
+"Satu baris -> pertanyaan -> paket jadi". Perintah diketik di terminal, alat bertanya lewat formulir, paket template keluar dari kotak,
+lalu jalan pintas lewat Sandbox di browser. Semua ilustrasi digambar sendiri (SVG/HTML), tanpa tangkapan layar, tanpa logo Phaser, tanpa foto, tanpa teks di dalam gambar.
+Teks persis hasil/naskah-T-27-20261125-v3.json (SHA256 4b420934cb4c3c72a88f60ddf4fd817049f3baf3d3d5199fb0be996db06ca55b), tidak diubah.
+Peta (tipe | jangkar | motif):
+1 cover       | "Satu perintah, pilih template game Phaser-mu" 96 | jendela terminal + kabel -> tiga kartu game mini (tengah terpilih, wajah piksel besar), lockup
+2 fakta       | "Phaser: kerangka game 2D untuk browser" 96; angka "40,7 ribu" 96 berlabel "bintang di GitHub." | bidang kuning + slab gelap + bintang raksasa
+3 poin visual | "Buka terminal, ketik satu baris" 96; kode satu baris 40 | jendela terminal krem (kode diketik, keluaran daftar menunggu)
+4 poin visual | "Alatnya bertanya, kamu menjawab" 96 | tiga kontrol formulir (radio, dropdown berikon wajah, segmen) + bilah unduh berujung centang
+5 poin        | "Hasilnya: paket game pilihanmu sudah disiapkan" 96 | kotak paket dengan label centang menyatu, tiga kartu template keluar menyebar
+6 penutup     | "Belum mau pasang apa-apa? Coba Phaser Sandbox." 96 | bilah alamat + adegan blok/permata, bidang krem + lockup besar terpisah dari sumber
+Pembagian motif (maks 2 slide): jendela berbilah pin = slide 1 dan 3; kartu template = slide 1 dan 5; wajah piksel = slide 1 dan 5 (ikon dropdown slide 4 hanya kotak pink berlubang, bukan wajah);
+centang = slide 4 dan 5; kabel = slide 1; bintang = slide 2; kotak = slide 5; formulir = slide 4; blok/permata = slide 6; lockup = slide 1 dan 6.
+Slide 3-4-5 beda struktur: 3 judul-isi-terminal bawah; 4 visual atas lalu judul-isi; 5 judul-visual tengah-isi bawah.
+Tingkat ukuran: 96 (judul, angka) / 40 (isi, sub, kode) / 28 (label). 60 tidak dipakai. Satu aksen: kuning (pink hanya bidang ilustrasi).
+Gerak (selesai < 3 dtk): kontrol/kartu muncul berurutan, kode terketik, bintang pop, centang. Teks diam setelah masuk.
+Font: Liberation Sans + DejaVu Sans Mono dari sistem lewat local().
+-->
+<style>
+@font-face{font-family:'Liberation Sans';font-weight:400;src:local('Liberation Sans'),local('LiberationSans')}
+@font-face{font-family:'Liberation Sans';font-weight:700;src:local('Liberation Sans Bold'),local('LiberationSans-Bold')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:400;src:local('DejaVu Sans Mono'),local('DejaVuSansMono')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:700;src:local('DejaVu Sans Mono Bold'),local('DejaVuSansMono-Bold')}
+:root{--g:#11131A;--k:#F5F2EA;--p:#FF3B5C;--y:#FFC93C;--n:#1A1D27;--l:#3A4054;--t:#B9B6AD}
+.slide{background-color:var(--g);color:var(--k);font-family:'Liberation Sans',sans-serif;font-weight:700}
+.dots{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:radial-gradient(circle,#2B2F3D 2.5px,transparent 3px);background-size:54px 54px;background-position:27px 27px}
+.abs{position:absolute}
+.wm{position:absolute;left:72px;top:68px;margin:0;font:700 28px/36px 'DejaVu Sans Mono',monospace;display:flex;align-items:center;gap:14px}
+.wm i{width:18px;height:18px;background:var(--y);display:block}
+.no{position:absolute;right:72px;top:68px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;color:var(--t)}
+.src{position:absolute;left:72px;bottom:72px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;color:var(--t);white-space:nowrap}
+h1,h2{margin:0;font-weight:700;letter-spacing:-.5px}
+.j{font-size:96px;line-height:104px;text-wrap:balance}
+.ns{margin:0;font:700 40px/54px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.y{color:var(--y)}
+.nw{white-space:nowrap}
+.kode{margin:0;font:700 40px/56px 'DejaVu Sans Mono',monospace;color:var(--g);letter-spacing:0;white-space:nowrap}
+.kode span{display:inline-block;overflow:hidden;white-space:nowrap;vertical-align:top}
+@keyframes kedip{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes isi{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes muncul{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes redup{from{opacity:0}to{opacity:1}}
+@keyframes gambar{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes pop{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:none}}
+@keyframes angkat{from{transform:none}to{transform:translateY(-26px)}}
+@keyframes keluar{from{opacity:0;transform:translateY(70px)}to{opacity:1;transform:none}}
+@keyframes ketik1{from{width:0}to{width:10ch}}
+@keyframes ketik2{from{width:0}to{width:21ch}}
+.kedip{animation:kedip 1s steps(1) infinite}
+.isi{transform-box:fill-box;transform-origin:left center;animation:isi 1.2s ease-out both}
+.muncul{animation:muncul .6s ease-out both}
+.redup{animation:redup .4s ease-out both}
+.gambar{stroke-dasharray:100;stroke-dashoffset:100;animation:gambar .5s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .4s cubic-bezier(.3,1.5,.5,1) both}
+.angkat{animation:angkat .4s ease-out both}
+.keluar{animation:keluar .6s cubic-bezier(.3,1.2,.5,1) both}
+.k1{width:10ch;animation:ketik1 .6s steps(10) .3s both}
+.k2{width:21ch;animation:ketik2 1.1s steps(21) .95s both}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="pin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="#FFC93C" stroke="#11131A" stroke-width="4"/></symbol>
+<g id="kubus"><polygon fill="#FF3B5C" points="-43.3,-25 0,0 0,50 -43.3,25"/><polygon fill="#FF3B5C" points="43.3,-25 43.3,25 0,50 0,0"/><path stroke="#11131A" stroke-width="2.4" fill="none" d="M-43.3 -25L0 0L43.3 -25M0 0V50"/><polygon points="0,-46 34.64,-26 0,-6 -34.64,-26" fill="none" stroke="#11131A" stroke-width="10.5" stroke-linejoin="bevel"/><polygon points="0,-46 34.64,-26 0,-6 -34.64,-26" fill="none" stroke="#FFC93C" stroke-width="6" stroke-linejoin="bevel"/><rect x="-5" y="-51" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/><rect x="29.64" y="-31" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/><rect x="-5" y="-11" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/><rect x="-39.64" y="-31" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/></g>
+<g id="lockup"><use href="#kubus" transform="translate(75 78) scale(1.2)"/><g transform="translate(168 25)"><g fill="none" stroke-width="18" stroke-linejoin="miter" stroke-linecap="butt"><path stroke="#F5F2EA" transform="translate(0 0)" d="M9 0V100"/><path stroke="#F5F2EA" transform="translate(32 0)" d="M9 39H45V91H9V65H45"/><path stroke="#F5F2EA" transform="translate(106 0)" d="M21 0V91H50M0 39H44"/><path stroke="#F5F2EA" transform="translate(170 0)" d="M9 65H51V39H9V91H51"/><path stroke="#FFC93C" transform="translate(250 0)" d="M6.00 9.00L33.00 9.00L45.00 21.00L45.00 38.00L33.00 50.00L45.00 62.00L45.00 79.00L33.00 91.00L6.00 91.00M20.00 50.00L33.00 50.00"/><path stroke="#FFC93C" transform="translate(318 0)" d="M21.00 9.00L33.00 9.00L45.00 21.00L45.00 79.00L33.00 91.00L21.00 91.00L9.00 79.00L9.00 21.00Z"/></g></g></g>
+<g id="lockupT"><g transform="translate(75 78) scale(1.2)"><polygon fill="#E0203F" points="-43.3,-25 0,0 0,50 -43.3,25"/><polygon fill="#E0203F" points="43.3,-25 43.3,25 0,50 0,0"/><path stroke="#F5F2EA" stroke-width="2.4" fill="none" d="M-43.3 -25L0 0L43.3 -25M0 0V50"/><polygon points="0,-46 34.64,-26 0,-6 -34.64,-26" fill="none" stroke="#11131A" stroke-width="10.5" stroke-linejoin="bevel"/><polygon points="0,-46 34.64,-26 0,-6 -34.64,-26" fill="none" stroke="#FFC93C" stroke-width="6" stroke-linejoin="bevel"/><rect x="-5" y="-51" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/><rect x="29.64" y="-31" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/><rect x="-5" y="-11" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/><rect x="-39.64" y="-31" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/></g><g transform="translate(168 25)"><g fill="none" stroke-width="18" stroke-linejoin="miter" stroke-linecap="butt"><path stroke="#11131A" transform="translate(0 0)" d="M9 0V100"/><path stroke="#11131A" transform="translate(32 0)" d="M9 39H45V91H9V65H45"/><path stroke="#11131A" transform="translate(106 0)" d="M21 0V91H50M0 39H44"/><path stroke="#11131A" transform="translate(170 0)" d="M9 65H51V39H9V91H51"/><path stroke="#E0203F" transform="translate(250 0)" d="M6.00 9.00L33.00 9.00L45.00 21.00L45.00 38.00L33.00 50.00L45.00 62.00L45.00 79.00L33.00 91.00L6.00 91.00M20.00 50.00L33.00 50.00"/><path stroke="#E0203F" transform="translate(318 0)" d="M21.00 9.00L33.00 9.00L45.00 21.00L45.00 79.00L33.00 91.00L21.00 91.00L9.00 79.00L9.00 21.00Z"/></g></g></g>
+<g id="sprite"><rect x="0" y="0" width="64" height="64" rx="10" fill="#FFC93C" stroke="#11131A" stroke-width="6"/><rect x="14" y="16" width="10" height="16" fill="#11131A"/><rect x="38" y="16" width="10" height="16" fill="#11131A"/><rect x="18" y="44" width="28" height="6" rx="3" fill="#11131A"/></g>
+<g id="bintang"><polygon points="0,-92 27,-30 94,-26 42,16 60,82 0,46 -60,82 -42,16 -94,-26 -27,-30" fill="#FFC93C" stroke="#FFC93C" stroke-width="8" stroke-linejoin="round"/></g>
+</defs></svg>
+
+<!-- ============ SLIDE 1: COVER ============ -->
+<section class="slide" id="s1">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs muncul" style="left:72px;top:150px;width:936px">Satu perintah, pilih <span class="y">template</span> game Phaser-mu</h1>
+ <p class="ns abs muncul" style="left:72px;top:488px;width:936px;animation-delay:.5s">Template itu rangka game siap pakai. Gak mau pasang apa-apa? Ada Sandbox-nya juga.</p>
+ <svg class="abs" data-placeholder="terminal-ke-kartu" style="left:0;top:640px" width="1080" height="500" viewBox="0 0 1080 500" aria-hidden="true">
+  <!-- terminal lebar -->
+  <g class="muncul" style="animation-delay:.3s;animation-duration:.5s">
+   <rect x="72" y="0" width="936" height="140" rx="22" fill="#FF3B5C"/>
+   <path d="M72 44H1008V118Q1008 140 986 140H94Q72 140 72 118Z" fill="#1A1D27"/>
+   <rect x="73.5" y="1.5" width="933" height="137" rx="21" fill="none" stroke="#3A4054" stroke-width="3"/>
+   <use href="#pin" x="88" y="10" width="24" height="24"/>
+  </g>
+  <path class="redup" style="animation-delay:.6s" d="M106 76L136 100L106 124" fill="none" stroke="#FFC93C" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect class="isi" style="animation-duration:.3s;animation-delay:.8s" x="160" y="88" width="150" height="24" rx="12" fill="#F5F2EA"/>
+  <rect class="isi" style="animation-duration:.3s;animation-delay:1s" x="326" y="88" width="330" height="24" rx="12" fill="#F5F2EA"/>
+  <rect class="kedip" x="676" y="82" width="20" height="38" fill="#FFC93C"/>
+  <!-- kabel -->
+  <path class="gambar" pathLength="100" style="animation-delay:1s" d="M540 140V186" fill="none" stroke="#FFC93C" stroke-width="7" stroke-linecap="round"/>
+  <g class="redup" style="animation-delay:1s"><circle cx="540" cy="140" r="10" fill="#FFC93C" stroke="#11131A" stroke-width="4"/><circle cx="540" cy="186" r="10" fill="#FFC93C" stroke="#11131A" stroke-width="4"/></g>
+  <!-- kartu 1: platformer mini -->
+  <g class="pop" style="animation-delay:1.2s">
+   <rect x="72" y="210" width="288" height="280" rx="20" fill="#1A1D27" stroke="#3A4054" stroke-width="4"/>
+   <rect x="92" y="230" width="248" height="150" rx="10" fill="#11131A"/>
+   <rect x="92" y="352" width="248" height="28" fill="#FF3B5C"/><rect x="92" y="352" width="248" height="8" fill="#E0203F"/>
+   <rect x="236" y="306" width="84" height="14" fill="#F5F2EA"/>
+   <path d="M278 262L292 280L278 298L264 280Z" fill="#FFC93C" stroke="#11131A" stroke-width="3" stroke-linejoin="round"/>
+   <use href="#sprite" transform="translate(120 304) scale(.75)"/>
+   <rect x="92" y="404" width="170" height="18" rx="9" fill="#F5F2EA"/><rect x="92" y="438" width="248" height="14" rx="7" fill="#3A4054"/>
+  </g>
+  <!-- kartu 2 terpilih: wajah piksel besar -->
+  <g class="pop" style="animation-delay:1.35s"><g class="angkat" style="animation-delay:2s">
+   <rect x="396" y="210" width="288" height="280" rx="20" fill="#1A1D27" stroke="#FFC93C" stroke-width="7"/>
+   <rect x="416" y="230" width="248" height="150" rx="10" fill="#11131A"/>
+   <rect x="416" y="366" width="248" height="14" fill="#FF3B5C"/>
+   <use href="#sprite" transform="translate(479 244) scale(1.9)"/>
+   <rect x="416" y="404" width="170" height="18" rx="9" fill="#F5F2EA"/><rect x="416" y="438" width="248" height="14" rx="7" fill="#3A4054"/>
+  </g></g>
+  <!-- kartu 3: pong mini -->
+  <g class="pop" style="animation-delay:1.5s">
+   <rect x="720" y="210" width="288" height="280" rx="20" fill="#1A1D27" stroke="#3A4054" stroke-width="4"/>
+   <rect x="740" y="230" width="248" height="150" rx="10" fill="#11131A"/>
+   <rect x="860" y="238" width="8" height="18" fill="#3A4054"/><rect x="860" y="266" width="8" height="18" fill="#3A4054"/><rect x="860" y="294" width="8" height="18" fill="#3A4054"/><rect x="860" y="322" width="8" height="18" fill="#3A4054"/><rect x="860" y="350" width="8" height="18" fill="#3A4054"/>
+   <rect x="758" y="268" width="14" height="64" fill="#F5F2EA"/>
+   <rect x="956" y="288" width="14" height="64" fill="#FF3B5C"/>
+   <rect x="906" y="296" width="20" height="20" fill="#FFC93C"/>
+   <rect x="740" y="404" width="170" height="18" rx="9" fill="#F5F2EA"/><rect x="740" y="438" width="248" height="14" rx="7" fill="#3A4054"/>
+  </g>
+ </svg>
+ <svg class="abs muncul" style="left:72px;top:1170px;animation-delay:1s" width="373" height="100" viewBox="0 0 560 150" aria-hidden="true"><use href="#lockup"/></svg>
+ <p class="no" data-kecil>1/6</p>
+</section>
+
+<!-- ============ SLIDE 2: FAKTA (bidang kuning, angka raksasa) ============ -->
+<section class="slide" id="s2" style="background-color:#FFC93C;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Phaser: kerangka game 2D untuk browser</h1>
+ <p class="ns abs" style="left:72px;top:544px;width:936px">Kerangka kerja itu kumpulan kode siap pakai. Lisensi MIT artinya kodenya terbuka dan boleh dipakai gratis.</p>
+ <div class="abs" data-placeholder="slab-angka" style="left:72px;top:760px;width:936px;height:400px;background:#11131A;border-radius:22px">
+  <svg class="abs" style="left:30px;top:30px" width="340" height="340" viewBox="-110 -110 220 220" aria-hidden="true">
+   <g class="pop" style="animation-delay:.1s"><use href="#bintang"/></g>
+  </svg>
+  <p class="abs muncul" style="left:420px;top:96px;margin:0;font:700 96px/104px 'Liberation Sans',sans-serif;color:#FFC93C;white-space:nowrap;animation-delay:.3s">40,7 ribu</p>
+  <svg class="abs" style="left:420px;top:218px" width="480" height="20" viewBox="0 0 480 20" aria-hidden="true"><rect x="0" y="8" width="480" height="4" fill="#3A4054"/></svg>
+  <p class="abs muncul" style="left:420px;top:252px;margin:0;font:700 40px/54px 'Liberation Sans',sans-serif;color:#F5F2EA;white-space:nowrap;animation-delay:.5s">bintang di GitHub.</p>
+ </div>
+ <p class="src" data-sumber data-kecil style="color:#11131A">GitHub, 20 Nov 2026</p>
+ <p class="no" data-kecil style="color:#11131A">2/6</p>
+</section>
+
+<!-- ============ SLIDE 3: KODE SATU BARIS (terminal krem) ============ -->
+<section class="slide" id="s3">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Buka terminal, ketik <span class="y">satu baris</span></h1>
+ <p class="ns abs" style="left:72px;top:410px;width:936px">Terminal itu tempat kamu mengetik perintah ke komputer. npm itu alat pengunduh kode JavaScript.</p>
+ <div class="abs" data-placeholder="slab-kode" style="left:72px;top:630px;width:936px;height:520px;background:#F5F2EA;border-radius:22px;overflow:hidden">
+  <svg class="abs" style="left:0;top:0" width="936" height="520" viewBox="0 0 936 520" aria-hidden="true">
+   <rect x="0" y="0" width="936" height="54" fill="#FF3B5C"/>
+   <use href="#pin" x="16" y="15" width="24" height="24"/>
+   <path d="M40 110L68 134L40 158" fill="none" stroke="#E0203F" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+   <!-- keluaran menunggu: daftar pilihan -->
+   <g class="redup" style="animation-delay:2.1s">
+    <rect x="40" y="222" width="20" height="20" fill="#FF3B5C"/><rect x="88" y="224" width="520" height="16" rx="8" fill="#D8D3C6"/>
+    <rect x="40" y="282" width="20" height="20" fill="#FFC93C" stroke="#11131A" stroke-width="3"/><rect x="88" y="284" width="380" height="16" rx="8" fill="#D8D3C6"/>
+    <rect x="40" y="342" width="20" height="20" fill="#FFC93C" stroke="#11131A" stroke-width="3"/><rect x="88" y="344" width="640" height="16" rx="8" fill="#D8D3C6"/>
+    <rect x="40" y="402" width="20" height="20" fill="#FFC93C" stroke="#11131A" stroke-width="3"/><rect x="88" y="404" width="460" height="16" rx="8" fill="#D8D3C6"/>
+    <path d="M40 458L60 470L40 482" fill="none" stroke="#E0203F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect class="kedip" x="84" y="458" width="16" height="30" fill="#11131A"/>
+   </g>
+  </svg>
+  <p class="kode abs" style="left:88px;top:106px"><span class="k1">npm create</span> <span class="k2">@phaserjs/game@latest</span></p>
+ </div>
+ <p class="src" data-sumber data-kecil>README Phaser, 20 Nov 2026</p>
+ <p class="no" data-kecil>3/6</p>
+</section>
+
+<!-- ============ SLIDE 4: FORMULIR PILIHAN (visual atas) ============ -->
+<section class="slide" id="s4">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <svg class="abs" data-placeholder="wizard-pilihan" style="left:0;top:170px" width="1080" height="560" viewBox="0 0 1080 560" aria-hidden="true">
+  <!-- 1: radio -->
+  <g class="muncul" style="animation-delay:.2s;animation-duration:.4s">
+   <rect x="72" y="0" width="936" height="130" rx="22" fill="#1A1D27" stroke="#3A4054" stroke-width="3"/>
+   <rect x="112" y="24" width="300" height="20" rx="10" fill="#F5F2EA"/>
+   <circle cx="130" cy="88" r="16" fill="none" stroke="#B9B6AD" stroke-width="5"/><rect x="164" y="79" width="170" height="18" rx="9" fill="#3A4054"/>
+   <circle cx="490" cy="88" r="16" fill="none" stroke="#B9B6AD" stroke-width="5"/><rect x="524" y="79" width="170" height="18" rx="9" fill="#3A4054"/>
+   <circle cx="130" cy="88" r="16" fill="#FFC93C" class="pop" style="animation-delay:.6s"/>
+  </g>
+  <!-- 2: dropdown berikon lingkaran template -->
+  <g class="muncul" style="animation-delay:.8s;animation-duration:.4s">
+   <rect x="72" y="150" width="936" height="130" rx="22" fill="#1A1D27" stroke="#3A4054" stroke-width="3"/>
+   <rect x="112" y="174" width="340" height="20" rx="10" fill="#F5F2EA"/>
+   <rect x="112" y="212" width="856" height="52" rx="12" fill="#11131A" stroke="#3A4054" stroke-width="3"/>
+   <rect x="128" y="222" width="32" height="32" rx="6" fill="#FF3B5C"/><rect x="136" y="230" width="16" height="16" fill="#11131A"/>
+   <rect x="180" y="231" width="260" height="14" rx="7" fill="#F5F2EA"/>
+   <path class="pop" style="animation-delay:1.1s" d="M916 230L930 246L944 230" fill="none" stroke="#FFC93C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- 3: segmen -->
+  <g class="muncul" style="animation-delay:1.4s;animation-duration:.4s">
+   <rect x="72" y="300" width="936" height="130" rx="22" fill="#1A1D27" stroke="#3A4054" stroke-width="3"/>
+   <rect x="112" y="324" width="260" height="20" rx="10" fill="#F5F2EA"/>
+   <rect x="112" y="362" width="520" height="52" rx="26" fill="#11131A" stroke="#3A4054" stroke-width="3"/>
+   <rect class="pop" style="animation-delay:1.7s" x="118" y="368" width="254" height="40" rx="20" fill="#FFC93C"/>
+   <rect x="170" y="381" width="150" height="14" rx="7" fill="#11131A"/>
+   <rect x="430" y="381" width="150" height="14" rx="7" fill="#3A4054"/>
+  </g>
+  <!-- bilah unduh berujung centang -->
+  <g class="muncul" style="animation-delay:1.9s;animation-duration:.4s">
+   <rect x="72" y="472" width="800" height="48" rx="24" fill="#11131A" stroke="#3A4054" stroke-width="4"/>
+  </g>
+  <rect class="isi" style="animation-delay:2s;animation-duration:.7s" x="72" y="472" width="800" height="48" rx="24" fill="#FF3B5C"/>
+  <g class="pop" style="animation-delay:2.7s"><circle cx="952" cy="496" r="40" fill="#FFC93C"/><path d="M932 498L946 512L973 478" fill="none" stroke="#11131A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></g>
+ </svg>
+ <h1 class="j abs" style="left:72px;top:790px;width:936px">Alatnya <span class="y">bertanya,</span> kamu menjawab</h1>
+ <p class="ns abs" style="left:72px;top:1040px;width:936px">Setelah itu alatnya mengunduh dan mengatur paket Phaser yang tepat.</p>
+ <p class="src" data-sumber data-kecil>README Phaser, 20 Nov 2026</p>
+ <p class="no" data-kecil>4/6</p>
+</section>
+
+<!-- ============ SLIDE 5: KOTAK PAKET (judul, visual tengah, isi bawah) ============ -->
+<section class="slide" id="s5">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Hasilnya: <span class="y">paket game</span> pilihanmu sudah disiapkan</h1>
+ <svg class="abs" data-placeholder="kotak-paket" style="left:0;top:504px" width="1080" height="436" viewBox="0 -6 1080 436" aria-hidden="true">
+  <g class="keluar" style="animation-delay:.3s"><g transform="translate(330 160) rotate(-8)">
+   <rect x="-100" y="-120" width="200" height="240" rx="18" fill="#1A1D27" stroke="#3A4054" stroke-width="4"/>
+   <rect x="-84" y="-104" width="168" height="110" rx="8" fill="#11131A"/><rect x="-84" y="-24" width="168" height="30" fill="#FF3B5C"/>
+   <use href="#sprite" transform="translate(-29 -92) scale(.9)"/>
+   <rect x="-84" y="26" width="116" height="14" rx="7" fill="#F5F2EA"/><rect x="-84" y="54" width="168" height="10" rx="5" fill="#3A4054"/>
+  </g></g>
+  <g class="keluar" style="animation-delay:.9s"><g transform="translate(750 160) rotate(8)">
+   <rect x="-100" y="-120" width="200" height="240" rx="18" fill="#1A1D27" stroke="#3A4054" stroke-width="4"/>
+   <rect x="-84" y="-104" width="168" height="110" rx="8" fill="#11131A"/>
+   <path d="M-26 -86L28 -50L-26 -14Z" fill="#FF3B5C"/>
+   <rect x="-84" y="26" width="116" height="14" rx="7" fill="#F5F2EA"/><rect x="-84" y="54" width="168" height="10" rx="5" fill="#3A4054"/>
+  </g></g>
+  <g class="keluar" style="animation-delay:.6s">
+   <rect x="440" y="0" width="200" height="240" rx="18" fill="#1A1D27" stroke="#FFC93C" stroke-width="6"/>
+   <rect x="456" y="16" width="168" height="110" rx="8" fill="#11131A"/>
+   <circle cx="540" cy="71" r="30" fill="none" stroke="#FFC93C" stroke-width="12"/>
+   <rect x="456" y="146" width="116" height="14" rx="7" fill="#F5F2EA"/><rect x="456" y="174" width="168" height="10" rx="5" fill="#3A4054"/>
+  </g>
+  <rect x="160" y="270" width="760" height="150" rx="6" fill="#FF3B5C"/>
+  <rect x="160" y="270" width="760" height="24" fill="#E0203F"/>
+  <rect x="505" y="294" width="70" height="126" fill="#FFC93C"/>
+  <rect x="160" y="270" width="760" height="150" rx="6" fill="none" stroke="#11131A" stroke-width="5"/>
+  <g class="pop" style="animation-delay:1.3s">
+   <circle cx="540" cy="350" r="54" fill="#FFC93C" stroke="#11131A" stroke-width="6"/>
+   <path d="M514 352L534 374L568 328" fill="none" stroke="#11131A" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+ </svg>
+ <p class="ns abs" style="left:72px;top:990px;width:936px">Kamu pilih template resmi atau game demo. Kebanyakan tersedia dalam dua bahasa pemrograman: JavaScript dan TypeScript.</p>
+ <p class="src" data-sumber data-kecil>README Phaser, 20 Nov 2026</p>
+ <p class="no" data-kecil>5/6</p>
+</section>
+
+<!-- ============ SLIDE 6: PENUTUP ============ -->
+<section class="slide" id="s6">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <div class="abs" style="left:72px;top:150px;width:936px;display:flex;flex-direction:column;gap:28px">
+  <h1 class="j" style="margin:0">Belum mau pasang apa-apa? Coba <span class="y">Phaser Sandbox.</span></h1>
+  <p class="ns" style="margin:0">Editor online yang jalan di browser desktop.</p>
+ </div>
+ <svg class="abs" data-placeholder="adegan-sandbox" style="left:72px;top:596px" width="936" height="280" viewBox="0 0 936 280" aria-hidden="true">
+  <g class="muncul" style="animation-delay:.2s;animation-duration:.4s">
+   <rect x="0" y="0" width="936" height="60" rx="30" fill="#1A1D27" stroke="#3A4054" stroke-width="3"/>
+   <circle cx="38" cy="30" r="11" fill="#FF3B5C"/>
+   <rect x="70" y="23" width="300" height="14" rx="7" fill="#3A4054"/>
+   <rect x="806" y="10" width="106" height="40" rx="20" fill="#FFC93C"/>
+  </g>
+  <g class="muncul" style="animation-delay:.5s;animation-duration:.4s">
+   <rect x="0" y="232" width="936" height="48" rx="8" fill="#FF3B5C"/><rect x="0" y="232" width="936" height="12" fill="#E0203F"/>
+  </g>
+  <g class="muncul" style="animation-delay:.7s;animation-duration:.4s"><rect x="430" y="152" width="80" height="80" fill="#F5F2EA" stroke="#11131A" stroke-width="5"/></g>
+  <g class="muncul" style="animation-delay:.85s;animation-duration:.4s"><rect x="510" y="152" width="80" height="80" fill="#F5F2EA" stroke="#11131A" stroke-width="5"/><rect x="510" y="72" width="80" height="80" fill="#F5F2EA" stroke="#11131A" stroke-width="5"/></g>
+  <g class="muncul" style="animation-delay:1s;animation-duration:.4s"><rect x="590" y="152" width="80" height="80" fill="#F5F2EA" stroke="#11131A" stroke-width="5"/></g>
+  <rect class="muncul" style="animation-delay:1.15s;animation-duration:.4s" x="150" y="166" width="200" height="24" rx="6" fill="#FFC93C"/>
+  <g class="pop" style="animation-delay:1.4s"><path d="M772 112H808V144H840V180H808V212H772V180H740V144H772Z" fill="#FFC93C" stroke="#11131A" stroke-width="5" stroke-linejoin="round"/></g>
+ </svg>
+ <div class="abs" style="left:0;top:900px;width:1080px;height:450px;background:#F5F2EA">
+  <p class="ns abs" style="left:72px;top:30px;width:936px;color:#11131A;text-wrap:balance">Follow atau repost postingan ini biar yang lain tau juga!</p>
+  <svg class="abs" style="left:72px;top:160px" width="560" height="150" viewBox="0 0 560 150" aria-hidden="true"><use href="#lockupT"/></svg>
+  <p class="src" data-sumber data-kecil style="color:#3A4054;left:72px">README Phaser, 20 Nov 2026</p>
+ </div>
+ <p class="no" data-kecil>6/6</p>
+</section>
+</html>

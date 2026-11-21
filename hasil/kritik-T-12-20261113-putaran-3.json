@@ -1,0 +1,125 @@
+{
+  "putaran": 3,
+  "cakupan": "penuh",
+  "gambar_dibuka": [
+    "slide-01.png", "slide-02.png", "slide-03.png", "slide-04.png", "slide-05.png", "slide-06.png",
+    "hp-01.png", "hp-02.png", "hp-03.png", "hp-04.png", "hp-05.png", "hp-06.png",
+    "strip-01.png", "strip-02.png", "strip-03.png", "strip-04.png", "strip-05.png", "strip-06.png",
+    "kontak.png", "grid.png"
+  ],
+  "render_sha256": {
+    "grid.png": "230e4a65093272d8957abeb486823fd0743467c49b6662bc29c58946b7af0177",
+    "hp-01.png": "ef5a3b026cf6a63080f9e50ed8b30d18a882d8f2bcc1e8efecdf3d763c609d4f",
+    "hp-02.png": "df81bc81402372e12f003972f0d6193975f199f8f436a3f1c7ee24606efac1d1",
+    "hp-03.png": "cb618b85e1d4df8bb52569d72493398343657f010b4b08bcf13c81c9dff95037",
+    "hp-04.png": "00163121652e3e4a018bffa8450a4cfd2ccf110eb34fcc8ef397dd3a75780f50",
+    "hp-05.png": "5c3cdbbd3e4d94ba93333e3d6f88ffa98372c5c2e3fb2bf754833fe6087b2ab8",
+    "hp-06.png": "b698034dbec36551e6f17ac04d4d196a5fd1b31ba445f85b52e6d8e496ff74ce",
+    "kontak.png": "cfdd88418ba38521dbc8945d89cec79c4c7e1d2b8d447ff73680369762d735e5",
+    "slide-01.png": "a05d82d9acafa370f0ec2c190cb16865851f1c2b372ff71d6e73704f44ef29d8",
+    "slide-02.png": "fb7e2a3e088632aedc6b310ee8262282d1750e82d23349ab5541b0de60273311",
+    "slide-03.png": "9b2d209c40f2eda992f44c6fddda7e32ac31a2a1a6f35564b83ff2c760097bfa",
+    "slide-04.png": "6e5f4b2382ec7b717b8abd515f0b44902ff14fde9e74bc73c7d485d24f380133",
+    "slide-05.png": "7964030f353600b93c606b38f60ddbd110964e05f984d15f7e692246c53a063c",
+    "slide-06.png": "4071eb1226cf126c71b3a4c7effd20878c9051ee09948bd4f6387311e0593932",
+    "strip-01.png": "10f961b523c9262e9653819403affef0326f929042d6e4a205a9f5f7cd0f4d3d",
+    "strip-02.png": "22775bafa0a35173ad51988b93c64cf6afa4d97ea945e1a7d1446a72c0c1505a",
+    "strip-03.png": "d6ec6138026cf92084eb1beb62496a17cd56b8b5e4f39b91eb649f11a74aa14a",
+    "strip-04.png": "81f6a2cf7ae97a0222d5bdc695993b9460abeb6a89af19c3e3264e760f3a963f",
+    "strip-05.png": "8f1048a8f4f2edf8268341675eccfd7e0c2cf1a940e8e08eac3a458689937ed9",
+    "strip-06.png": "6484a75b0cf8485723974d8f2da4908782d8d08122326ecec9da271f8a81dada"
+  },
+  "skor": {
+    "hierarki": 4,
+    "kebaca_hp": 4,
+    "ritme": 3,
+    "konsistensi": 4,
+    "orisinal": 3,
+    "brand": 4,
+    "gerak": 3,
+    "craft": 4
+  },
+  "alasan": {
+    "hierarki": "Tiap slide satu jangkar 88 px yang membawa kalimat terpenting (S1 'gak tahu' kuning, S3 'gak tahu' bergaris bawah, S5 'lupa' kuning, S6 'lakuin'); isi 32 px dan sumber 28 px jelas lebih kecil. Banding S3 kini berwarna konsisten dengan S2: kepala panel kiri kuning (direktur, bidik utuh) vs kanan pink putus-putus (alien, tanda tanya). S6 ajakan merah di atas lockup. 4 bukan 5: panel S2/S3 tetap tanpa nama, dibaca dari urutan judul.",
+    "kebaca_hp": "grid.png: cover tiga kolom tetap terbaca, 'gak tahu' kuning jelas, kerucut dan lockup late30 kini terlihat di bingkai. hp-01..hp-06: semua isi dan label sumber mono satu baris terbaca tanpa zoom. Catatan kecil: alien merah di cover hanya sekitar 70 px di grid, dan angka 1-2-3 pada S6 tipis.",
+    "ritme": "Maksimal 3 karena cover_stop_scroll false. Enam komposisi berbeda (cover denah, dua node, fakta kuning, visual-atas, grafik titik, penutup krem), S3 kuning jadi jeda, S6 membayar janji cover. Tetapi cover (slide-01) tetap diagram: alien merah (x128-352, y870-935) terbaca sebagai roket berduri atau ikan, bukan makhluk menakutkan; kerucut dan bidik jelas, namun tidak ada momen yang menahan jempol orang asing. Jauh lebih baik dari v2 (ilustrasi 628 px, kerucut besar, lockup 300 px) tapi belum cover yang memaksa berhenti.",
+    "konsistensi": "Margin 72, wordmark y68, nomor kanan atas, sumber kiri bawah, judul 88/isi 32/sumber 28 stabil di semua slide; 'gak' dan 'kamu' konsisten tanpa aja/saja/tidak; palet token, kisi titik, bingkai node sama. Catatan kecil: S4 menaruh visual di atas judul (sah sebagai tipe) dan S4 'menyadarimu/musuhmu' sedikit lebih baku dibanding 'gak/lakuin' tetapi masih satu suara.",
+    "orisinal": "Maksimal 3 karena cover_stop_scroll false. Motif: cincin hanya S2 dan S4, bidik hanya S1 dan S3, tanda tanya S1 dan S3, alien dan kerucut S1 dan S4, jejak titik S5 dan S6 petak 3: tidak ada motif melewati dua slide (perbaikan nyata dari v2). Ilustrasi buatan sendiri dan sesuai isi (pohon perilaku vs cincin posisi). Tapi alien cover masih bentuk geometris generik dengan garis putus-putus melintang di badan (x178-350, y903) yang terbaca seperti coretan; belum karakter milik cerita ini. Jejak titik S5 dan petak 3 S6 hampir kembar.",
+    "brand": "Lockup kubus kawat late30 ada di cover (x122-447, y1098-1212, di dalam bingkai) dan penutup (x85-420, y1155-1235 merah di krem); wordmark mono di semua slide; tanpa footer masih ketahuan late30 di S1 dan S6. Rasa Graph (kepala node, kabel, simpul, kisi) kuat di S2, S3, S4. Motif maksimal dua slide terpenuhi. Catatan kecil: S5 dan S6 petak lebih mirip diagram generik daripada dunia node-editor.",
+    "gerak": "Strip dibuka dan dibandingkan frame per frame. S1: kerucut menyapu naik dari tipis (frame 1 sempit, frame 2 melebar, frame 4 penuh), lalu diam; bidik berkedip tidak terlihat di keenam frame sehingga bisa terlewat. S2: kabel kuning lalu kabel pink tergambar bertahap (frame 1 hanya simpul, frame 4 penuh). S3: bidik kiri redup di frame 3, menyala bertahap. S4: tiga kerucut menyala dari atas ke bawah lalu panah kuning muncul frame 5-6. S5: titik memudar dari terang ke gelap sesuai isi. S6: tiga petak muncul 1-2-3. Teks diam di semua strip, gerak bermakna. Tapi gerak sekali lalu diam tanpa loop utuh, cover bukan gerak paling kuat dari seri (S4 dan S6 lebih berasa), dan belum ada MP4 (strip bukan bukti MP4). Karena itu 3.",
+    "craft": "Bahasa jauh membaik: S4 'Makin lama kamu kelihatan di area pandangnya, makin gampang dia menyadarimu' dan S5 'Yang alien tangkap lewat inderanya lama-lama memudar' kini wajar dibaca keras (masih sedikit kaku: 'Yang alien tangkap' dan pengulangan 'tangkap' di S5). Teks render qc.json sama kata per kata dengan naskah final-v2; Satpam LOLOS; QC mesin nol. Visual rapi: ekor 'g' S3 tidak menembus garis, S6 jarak petak ke batang 60 px, sumber satu baris, kontras OK, tidak ada janda. Detail kecil: garis bawah S3 (y425) nyaris menyentuh ascender 'titik pastinya', 'lakuin' S6 berhenti di x1003, 4 px dari margin kanan, alien S1 punya garis putus tembus badan. Saya tidak membuka sumber Game Developer sendiri; mengandalkan Satpam."
+  },
+  "pertanyaan_wajib": {
+    "logo": true,
+    "dunia_brand": true,
+    "brand_tanpa_footer": true,
+    "cover_grid": true,
+    "cover_stop_scroll": false,
+    "cover_janji": true,
+    "fakta_bersumber": true,
+    "jangkar_tiap_slide": true,
+    "penutup_payoff_brand": true,
+    "empat_tipe": true,
+    "suara_konsisten": true,
+    "motif_maks_dua": true,
+    "bahasa_alami": true,
+    "cek_bahasa_nol": true,
+    "angka_banding_jelas": true,
+    "teks_sesuai_naskah": true,
+    "sumber_satu_baris": true,
+    "post_brand": true
+  },
+  "bukti_wajib": {
+    "logo": "Slide 1: wordmark 'late30_studio' kiri atas dan lockup kubus 'late30' 300 px di bingkai (x122-447, y1098-1212). Slide 6: wordmark atas dan lockup late30 merah-hitam di bidang krem (x85-420, y1155-1235).",
+    "dunia_brand": "Slide 1: denah node dengan alien, kerucut, bidik, tanda tanya dalam bingkai bergaya Graph. Slide 6: tiga petak bernomor (jam, batang suara mengecil, jejak titik pudar) dalam bingkai node di atas lockup.",
+    "brand_tanpa_footer": "Slide 1 tanpa wordmark atas: lockup late30 di bingkai tetap ada. Slide 6 tanpa wordmark atas: lockup besar tetap ada. Terbaca late30.",
+    "cover_grid": "grid.png dan hp-01.png: judul 'Alien di / Alien: Isolation / gak tahu / posisi pastimu' terbaca di 412 px, 'gak tahu' kuning menonjol, kerucut kuning dan lockup late30 terlihat, janji 40 px terbaca.",
+    "cover_stop_scroll": "Slide 1: ilustrasi kini besar dan punya cerita (kerucut menembus pintu, bidik, tanda tanya), tapi alien (x128-352, y870-935) terbaca roket berduri atau ikan merah dengan coretan putus-putus di badan, dan seluruh cover masih diagram yang rapi, bukan gambar yang menghentikan jempol orang asing. Judul menjanjikan konflik, visual belum membayarnya. Belum lolos.",
+    "cover_janji": "Slide 1: 'Geser: siapa yang tahu posisimu, dan apa yang bisa kamu lakuin.' Dibayar S2-S3 (direktur) dan S6 ('gak lama kelihatan, gak berisik, dan ingat alien bisa lupa'). Fakta terkuat S3 (direktur tahu, alien gak tahu titik pastinya) dijanjikan judul cover 'gak tahu posisi pastimu'.",
+    "fakta_bersumber": "Slide 2-5: label 'Game Developer, 20 Mei 2020'. hasil/satpam-T-12-20261113-ulang-2.md dan ulang-3.md menyatakan kutipan sumber cocok; saya tidak membuka sumber sendiri. Batas: satu sumber.",
+    "jangkar_tiap_slide": "S1 'Alien di Alien: Isolation gak tahu posisi pastimu'; S2 'Alien dikendalikan dua sistem'; S3 'Direktur tahu posisimu, alien gak tahu titik pastinya'; S4 'Alien harus mencari sendiri'; S5 'Alien juga bisa lupa'; S6 'Yang bisa kamu lakuin'. Semua 88 px dan membawa kalimat terpenting slide.",
+    "penutup_payoff_brand": "Slide 6: 'Jadi kamu bisa coba: gak lama kelihatan, gak berisik, dan ingat alien bisa lupa.' membayar janji 'apa yang bisa kamu lakuin'; ajakan merah 'Kalau alien tahu posisi pastimu, menurutmu game ini masih seram? Kenapa?' di atas lockup late30. Bentuknya tindakan tiga petak, bukan layout kembar.",
+    "empat_tipe": "Cover denah (S1), poin dua node dan kabel (S2), fakta kuning dua panel (S3), poin visual-atas (S4), grafik jejak titik (S5), penutup gelap/krem tiga petak (S6): enam komposisi.",
+    "suara_konsisten": "'gak' di S1, S3, S6; 'kamu' di S1, S4, S6; 'lakuin' S1 dan S6. Tidak ada 'tidak', 'aja', 'saja', 'lu', 'Anda' (teks_render qc.json).",
+    "motif_maks_dua": "Cincin: S2 (x685-970) dan S4 (x735-995) saja; S6 petak 2 kini batang suara. Bidik: S1, S3. Tanda tanya: S1, S3. Alien dan kerucut: S1, S4. Jejak titik: S5 dan S6 petak 3. Tiap motif maksimal dua slide. Catatan: jejak titik S5 dan S6 petak 3 mirip tapi tetap dua.",
+    "bahasa_alami": "S4 'Makin lama kamu kelihatan di area pandangnya, makin gampang dia menyadarimu. Suara keras juga jadi musuhmu.' dan S5 'Yang alien tangkap lewat inderanya lama-lama memudar. Akhirnya dia bisa lupa apa yang tadi dia tangkap.' kini wajar dibaca keras; tidak ada kalimat terjemahan. Catatan kecil: 'Yang alien tangkap' sedikit kaku dan 'tangkap' diulang.",
+    "cek_bahasa_nol": "hasil/satpam-T-12-20261113-ulang-3.md untuk S4/S5 dan ulang-2.md untuk sisanya: LOLOS, cek-bahasa kosong untuk final-v2 (SHA 5f7591a2...). Saya tidak menjalankan ulang; mengandalkan catatan Satpam dan hash yang sama dengan Sari.",
+    "angka_banding_jelas": "S3: bidik utuh + kepala kuning (kiri, direktur) vs lingkaran putus-putus + tanda tanya + kepala pink putus-putus (kanan, alien), urutan sama dengan judul dan warna sama dengan S2. S4: tiga baris atas ke bawah dengan panah dan kerucut makin terang. Tidak ada angka statistik.",
+    "teks_sesuai_naskah": "teks_render qc.json slide 1-6 cocok kata per kata dengan naskah-T-12-20261113-final-v2.json (SHA 5f7591a2...) yang lolos Satpam; nomor 1-2-3 di S6 adalah SVG, bukan teks.",
+    "sumber_satu_baris": "S2-S5: 'Game Developer, 20 Mei 2020' mono 28 px satu baris (qc.json sumber baris 1), terbaca di hp-02..05. S1 dan S6 tanpa label dan tanpa klaim baru.",
+    "post_brand": "Cover dan penutup memakai lockup late30, wordmark mono, palet kuning/pink/krem, kisi titik dan bingkai node: terbaca sebagai post late30_studio, bukan makalah."
+  },
+  "masalah": [
+    {
+      "slide": 1,
+      "berat": true,
+      "masalah": "Cover belum menahan jempol: alien merah (x128-352, y870-935) terbaca seperti roket berduri/ikan dengan garis putus tembus badan (y903), kecil dibanding denah (bingkai x73-1007, y652-1277); seluruh gambar rapi tetapi tenang, tidak ada momen tegang.",
+      "perbaikan": "Jangan ubah kata. Gambar alien ulang dengan siluet yang terbaca makhluk: kepala memanjang melengkung ke belakang, badan ramping, dua lengan panjang, ekor melengkung, tinggi sekitar 200 px (hampir tiga kali sekarang), tanpa garis putus melintang. Letakkan dekat pintu di kiri sehingga kerucut keluar dari kepalanya. Pindahkan bidik kuning ke ujung kerucut agar 'tahu/gak tahu' terbaca dalam satu pandangan. Boleh gelapkan sisi kanan denah supaya kerucut kuning menjadi satu-satunya titik terang."
+    },
+    {
+      "slide": 1,
+      "berat": false,
+      "masalah": "Gerak cover: kerucut menyapu sekali lalu diam; bidik berkedip tidak terlihat di keenam frame strip-01 sehingga bisa terlewat; tidak ada loop utuh; belum ada MP4.",
+      "perbaikan": "Pada cover ulangi sapuan kerucut ±10 derajat sekali lagi di detik 2-3 lalu berhenti, dan bidik berkedip di 1,5-2,5 dtk (bukan lewat strip kosong); atau render MP4 5,5 dtk dari CSS bila ingin dihitung setara Ale penuh. Teks tetap diam."
+    },
+    {
+      "slide": 3,
+      "berat": false,
+      "masalah": "Garis bawah 'gak tahu' (y425, tebal 8 px) nyaris menyentuh ascender 'titik pastinya' di baris bawahnya (y432).",
+      "perbaikan": "Naikkan line-height judul S3 dari baris 3 ke baris 4 sekitar 8 px, atau turunkan garis jadi tebal 6 px dengan offset 16 px."
+    },
+    {
+      "slide": 5,
+      "berat": false,
+      "masalah": "Jejak titik S5 hampir kembar dengan petak 3 S6 (x735-960, y715-770); S5 'Yang alien tangkap' sedikit kaku dan mengulang 'tangkap'.",
+      "perbaikan": "Ganti petak 3 S6 menjadi ikon lain (mis. satu titik putih yang mengecil jadi tanda tanya) atau bedakan warna. Bahasa: boleh kirim ke Penulis 'Apa yang alien tangkap lama-lama memudar. Akhirnya dia lupa.' bila sempat; bukan syarat."
+    },
+    {
+      "slide": 6,
+      "berat": false,
+      "masalah": "'lakuin' berhenti di x1003, hanya 4 px dari margin kanan 1008; ruang krem di bawah lockup (y1240-1350) kosong.",
+      "perbaikan": "Judul S6 jadi 84 px atau pecah dua baris 'Yang bisa kamu / lakuin'; naikkan lockup 20 px atau beri ajakan 44 px."
+    }
+  ],
+  "lolos": false
+}

@@ -1,0 +1,26 @@
+{
+ "status": "terjadwal",
+ "sidik": "e4119197df58c7f9ed464df8d4361d8d4ec5cc458e56e1304dec5cb39fa67ec4",
+ "disetujui": "2026-11-21T04:24:17.213Z",
+ "waktuTayang": "2026-11-26T12:00:00.000Z",
+ "dimajuin": false,
+ "token": "c3d19a8984e1d22e600dbd5856fe7e466b3a",
+ "media": [
+  {
+   "file": "hasil/video-T-28-20261126.mp4",
+   "sha": "ce552c92e713de2c3b17efce801db77229ee6141af4b28adb502cfd99613766d",
+   "mime": "video/mp4",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/c3d19a8984e1d22e600dbd5856fe7e466b3a/1.mp4"
+  }
+ ],
+ "jadwal": [
+  {
+   "akunId": "6af02863fc43f81b7867405e",
+   "platform": "instagram",
+   "username": "autoaja.agency",
+   "scheduleId": "6b011cf1b8fe316ea07afaae",
+   "status": "terjadwal"
+  }
+ ],
+ "diperbarui": "2026-11-21T04:24:17.457Z"
+}

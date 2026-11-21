@@ -1,0 +1,780 @@
+{
+  "text": "AI bisa bikin scene 3D lewat ketikan. Ini repo blender MCP di GitHub, bintangnya tiga puluh lima ribu lebih. MCP itu jalur sambungan AI ke aplikasi, jadi cloud bisa pegang blender. Pasang lewat dua perintah di terminal, tempat ngetik perintah. Di blender, nyalain add on, program tambahan, lalu klik start MCP server. Di demo dari pembuat repo, cloud dikasih gambar referensi dan prompt, perintah tertulis. Dia manggil blender, kabin muncul bertahap lalu diminta revisi lewat chat. Fitur intinya jalan tanpa API key, kunci akses layanan. Tapi Meshy, pembuat model 3D butuh paket berbayar. Follow atau repost postingan ini biar yang lain tahu juga",
+  "language_code": "ind",
+  "language_probability": 1,
+  "words": [
+    {
+      "text": "AI",
+      "start": 0.06,
+      "end": 0.46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bisa",
+      "start": 0.52,
+      "end": 0.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bikin",
+      "start": 0.78,
+      "end": 1.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "scene",
+      "start": 1.14,
+      "end": 1.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "3D",
+      "start": 1.72,
+      "end": 1.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lewat",
+      "start": 2.02,
+      "end": 2.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ketikan.",
+      "start": 2.28,
+      "end": 2.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Ini",
+      "start": 3.74,
+      "end": 3.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "repo",
+      "start": 3.94,
+      "end": 4.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "blender",
+      "start": 4.26,
+      "end": 4.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "MCP",
+      "start": 4.74,
+      "end": 5.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 5.32,
+      "end": 5.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "GitHub,",
+      "start": 5.44,
+      "end": 5.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bintangnya",
+      "start": 6.22,
+      "end": 6.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tiga",
+      "start": 6.84,
+      "end": 7.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "puluh",
+      "start": 7.1,
+      "end": 7.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lima",
+      "start": 7.32,
+      "end": 7.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ribu",
+      "start": 7.58,
+      "end": 7.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lebih.",
+      "start": 7.8,
+      "end": 8.1,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "MCP",
+      "start": 9.12,
+      "end": 9.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "itu",
+      "start": 9.54,
+      "end": 9.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "jalur",
+      "start": 9.82,
+      "end": 10.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sambungan",
+      "start": 10.14,
+      "end": 10.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "AI",
+      "start": 10.64,
+      "end": 10.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ke",
+      "start": 11,
+      "end": 11.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "aplikasi,",
+      "start": 11.1,
+      "end": 11.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "jadi",
+      "start": 12.22,
+      "end": 12.46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "cloud",
+      "start": 12.5,
+      "end": 12.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bisa",
+      "start": 12.9,
+      "end": 13.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pegang",
+      "start": 13.14,
+      "end": 13.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "blender.",
+      "start": 13.46,
+      "end": 13.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Pasang",
+      "start": 15.04,
+      "end": 15.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lewat",
+      "start": 15.34,
+      "end": 15.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dua",
+      "start": 15.62,
+      "end": 15.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "perintah",
+      "start": 15.82,
+      "end": 16.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 16.239,
+      "end": 16.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "terminal,",
+      "start": 16.36,
+      "end": 16.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tempat",
+      "start": 17.24,
+      "end": 17.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ngetik",
+      "start": 17.52,
+      "end": 17.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "perintah.",
+      "start": 17.84,
+      "end": 18.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Di",
+      "start": 18.88,
+      "end": 18.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "blender,",
+      "start": 19,
+      "end": 19.52,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "nyalain",
+      "start": 19.72,
+      "end": 20.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "add",
+      "start": 20.14,
+      "end": 20.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "on,",
+      "start": 20.42,
+      "end": 20.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "program",
+      "start": 20.94,
+      "end": 21.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tambahan,",
+      "start": 21.34,
+      "end": 21.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lalu",
+      "start": 22.42,
+      "end": 22.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "klik",
+      "start": 22.72,
+      "end": 22.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "start",
+      "start": 23,
+      "end": 23.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "MCP",
+      "start": 23.44,
+      "end": 23.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "server.",
+      "start": 23.92,
+      "end": 24.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Di",
+      "start": 25.28,
+      "end": 25.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "demo",
+      "start": 25.4,
+      "end": 25.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dari",
+      "start": 25.7,
+      "end": 25.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pembuat",
+      "start": 25.92,
+      "end": 26.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "repo,",
+      "start": 26.3,
+      "end": 26.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "cloud",
+      "start": 27.1,
+      "end": 27.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dikasih",
+      "start": 27.42,
+      "end": 27.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "gambar",
+      "start": 27.82,
+      "end": 28.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "referensi",
+      "start": 28.12,
+      "end": 28.66,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dan",
+      "start": 28.72,
+      "end": 28.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "prompt,",
+      "start": 28.94,
+      "end": 29.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "perintah",
+      "start": 29.72,
+      "end": 30.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tertulis.",
+      "start": 30.1,
+      "end": 30.66,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Dia",
+      "start": 31.28,
+      "end": 31.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "manggil",
+      "start": 31.44,
+      "end": 31.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "blender,",
+      "start": 31.76,
+      "end": 32.22,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kabin",
+      "start": 32.64,
+      "end": 32.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "muncul",
+      "start": 32.98,
+      "end": 33.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bertahap",
+      "start": 33.32,
+      "end": 33.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lalu",
+      "start": 34.22,
+      "end": 34.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "diminta",
+      "start": 34.46,
+      "end": 34.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "revisi",
+      "start": 34.84,
+      "end": 35.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lewat",
+      "start": 35.32,
+      "end": 35.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "chat.",
+      "start": 35.62,
+      "end": 35.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Fitur",
+      "start": 36.56,
+      "end": 36.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "intinya",
+      "start": 36.92,
+      "end": 37.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "jalan",
+      "start": 37.46,
+      "end": 37.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tanpa",
+      "start": 37.84,
+      "end": 38.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "API",
+      "start": 38.18,
+      "end": 38.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "key,",
+      "start": 38.66,
+      "end": 38.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kunci",
+      "start": 39.28,
+      "end": 39.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "akses",
+      "start": 39.7,
+      "end": 39.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "layanan.",
+      "start": 40.02,
+      "end": 40.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Tapi",
+      "start": 41.16,
+      "end": 41.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Meshy,",
+      "start": 41.42,
+      "end": 41.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pembuat",
+      "start": 42.16,
+      "end": 42.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "model",
+      "start": 42.52,
+      "end": 42.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "3D",
+      "start": 43.02,
+      "end": 43.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "butuh",
+      "start": 43.72,
+      "end": 43.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "paket",
+      "start": 44,
+      "end": 44.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "berbayar.",
+      "start": 44.26,
+      "end": 44.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Follow",
+      "start": 45.56,
+      "end": 45.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "atau",
+      "start": 45.98,
+      "end": 46.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "repost",
+      "start": 46.2,
+      "end": 46.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "postingan",
+      "start": 46.64,
+      "end": 47.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini",
+      "start": 47.1,
+      "end": 47.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "biar",
+      "start": 47.46,
+      "end": 47.64,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 47.68,
+      "end": 47.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lain",
+      "start": 47.84,
+      "end": 48.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tahu",
+      "start": 48.1,
+      "end": 48.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "juga",
+      "start": 48.34,
+      "end": 48.64,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    }
+  ],
+  "kalimat": [
+    {
+      "kalimat": "AI bisa bikin scene 3D lewat ketikan.",
+      "mulai": 0.06,
+      "akhir": 2.82
+    },
+    {
+      "kalimat": "Ini repo blender MCP di GitHub, bintangnya tiga puluh lima ribu lebih.",
+      "mulai": 3.74,
+      "akhir": 8.1
+    },
+    {
+      "kalimat": "MCP itu jalur sambungan AI ke aplikasi, jadi cloud bisa pegang blender.",
+      "mulai": 9.12,
+      "akhir": 13.92
+    },
+    {
+      "kalimat": "Pasang lewat dua perintah di terminal, tempat ngetik perintah.",
+      "mulai": 15.04,
+      "akhir": 18.3
+    },
+    {
+      "kalimat": "Di blender, nyalain add on, program tambahan, lalu klik start MCP server.",
+      "mulai": 18.88,
+      "akhir": 24.38
+    },
+    {
+      "kalimat": "Di demo dari pembuat repo, cloud dikasih gambar referensi dan prompt, perintah tertulis.",
+      "mulai": 25.28,
+      "akhir": 30.66
+    },
+    {
+      "kalimat": "Dia manggil blender, kabin muncul bertahap lalu diminta revisi lewat chat.",
+      "mulai": 31.28,
+      "akhir": 35.94
+    },
+    {
+      "kalimat": "Fitur intinya jalan tanpa API key, kunci akses layanan.",
+      "mulai": 36.56,
+      "akhir": 40.56
+    },
+    {
+      "kalimat": "Tapi Meshy, pembuat model 3D butuh paket berbayar.",
+      "mulai": 41.16,
+      "akhir": 44.8
+    },
+    {
+      "kalimat": "Follow atau repost postingan ini biar yang lain tahu juga",
+      "mulai": 45.56,
+      "akhir": 48.64
+    }
+  ]
+}

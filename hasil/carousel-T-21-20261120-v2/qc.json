@@ -1,0 +1,190 @@
+{
+  "jumlah_slide": 6,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 15,
+      "teks_render": "autoaja.agency\nSertifikat halal gratis: usahamu masuk kriteria?\n\nKuotanya 1,35 juta. Geser untuk cek syaratnya.\n\n1/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 20,
+      "teks_render": "autoaja.agency\n\n1,35 juta\n\nkuota sertifikat halal gratis yang dibuka BPJPH untuk usaha mikro dan kecil\n\nBPJPH, Program SEHATI 2026\n\n2/6",
+      "sumber": [
+        {
+          "teks": "BPJPH, Program SEHATI 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 36,
+      "teks_render": "autoaja.agency\n\nCek empat syarat ini\n\nPunya NIB (Nomor Induk Berusaha) mikro atau kecil\n\nOmzet setahun maksimal Rp15 miliar\n\nMaksimal satu tempat produksi dan satu outlet\n\nBahan sudah dipastikan halal, produksi sederhana\n\nBPJPH, Program SEHATI 2026\n\n3/6",
+      "sumber": [
+        {
+          "teks": "BPJPH, Program SEHATI 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 26,
+      "teks_render": "autoaja.agency\n\nDaftarnya online lewat SiHalal\n\nKamu menyatakan sendiri kehalalan produkmu di aplikasi, lalu pendamping proses produk halal memverifikasinya. Mulai dari ptsp.halal.go.id.\n\nBPJPH, Program SEHATI 2026\n\n4/6",
+      "sumber": [
+        {
+          "teks": "BPJPH, Program SEHATI 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 5,
+      "kata": 32,
+      "teks_render": "autoaja.agency\n\nCek daftar lengkapnya dulu\n\nEmpat syarat tadi baru sebagian dari 15 kriteria. Buka bpjph.halal.go.id, cari artikel kriteria Program SEHATI 2026, lalu cocokkan 15 poinnya dengan usahamu.\n\nBPJPH, Program SEHATI 2026\n\n5/6",
+      "sumber": [
+        {
+          "teks": "BPJPH, Program SEHATI 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 6,
+      "kata": 34,
+      "teks_render": "autoaja.agency\nMasuk kriteria atau belum, baru pasti setelah 15 poin dicek.\n\nDari empat syarat tadi, mana yang sudah kamu punya? Tulis di komentar.\n\nFollow atau repost postingan ini biar yang lain tau juga!\n\n6/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": true,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": true,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": true,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": true,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 5,
+      "gerak": true,
+      "strip": "strip-05.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 6,
+      "gerak": true,
+      "strip": "strip-06.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "c6009a001a2d337a541f219620a2274032503b6d372ec74a57101d6e011fd49b",
+    "hp-01.png": "f330a4aadf4ffca70389a55f62a4c0a6b48795a18d0ed47c68cc595c11270a7c",
+    "hp-02.png": "4e731aee4d6140a89c2778e3d7d2b111902da953ae62b9ced5029ec6a88893d3",
+    "hp-03.png": "8a5be5ca12bf2b3e0322e97a0ff8022be92552a0f8804a021cd2115f5954d160",
+    "hp-04.png": "0244740f722554916d1f33fe3b6c92c1604280d4a22f2a1fa5c9fce40484e8ff",
+    "hp-05.png": "a5d3f9f084b3696efa4be9d55d07c987997444dc7fa709569a7b382666b0d71c",
+    "hp-06.png": "c57801859a5685d50cab8b117684dd5950735da41832386a4e096a7fe4287a68",
+    "kontak.png": "b9b3638897642f2fd32bfa1cb33c705275b2ccd8403658732098d479eec67401",
+    "slide-01.png": "d0558229b181b1e427cbed7c8c207c1751f575013a4d622c34045b967f285edd",
+    "slide-02.png": "d542687eabdc270f92ba40153ba175f02be9ff9210f467ab2ed9fac3bbdd86f1",
+    "slide-03.png": "1986a1e009d9a161857d2cf01bcea84e6bb49b8e90aa41a28934952cadaaf7e9",
+    "slide-04.png": "f8df8f41de46f821615947a825f0aac40c581693ba9afc9b610c51f1e7ec7cfc",
+    "slide-05.png": "65b66e9e5c31e328618dfb08304990444f49fc9e5f37370521d76e962cf41fc6",
+    "slide-06.png": "2642cab157a4f4399e289a7bef6ace1d4f9fc66240f2866956c3864aa9697369",
+    "strip-01.png": "5a13c2fc59ac24f03bb4098150939742d3fa67fa03cf0e20c7b3a557afff4279",
+    "strip-02.png": "a08f02d83b5c53a0fdea741b58c05f91b2cc5eaf275d7c491f3cc84a09678a2c",
+    "strip-03.png": "c5886edc33f3d5a9fc7c1a3509b7136b35d87a992df604c7a549b3094aecafe3",
+    "strip-04.png": "bef234d116152d7d5442178a86dbbd514109b7673d8f600c00713fc8286787a4",
+    "strip-05.png": "dba33ea2694dc5cf36757a2e0bde50be1019abdfff429d8bff62525de92d50de",
+    "strip-06.png": "a25af3755f03b22735ada1d7d77a4765dc6d23dbd26d8085d24dab8409f1e9e3"
+  },
+  "total_temuan": 0
+}

@@ -1,0 +1,27 @@
+{
+ "status": "batal",
+ "sidik": "97ed8b7fc8c1751d9b91f564f63a643efc41563cf889c8136f0ce7375c3840eb",
+ "disetujui": "2026-11-21T03:47:13.224Z",
+ "waktuTayang": "2026-11-27T12:00:00.000Z",
+ "dimajuin": false,
+ "token": "4e485ceb033e13367f3edb1dba19ec1e1f17",
+ "media": [
+  {
+   "file": "hasil/video-T-29-20261127-v2.mp4",
+   "sha": "c7516234184d146fad4aaab7877fdc1f522198dff7371532948783bca35aed5a",
+   "mime": "video/mp4",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/4e485ceb033e13367f3edb1dba19ec1e1f17/1.mp4"
+  }
+ ],
+ "jadwal": [
+  {
+   "akunId": "6af0288bfc43f81b786740b4",
+   "platform": "instagram",
+   "username": "late30_studio",
+   "scheduleId": "6b0114418669ba106e84ae22",
+   "status": "batal",
+   "pesan": "gagal dibatalin: Repliz: gak ketemu (schedule not found)."
+  }
+ ],
+ "diperbarui": "2026-11-21T04:36:31.457Z"
+}

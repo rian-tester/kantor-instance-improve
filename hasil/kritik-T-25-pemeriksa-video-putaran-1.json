@@ -1,0 +1,24 @@
+{
+  "task": "T-25",
+  "putaran": 1,
+  "diperiksa": ["hasil/video-T-25-20261122-v2.mp4 (metadata dari Sari, tidak diputar)", "still 150, 830, 1190 (v1), v2-1190, v2-1025, v2-1450", "video/src/T25.tsx", "video/naskah-T-25.json", "hasil/naskah-T-25-20261122-kur-v2.json"],
+  "cakupan": "Visual lewat 6 still + kode. Gerak aktual dan audio tidak diperiksa.",
+  "skor": {
+    "cerita": {"nilai": 4, "alasan": "Hook, simulasi, pengakuan bukan biaya KUR, pertanyaan ke bank, penutup berurutan; janji hook dibayar jujur"},
+    "hook": {"nilai": 4, "alasan": "Kalimat utuh dengan angka, tanpa animasi masuk (kode), still 150 terbaca; frame 0 tidak dilihat langsung"},
+    "ritme": {"nilai": null, "alasan": "Belum dinilai: strip/gerak tidak dirender; kode menunjukkan gerak terus, risiko ekor diam f1434-1467"},
+    "transisi": {"nilai": 4, "alasan": "Kamera pan/zoom tanpa fade menurut kode; batas adegan tidak dilihat"},
+    "kebaca_hp": {"nilai": 4, "alasan": "Teks besar, label v2 utuh; zona aman atas/bawah belum diuji di HP"},
+    "payoff": {"nilai": 4, "alasan": "Angka berjalan dari rumus, Rp163 ribu vs Rp300 ribu berdampingan dengan label"},
+    "fakta": {"nilai": 4, "alasan": "Rumus dicek ulang, teks layar identik naskah beku; domain resmi masih belum terverifikasi (syarat Satpam)"}
+  },
+  "masalah": [
+    {"berat": "sedang", "lokasi": "f1434-1467", "isi": "Kemungkinan sekitar 1 dtk tanpa hal baru", "perbaikan": "Tambah gerak/pop atau majukan zoom keluar adegan 8"},
+    {"berat": "sedang", "lokasi": "adegan 2, label sumber top 470", "isi": "Tumpang tindih dengan judul belum terbukti", "perbaikan": "Render still f250"},
+    {"berat": "ringan", "lokasi": "f1450", "isi": "Cap SIMULASI terpotong fade bawah", "perbaikan": "Sembunyikan cap sejak adegan 7"},
+    {"berat": "ringan", "lokasi": "judul y180, caption bawah 215", "isi": "Zona aman UI Reels", "perbaikan": "Uji di HP, geser bila tertutup"}
+  ],
+  "verdict": "LOLOS DENGAN CATATAN",
+  "lolos": false,
+  "alasan_lolos": "Ritme belum dinilai dan audio tidak diperiksa; belum ada masalah berat."
+}

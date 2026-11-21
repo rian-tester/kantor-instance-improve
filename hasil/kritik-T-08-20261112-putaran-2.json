@@ -1,0 +1,125 @@
+{
+  "putaran": 2,
+  "cakupan": "penuh",
+  "gambar_dibuka": [
+    "slide-01.png", "slide-02.png", "slide-03.png", "slide-04.png", "slide-05.png", "slide-06.png",
+    "hp-01.png", "hp-02.png", "hp-03.png", "hp-04.png", "hp-05.png", "hp-06.png",
+    "strip-01.png", "strip-02.png", "strip-03.png", "strip-04.png", "strip-05.png", "strip-06.png",
+    "kontak.png", "grid.png"
+  ],
+  "render_sha256": {
+    "grid.png": "693e81c6862b8a7bcc92c8fd8f3a8e94ddd8fe359e3c53a67241df9a122a5fd7",
+    "hp-01.png": "c8216b8b1f99e124c95bbced3ad8f3a54d1101907219fe3ca7d3cd2697ba0f40",
+    "hp-02.png": "3f17472e1c2975c905b8bd941b3c9631fa819e3a4151a0154da8fcd36b5c20df",
+    "hp-03.png": "f31dfebfdbce24959a14ed1bce20cf024ee4de67e6c271e181fc06568736bbc6",
+    "hp-04.png": "a6bb7f56c515fc4918d0b5b2f85a044329412d256b33f6c434e0244d63fa8531",
+    "hp-05.png": "4ae123bfd4cb23f78dc69fda610232ced991f624604281b5a6b6c3baf3a960b5",
+    "hp-06.png": "8dfb7ecc6f6c510c63db6be83bb4c2c30766f4bd8a6b94604b8877a20927245e",
+    "kontak.png": "24f46cc120f80ef5e52b744663585d011386e20e88b5ea4201eddccfa51eae70",
+    "slide-01.png": "7d0117ae68362314d719fea9c279a9560429e6110eba2ad3c1e4d76d3a86217c",
+    "slide-02.png": "a67aeb2b79db6d66f784899b5bed70331507aaf2223b0c45495978514d1a1f6f",
+    "slide-03.png": "ff9a9fd2f472d54648ee79867faeabb8b983e5505cbb14c72892f55ae88413bd",
+    "slide-04.png": "49744a01024ef89c45f0970011d577f85afd8b3f670e5e5641d78023ff439fb9",
+    "slide-05.png": "05db03d7c85955a437df46b687b9e98b089839685e6ffcdf000c4f40b8761572",
+    "slide-06.png": "bcbeec98fb9a2fa2431ad722c20dd1aeecb5938f51d4af455730b9b0239c7e36",
+    "strip-01.png": "369262fa12105f40667b6b0df69839e6eded5246d5b52df892cc30682ccbac8f",
+    "strip-02.png": "1740604fc058dc7e932114c491400be44705c74857aa18dee983f52cf65e276b",
+    "strip-03.png": "ba3b1e3a37733729e84f46cd4ad1602b7b36fef3f84131851cafe7d2064b89ab",
+    "strip-04.png": "fc909d335a863b677df2855860e941f6b09bd26208795990c6cae645db1f47ad",
+    "strip-05.png": "ec8f77290c66bf3ebe1fc0ec15439bd71c2b411da60826f04359a6ad89d1eef0",
+    "strip-06.png": "ac59a11707d0f5b002b983135ea675538c0e67693cc0a4d86b458d19f14824b4"
+  },
+  "skor": {
+    "hierarki": 4,
+    "kebaca_hp": 4,
+    "ritme": 4,
+    "konsistensi": 4,
+    "orisinal": 4,
+    "brand": 4,
+    "gerak": 4,
+    "craft": 4
+  },
+  "alasan": {
+    "hierarki": "Tiap slide satu jangkar judul 96 px putih: slide 1 'Satu pertanyaan pembeli, jadi tiga postingan.', 2 'Tiap hari bingung mau posting apa?', 3-5 judul 'Jawab ...' dengan label emas 'Postingan N dari 3' yang kini 44 px dan tetap di bawah judul, 6 'Ide minggu depan mungkin udah ada di chat kamu' dengan panel emas ajakan. Pendukung jelas lebih kecil dan redup. Catatan kecil: slide 6 panel logo di atas sedikit berebut dengan judul, tapi logo menutup lingkaran cover jadi diterima.",
+    "kebaca_hp": "hp-01..06 terbaca tanpa zoom, tidak padat; label 'Postingan N dari 3' dan nomor halaman kini jelas di hp-03..05. Cover di grid.png: logo putih, tanda tanya emas, judul 3 baris terbaca. Catatan kecil: wordmark atas ~14 px di hp; maskot slide 6 masih kecil (~100 px) di hp-06 sehingga ekor api hanya samar; paragraf slide 5 enam baris pendek di hp-05 agak panjang tapi masih terbaca.",
+    "ritme": "Slide 2-5 sekarang beda komposisi: 2 daftar chat + kurung ke kartu ide (ilustrasi lebar, paragraf bar bawah); 3 satu bingkai kartu foto dengan paragraf sebagai caption di dalam; 4 ilustrasi tumpukan carousel besar di atas, judul dan paragraf di bawah; 5 paragraf kiri, maskot kanan, ponsel lebar gelombang di bawah; 1 dan 6 pasangan cover/penutup panel atas. Lima komposisi berbeda dalam satu sistem; cover kuat di grid; penutup membayar janji dengan tindakan 'catat satu pertanyaan'. Slide 3 dan 5 masih berbagi kepala label+judul+garis tapi isi tubuh jauh beda, jadi tidak lagi kembar.",
+    "konsistensi": "Margin 72, garis emas 140x8, wordmark kiri atas, nomor kanan bawah stabil; panel slide 6 kini y160 sama dengan cover; suara 'gak/udah/aja/kamu' konsisten tanpa 'tidak/saja/lu'. Catatan kecil: slide 2 punya celah ~140 px antara ilustrasi (berakhir ~y850) dan paragraf (y992), dan jarak bawah isi ke nomor halaman bervariasi (slide 3 kotak berakhir y1186, nomor y1236, sekitar 50 px).",
+    "orisinal": "Sudut spesifik: satu tanda tanya bercabang tiga ke ikon foto/kartu/gelombang di cover, dan tiap format digambar sebagai bentuk aslinya (kartu foto dengan sudut fokus, tumpukan kartu carousel + titik halaman, gelombang rekam dengan progres). Motif maksimal dua slide (maskot hanya slide 5 dan 6; logo 1 dan 6). Catatan kecil: gunung dan matahari di slide 3 ikon foto yang umum; bukan salinan acuan atau karya sebelumnya.",
+    "brand": "Logo asli 'autoaja' di pelat putih ada di cover dan penutup, palet navy-emas-putih, wordmark teks aja emas, maskot asli di slide 5 dan 6. Jika wordmark atas ditutup, cover tetap jelas milik autoaja dari logo besar. Keputusan Desainer mencabut maskot dari cover (agar motif maks dua slide) bisa diterima: cover justru lebih tegas lewat logo dan tanda tanya, dan maskot tetap muncul di slide 5 dan penutup. Catatan kecil: dunia brand di cover hanya logo dan ikon format konten, tanpa maskot; kalau owner ingin maskot di cover, itu keputusan owner (Desainer sudah menandai).",
+    "gerak": "strip-01: panel kosong, tanda tanya mulai tergambar dan ikon kecil muncul (0.4), lalu logo dan cabang penuh (0.8), teks lalu stabil sampai 5.5: judul cover tidak bergeser lagi setelah frame 0.4. strip-04 kartu menumpuk satu per satu; strip-05 maskot memudar masuk lalu gelombang tumbuh; strip-06 panel, logo, maskot, lalu panel emas. Teks diam setelah masuk, loop utuh, cover paling hidup. Catatan kecil: pada slide 2-6 judul naik sekitar 9 px di strip (~36 px di slide asli) antara frame 0 dan 0.4 sebagai bagian masuk, lalu diam. Strip bukan bukti MP4 sudah dibuat.",
+    "craft": "Teks PNG slide 1-6 sama persis dengan naskah beku hasil/naskah-T-08-20261112-final.json dan teks_render qc.json; QC mesin 0 temuan, total_temuan 0. Bahasa wajar dibaca keras ('Ponsel aja cukup, gak perlu alat khusus.'), tidak ada janda. Cacat putaran 1 sudah diperbaiki: kotak cabang cover diberi jarak dan isi ikon, garis berhenti di atas kotak; kartu pertama slide 4 berisi; ekor api slide 6 memudar halus dan tidak terpotong; panel slide 6 y160. fakta_bersumber = tidak (sumber kosong semua slide) tetapi untuk task ini saran praktis tanpa data sudah disetujui owner, jadi dicatat dan tidak dijadikan alasan menurunkan craft; Sari/validator bisa memutuskan kalau aturan batas tetap diterapkan. Catatan kecil: kepadatan dekat nomor halaman slide 3 dan 5 sekitar 45-50 px, rapat tapi tidak bertabrakan."
+  },
+  "pertanyaan_wajib": {
+    "logo": true,
+    "dunia_brand": true,
+    "brand_tanpa_footer": true,
+    "cover_grid": true,
+    "cover_stop_scroll": true,
+    "cover_janji": true,
+    "fakta_bersumber": false,
+    "jangkar_tiap_slide": true,
+    "penutup_payoff_brand": true,
+    "empat_tipe": true,
+    "suara_konsisten": true,
+    "motif_maks_dua": true,
+    "bahasa_alami": true,
+    "cek_bahasa_nol": true,
+    "angka_banding_jelas": true,
+    "teks_sesuai_naskah": true,
+    "sumber_satu_baris": true,
+    "post_brand": true
+  },
+  "bukti_wajib": {
+    "logo": "Slide 1: logo asli 'autoaja' di pelat putih (x104-454, y256-392) plus wordmark teks 'autoaja.agency' kiri atas. Slide 6: logo asli di pelat putih (x104-524, y265-405) plus wordmark teks.",
+    "dunia_brand": "Slide 1: logo asli, tanda tanya emas bercabang ke tiga ikon format konten (foto, kartu, gelombang) = dunia agensi konten. Slide 6: logo + maskot terbang dengan roket (x640-960, y175-500). Catatan: maskot tidak ada di cover (keputusan Desainer); dijawab ya karena logo dan ikon format sudah mewakili dunia brand, mohon Sari/owner memutuskan jika ingin maskot wajib di cover.",
+    "brand_tanpa_footer": "Slide 1 dengan wordmark atas ditutup: logo 'autoaja' besar di panel tetap terbaca, palet navy-emas khas. Jawab ya.",
+    "cover_grid": "grid.png dan hp-01.png: logo putih, tanda tanya emas, judul 'Satu pertanyaan pembeli, jadi tiga postingan.' terbaca di 412 px, cover menonjol dari deretan slide.",
+    "cover_stop_scroll": "Slide 1: tanda tanya emas besar bercabang tiga ke ikon foto, kartu, suara, plus judul yang menyapa penjual dengan angka konkret 'satu jadi tiga'. Bukan instruksi polos.",
+    "cover_janji": "Slide 1: 'Satu pertanyaan pembeli, jadi tiga postingan.' 'Biar kamu gak perlu cari ide baru tiap hari.' Dibayar slide 3 (foto), 4 (carousel), 5 (story), 6 (ide minggu depan dan ajakan).",
+    "fakta_bersumber": "Slide 1-6: tidak ada sumber (qc.json sumber [] semua slide; naskah beku sumber \"\"). Jawab tidak. Task ini saran praktis tanpa data yang disetujui owner; dicatat saja.",
+    "jangkar_tiap_slide": "1 'Satu pertanyaan pembeli, jadi tiga postingan.'; 2 'Tiap hari bingung mau posting apa?'; 3 'Jawab singkat di satu foto'; 4 'Jawab lengkap di satu carousel'; 5 'Jawab sendiri lewat story'; 6 'Ide minggu depan mungkin udah ada di chat kamu'.",
+    "penutup_payoff_brand": "Slide 6: judul menutup lingkaran 'ide ada di chat kamu', panel emas 'Coba catat satu pertanyaan dari chat hari ini, lalu pakai untuk tiga hari ke depan.' memberi tindakan; logo + maskot terbang menyambung ke brand. Bukan mengulang isi.",
+    "empat_tipe": "Cover (1), poin dengan ilustrasi chat (2), langkah dengan tiga komposisi berbeda: kartu foto (3), ilustrasi atas + teks (4), maskot + gelombang (5), penutup panel ajakan (6). Lebih dari empat komposisi.",
+    "suara_konsisten": "'gak' slide 1 dan 5; 'udah' slide 2 dan 6; 'aja' slide 5; 'kamu' slide 1, 5, 6. Tidak ada 'tidak', 'saja', 'lu', 'Anda'.",
+    "motif_maks_dua": "Maskot hanya slide 5 dan 6; logo slide 1 dan 6; tanda tanya slide 1, 2 (kecil); kartu/bingkai slide 3 dan 4 berbeda bentuk. Tidak ada motif di lebih dari dua slide.",
+    "bahasa_alami": "Dibaca keras: 'Satu foto dan satu kalimat jawaban di caption. Cukup untuk pembeli yang cuma mau tahu cepat.' wajar; 'Bisa rekam kamu menjawab di story, pakai suara sendiri.' wajar. Tidak ada kalimat terjemahan/laporan.",
+    "cek_bahasa_nol": "Tidak dijalankan ulang di sesi ini (tanpa shell). Desainer melaporkan cek-naskah lolos untuk SHA naskah 46981aa35638b98adfd63e836f9156a6dde1b6e68b029b7eca3fe47d07a06623; teks PNG sama dengan naskah beku. Sari wajib konfirmasi lewat node alat/cek-kritik.mjs.",
+    "angka_banding_jelas": "'Postingan 1 dari 3', '2 dari 3', '3 dari 3' terhubung ke objek foto, carousel, story dan ke 'tiga postingan' di cover; nomor halaman 1/6-6/6.",
+    "teks_sesuai_naskah": "Teks PNG slide 1-6 identik dengan hasil/naskah-T-08-20261112-final.json dan teks_render qc.json (dicek kalimat per kalimat, termasuk slide 6 'Ide minggu depan mungkin udah ada di chat kamu').",
+    "sumber_satu_baris": "Tidak ada label sumber, jadi tidak ada yang patah; ya karena tidak ada pelanggaran, bukan karena ada sumber.",
+    "post_brand": "Logo asli di cover dan penutup, palet navy-emas, maskot di slide 5-6: terbaca sebagai post autoaja, bukan catatan makalah."
+  },
+  "masalah": [
+    {
+      "slide": 6,
+      "berat": false,
+      "masalah": "Maskot terbang (x640-960, y175-500) masih kecil di hp (~100 px); ekor api memudar halus tapi hampir tak terlihat di hp-06.",
+      "perbaikan": "Jika ada waktu: perbesar maskot ke tinggi 300 px, geser sedikit ke kiri agar api lebih terbaca; tidak wajib untuk lolos."
+    },
+    {
+      "slide": 2,
+      "berat": false,
+      "masalah": "Celah ~140 px antara ilustrasi chat (berakhir ~y850) dan paragraf bar (mulai y992); isi bagian tengah terasa agak longgar.",
+      "perbaikan": "Turunkan ilustrasi 40 px atau perbesar tiga pil chat 10 persen; opsional."
+    },
+    {
+      "slide": 3,
+      "berat": false,
+      "masalah": "Jarak bawah kotak kartu (y1186) ke nomor halaman (y1236) sekitar 50 px, rapat; slide 5 gelombang (y1192) ke nomor sama.",
+      "perbaikan": "Naikkan blok isi 16-20 px atau kecilkan padding dalam kartu; opsional."
+    },
+    {
+      "slide": 1,
+      "berat": false,
+      "masalah": "Dunia brand di cover hanya logo dan ikon format; maskot dicabut. Cover tetap kuat, tapi rasa 'semut astronot' hanya hadir mulai slide 5.",
+      "perbaikan": "Keputusan owner: bila mau maskot di cover, lepas dari satu slide lain agar motif tetap maks dua. Tidak wajib."
+    },
+    {
+      "slide": 2,
+      "berat": false,
+      "masalah": "fakta_bersumber = tidak (tanpa sumber di semua slide). Pengecualian owner untuk saran praktis tanpa data; dicatat saja, bukan alasan BELUM LOLOS atas arahan Sari.",
+      "perbaikan": "Tidak ada perbaikan Desainer. Catat sebagai pengecualian di task."
+    }
+  ],
+  "lolos": true
+}

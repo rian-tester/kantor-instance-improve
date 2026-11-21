@@ -1,0 +1,28 @@
+{
+ "status": "tayang",
+ "sidik": "33ad68d43fd403e21aec64c128848693cf57da6e6ffbf32a1109376fc3dcf19d",
+ "disetujui": "2026-11-17T08:51:32.981Z",
+ "waktuTayang": "2026-11-19T12:00:00.000Z",
+ "dimajuin": false,
+ "token": "a4af9022eb5cca0956aad11eecb1c9c7803b",
+ "media": [
+  {
+   "file": "hasil/video-T-19-20261118.mp4",
+   "sha": "80c39d2ebf97420e33636f2118c687a6c6af23f32803456e65400eb45e68e852",
+   "mime": "video/mp4",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/a4af9022eb5cca0956aad11eecb1c9c7803b/1.mp4"
+  }
+ ],
+ "jadwal": [
+  {
+   "akunId": "6af0288bfc43f81b786740b4",
+   "platform": "instagram",
+   "username": "late30_studio",
+   "scheduleId": "6afc159516217de0dffa30d4",
+   "status": "tayang",
+   "postId": "18081837797474663",
+   "tayangPada": "2026-11-19T12:16:15.345Z"
+  }
+ ],
+ "diperbarui": "2026-11-19T12:16:15.346Z"
+}

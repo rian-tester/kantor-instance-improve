@@ -1,0 +1,38 @@
+{
+  "brand": "late30_studio",
+  "caption": "Satu video gameplay bisa jadi game browser lewat repo video-to-game (MIT, 626 bintang per 17/11/2026). Pasang di Claude Code dengan dua perintah: claude plugin marketplace add lovisdotio/video-to-game, lalu claude plugin install video-to-game@video-to-game. Butuh juga Python 3.9+, ffmpeg, Node 18+ (lihat README), pip install fal-client, dan API key fal yang ada biayanya, jadi cek biayanya dulu. GIF: github.com/lovisdotio/video-to-game (MIT, (c) 2026 Lovis Odin). Follow atau repost postingan ini biar yang lain tau juga! #gamedev #indiegame #claudecode #opensource #late30studio",
+  "slide": [
+    {
+      "teks": ["VIDEO GAMEPLAY JADI GAME YANG BISA DIMAINKAN"],
+      "sumber": ""
+    },
+    {
+      "teks": ["video-to-game: repo GitHub berlisensi MIT", "626 bintang di GitHub", "GitHub, dibaca 17/11/2026"],
+      "sumber": "GitHub, dibaca 17/11/2026"
+    },
+    {
+      "teks": ["Bukan aplikasi, tapi SKILL untuk agen coding", "kemampuan tambahan buat Claude Code"],
+      "sumber": ""
+    },
+    {
+      "teks": ["2 PERINTAH DI TERMINAL", "untuk Claude Code", "terminal = tempat ngetik perintah", "claude plugin marketplace add lovisdotio/video-to-game", "claude plugin install video-to-game@video-to-game"],
+      "sumber": ""
+    },
+    {
+      "teks": ["API KEY FAL: ADA BIAYANYA", "kunci akses layanan pembuat aset"],
+      "sumber": ""
+    },
+    {
+      "teks": ["contoh prompt: Turn gameplay.mp4 into a playable browser game with the video-to-game skill.", "prompt = perintah tertulis ke agen", "Agen membuat GAMBAR, MODEL 3D, dan SUARA"],
+      "sumber": ""
+    },
+    {
+      "teks": ["31 GAME CONTOH DI GALERI REPO", "poster dari galeri repo", "github.com/lovisdotio/video-to-game, MIT, (c) 2026 Lovis Odin"],
+      "sumber": "github.com/lovisdotio/video-to-game, MIT, (c) 2026 Lovis Odin"
+    },
+    {
+      "teks": ["late30_studio", "FOLLOW ATAU REPOST POSTINGAN INI BIAR YANG LAIN TAU JUGA!"],
+      "sumber": ""
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "jumlah_slide": 3,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 21,
+      "teks_render": "late30_studio\n\nGame 3D\nbisa digambar\ndari segitiga\n\nLalu cahayanya? Kamu akan tahu dua cara menggambarnya dan kenapa keduanya dipakai bareng.\n\n1/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 2,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 53,
+      "teks_render": "late30_studio\n\nRasterization vs\nray tracing: mana\nyang lebih berat?\nRasterization\n\nSegitiga diubah jadi piksel. Kerja hitungnya tetap berat, tapi kurang berat dari ray tracing.\n\nRay tracing\n\nKomputer menghitung jalur cahaya. Kerja hitungnya lebih berat dari rasterization.\n\nAda juga cara hybrid yang memakai keduanya sekaligus.\n\nNVIDIA Developer, Ray Tracing, dibaca 8 Nov 2026\n\n5/6",
+      "sumber": [
+        {
+          "teks": "NVIDIA Developer, Ray Tracing, dibaca 8 Nov 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 7,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 44,
+      "teks_render": "late30_studio\n\nDipakai bareng:\nkualitas tinggi,\nframe rate bagus\n\nMenurut NVIDIA, gabungan keduanya bisa menghasilkan kualitas tinggi dengan frame rate bagus, yaitu jumlah gambar per detik. Kalau game kamu punya opsi ray tracing, pernah coba menyalakannya?\n\nNVIDIA Developer, Ray Tracing, dibaca 8 Nov 2026\n\n6/6",
+      "sumber": [
+        {
+          "teks": "NVIDIA Developer, Ray Tracing, dibaca 8 Nov 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 3,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "bb4db325fdbfd6cfeb9332e4500e5d874755499496d5fde78bda8480516a7a33",
+    "hp-01.png": "c6d48ac5be9b11fa2f3e2df75689d478e967e004406681063d12bccaa55c00d3",
+    "hp-02.png": "783e1ac9b596efe3cb8ab71f6a90ebdd414599b22dedd557b672ad93195eef50",
+    "hp-03.png": "19971f7bc9f6e7478e46e4859f0fb505edb1d4a6469d30685022c0921d2ea8f3",
+    "kontak.png": "cfbf49b7eccc1c0a457466c4afabcbec0a8df621306c12feb995fd35a82d2639",
+    "slide-01.png": "1f8492b3bc3d80697d15a228a790ed4c1ec93f33e08176570523b508cb36eaec",
+    "slide-02.png": "08258f15e692d451e85a6a7776a7dbb51453122d134cea70615d543a461124cb",
+    "slide-03.png": "d1d397e47eb307458173c3af0726fae980d91c08882c4bb984b800c36efcc658",
+    "strip-01.png": "3475ebab70f722aa51045fc4c05b16553646397fdfee737021cd7a13531579aa",
+    "strip-02.png": "f525efec8c25b6f81dcf65e38a7321e58f9d18f9620757166a1487116a91a8fb",
+    "strip-03.png": "852cbe2a65b6e8453c400b3f8d48e3ef6a705188bbe7fc14c4088fc19231bf7a"
+  },
+  "total_temuan": 0
+}

@@ -1,0 +1,827 @@
+{
+  "text": "Bunga sama-sama tiga persen total bunganya bisa beda hampir dua kali lipat. Menurut aturannya, bunga KUR super mikro tiga persen efektif per tahun. Efektif dihitung dari sisa pokok yang belum kamu bayar, flat dari pokok awal sampai lunas. Ini simulasi buatan sendiri, bukan angka bank. Pinjaman sepuluh juta, dua belas bulan, bunga efektifnya sekitar seratus enam puluh tiga ribu rupiah. Kalau tiga persen dihitung flat mentah, bunganya tiga ratus ribu rupiah. Tapi aturannya meminta flat disetarakan dengan efektif. Jadi, ini pembanding cara hitung, bukan biaya KUR. Coba tanyakan ke bank atau koperasi penyalur. Dihitung efektif atau flat totalnya berapa? Follow atau repost postingan ini biar yang lain tahu juga.",
+  "language_code": "ind",
+  "language_probability": 1,
+  "words": [
+    {
+      "text": "Bunga",
+      "start": 0.14,
+      "end": 0.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sama-sama",
+      "start": 0.68,
+      "end": 1.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tiga",
+      "start": 1.36,
+      "end": 1.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "persen",
+      "start": 1.64,
+      "end": 2.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "total",
+      "start": 2.46,
+      "end": 2.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bunganya",
+      "start": 2.82,
+      "end": 3.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bisa",
+      "start": 3.4,
+      "end": 3.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "beda",
+      "start": 3.68,
+      "end": 3.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "hampir",
+      "start": 3.94,
+      "end": 4.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dua",
+      "start": 4.4,
+      "end": 4.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kali",
+      "start": 4.7,
+      "end": 4.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lipat.",
+      "start": 4.92,
+      "end": 5.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Menurut",
+      "start": 6.34,
+      "end": 6.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "aturannya,",
+      "start": 6.76,
+      "end": 7.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bunga",
+      "start": 7.84,
+      "end": 8.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "KUR",
+      "start": 8.2,
+      "end": 8.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "super",
+      "start": 8.52,
+      "end": 8.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "mikro",
+      "start": 8.84,
+      "end": 9.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tiga",
+      "start": 9.44,
+      "end": 9.64,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "persen",
+      "start": 9.72,
+      "end": 10.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "efektif",
+      "start": 10.06,
+      "end": 10.52,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "per",
+      "start": 10.58,
+      "end": 10.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tahun.",
+      "start": 10.74,
+      "end": 11.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Efektif",
+      "start": 11.96,
+      "end": 12.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dihitung",
+      "start": 12.46,
+      "end": 12.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dari",
+      "start": 12.88,
+      "end": 13.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sisa",
+      "start": 13.1,
+      "end": 13.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pokok",
+      "start": 13.44,
+      "end": 13.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 13.88,
+      "end": 14.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "belum",
+      "start": 14.06,
+      "end": 14.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kamu",
+      "start": 14.38,
+      "end": 14.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bayar,",
+      "start": 14.62,
+      "end": 14.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "flat",
+      "start": 15.54,
+      "end": 15.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dari",
+      "start": 15.88,
+      "end": 16.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pokok",
+      "start": 16.1,
+      "end": 16.379,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "awal",
+      "start": 16.46,
+      "end": 16.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sampai",
+      "start": 17.04,
+      "end": 17.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lunas.",
+      "start": 17.38,
+      "end": 17.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Ini",
+      "start": 18.7,
+      "end": 18.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "simulasi",
+      "start": 18.94,
+      "end": 19.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "buatan",
+      "start": 19.52,
+      "end": 19.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sendiri,",
+      "start": 19.88,
+      "end": 20.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bukan",
+      "start": 20.66,
+      "end": 20.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "angka",
+      "start": 20.98,
+      "end": 21.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bank.",
+      "start": 21.24,
+      "end": 21.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Pinjaman",
+      "start": 22.22,
+      "end": 22.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sepuluh",
+      "start": 22.66,
+      "end": 22.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "juta,",
+      "start": 23.02,
+      "end": 23.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dua",
+      "start": 23.82,
+      "end": 23.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "belas",
+      "start": 24.02,
+      "end": 24.22,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bulan,",
+      "start": 24.3,
+      "end": 24.66,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bunga",
+      "start": 25.18,
+      "end": 25.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "efektifnya",
+      "start": 25.44,
+      "end": 26.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sekitar",
+      "start": 26.1,
+      "end": 26.46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "seratus",
+      "start": 26.54,
+      "end": 26.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "enam",
+      "start": 27.08,
+      "end": 27.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "puluh",
+      "start": 27.38,
+      "end": 27.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tiga",
+      "start": 27.64,
+      "end": 27.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ribu",
+      "start": 27.88,
+      "end": 28.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "rupiah.",
+      "start": 28.14,
+      "end": 28.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Kalau",
+      "start": 29.38,
+      "end": 29.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tiga",
+      "start": 29.6,
+      "end": 29.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "persen",
+      "start": 29.86,
+      "end": 30.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dihitung",
+      "start": 30.22,
+      "end": 30.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "flat",
+      "start": 30.66,
+      "end": 30.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "mentah,",
+      "start": 30.92,
+      "end": 31.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bunganya",
+      "start": 31.8,
+      "end": 32.259,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tiga",
+      "start": 32.42,
+      "end": 32.619,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ratus",
+      "start": 32.659,
+      "end": 32.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ribu",
+      "start": 33.04,
+      "end": 33.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "rupiah.",
+      "start": 33.28,
+      "end": 33.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Tapi",
+      "start": 34.68,
+      "end": 34.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "aturannya",
+      "start": 34.94,
+      "end": 35.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "meminta",
+      "start": 35.46,
+      "end": 35.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "flat",
+      "start": 35.98,
+      "end": 36.22,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "disetarakan",
+      "start": 36.24,
+      "end": 36.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dengan",
+      "start": 36.9,
+      "end": 37.1,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "efektif.",
+      "start": 37.14,
+      "end": 37.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Jadi,",
+      "start": 38.3,
+      "end": 38.46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini",
+      "start": 38.54,
+      "end": 38.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pembanding",
+      "start": 38.76,
+      "end": 39.18,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "cara",
+      "start": 39.26,
+      "end": 39.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "hitung,",
+      "start": 39.48,
+      "end": 39.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bukan",
+      "start": 40.28,
+      "end": 40.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "biaya",
+      "start": 40.6,
+      "end": 40.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "KUR.",
+      "start": 40.98,
+      "end": 41.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Coba",
+      "start": 42.14,
+      "end": 42.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tanyakan",
+      "start": 42.4,
+      "end": 42.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ke",
+      "start": 42.88,
+      "end": 42.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bank",
+      "start": 43.04,
+      "end": 43.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "atau",
+      "start": 43.42,
+      "end": 43.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "koperasi",
+      "start": 43.66,
+      "end": 44.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "penyalur.",
+      "start": 44.14,
+      "end": 44.66,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Dihitung",
+      "start": 45.3,
+      "end": 45.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "efektif",
+      "start": 45.7,
+      "end": 46.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "atau",
+      "start": 46.24,
+      "end": 46.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "flat",
+      "start": 46.5,
+      "end": 46.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "totalnya",
+      "start": 47.28,
+      "end": 47.66,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "berapa?",
+      "start": 47.7,
+      "end": 48.12,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Follow",
+      "start": 49.1,
+      "end": 49.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "atau",
+      "start": 49.62,
+      "end": 49.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "repost",
+      "start": 49.86,
+      "end": 50.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "postingan",
+      "start": 50.32,
+      "end": 50.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini",
+      "start": 50.82,
+      "end": 51.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "biar",
+      "start": 51.2,
+      "end": 51.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 51.44,
+      "end": 51.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lain",
+      "start": 51.62,
+      "end": 51.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tahu",
+      "start": 51.88,
+      "end": 52.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "juga.",
+      "start": 52.12,
+      "end": 52.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    }
+  ],
+  "kalimat": [
+    {
+      "kalimat": "Bunga sama-sama tiga persen total bunganya bisa beda hampir dua kali lipat.",
+      "mulai": 0.14,
+      "akhir": 5.42
+    },
+    {
+      "kalimat": "Menurut aturannya, bunga KUR super mikro tiga persen efektif per tahun.",
+      "mulai": 6.34,
+      "akhir": 11.16
+    },
+    {
+      "kalimat": "Efektif dihitung dari sisa pokok yang belum kamu bayar, flat dari pokok awal sampai lunas.",
+      "mulai": 11.96,
+      "akhir": 17.88
+    },
+    {
+      "kalimat": "Ini simulasi buatan sendiri, bukan angka bank.",
+      "mulai": 18.7,
+      "akhir": 21.48
+    },
+    {
+      "kalimat": "Pinjaman sepuluh juta, dua belas bulan, bunga efektifnya sekitar seratus enam puluh tiga ribu rupiah.",
+      "mulai": 22.22,
+      "akhir": 28.56
+    },
+    {
+      "kalimat": "Kalau tiga persen dihitung flat mentah, bunganya tiga ratus ribu rupiah.",
+      "mulai": 29.38,
+      "akhir": 33.7
+    },
+    {
+      "kalimat": "Tapi aturannya meminta flat disetarakan dengan efektif.",
+      "mulai": 34.68,
+      "akhir": 37.74
+    },
+    {
+      "kalimat": "Jadi, ini pembanding cara hitung, bukan biaya KUR.",
+      "mulai": 38.3,
+      "akhir": 41.24
+    },
+    {
+      "kalimat": "Coba tanyakan ke bank atau koperasi penyalur.",
+      "mulai": 42.14,
+      "akhir": 44.66
+    },
+    {
+      "kalimat": "Dihitung efektif atau flat totalnya berapa?",
+      "mulai": 45.3,
+      "akhir": 48.12
+    },
+    {
+      "kalimat": "Follow atau repost postingan ini biar yang lain tahu juga.",
+      "mulai": 49.1,
+      "akhir": 52.5
+    }
+  ]
+}

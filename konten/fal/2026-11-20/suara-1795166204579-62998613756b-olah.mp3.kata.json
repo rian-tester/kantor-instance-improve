@@ -1,0 +1,915 @@
+{
+  "text": "GTA enam menyimpan empat trik desain dari perbaiki rumah yang bisa kamu tiru. Menurut IGN, rumahmu fixer upper alias butuh dibenahi dan Lucia tokoh di game itu senang kalau kamu benahi. Ini empat trik versi kami. Trik satu. Satu aksi satu tombol hasilnya langsung kelihatan. Trik dua. Hadiah beda tiap langkah dari hubungan dengan Lucia, warna kamar sampai rumah rapi. Trik tiga. Pilihan kecil. Kamu yang pilih warna cat jadi kamarnya terasa punya kamu. Trik empat. Deadline lunak. Menurut IGN proyek yang belum selesai terkunci begitu kamu pergi jemput Lucia. Di game kecilmu tiru ini. Benda rusak tekan satu tombol jadi utuh lalu hadiah muncul satu per satu. Follow atau repost postingan ini biar yang lain tahu juga.",
+  "language_code": "ind",
+  "language_probability": 1,
+  "words": [
+    {
+      "text": "GTA",
+      "start": 0.06,
+      "end": 0.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "enam",
+      "start": 0.64,
+      "end": 0.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "menyimpan",
+      "start": 0.94,
+      "end": 1.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "empat",
+      "start": 1.44,
+      "end": 1.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "trik",
+      "start": 1.76,
+      "end": 1.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "desain",
+      "start": 1.98,
+      "end": 2.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dari",
+      "start": 2.4,
+      "end": 2.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "perbaiki",
+      "start": 2.58,
+      "end": 2.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "rumah",
+      "start": 3.02,
+      "end": 3.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 3.5,
+      "end": 3.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bisa",
+      "start": 3.64,
+      "end": 3.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kamu",
+      "start": 3.86,
+      "end": 4.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tiru.",
+      "start": 4.08,
+      "end": 4.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Menurut",
+      "start": 4.76,
+      "end": 5.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "IGN,",
+      "start": 5.16,
+      "end": 5.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "rumahmu",
+      "start": 5.96,
+      "end": 6.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "fixer",
+      "start": 6.42,
+      "end": 6.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "upper",
+      "start": 6.78,
+      "end": 7.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "alias",
+      "start": 7.32,
+      "end": 7.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "butuh",
+      "start": 7.76,
+      "end": 8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dibenahi",
+      "start": 8.039,
+      "end": 8.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dan",
+      "start": 8.78,
+      "end": 8.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Lucia",
+      "start": 8.94,
+      "end": 9.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tokoh",
+      "start": 9.54,
+      "end": 9.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 9.84,
+      "end": 9.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "game",
+      "start": 9.94,
+      "end": 10.1,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "itu",
+      "start": 10.16,
+      "end": 10.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "senang",
+      "start": 10.62,
+      "end": 10.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kalau",
+      "start": 10.98,
+      "end": 11.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kamu",
+      "start": 11.24,
+      "end": 11.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "benahi.",
+      "start": 11.46,
+      "end": 11.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Ini",
+      "start": 12.26,
+      "end": 12.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "empat",
+      "start": 12.46,
+      "end": 12.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "trik",
+      "start": 12.74,
+      "end": 12.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "versi",
+      "start": 12.98,
+      "end": 13.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kami.",
+      "start": 13.26,
+      "end": 13.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Trik",
+      "start": 13.96,
+      "end": 14.12,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "satu.",
+      "start": 14.18,
+      "end": 14.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Satu",
+      "start": 14.9,
+      "end": 15.12,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "aksi",
+      "start": 15.24,
+      "end": 15.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "satu",
+      "start": 15.86,
+      "end": 16.059,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tombol",
+      "start": 16.12,
+      "end": 16.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "hasilnya",
+      "start": 16.76,
+      "end": 17.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "langsung",
+      "start": 17.24,
+      "end": 17.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kelihatan.",
+      "start": 17.58,
+      "end": 18.14,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Trik",
+      "start": 18.5,
+      "end": 18.64,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dua.",
+      "start": 18.7,
+      "end": 18.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Hadiah",
+      "start": 19.36,
+      "end": 19.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "beda",
+      "start": 19.76,
+      "end": 20,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tiap",
+      "start": 20.04,
+      "end": 20.22,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "langkah",
+      "start": 20.26,
+      "end": 20.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dari",
+      "start": 20.96,
+      "end": 21.12,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "hubungan",
+      "start": 21.16,
+      "end": 21.52,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dengan",
+      "start": 21.56,
+      "end": 21.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Lucia,",
+      "start": 21.8,
+      "end": 22.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "warna",
+      "start": 22.5,
+      "end": 22.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kamar",
+      "start": 22.8,
+      "end": 23.18,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sampai",
+      "start": 23.44,
+      "end": 23.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "rumah",
+      "start": 23.84,
+      "end": 24.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "rapi.",
+      "start": 24.06,
+      "end": 24.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Trik",
+      "start": 24.8,
+      "end": 24.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tiga.",
+      "start": 24.98,
+      "end": 25.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Pilihan",
+      "start": 25.62,
+      "end": 25.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kecil.",
+      "start": 25.96,
+      "end": 26.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Kamu",
+      "start": 26.7,
+      "end": 26.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 27,
+      "end": 27.14,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pilih",
+      "start": 27.16,
+      "end": 27.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "warna",
+      "start": 27.38,
+      "end": 27.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "cat",
+      "start": 27.68,
+      "end": 27.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "jadi",
+      "start": 28.12,
+      "end": 28.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kamarnya",
+      "start": 28.32,
+      "end": 28.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "terasa",
+      "start": 28.72,
+      "end": 28.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "punya",
+      "start": 29.04,
+      "end": 29.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kamu.",
+      "start": 29.28,
+      "end": 29.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Trik",
+      "start": 29.98,
+      "end": 30.14,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "empat.",
+      "start": 30.2,
+      "end": 30.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Deadline",
+      "start": 30.9,
+      "end": 31.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lunak.",
+      "start": 31.32,
+      "end": 31.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Menurut",
+      "start": 32.08,
+      "end": 32.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "IGN",
+      "start": 32.46,
+      "end": 32.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "proyek",
+      "start": 33.14,
+      "end": 33.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 33.52,
+      "end": 33.64,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "belum",
+      "start": 33.66,
+      "end": 33.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "selesai",
+      "start": 33.88,
+      "end": 34.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "terkunci",
+      "start": 34.28,
+      "end": 34.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "begitu",
+      "start": 34.96,
+      "end": 35.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kamu",
+      "start": 35.28,
+      "end": 35.46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pergi",
+      "start": 35.52,
+      "end": 35.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "jemput",
+      "start": 35.8,
+      "end": 36.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Lucia.",
+      "start": 36.1,
+      "end": 36.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Di",
+      "start": 36.9,
+      "end": 36.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "game",
+      "start": 37.04,
+      "end": 37.18,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kecilmu",
+      "start": 37.24,
+      "end": 37.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tiru",
+      "start": 37.88,
+      "end": 38.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini.",
+      "start": 38.14,
+      "end": 38.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Benda",
+      "start": 38.82,
+      "end": 39.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "rusak",
+      "start": 39.08,
+      "end": 39.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tekan",
+      "start": 39.7,
+      "end": 39.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "satu",
+      "start": 39.96,
+      "end": 40.14,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tombol",
+      "start": 40.2,
+      "end": 40.64,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "jadi",
+      "start": 40.9,
+      "end": 41.1,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "utuh",
+      "start": 41.16,
+      "end": 41.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lalu",
+      "start": 41.72,
+      "end": 41.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "hadiah",
+      "start": 42,
+      "end": 42.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "muncul",
+      "start": 42.3,
+      "end": 42.66,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "satu",
+      "start": 42.8,
+      "end": 43.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "per",
+      "start": 43.08,
+      "end": 43.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "satu.",
+      "start": 43.22,
+      "end": 43.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Follow",
+      "start": 43.94,
+      "end": 44.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "atau",
+      "start": 44.36,
+      "end": 44.52,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "repost",
+      "start": 44.56,
+      "end": 44.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "postingan",
+      "start": 44.94,
+      "end": 45.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini",
+      "start": 45.42,
+      "end": 45.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "biar",
+      "start": 45.72,
+      "end": 45.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 45.94,
+      "end": 46.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lain",
+      "start": 46.1,
+      "end": 46.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tahu",
+      "start": 46.32,
+      "end": 46.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "juga.",
+      "start": 46.52,
+      "end": 46.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    }
+  ],
+  "kalimat": [
+    {
+      "kalimat": "GTA enam menyimpan empat trik desain dari perbaiki rumah yang bisa kamu tiru.",
+      "mulai": 0.06,
+      "akhir": 4.4
+    },
+    {
+      "kalimat": "Menurut IGN, rumahmu fixer upper alias butuh dibenahi dan Lucia tokoh di game itu senang kalau kamu benahi.",
+      "mulai": 4.76,
+      "akhir": 11.9
+    },
+    {
+      "kalimat": "Ini empat trik versi kami.",
+      "mulai": 12.26,
+      "akhir": 13.58
+    },
+    {
+      "kalimat": "Trik satu.",
+      "mulai": 13.96,
+      "akhir": 14.54
+    },
+    {
+      "kalimat": "Satu aksi satu tombol hasilnya langsung kelihatan.",
+      "mulai": 14.9,
+      "akhir": 18.14
+    },
+    {
+      "kalimat": "Trik dua.",
+      "mulai": 18.5,
+      "akhir": 18.96
+    },
+    {
+      "kalimat": "Hadiah beda tiap langkah dari hubungan dengan Lucia, warna kamar sampai rumah rapi.",
+      "mulai": 19.36,
+      "akhir": 24.42
+    },
+    {
+      "kalimat": "Trik tiga.",
+      "mulai": 24.8,
+      "akhir": 25.24
+    },
+    {
+      "kalimat": "Pilihan kecil.",
+      "mulai": 25.62,
+      "akhir": 26.34
+    },
+    {
+      "kalimat": "Kamu yang pilih warna cat jadi kamarnya terasa punya kamu.",
+      "mulai": 26.7,
+      "akhir": 29.6
+    },
+    {
+      "kalimat": "Trik empat.",
+      "mulai": 29.98,
+      "akhir": 30.54
+    },
+    {
+      "kalimat": "Deadline lunak.",
+      "mulai": 30.9,
+      "akhir": 31.72
+    },
+    {
+      "kalimat": "Menurut IGN proyek yang belum selesai terkunci begitu kamu pergi jemput Lucia.",
+      "mulai": 32.08,
+      "akhir": 36.54
+    },
+    {
+      "kalimat": "Di game kecilmu tiru ini.",
+      "mulai": 36.9,
+      "akhir": 38.38
+    },
+    {
+      "kalimat": "Benda rusak tekan satu tombol jadi utuh lalu hadiah muncul satu per satu.",
+      "mulai": 38.82,
+      "akhir": 43.56
+    },
+    {
+      "kalimat": "Follow atau repost postingan ini biar yang lain tahu juga.",
+      "mulai": 43.94,
+      "akhir": 46.86
+    }
+  ]
+}

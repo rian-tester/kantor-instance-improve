@@ -1,0 +1,195 @@
+{
+  "jumlah_slide": 6,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 18,
+      "teks_render": "late30_studio\n\nGame 2D-mu mulai dari satu baris ketikan\n\nTips repo KAPLAY: ketik di terminal, lalu buka browser.\n\n1/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 25,
+      "teks_render": "late30_studio\n\nKAPLAY: pustaka game 2D untuk JavaScript\n\nPustaka itu kumpulan kode siap pakai. Berlisensi MIT, 1,8 ribu bintang di GitHub.\n\nGitHub, 17 Nov 2026\n\n2/6",
+      "sumber": [
+        {
+          "teks": "GitHub, 17 Nov 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 23,
+      "teks_render": "late30_studio\n\nBuka terminal, ketik satu baris\n\nTerminal itu tempat kamu mengetik perintah ke komputer.\n\nnpx create-kaplay my-game\n\nREADME KAPLAY, 17 Nov 2026\n\n3/6",
+      "sumber": [
+        {
+          "teks": "README KAPLAY, 17 Nov 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 20,
+      "teks_render": "late30_studio\n\nLalu buka alamat ini di browser\n\nlocalhost itu alamat komputer kamu sendiri.\n\nhttp://localhost:5173\n\nREADME KAPLAY, 17 Nov 2026\n\n4/6",
+      "sumber": [
+        {
+          "teks": "README KAPLAY, 17 Nov 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 5,
+      "kata": 19,
+      "teks_render": "late30_studio\n\nSekarang kamu bisa edit src/game.js\n\nDi file inilah kamu mulai menulis game-mu.\n\nREADME KAPLAY, 17 Nov 2026\n\n5/6",
+      "sumber": [
+        {
+          "teks": "README KAPLAY, 17 Nov 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 6,
+      "kata": 41,
+      "teks_render": "late30_studio\n\nBelum mau pasang apa-apa? Coba kodenya langsung di KAPLAYGROUND.\n\nREADME menyebut ada lebih dari 90 contoh. Follow late30_studio buat tips repo game dev berikutnya.\n\nFollow atau repost postingan ini biar yang lain tau juga!\n\nREADME KAPLAY, 17 Nov 2026\n\n6/6",
+      "sumber": [
+        {
+          "teks": "README KAPLAY, 17 Nov 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": true,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": true,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": true,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": true,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 5,
+      "gerak": true,
+      "strip": "strip-05.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 6,
+      "gerak": true,
+      "strip": "strip-06.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "0be761ca84ef03bd9b0993c10bf80822b97c072a33be7d929ba3d7d6e181a9e6",
+    "hp-01.png": "64444fd1df361620eaaa0f953b4b45ccb0aebdd3305b140fc5c280a59e923aeb",
+    "hp-02.png": "984b4b13cd5dc90661fabb6f14db0f84ee893ad88278fc6fa940d2d3a2428c48",
+    "hp-03.png": "74919d7e042e5d3bd5d21a46763d167e8bc60addc3be4c7a0ab5fa2946da6840",
+    "hp-04.png": "fc7f65dab7dbcf0e407981c0a69058d3bbe894d6ceeb0823edd6b075f8ae2878",
+    "hp-05.png": "7b4650192845d7694d2618e3d06e0cda754f2d250e55a330fa10d3085755d342",
+    "hp-06.png": "c9c0d8a562350f727ecae43ba377fe463fecec6a94c679b1676b7e5ad6bd1214",
+    "kontak.png": "26a82fe14d2801589d992325f461de2b7f4a62bb34b143e98aefc2c8ef984e2f",
+    "slide-01.png": "821e86550e27e23a623bc09cdd96cec037e69fd8a361dac9e4960b827e604bd2",
+    "slide-02.png": "d879dd8cecc7e64878e85a02e5a07005fda0243fe479afe5783286d058d8e227",
+    "slide-03.png": "aa480b885fa0475f4432d9dd42fa032586d82df178d1f55ea3ddc6cb6641e67e",
+    "slide-04.png": "6c6460fd640a9cc7429ee4f89d1d83e8d4ab7a5b6d10f3b4e49e9a50e22d4084",
+    "slide-05.png": "de8292e0d6a3a8154b4f242c6067ad0cae7618277035291cf68773e2d5cc25a5",
+    "slide-06.png": "4296d80f158347002e6a215f1f7adee63fcaad60613594b5cbee5699a4aa6695",
+    "strip-01.png": "89032116e4aa559a000a97e4936a26901fbca21ec13da5ebef7a8bd1f01d3b35",
+    "strip-02.png": "6b5e6a885431fb3e4919de826c8accf119e286ba89b71ec47c4a5cdd19de0983",
+    "strip-03.png": "ee0fc26b3bd2d14f6d1a20d16fbc8d6250313ea2da470bb574b93a3acbd7557b",
+    "strip-04.png": "c75c0ee6f43bf39661ee61f09808b9ae84403807c0a1125d5a5ddcbb0e1ba9e5",
+    "strip-05.png": "157f50314f8091cf4a2288c73d58fa8788a8d53ea455f4bd28df5568c557acfd",
+    "strip-06.png": "c4a1b1442bcf705a64c88fe8b3d756004f87149558019f3199b6851b86743c5e"
+  },
+  "total_temuan": 0
+}

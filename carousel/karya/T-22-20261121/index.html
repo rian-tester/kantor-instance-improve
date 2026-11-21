@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><title>late30_studio T-22: tips repo KAPLAY (arah Graph)</title>
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL (sistem: brand/sistem-desain-late30.md "Graph"; logo: brand/late30-logo.md lockup v4 + avatar v5):
+"Dari satu baris ke game yang jalan". Carousel mengikuti jalur yang diketik pembaca: terminal -> browser -> file editor.
+Dunia game 2D digambar sendiri (sprite kotak berwajah, tanah pink, koin kuning), tanpa tangkapan layar game, tanpa logo KAPLAY,
+tanpa ikon pustaka, tanpa teks di dalam gambar. Satu-satunya teks "kode" adalah elemen HTML besar (npx..., localhost).
+Teks persis hasil/naskah-T-22-20261121-v3.json (SHA256 312173...0256d3), tidak diubah.
+Peta (tipe | jangkar | motif):
+1 cover       | "Game 2D-mu mulai dari satu baris ketikan" 96 | terminal + kabel ke jendela game 2D + lockup (motif: terminal, kabel, adegan game)
+2 fakta       | "KAPLAY: pustaka game 2D untuk JavaScript" 96 | bidang kuning penuh; rak berisi empat balok modul + bintang (motif: rak balok, bintang)
+3 poin visual | "Buka terminal, ketik satu baris" 96 + kode 56 | jendela terminal besar, bilah kemajuan (motif: terminal)
+4 poin visual | "Lalu buka alamat ini di browser" 96 + alamat 56 | jendela browser, adegan game muncul (motif: browser, adegan game)
+5 poin/alur   | "Sekarang kamu bisa edit src/game.js" 96 | pohon berkas -> kabel -> editor (motif: node+kabel)
+6 penutup     | "Belum mau pasang apa-apa? Coba ... KAPLAYGROUND." 96 + ajakan 56 | gelap atas + deret contoh mini, bidang krem bawah, avatar + lockup terang
+Tipe dipakai: cover, fakta, poin visual (x2), alur, penutup = 5 dari 6. Motif sama maksimal dua slide: terminal 1,3; kabel 1,5; adegan game 1,4.
+Tingkat ukuran: 96 / 56 / 32 / 28 (56 untuk kode, isi inti, ajakan; 32 untuk isi penjelas).
+Gerak (CSS ringan, teks diam): kabel berdenyut searah alur (1,5), kursor ketik berkedip (1,3,5), sprite loncat (1), bilah kemajuan terisi (3),
+adegan game muncul (4), balok jatuh ke rak (2), contoh mini muncul berurutan (6). Semua selesai sebelum 1,5 detik atau berulang utuh.
+Font: Liberation Sans + DejaVu Sans Mono dari sistem lewat local().
+-->
+<style>
+@font-face{font-family:'Liberation Sans';font-weight:400;src:local('Liberation Sans'),local('LiberationSans')}
+@font-face{font-family:'Liberation Sans';font-weight:700;src:local('Liberation Sans Bold'),local('LiberationSans-Bold')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:400;src:local('DejaVu Sans Mono'),local('DejaVuSansMono')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:700;src:local('DejaVu Sans Mono Bold'),local('DejaVuSansMono-Bold')}
+:root{--g:#11131A;--k:#F5F2EA;--p:#FF3B5C;--y:#FFC93C;--n:#1A1D27;--l:#3A4054;--t:#B9B6AD}
+.slide{background-color:var(--g);color:var(--k);font-family:'Liberation Sans',sans-serif;font-weight:700}
+.dots{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:radial-gradient(circle,#2B2F3D 2.5px,transparent 3px);background-size:54px 54px;background-position:27px 27px}
+.abs{position:absolute}
+.wm{position:absolute;left:72px;top:68px;margin:0;font:700 28px/36px 'DejaVu Sans Mono',monospace;display:flex;align-items:center;gap:14px}
+.wm i{width:18px;height:18px;background:var(--y);display:block}
+.no{position:absolute;right:72px;top:68px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;color:var(--t)}
+.src{position:absolute;left:72px;bottom:72px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;color:var(--t);white-space:nowrap}
+h1,h2{margin:0;font-weight:700;letter-spacing:-.5px}
+.j{font-size:96px;line-height:104px;text-wrap:balance}
+.ns{margin:0;font:700 56px/66px 'Liberation Sans',sans-serif;text-wrap:balance}
+.ib{margin:0;font:400 32px/48px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.y{color:var(--y)}
+.nw{white-space:nowrap}
+.node{position:absolute;background:var(--n);border:3px solid var(--l);border-radius:22px;overflow:hidden}
+.kode{position:absolute;margin:0;font:700 56px/70px 'DejaVu Sans Mono',monospace;color:var(--k);letter-spacing:0}
+.kur{display:inline-block;width:28px;height:54px;background:var(--y);vertical-align:-9px;margin-left:6px}
+/* gerak: teks tidak bergerak; hanya ilustrasi */
+@keyframes kedip{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes alir{to{stroke-dashoffset:-26}}
+@keyframes jatuh{from{opacity:0;transform:translateY(-40px)}to{opacity:1;transform:none}}
+@keyframes isi{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes muncul{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes loncat{0%,100%{transform:translateY(0)}40%{transform:translateY(-30px)}70%{transform:translateY(0)}}
+@keyframes redup{from{opacity:0}to{opacity:1}}
+.kedip{animation:kedip 1s steps(1) infinite}
+.alir{stroke-dasharray:14 12;animation:alir 1.1s linear infinite}
+.jatuh{animation:jatuh .5s cubic-bezier(.3,1.3,.5,1) both}
+.isi{transform-box:fill-box;transform-origin:left center;animation:isi 1.2s ease-out both}
+.muncul{animation:muncul .6s ease-out both}
+.loncat{animation:loncat 1.6s ease-in-out infinite}
+.redup{animation:redup .4s ease-out both}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="pin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="#FFC93C" stroke="#11131A" stroke-width="4"/></symbol>
+<g id="kubus"><polygon fill="#FF3B5C" points="-43.3,-25 0,0 0,50 -43.3,25"/><polygon fill="#FF3B5C" points="43.3,-25 43.3,25 0,50 0,0"/><path stroke="#11131A" stroke-width="2.4" fill="none" d="M-43.3 -25L0 0L43.3 -25M0 0V50"/><polygon points="0,-46 34.64,-26 0,-6 -34.64,-26" fill="none" stroke="#11131A" stroke-width="10.5" stroke-linejoin="bevel"/><polygon points="0,-46 34.64,-26 0,-6 -34.64,-26" fill="none" stroke="#FFC93C" stroke-width="6" stroke-linejoin="bevel"/><rect x="-5" y="-51" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/><rect x="29.64" y="-31" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/><rect x="-5" y="-11" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/><rect x="-39.64" y="-31" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/></g>
+<g id="lockup"><use href="#kubus" transform="translate(75 78) scale(1.2)"/><g transform="translate(168 25)"><g fill="none" stroke-width="18" stroke-linejoin="miter" stroke-linecap="butt"><path stroke="#F5F2EA" transform="translate(0 0)" d="M9 0V100"/><path stroke="#F5F2EA" transform="translate(32 0)" d="M9 39H45V91H9V65H45"/><path stroke="#F5F2EA" transform="translate(106 0)" d="M21 0V91H50M0 39H44"/><path stroke="#F5F2EA" transform="translate(170 0)" d="M9 65H51V39H9V91H51"/><path stroke="#FFC93C" transform="translate(250 0)" d="M6.00 9.00L33.00 9.00L45.00 21.00L45.00 38.00L33.00 50.00L45.00 62.00L45.00 79.00L33.00 91.00L6.00 91.00M20.00 50.00L33.00 50.00"/><path stroke="#FFC93C" transform="translate(318 0)" d="M21.00 9.00L33.00 9.00L45.00 21.00L45.00 79.00L33.00 91.00L21.00 91.00L9.00 79.00L9.00 21.00Z"/></g></g></g>
+<g id="lockupT"><g transform="translate(75 78) scale(1.2)"><polygon fill="#E0203F" points="-43.3,-25 0,0 0,50 -43.3,25"/><polygon fill="#E0203F" points="43.3,-25 43.3,25 0,50 0,0"/><path stroke="#F5F2EA" stroke-width="2.4" fill="none" d="M-43.3 -25L0 0L43.3 -25M0 0V50"/><polygon points="0,-46 34.64,-26 0,-6 -34.64,-26" fill="none" stroke="#11131A" stroke-width="10.5" stroke-linejoin="bevel"/><polygon points="0,-46 34.64,-26 0,-6 -34.64,-26" fill="none" stroke="#FFC93C" stroke-width="6" stroke-linejoin="bevel"/><rect x="-5" y="-51" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/><rect x="29.64" y="-31" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/><rect x="-5" y="-11" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/><rect x="-39.64" y="-31" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/></g><g transform="translate(168 25)"><g fill="none" stroke-width="18" stroke-linejoin="miter" stroke-linecap="butt"><path stroke="#11131A" transform="translate(0 0)" d="M9 0V100"/><path stroke="#11131A" transform="translate(32 0)" d="M9 39H45V91H9V65H45"/><path stroke="#11131A" transform="translate(106 0)" d="M21 0V91H50M0 39H44"/><path stroke="#11131A" transform="translate(170 0)" d="M9 65H51V39H9V91H51"/><path stroke="#E0203F" transform="translate(250 0)" d="M6.00 9.00L33.00 9.00L45.00 21.00L45.00 38.00L33.00 50.00L45.00 62.00L45.00 79.00L33.00 91.00L6.00 91.00M20.00 50.00L33.00 50.00"/><path stroke="#E0203F" transform="translate(318 0)" d="M21.00 9.00L33.00 9.00L45.00 21.00L45.00 79.00L33.00 91.00L21.00 91.00L9.00 79.00L9.00 21.00Z"/></g></g></g>
+<!-- avatar v5 (hasil/logo-late30-svg-v5/avatar-gelap.svg), isi tanpa alas -->
+<g id="avatar"><rect x="-256" y="-262" width="512" height="512" fill="#11131A"/><g transform="scale(4.5)"><polygon fill="#FF3B5C" points="-43.3,-25 0,0 0,50 -43.3,25"/><polygon fill="#FF3B5C" points="43.3,-25 43.3,25 0,50 0,0"/><path fill="none" stroke="#11131A" stroke-width="8" stroke-linejoin="miter" stroke-miterlimit="3" stroke-linecap="butt" d="M-34.64 -13.00L-14.85 -1.57L-8.66 7.14L-8.66 12.29L-14.85 16.43L-8.66 24.29L-8.66 29.43L-14.85 34.43L-34.64 23.00M-25.36 10.36L-14.85 16.43"/><path fill="none" stroke="#11131A" stroke-width="8" stroke-linejoin="miter" stroke-miterlimit="3" stroke-linecap="butt" d="M16.70 -2.64L26.60 -8.36L34.64 -0.14L34.64 17.86L26.60 27.64L16.70 33.36L8.66 25.14L8.66 7.14Z"/><path stroke="#11131A" stroke-width="2" fill="none" d="M-43.3 -25L0 0L43.3 -25M0 0V50"/><polygon points="0,-44 30,-27 0,-10 -30,-27" fill="none" stroke="#11131A" stroke-width="6.6" stroke-linejoin="bevel"/><polygon points="0,-44 30,-27 0,-10 -30,-27" fill="none" stroke="#FFC93C" stroke-width="3.6" stroke-linejoin="bevel"/><rect x="-3.5" y="-47.5" width="7" height="7" fill="#FFC93C" stroke="#11131A" stroke-width="1.6"/><rect x="26.5" y="-30.5" width="7" height="7" fill="#FFC93C" stroke="#11131A" stroke-width="1.6"/><rect x="-3.5" y="-13.5" width="7" height="7" fill="#FFC93C" stroke="#11131A" stroke-width="1.6"/><rect x="-33.5" y="-30.5" width="7" height="7" fill="#FFC93C" stroke="#11131A" stroke-width="1.6"/></g></g>
+<!-- sprite game buatan sendiri: kotak kuning berwajah -->
+<g id="sprite"><rect x="0" y="0" width="64" height="64" rx="10" fill="#FFC93C" stroke="#11131A" stroke-width="6"/><rect x="14" y="16" width="10" height="16" fill="#11131A"/><rect x="38" y="16" width="10" height="16" fill="#11131A"/><rect x="18" y="44" width="28" height="6" rx="3" fill="#11131A"/></g>
+</defs></svg>
+
+<!-- ============ SLIDE 1: COVER ============ -->
+<section class="slide" id="s1">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <!-- PLACEHOLDER: terminal kecil (chevron + tiga bilah perintah + kursor) -> kabel -> jendela game 2D; buatan sendiri -->
+ <svg class="abs" data-placeholder="terminal-ke-game" style="left:0;top:120px" width="1080" height="520" viewBox="0 0 1080 520" aria-hidden="true">
+  <defs><clipPath id="cg"><rect x="480" y="270" width="528" height="240" rx="22"/></clipPath></defs>
+  <rect x="72" y="20" width="500" height="230" rx="22" fill="#FF3B5C"/>
+  <path d="M72 66H572V228Q572 250 550 250H94Q72 250 72 228Z" fill="#1A1D27"/>
+  <rect x="73.5" y="21.5" width="497" height="227" rx="21" fill="none" stroke="#3A4054" stroke-width="3"/>
+  <use href="#pin" x="88" y="31" width="24" height="24"/>
+  <path d="M110 112L140 138L110 164" fill="none" stroke="#FFC93C" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="166" y="126" width="64" height="24" rx="12" fill="#F5F2EA"/><rect x="244" y="126" width="140" height="24" rx="12" fill="#F5F2EA"/><rect x="398" y="126" width="84" height="24" rx="12" fill="#F5F2EA"/>
+  <rect class="kedip" x="498" y="112" width="24" height="52" fill="#FFC93C"/>
+  <rect x="110" y="196" width="300" height="14" rx="7" fill="#3A4054"/>
+  <path class="alir" d="M322 250V380H480" fill="none" stroke="#FFC93C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="480" y="270" width="528" height="240" rx="22" fill="#FFC93C"/>
+  <g clip-path="url(#cg)">
+   <rect x="480" y="316" width="528" height="200" fill="#1A1D27"/>
+   <rect x="480" y="450" width="528" height="70" fill="#FF3B5C"/>
+   <path d="M480 450H1008M560 450V520M640 450V520M720 450V520M800 450V520M880 450V520M960 450V520" stroke="#11131A" stroke-width="4"/>
+   <rect x="780" y="396" width="150" height="18" rx="6" fill="#F5F2EA"/>
+   <circle cx="855" cy="360" r="20" fill="none" stroke="#FFC93C" stroke-width="9"/>
+   <g class="loncat"><use href="#sprite" x="600" y="386"/></g>
+  </g>
+  <rect x="481.5" y="271.5" width="525" height="237" rx="21" fill="none" stroke="#3A4054" stroke-width="3"/>
+  <circle cx="322" cy="250" r="10" fill="#FFC93C" stroke="#11131A" stroke-width="4"/><circle cx="480" cy="380" r="10" fill="#FFC93C" stroke="#11131A" stroke-width="4"/>
+ </svg>
+ <h1 class="j abs" style="left:72px;top:660px;width:936px">Game 2D-mu mulai dari <span class="y">satu baris</span> ketikan</h1>
+ <p class="ns abs" style="left:72px;top:990px;width:936px;text-wrap:pretty">Tips repo KAPLAY: ketik di terminal, lalu buka browser.</p>
+ <svg class="abs" style="left:72px;top:1170px" width="373" height="100" viewBox="0 0 560 150" aria-hidden="true"><use href="#lockup"/></svg>
+ <p class="no" data-kecil>1/6</p>
+</section>
+
+<!-- ============ SLIDE 2: FAKTA / DEFINISI (bidang kuning) ============ -->
+<section class="slide" id="s2" style="background-color:#FFC93C;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">KAPLAY: pustaka game 2D <span class="nw">untuk JavaScript</span></h1>
+ <p class="ns abs" style="left:72px;top:500px;width:936px;text-wrap:pretty">Pustaka itu kumpulan kode siap pakai. Berlisensi MIT, 1,8 ribu bintang di GitHub.</p>
+ <!-- PLACEHOLDER: rak berisi empat balok modul (sprite, gravitasi, koin, kode) + bintang besar; buatan sendiri -->
+ <svg class="abs" data-placeholder="rak-balok-bintang" style="left:72px;top:735px" width="936" height="470" viewBox="0 0 936 470" aria-hidden="true">
+  <rect width="936" height="470" rx="22" fill="#11131A"/>
+  <g class="jatuh" style="animation-delay:.1s"><rect x="40" y="130" width="150" height="150" rx="16" fill="#1A1D27" stroke="#3A4054" stroke-width="4"/>
+   <g transform="translate(83 163) scale(.9)"><rect width="64" height="64" rx="10" fill="#FF3B5C" stroke="#11131A" stroke-width="6"/><rect x="14" y="16" width="10" height="16" fill="#11131A"/><rect x="38" y="16" width="10" height="16" fill="#11131A"/><rect x="18" y="44" width="28" height="6" rx="3" fill="#11131A"/></g></g>
+  <g class="jatuh" style="animation-delay:.3s"><rect x="210" y="130" width="150" height="150" rx="16" fill="#1A1D27" stroke="#3A4054" stroke-width="4"/>
+   <path d="M285 160V240M255 212L285 244L315 212" fill="none" stroke="#F5F2EA" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g class="jatuh" style="animation-delay:.5s"><rect x="380" y="130" width="150" height="150" rx="16" fill="#1A1D27" stroke="#3A4054" stroke-width="4"/>
+   <circle cx="455" cy="205" r="34" fill="none" stroke="#FFC93C" stroke-width="14"/></g>
+  <g class="jatuh" style="animation-delay:.7s"><rect x="550" y="130" width="150" height="150" rx="16" fill="#1A1D27" stroke="#3A4054" stroke-width="4"/>
+   <path d="M600 160Q584 160 584 180V190Q584 205 570 205Q584 205 584 220V230Q584 250 600 250M650 160Q666 160 666 180V190Q666 205 680 205Q666 205 666 220V230Q666 250 650 250" fill="none" stroke="#F5F2EA" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" transform="translate(-8 0)"/></g>
+  <rect x="24" y="288" width="692" height="18" rx="9" fill="#F5F2EA"/>
+  <path d="M60 306V400M680 306V400" stroke="#3A4054" stroke-width="12" stroke-linecap="round"/>
+  <g class="jatuh" style="animation-delay:.9s"><polygon transform="translate(826 205)" points="0,-92 27,-30 94,-26 42,16 60,82 0,46 -60,82 -42,16 -94,-26 -27,-30" fill="#FFC93C" stroke="#11131A" stroke-width="8" stroke-linejoin="round"/></g>
+ </svg>
+ <p class="src" data-sumber data-kecil style="color:#11131A">GitHub, 17 Nov 2026</p>
+ <p class="no" data-kecil style="color:#11131A">2/6</p>
+</section>
+
+<!-- ============ SLIDE 3: TERMINAL ============ -->
+<section class="slide" id="s3">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Buka terminal, ketik <span class="y">satu baris</span></h1>
+ <p class="ib abs" style="left:72px;top:395px;width:936px">Terminal itu tempat kamu mengetik perintah ke komputer.</p>
+ <div class="node" data-placeholder="jendela-terminal" style="left:72px;top:500px;width:936px;height:640px">
+  <svg class="abs" style="left:0;top:0" width="930" height="634" viewBox="0 0 930 634" aria-hidden="true">
+   <rect width="930" height="46" fill="#FF3B5C"/>
+   <use href="#pin" x="18" y="11" width="24" height="24"/>
+   <path d="M40 112L78 146L40 180" fill="none" stroke="#FFC93C" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+   <rect x="40" y="380" width="850" height="30" rx="15" fill="#11131A" stroke="#3A4054" stroke-width="4"/>
+   <rect class="isi" x="40" y="380" width="850" height="30" rx="15" fill="#FFC93C"/>
+   <rect x="40" y="450" width="380" height="16" rx="8" fill="#3A4054"/><rect x="40" y="490" width="560" height="16" rx="8" fill="#3A4054"/><rect x="40" y="530" width="240" height="16" rx="8" fill="#3A4054"/>
+   <path d="M820 520L842 542L884 494" fill="none" stroke="#FFC93C" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <p class="kode" style="left:112px;top:84px;width:780px">npx <span class="nw">create-kaplay</span> <span class="nw">my-game</span><span class="kur kedip"></span></p>
+ </div>
+ <p class="src" data-sumber data-kecil>README KAPLAY, 17 Nov 2026</p>
+ <p class="no" data-kecil>3/6</p>
+</section>
+
+<!-- ============ SLIDE 4: BROWSER ============ -->
+<section class="slide" id="s4">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Lalu buka alamat ini di <span class="y">browser</span></h1>
+ <p class="ib abs" style="left:72px;top:395px;width:936px">localhost itu alamat komputer kamu sendiri.</p>
+ <div class="node" data-placeholder="jendela-browser" style="left:72px;top:500px;width:936px;height:640px">
+  <svg class="abs" style="left:0;top:0" width="930" height="634" viewBox="0 0 930 634" aria-hidden="true">
+   <defs><clipPath id="c4"><rect x="0" y="160" width="930" height="474"/></clipPath></defs>
+   <rect width="930" height="46" fill="#FFC93C"/>
+   <use href="#pin" x="18" y="11" width="24" height="24"/>
+   <rect x="24" y="64" width="882" height="80" rx="40" fill="#11131A" stroke="#3A4054" stroke-width="4"/>
+   <rect x="52" y="92" width="28" height="22" rx="4" fill="#F5F2EA"/><path d="M57 92V84A9 9 0 0 1 75 84V92" fill="none" stroke="#F5F2EA" stroke-width="5"/>
+   <rect x="0" y="160" width="930" height="474" fill="#11131A"/>
+   <g clip-path="url(#c4)">
+    <rect x="0" y="540" width="930" height="100" fill="#FF3B5C"/>
+    <path d="M0 540H930M90 540V640M180 540V640M270 540V640M360 540V640M450 540V640M540 540V640M630 540V640M720 540V640M810 540V640" stroke="#11131A" stroke-width="4"/>
+    <g class="muncul" style="animation-delay:.5s">
+     <rect x="560" y="400" width="240" height="22" rx="8" fill="#F5F2EA"/>
+     <circle cx="680" cy="350" r="26" fill="none" stroke="#FFC93C" stroke-width="11"/>
+     <path d="M100 540V490L140 450L180 490V540M200 540V500L232 470L264 500V540" fill="none" stroke="#3A4054" stroke-width="8" stroke-linejoin="round"/>
+     <use href="#sprite" x="340" y="476" transform="translate(0 0)"/>
+    </g>
+   </g>
+  </svg>
+  <p class="kode" style="left:104px;top:64px;width:790px;line-height:80px;white-space:nowrap">http://localhost:5173</p>
+ </div>
+ <p class="src" data-sumber data-kecil>README KAPLAY, 17 Nov 2026</p>
+ <p class="no" data-kecil>4/6</p>
+</section>
+
+<!-- ============ SLIDE 5: EDIT FILE ============ -->
+<section class="slide" id="s5">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Sekarang kamu bisa edit <span class="y nw">src/game.js</span></h1>
+ <p class="ib abs" style="left:72px;top:395px;width:936px">Di file inilah kamu mulai menulis game-mu.</p>
+ <!-- PLACEHOLDER: pohon berkas (folder src, satu berkas disorot) -> kabel -> editor berisi baris kode; buatan sendiri -->
+ <svg class="abs" data-placeholder="berkas-ke-editor" style="left:0;top:500px" width="1080" height="640" viewBox="0 0 1080 640" aria-hidden="true">
+  <rect x="72" y="0" width="380" height="640" rx="22" fill="#FFC93C"/>
+  <path d="M72 46H452V618Q452 640 430 640H94Q72 640 72 618Z" fill="#1A1D27"/>
+  <rect x="73.5" y="1.5" width="377" height="637" rx="21" fill="none" stroke="#3A4054" stroke-width="3"/>
+  <use href="#pin" x="88" y="11" width="24" height="24"/>
+  <path d="M110 108H138L150 124H204V176H110Z" fill="#FF3B5C" stroke="#11131A" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="226" y="128" width="130" height="20" rx="10" fill="#F5F2EA"/>
+  <rect x="104" y="220" width="320" height="84" rx="14" fill="#FFC93C"/>
+  <path d="M132 240H162L176 254V286H132Z" fill="#11131A"/><rect x="196" y="252" width="140" height="22" rx="11" fill="#11131A"/>
+  <path d="M132 350H162L176 364V396H132Z" fill="none" stroke="#3A4054" stroke-width="6" stroke-linejoin="round"/><rect x="196" y="366" width="170" height="18" rx="9" fill="#3A4054"/>
+  <path d="M132 430H162L176 444V476H132Z" fill="none" stroke="#3A4054" stroke-width="6" stroke-linejoin="round"/><rect x="196" y="446" width="120" height="18" rx="9" fill="#3A4054"/>
+  <path d="M132 510H162L176 524V556H132Z" fill="none" stroke="#3A4054" stroke-width="6" stroke-linejoin="round"/><rect x="196" y="526" width="150" height="18" rx="9" fill="#3A4054"/>
+  <path class="alir" d="M424 262H590" fill="none" stroke="#FFC93C" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="424" cy="262" r="10" fill="#FFC93C" stroke="#11131A" stroke-width="4"/><circle cx="590" cy="262" r="10" fill="#FFC93C" stroke="#11131A" stroke-width="4"/>
+  <rect x="590" y="0" width="418" height="640" rx="22" fill="#FF3B5C"/>
+  <path d="M590 46H1008V618Q1008 640 986 640H612Q590 640 590 618Z" fill="#1A1D27"/>
+  <rect x="591.5" y="1.5" width="415" height="637" rx="21" fill="none" stroke="#3A4054" stroke-width="3"/>
+  <use href="#pin" x="606" y="11" width="24" height="24"/>
+  <rect x="628" y="96" width="130" height="20" rx="10" fill="#FF3B5C"/><rect x="774" y="96" width="150" height="20" rx="10" fill="#F5F2EA"/>
+  <rect x="660" y="148" width="100" height="20" rx="10" fill="#FFC93C"/><rect x="776" y="148" width="190" height="20" rx="10" fill="#F5F2EA"/>
+  <rect x="660" y="200" width="220" height="20" rx="10" fill="#F5F2EA"/>
+  <rect x="660" y="252" width="140" height="20" rx="10" fill="#FF3B5C"/><rect x="816" y="252" width="130" height="20" rx="10" fill="#FFC93C"/>
+  <rect x="660" y="304" width="260" height="20" rx="10" fill="#F5F2EA"/>
+  <rect x="628" y="356" width="60" height="20" rx="10" fill="#3A4054"/>
+  <rect x="628" y="408" width="170" height="20" rx="10" fill="#FF3B5C"/><rect x="814" y="408" width="120" height="20" rx="10" fill="#F5F2EA"/>
+  <rect x="660" y="460" width="200" height="20" rx="10" fill="#F5F2EA"/>
+  <rect class="kedip" x="660" y="506" width="20" height="40" fill="#FFC93C"/>
+ </svg>
+ <p class="src" data-sumber data-kecil>README KAPLAY, 17 Nov 2026</p>
+ <p class="no" data-kecil>5/6</p>
+</section>
+
+<!-- ============ SLIDE 6: PENUTUP ============ -->
+<section class="slide" id="s6">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <div class="abs" style="left:72px;top:150px;width:936px;display:flex;flex-direction:column;gap:28px">
+  <h1 class="j" style="margin:0">Belum mau pasang apa-apa? Coba kodenya langsung di <span class="y">KAPLAYGROUND.</span></h1>
+  <p class="ib" style="margin:0">README menyebut ada lebih dari 90 contoh. Follow late30_studio buat tips repo game dev berikutnya.</p>
+ </div>
+ <!-- PLACEHOLDER: deret contoh mini (jendela game kecil beda isi), satu disorot dengan tombol putar; buatan sendiri -->
+ <svg class="abs" data-placeholder="deret-contoh" style="left:72px;top:850px" width="936" height="84" viewBox="0 0 936 84" aria-hidden="true">
+  <g class="redup" style="animation-delay:.1s"><rect x="2" y="2" width="96" height="80" rx="12" fill="#1A1D27" stroke="#3A4054" stroke-width="4"/><rect x="34" y="26" width="32" height="32" rx="6" fill="#FFC93C"/></g>
+  <g class="redup" style="animation-delay:.2s"><rect x="110" y="2" width="96" height="80" rx="12" fill="#1A1D27" stroke="#3A4054" stroke-width="4"/><circle cx="158" cy="42" r="16" fill="none" stroke="#FF3B5C" stroke-width="8"/></g>
+  <g class="redup" style="animation-delay:.3s"><rect x="218" y="2" width="96" height="80" rx="12" fill="#1A1D27" stroke="#3A4054" stroke-width="4"/><path d="M240 62L266 22L292 62Z" fill="#F5F2EA"/></g>
+  <g class="redup" style="animation-delay:.4s"><rect x="326" y="2" width="96" height="80" rx="12" fill="#1A1D27" stroke="#3A4054" stroke-width="4"/><path d="M346 58H402M346 42H380M346 26H394" stroke="#FFC93C" stroke-width="8" stroke-linecap="round"/></g>
+  <g class="redup" style="animation-delay:.5s"><rect x="434" y="2" width="96" height="80" rx="12" fill="#FFC93C" stroke="#11131A" stroke-width="4"/><path d="M470 24L504 42L470 60Z" fill="#11131A"/></g>
+  <g class="redup" style="animation-delay:.6s"><rect x="542" y="2" width="96" height="80" rx="12" fill="#1A1D27" stroke="#3A4054" stroke-width="4"/><rect x="562" y="22" width="22" height="40" fill="#FF3B5C"/><rect x="596" y="38" width="22" height="24" fill="#F5F2EA"/></g>
+  <g class="redup" style="animation-delay:.7s"><rect x="650" y="2" width="96" height="80" rx="12" fill="#1A1D27" stroke="#3A4054" stroke-width="4"/><path d="M668 60Q698 10 728 60" fill="none" stroke="#FFC93C" stroke-width="8" stroke-linecap="round"/></g>
+  <g class="redup" style="animation-delay:.8s"><rect x="758" y="2" width="96" height="80" rx="12" fill="#1A1D27" stroke="#3A4054" stroke-width="4"/><rect x="778" y="26" width="56" height="32" rx="6" fill="none" stroke="#F5F2EA" stroke-width="8"/></g>
+  <g class="redup" style="animation-delay:.9s"><rect x="866" y="2" width="68" height="80" rx="12" fill="#1A1D27" stroke="#3A4054" stroke-width="4"/><circle cx="900" cy="42" r="10" fill="#FF3B5C"/></g>
+ </svg>
+ <div class="abs" style="left:0;top:960px;width:1080px;height:390px;background:#F5F2EA">
+  <p class="ns abs" style="left:72px;top:40px;width:936px;color:#11131A;text-wrap:balance">Follow atau repost postingan ini biar yang lain tau juga!</p>
+  <svg class="abs" data-placeholder="avatar" style="left:72px;top:208px" width="104" height="104" viewBox="0 0 512 512" aria-hidden="true"><defs><clipPath id="ca"><rect width="512" height="512" rx="110"/></clipPath></defs><g clip-path="url(#ca)"><use href="#avatar" transform="translate(256 262)"/></g></svg>
+  <svg class="abs" style="left:196px;top:208px" width="336" height="90" viewBox="0 0 560 150" aria-hidden="true"><use href="#lockupT"/></svg>
+  <p class="src" data-sumber data-kecil style="color:#3A4054;left:auto;right:72px">README KAPLAY, 17 Nov 2026</p>
+ </div>
+ <p class="no" data-kecil>6/6</p>
+</section>
+</html>

@@ -1,0 +1,10 @@
+{
+  "judul": "Video gameplay jadi game yang bisa dimainkan (repo video-to-game, reels)",
+  "caption": "Satu video gameplay bisa jadi game browser lewat repo video-to-game (MIT, 626 bintang per 17/11/2026). Pasang di Claude Code dengan dua perintah: claude plugin marketplace add lovisdotio/video-to-game, lalu claude plugin install video-to-game@video-to-game. Butuh juga Python 3.9+, ffmpeg, Node 18+ (lihat README), pip install fal-client, dan API key fal yang ada biayanya, jadi cek biayanya dulu. GIF: github.com/lovisdotio/video-to-game (MIT, (c) 2026 Lovis Odin). Follow atau repost postingan ini biar yang lain tau juga! #gamedev #indiegame #claudecode #opensource #late30studio",
+  "media": ["hasil/video-T-19-20261118.mp4"],
+  "akun": ["instagram:@late30_studio"],
+  "waktu": "2026-11-19 19:00",
+  "task": "T-19",
+  "labelAI": true,
+  "catatan": "Format baru tips repo (reels 44 dtk, Remotion, GIF galeri repo MIT, tanpa fal video). Suara digenerate AI (Gemini TTS lewat fal), jadi labelAI true. Naskah lolos Satpam putaran 3, Pemeriksa video putaran 1 LOLOS DENGAN CATATAN (catatannya sudah dikerjakan, putaran 2 belum). Loudness -14,28 LUFS, peak -2,16 dBTP. AUDIO BELUM DIDENGAR oleh siapa pun: dengarkan dulu sebelum setuju. Font Jakarta dan JetBrains Mono belum kamu setujui. Usulan 19.00 WIB hari tayang."
+}

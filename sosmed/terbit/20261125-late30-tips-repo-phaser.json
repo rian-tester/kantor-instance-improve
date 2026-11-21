@@ -1,0 +1,17 @@
+{
+  "judul": "Satu perintah, pilih template game Phaser-mu (tips repo Phaser)",
+  "caption": "Repo Phaser di GitHub berlisensi MIT dan punya 40,7 ribu bintang (per 20/11/2026). Menurut README-nya, cara termudah mulai adalah npm create @phaserjs/game@latest, lalu kamu menjawab pertanyaan dan memilih template atau game demo. Phaser Sandbox jalan di browser desktop, tapi butuh akun Phaser gratis untuk membuat dan menyimpan. #gamedev #indiegame #phaser #javascript #opensource",
+  "media": [
+    "hasil/carousel-T-27-20261125-v3/slide-01.png",
+    "hasil/carousel-T-27-20261125-v3/slide-02.png",
+    "hasil/carousel-T-27-20261125-v3/slide-03.png",
+    "hasil/carousel-T-27-20261125-v3/slide-04.png",
+    "hasil/carousel-T-27-20261125-v3/slide-05.png",
+    "hasil/carousel-T-27-20261125-v3/slide-06.png"
+  ],
+  "akun": ["instagram:@late30_studio"],
+  "waktu": "2026-11-25 19:00",
+  "task": "T-27",
+  "labelAI": false,
+  "catatan": "Tips repo Phaser (sumber README + halaman repo, dibaca 20/11/2026; repo 2D, README tanpa cd/localhost). Naskah v3 lolos Satpam putaran 3 (hash 4b420934...). Kritikus putaran 3: semua skor 4, tanpa masalah berat, cek-kritik lolos. Catatan kecil: ajakan penutup generik (kalimat wajib owner), cover agak berbau tutorial, loop gerak belum terbukti (strip bukan video). Usulan 19.00 WIB hari tayang."
+}

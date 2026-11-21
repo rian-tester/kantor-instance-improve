@@ -1,0 +1,30 @@
+{
+  "brand": "late30_studio",
+  "caption": "Menurut README KAPLAY (berlisensi MIT, 1,8 ribu bintang di GitHub per 17/11/2026), cara tercepat mulai bikin game 2D adalah npx create-kaplay my-game, lalu buka localhost:5173 dan edit src/game.js. Mau coba kodenya dulu tanpa pasang? README menyebut KAPLAYGROUND dengan lebih dari 90 contoh. Follow late30_studio buat tips repo game dev berikutnya, dan repost kalau ada temanmu yang mau bikin game 2D. #gamedev #indiegame #kaplay #javascript #opensource",
+  "slide": [
+    {
+      "teks": ["late30_studio", "Game 2D-mu mulai dari satu baris ketikan", "Tips repo KAPLAY: ketik di terminal, lalu buka browser.", "1/6"],
+      "sumber": ""
+    },
+    {
+      "teks": ["late30_studio", "KAPLAY: pustaka game 2D untuk JavaScript", "Pustaka itu kumpulan kode siap pakai. Berlisensi MIT, 1,8 ribu bintang di GitHub.", "GitHub, 17 Nov 2026", "2/6"],
+      "sumber": "GitHub, 17 Nov 2026"
+    },
+    {
+      "teks": ["late30_studio", "Buka terminal, ketik satu baris", "Terminal itu tempat kamu mengetik perintah ke komputer.", "npx create-kaplay my-game", "README KAPLAY, 17 Nov 2026", "3/6"],
+      "sumber": "README KAPLAY, 17 Nov 2026"
+    },
+    {
+      "teks": ["late30_studio", "Lalu buka alamat ini di browser", "localhost itu alamat komputer kamu sendiri.", "http://localhost:5173", "README KAPLAY, 17 Nov 2026", "4/6"],
+      "sumber": "README KAPLAY, 17 Nov 2026"
+    },
+    {
+      "teks": ["late30_studio", "Sekarang kamu bisa edit src/game.js", "Di file inilah kamu mulai menulis game-mu.", "README KAPLAY, 17 Nov 2026", "5/6"],
+      "sumber": "README KAPLAY, 17 Nov 2026"
+    },
+    {
+      "teks": ["late30_studio", "Belum mau pasang apa-apa? Coba kodenya langsung di KAPLAYGROUND.", "README menyebut ada lebih dari 90 contoh.", "Follow atau repost postingan ini biar yang lain tau juga!", "README KAPLAY, 17 Nov 2026", "6/6"],
+      "sumber": "README KAPLAY, 17 Nov 2026"
+    }
+  ]
+}

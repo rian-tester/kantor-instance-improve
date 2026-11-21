@@ -1,0 +1,642 @@
+{
+  "text": "Satu video gameplay bisa jadi game yang kamu mainin. Ini repo, tempat kodenya di GitHub, namanya Video to Game. Isinya skill, yaitu kemampuan tambahan buat agen coding. Pasangnya cuma dua perintah di terminal, tempat ngetik perintah. Siapkan API key file, kunci akses pembuat aset, ada biayanya. Terus kasih prompt, perintah tertulis ke agen. Dia pelajari videonya, bikin gambar, model 3D, suara, lalu gamenya. Galerinya punya tiga puluh satu game contoh, tiap game ada kodenya. Follow atau repost postingan ini biar yang lain tahu juga.",
+  "language_code": "ind",
+  "language_probability": 1,
+  "words": [
+    {
+      "text": "Satu",
+      "start": 0.36,
+      "end": 0.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "video",
+      "start": 0.84,
+      "end": 1.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "gameplay",
+      "start": 1.28,
+      "end": 2.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bisa",
+      "start": 2.12,
+      "end": 2.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "jadi",
+      "start": 2.4,
+      "end": 2.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "game",
+      "start": 2.74,
+      "end": 2.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 2.96,
+      "end": 3.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kamu",
+      "start": 3.1,
+      "end": 3.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "mainin.",
+      "start": 3.36,
+      "end": 3.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Ini",
+      "start": 4.62,
+      "end": 5.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "repo,",
+      "start": 5.08,
+      "end": 5.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tempat",
+      "start": 5.94,
+      "end": 6.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kodenya",
+      "start": 6.24,
+      "end": 6.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 6.64,
+      "end": 6.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "GitHub,",
+      "start": 6.76,
+      "end": 7.22,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "namanya",
+      "start": 7.48,
+      "end": 8.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Video",
+      "start": 8.3,
+      "end": 8.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "to",
+      "start": 8.92,
+      "end": 9.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Game.",
+      "start": 9.16,
+      "end": 9.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Isinya",
+      "start": 9.96,
+      "end": 10.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "skill,",
+      "start": 10.42,
+      "end": 10.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yaitu",
+      "start": 11.1,
+      "end": 11.46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kemampuan",
+      "start": 11.5,
+      "end": 11.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tambahan",
+      "start": 11.98,
+      "end": 12.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "buat",
+      "start": 12.46,
+      "end": 12.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "agen",
+      "start": 12.68,
+      "end": 12.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "coding.",
+      "start": 12.94,
+      "end": 13.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Pasangnya",
+      "start": 13.94,
+      "end": 14.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "cuma",
+      "start": 14.76,
+      "end": 14.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dua",
+      "start": 15,
+      "end": 15.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "perintah",
+      "start": 15.18,
+      "end": 15.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 15.6,
+      "end": 15.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "terminal,",
+      "start": 15.72,
+      "end": 16.219,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tempat",
+      "start": 16.54,
+      "end": 16.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ngetik",
+      "start": 16.78,
+      "end": 17,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "perintah.",
+      "start": 17.04,
+      "end": 17.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Siapkan",
+      "start": 18.22,
+      "end": 18.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "API",
+      "start": 18.86,
+      "end": 19.22,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "key",
+      "start": 19.26,
+      "end": 19.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "file,",
+      "start": 19.52,
+      "end": 19.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kunci",
+      "start": 20.12,
+      "end": 20.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "akses",
+      "start": 20.48,
+      "end": 20.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pembuat",
+      "start": 20.82,
+      "end": 21.14,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "aset,",
+      "start": 21.22,
+      "end": 21.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ada",
+      "start": 22.02,
+      "end": 22.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "biayanya.",
+      "start": 22.2,
+      "end": 23.1,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Terus",
+      "start": 23.54,
+      "end": 24.12,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kasih",
+      "start": 24.18,
+      "end": 24.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "prompt,",
+      "start": 24.54,
+      "end": 24.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "perintah",
+      "start": 25.16,
+      "end": 25.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tertulis",
+      "start": 25.62,
+      "end": 26.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ke",
+      "start": 26.08,
+      "end": 26.12,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "agen.",
+      "start": 26.2,
+      "end": 26.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Dia",
+      "start": 27,
+      "end": 27.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pelajari",
+      "start": 27.38,
+      "end": 27.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "videonya,",
+      "start": 27.78,
+      "end": 28.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bikin",
+      "start": 28.74,
+      "end": 29.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "gambar,",
+      "start": 29.08,
+      "end": 29.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "model",
+      "start": 29.9,
+      "end": 30.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "3D,",
+      "start": 30.5,
+      "end": 30.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "suara,",
+      "start": 31.1,
+      "end": 31.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lalu",
+      "start": 31.9,
+      "end": 32.159,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "gamenya.",
+      "start": 32.24,
+      "end": 32.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Galerinya",
+      "start": 33.32,
+      "end": 34.1,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "punya",
+      "start": 34.14,
+      "end": 34.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tiga",
+      "start": 34.38,
+      "end": 34.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "puluh",
+      "start": 34.6,
+      "end": 34.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "satu",
+      "start": 34.78,
+      "end": 34.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "game",
+      "start": 35.02,
+      "end": 35.18,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "contoh,",
+      "start": 35.22,
+      "end": 35.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tiap",
+      "start": 36.04,
+      "end": 36.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "game",
+      "start": 36.4,
+      "end": 36.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ada",
+      "start": 36.6,
+      "end": 36.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kodenya.",
+      "start": 36.76,
+      "end": 37.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Follow",
+      "start": 37.88,
+      "end": 38.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "atau",
+      "start": 38.34,
+      "end": 38.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "repost",
+      "start": 38.54,
+      "end": 38.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "postingan",
+      "start": 38.92,
+      "end": 39.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini",
+      "start": 39.36,
+      "end": 39.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "biar",
+      "start": 39.82,
+      "end": 40,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 40.04,
+      "end": 40.14,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lain",
+      "start": 40.18,
+      "end": 40.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tahu",
+      "start": 40.42,
+      "end": 40.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "juga.",
+      "start": 40.66,
+      "end": 41.12,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    }
+  ],
+  "kalimat": [
+    {
+      "kalimat": "Satu video gameplay bisa jadi game yang kamu mainin.",
+      "mulai": 0.36,
+      "akhir": 3.98
+    },
+    {
+      "kalimat": "Ini repo, tempat kodenya di GitHub, namanya Video to Game.",
+      "mulai": 4.62,
+      "akhir": 9.54
+    },
+    {
+      "kalimat": "Isinya skill, yaitu kemampuan tambahan buat agen coding.",
+      "mulai": 9.96,
+      "akhir": 13.42
+    },
+    {
+      "kalimat": "Pasangnya cuma dua perintah di terminal, tempat ngetik perintah.",
+      "mulai": 13.94,
+      "akhir": 17.7
+    },
+    {
+      "kalimat": "Siapkan API key file, kunci akses pembuat aset, ada biayanya.",
+      "mulai": 18.22,
+      "akhir": 23.1
+    },
+    {
+      "kalimat": "Terus kasih prompt, perintah tertulis ke agen.",
+      "mulai": 23.54,
+      "akhir": 26.58
+    },
+    {
+      "kalimat": "Dia pelajari videonya, bikin gambar, model 3D, suara, lalu gamenya.",
+      "mulai": 27,
+      "akhir": 32.86
+    },
+    {
+      "kalimat": "Galerinya punya tiga puluh satu game contoh, tiap game ada kodenya.",
+      "mulai": 33.32,
+      "akhir": 37.4
+    },
+    {
+      "kalimat": "Follow atau repost postingan ini biar yang lain tahu juga.",
+      "mulai": 37.88,
+      "akhir": 41.12
+    }
+  ]
+}

@@ -3,8 +3,8 @@ kode: T-10
 judul: Baca performa postingan sosmed (terpisah dari riset dan analisa)
 divisi: sosmed
 pegang: sari
-status: antre
-update: 2026-11-10
+status: beres
+update: 2026-11-12
 ---
 ## Tujuan
 Membaca angka performa asli dari Repliz untuk postingan yang sudah tayang, lalu mencatat apa adanya. Selesai kalau ringkasan angka tertulis di `hasil/performa-<tanggal>.md` dengan sumber dan tanggal ambil. Task ini cuma MEMBACA dan MELAPORKAN angka. Bukan riset, bukan analisa.
@@ -21,7 +21,10 @@ Membaca angka performa asli dari Repliz untuk postingan yang sudah tayang, lalu 
 ## Udah
 - 10/11 task dibikin Builder atas permintaan owner (status `antre`: tidak dikerjakan dan tidak membangunkan Sari). Postingan yang sudah tayang untuk dibaca: autoaja "foto produk" (8/11) dan late30 "angin Tsushima" (9/11).
 
+- 12/11 owner `lanjut T-10`. Angka akun dibaca dari `sosmed/performa/terbaru.md` (Repliz, 12/11 06.06 WIB) dan disalin apa adanya ke hasil. Angka per postingan belum ada (butuh Repliz Gold). Tidak ada analisa.
+
 ## Hasil
+hasil/performa-2026-11-12.md
 
 ## Keputusan kamu
 

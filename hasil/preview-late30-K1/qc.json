@@ -1,0 +1,71 @@
+{
+  "jumlah_slide": 2,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 10,
+      "teks_render": "late30_studio\n\n1/2 contoh\n\nKenapa angin di game ini nunjukin arah?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 30,
+      "teks_render": "late30_studio\n\n2/2 contoh\n\nPemain malah menatap ikon\n\nTim awalnya pakai ikon dan kompas. Tapi pemain mengabaikan dunianya, jadi mereka pindah ke angin.\n\nWikipedia, Ghost of Tsushima, dibaca 8 Nov 2026",
+      "sumber": [
+        {
+          "teks": "Wikipedia, Ghost of Tsushima, dibaca 8 Nov 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "961053dfac9f047ad797ad142c10cef6e92880a8c9639038924fd723f20de7d1",
+    "hp-01.png": "dcb0739cf947836dce52b5f4a6d2024074ff0cc410e36b358e65849254b7f1ca",
+    "hp-02.png": "bf1958348fb7193a8a4ad847ce52afca2adf11bcce256dcdfdf0594cd469f519",
+    "kontak.png": "a51c54c3011a560d59877b87bab41b59053d37a37858225765213b512398f5b0",
+    "slide-01.png": "ce234c8fbcb81ac1a629a5403f90e27f114412c0e4c4ba4cb91e4b5c706f647d",
+    "slide-02.png": "0d202a7e6c1578011d126ac709a52e797d584af51c3463df081ba3cef493f78d",
+    "strip-01.png": "23484ec5faf3546fa95f254d10730051999aa8e650354452232c542928fd8a5b",
+    "strip-02.png": "abe664b7bcf3d8c6b9118a120a274bcace3afdb3b63dd509a3ddc825ade21d21"
+  },
+  "total_temuan": 0
+}

@@ -3,8 +3,8 @@ kode: T-07
 judul: Tes konsep carousel late30_studio
 divisi: sosmed
 pegang: sari
-status: parkir
-update: 2026-11-10
+status: beres
+update: 2026-11-14
 ---
 ## Tujuan
 3 usulan sudut carousel buat late30_studio, owner milih satu. Selesai kalau owner milih sudut (atau batal). Cuma konsep, belum naskah final, belum desain, belum diposting. Ikut skill carousel langkah 1.
@@ -28,7 +28,7 @@ update: 2026-11-10
 - 08/11 owner jawab: acuan rasa = 5 screenshot feed IG late30 yang dia kirim (reels, bukan carousel). Dicatat di brand/acuan/late30-acuan.md (dugaan rasa Sari, owner belum konfirmasi). Desainer bikin tiga arah late30 pakai teks naskah resmi: brand/late30-arah-1..3.md, hasil/late30-arah-N/. Lalu Kritikus, owner pilih.
 - 08/11 tiga arah late30 selesai (Desainer): Graph, Berita, Terminal, tiap arah 3 slide contoh (cover, banding, penutup) di hasil/late30-arah-N/. Kritikus: gak ada yang lolos (hasil/late30-kritik-arah.md). Skor (hierarki, kebaca HP, ritme, konsistensi, orisinal, brand, gerak, craft): Graph 4,3,3,4,3,3,1,4; Berita 3,3,3,4,3,3,1,3; Terminal 3,3,3,4,3,3,1,2. Gerak 1 karena statis. Rekomendasi Kritikus: 1 Graph, 2 Berita, 3 Terminal. Masalah bersama: label sumber 22 px gak terbaca di HP (naik ke 28 px), motif ulang lebih dari 2 slide, baru 3 dari 6 slide.
 - 08/11 owner jawab: pilih arah 1 (Graph / editor node). Desainer: tulis sistem desain late30 (brand/sistem-desain-late30.md dan brand/selera-late30.md, terpisah dari autoaja), perbaiki arah 1 sesuai kritik, render carousel penuh 6 slide di hasil/carousel-T-07/ lalu Kritikus (maks 3 putaran).
-- 08/11 owner jawab blocker: font final = font sistem lokal (Liberation Sans + DejaVu Sans Mono); visual editor = ilustrasi buatan sendiri, bukan screenshot. Folder Drive di luar Master Logistik: owner hapus sendiri. Jadi gak ada blocker lain buat carousel; tinggal render penuh, Kritikus, lalu rencana posting di Konten.
+- 08/11 owner jawab blocker: font final = font sistem lokal (Liberation Sans + DejaVu Sans Mono); visual editor = ilustrasi buatan sendiri, bukan screenshot. Folder Drive lama: owner hapus sendiri. Jadi gak ada blocker lain buat carousel; tinggal render penuh, Kritikus, lalu rencana posting di Konten.
 - 08/11 carousel penuh 6 slide dirender (hasil/carousel-T-07/, brand/sistem-desain-late30.md). Kritikus putaran 1: BELUM LOLOS (hasil/kritik-T-07-putaran-1.md/.json; cek-kritik dijalanin Sari: "Belum lolos"). Skor: hierarki 4, kebaca HP 4, ritme 3, konsistensi 4, orisinal 3, brand 3, gerak 1 (statis), craft 3. Masalah: penutup gak punya dunia 3D, cover terbaca mockup UI, motif segitiga di 3 slide (maks 2), bahasa slide 3 dan 5 kaku. Putaran 2: Desainer perbaiki visual, Penulis tulis ulang kalimat slide 3 dan 5, Satpam cek ulang. Owner: pakai jam usulan 19.00 WIB, tes 1 postingan dulu.
 - 08/11 Penulis tulis ulang kalimat slide 3 dan 5 (Revisi 3 di hasil/naskah-T-07.md). Cek bahasa Sari: nol temuan. Satpam: LOLOS dengan catatan kecil (hasil/satpam-T-07-ulang-3.md). SHA256 baru hasil/naskah-T-07-final.json: 9de68af85a5ef136767b0f81a2d6bc94d2b4719e56beba50df61146e5faa61a1 (menggantikan 3cd8df47…). Teks baru dipasang Desainer ke carousel setelah visual putaran 2 selesai.
 - 08/11 Desainer pasang teks baru (naskah SHA 9de68af8…61a1) dan perbaiki visual putaran 2; cek-naskah lolos, cek-bahasa [], qc 0. Kritikus putaran 2: BELUM LOLOS (hasil/kritik-T-07-putaran-2.md/.json; cek-kritik Sari: "Belum lolos"). Skor: hierarki 4, kebaca HP 4, ritme 4, konsistensi 4, orisinal 3, brand 4, gerak 1 (statis), craft 3. Beres: cover bola 3D bercahaya, penutup dunia 3D, motif segitiga 2 slide, bahasa slide 3 dan 5. Sisa: slide 6 masih ada widow "per detik.", slide 4 panah belum sampai matahari dan lantai polos, slide 3 ilustrasi lebih besar dari judul, bola cover kecil. Putaran 3 (terakhir): Desainer perbaiki. Owner ikut saran Sari: terima carousel statis dinilai cakupan diam (tujuh aspek, bukan setara Ale penuh) dan ilustrasi buatan sendiri.
@@ -57,6 +57,7 @@ hasil/2026-11-08-konsep-carousel-late30.md
 (kosong)
 
 ## Berikutnya
-- **10/11 diparkir, task ini TIDAK dilanjutkan** (permintaan owner di chat Builder). Carousel angin Tsushima sudah tayang 9/11 19.00 (Repliz) dan hasil konsepnya sudah terpakai. Status tetap `parkir`; jangan dibalikin ke `jalan`.
+- **14/11 owner minta `beres`** (lewat chat Builder). Ringkasan: konsep carousel late30 selesai, sudut angin Tsushima (K1) disetujui dan tayang 9/11 19.00 lewat Repliz. Sistem desain late30 (arah Graph) jadi di `brand/sistem-desain-late30.md`. Naskah segitiga dan Cairn tersimpan, belum dipakai. Baca performa ada di T-10.
+- (Riwayat) **10/11 diparkir, task ini TIDAK dilanjutkan** (permintaan owner di chat Builder). Carousel angin Tsushima sudah tayang 9/11 19.00 (Repliz) dan hasil konsepnya sudah terpakai. Status tetap `parkir`; jangan dibalikin ke `jalan`.
 - **Aturan ke depan:** riset selang-seling dijalankan sebagai task per sesi: satu riset = satu task baru per tanggal (mis. riset late30 untuk tayang 11/11 = task baru bertanggal itu), bukan dilanjutkan di task ini. Task baru dibikin lewat alur biasa (`task/README.md`), bukan dengan membuka lagi T-07.
 - Sisa yang dulu ada di sini (baca performa setelah Tsushima tayang) dipindah ke **T-10** (baca performa, task terpisah dari riset dan analisa). Owner bisa bilang `beres` untuk menutup T-07.

@@ -1,0 +1,27 @@
+{
+  "vo": "konten/fal/2026-11-17/suara-1794884718723-5235ae86ffd7.mp3",
+  "voVolume": 1.1,
+  "naskah":"Satu video gameplay bisa jadi game yang kamu mainkan. Ini repo, tempat kodenya di GitHub, namanya video-to-game. Isinya skill, yaitu kemampuan tambahan buat agen coding. Pasangnya cuma dua perintah di terminal, tempat ngetik perintah. Siapkan API key layanan pembuat aset. Ada biayanya. Terus kasih prompt, perintah tertulis ke agen. Dia pelajari videonya, bikin gambar, model tiga D, suara, lalu game-nya. Galerinya punya 31 game contoh, tiap game ada kodenya. Follow atau repost postingan ini biar yang lain tau juga!",
+  "caption": [
+    {"kalimat": "Satu video gameplay bisa jadi game yang kamu mainkan.", "mulai": 0.36, "akhir": 3.96},
+    {"kalimat": "Ini repo, tempat kodenya di GitHub, namanya video-to-game.", "mulai": 4.64, "akhir": 9.22},
+    {"kalimat": "Isinya skill, yaitu kemampuan tambahan buat agen coding.", "mulai": 9.94, "akhir": 13.88},
+    {"kalimat": "Pasangnya cuma dua perintah di terminal, tempat ngetik perintah.", "mulai": 14.42, "akhir": 17.56},
+    {"kalimat": "Siapkan API key layanan pembuat aset.", "mulai": 18.18, "akhir": 20.6},
+    {"kalimat": "Ada biayanya.", "mulai": 20.94, "akhir": 21.98},
+    {"kalimat": "Terus kasih prompt, perintah tertulis ke agen.", "mulai": 22.54, "akhir": 25.64},
+    {"kalimat": "Dia pelajari videonya, bikin gambar, model tiga D, suara, lalu game-nya.", "mulai": 26.2, "akhir": 32.259},
+    {"kalimat": "Galerinya punya 31 game contoh, tiap game ada kodenya.", "mulai": 33.04, "akhir": 37.5},
+    {"kalimat": "Follow atau repost postingan ini biar yang lain tau juga!", "mulai": 38.2, "akhir": 41.34}
+  ],
+  "layar": [
+    ["VIDEO GAMEPLAY JADI GAME YANG BISA DIMAINKAN"],
+    ["video-to-game: repo GitHub berlisensi MIT", "626 bintang di GitHub", "GitHub, dibaca 17/11/2026"],
+    ["Bukan aplikasi, tapi SKILL untuk agen coding", "kemampuan tambahan buat Claude Code"],
+    ["2 PERINTAH DI TERMINAL", "untuk Claude Code", "terminal = tempat ngetik perintah", "claude plugin marketplace add lovisdotio/video-to-game", "claude plugin install video-to-game@video-to-game"],
+    ["API KEY FAL: ADA BIAYANYA", "kunci akses layanan pembuat aset"],
+    ["contoh prompt: Turn gameplay.mp4 into a playable browser game with the video-to-game skill.", "prompt = perintah tertulis ke agen", "Agen membuat GAMBAR, MODEL 3D, dan SUARA"],
+    ["31 GAME CONTOH DI GALERI REPO", "poster dari galeri repo", "github.com/lovisdotio/video-to-game, MIT, (c) 2026 Lovis Odin"],
+    ["late30_studio", "FOLLOW ATAU REPOST POSTINGAN INI BIAR YANG LAIN TAU JUGA!"]
+  ]
+}

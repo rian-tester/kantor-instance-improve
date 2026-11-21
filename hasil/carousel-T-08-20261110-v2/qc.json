@@ -1,0 +1,170 @@
+{
+  "jumlah_slide": 6,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 23,
+      "teks_render": "autoaja.agency\n\nUang jualan ke mana? Catat 3 angka.\n\nCatat tiap malam sebelum tutup warung atau toko, biar kelihatan ke mana uangmu pergi.\n\n1/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 22,
+      "teks_render": "autoaja.agency\n\nJualan ramai, tapi uang terasa gak ada?\n\nBisa jadi bukan karena sepi, tapi karena gak kelihatan ke mana uangnya pergi.\n\n2/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 27,
+      "teks_render": "autoaja.agency\n\nHal 1 dari 3\n\nUang masuk hari ini\n\nCoba jumlahkan semua uang tunai, transfer, dan QRIS (bayar lewat scan kode). Tulis totalnya jadi satu angka.\n\n3/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 34,
+      "teks_render": "autoaja.agency\n\nHal 2 dari 3\n\nUang keluar hari ini\n\nBelanja bahan, ongkos, dan gaji atau upah orang yang bantu jualan. Pengeluaran kecil juga bisa dicatat. Catat per jenis, jadi satu baris tiap jenis.\n\n4/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 5,
+      "kata": 32,
+      "teks_render": "autoaja.agency\n\nHal 3 dari 3\n\nSisa hari ini\n\nUang masuk dikurangi uang keluar. Coba cocokkan: uang di laci dan rekening malam ini, dikurangi uang pagi tadi, harusnya sama dengan sisa ini.\n\n5/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 6,
+      "kata": 31,
+      "teks_render": "autoaja.agency\n\nBesok pagi, lihat angka keluar dulu\n\nJenis pengeluaran yang paling besar bisa jadi jawabannya: ke situ uangmu pergi.\n\nDari tiga angka tadi, mana yang paling sering kelupaan kamu catat?\n\n6/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": true,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": true,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": true,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": true,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 5,
+      "gerak": true,
+      "strip": "strip-05.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 6,
+      "gerak": true,
+      "strip": "strip-06.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "d293d23ac4d4423c54b331e318eccea24fc541f70739ebcbdda7e51d8bbc8fde",
+    "hp-01.png": "a4a829a35072c48152ef931b889b06ab61051e03c8242c498c226874961ce56c",
+    "hp-02.png": "b39ed09ca362a727cbd71127b46b2d2b1febc242769749efe68cbb9ebdd1ea86",
+    "hp-03.png": "b933b7730550e3931df2484a5b9742a667822ebde5686997aa44e36ebf7a667a",
+    "hp-04.png": "5b2a892f05777730e8a9477c2a7078bbde030deefa3af6398734656f88eeaaac",
+    "hp-05.png": "a7438ecd87dbba0e2c566680320ae47648feb86498c04f11c32008bb9f1b6fd7",
+    "hp-06.png": "307835c63000763810c38e0dee86841fe88f10bf52498ca9095f581dcfc1a75e",
+    "kontak.png": "bb19545fa4ca6fb67a34c45af7d0c4d33eacc7fa80aa7f2759d35034063874a0",
+    "slide-01.png": "13c9b166d144b6638f158257dc5ef10338bd8cea2c7c74d17a151ec252f876c1",
+    "slide-02.png": "9c0e60e467e443380a5efc253c187542335cd215d2a9faf52395989846355c1e",
+    "slide-03.png": "0d51594dcbce9e114b8860d6ccce246a12f0f304dda8faec8753e739cf52f989",
+    "slide-04.png": "476018a8d8126f84078632580d2369ec8545e0bd3bab174cf94ab04721ac4504",
+    "slide-05.png": "510307964ea0f1ca3a70a799f72ed723035b29994e06056460214acf3102f90f",
+    "slide-06.png": "cf513a6c9536b406db9f7bc395fa3a4fe10c9763f98b2a1f753d618f83acffe8",
+    "strip-01.png": "d779d351640d0b4f7c274ff0bd99fb9c973c90f5ab1bd954f1df912112ddd7f4",
+    "strip-02.png": "6017b015a85ee9365db065faef54a3d276dafb90496d1a732d8e6a03743550dc",
+    "strip-03.png": "a8b7610d2fe8f12de031de3f8146f01a33ff8974b94a3d167a999e6a132ffac9",
+    "strip-04.png": "6446e2df7e2eda537bd765547ad173061ca864def9bd27a31e73180d3aa703bc",
+    "strip-05.png": "aa00a91baa8f9a444652457bd0548cc913e5a5a08d2caffffb01373c7bacf9f6",
+    "strip-06.png": "7dac29c94b92a2f2bbc7e12c1646fe3a5ca69a88749be2289c21e01e8d9997d6"
+  },
+  "total_temuan": 0
+}

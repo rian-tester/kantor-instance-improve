@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<style>
+/* autoaja.agency T-21 20261120. Satu keluarga Liberation Sans lokal. Ukuran: 220 (angka) / 96 (judul) / 48 (isi) / 36 (wordmark, nomor) + label sumber 28 (data-kecil). Aksen tunggal emas. */
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; }
+.wm { font-size:36px; font-weight:700; letter-spacing:-.2px; line-height:48px; margin:0; flex:none; }
+.wm i { font-style:normal; color:var(--emas); }
+.wm.besar { font-size:48px; line-height:56px; }
+.no { position:absolute; right:72px; bottom:72px; font-size:36px; line-height:48px; color:var(--redup); margin:0; }
+.src { position:absolute; left:72px; bottom:72px; font-size:28px; line-height:36px; color:var(--redup); margin:0; white-space:nowrap; }
+h1, h2 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; text-wrap:balance; }
+h1 b, h2 b { color:var(--emas); }
+h2.angka { font-size:220px; letter-spacing:-8px; color:var(--emas); line-height:1; margin-top:28px; white-space:nowrap; }
+.garis { width:140px; height:8px; background:var(--emas); margin:32px 0; flex:none; }
+.isi { font-size:48px; line-height:1.25; margin:0; color:var(--redup); text-wrap:pretty; }
+.abs { position:absolute; display:block; }
+.spasi { flex:1; }
+.s { fill:none; stroke:var(--putih); stroke-linecap:round; stroke-linejoin:round; }
+.e { fill:none; stroke:var(--emas); stroke-linecap:round; stroke-linejoin:round; }
+.r { fill:none; stroke:var(--redup); stroke-linecap:round; stroke-linejoin:round; }
+.d { fill:var(--emas); }
+.n2 { fill:var(--navy2); }
+.kotak { background:var(--navy2); border-radius:20px; padding:32px 40px; flex:none; }
+.kotak.emas { background:var(--emas); }
+.kotak.emas p { color:var(--navy); font-weight:700; }
+.kotak p { margin:0; font-size:48px; line-height:1.25; text-wrap:pretty; }
+
+/* gerak ringan: grafis masuk sekali, teks diam. Akhir animasi = keadaan akhir. Semua selesai < 3 detik. */
+@keyframes naik { from { opacity:0; transform:translateY(28px); } to { opacity:1; transform:none; } }
+@keyframes muncul { from { opacity:0; transform:scale(.4); } to { opacity:1; transform:none; } }
+@keyframes gambar { from { stroke-dashoffset:1; } to { stroke-dashoffset:0; } }
+.naik { animation:naik .7s ease-out .15s both; }
+.muncul { animation:muncul .5s cubic-bezier(.2,.9,.3,1.2) .1s both; transform-origin:center; transform-box:fill-box; }
+.gambar { stroke-dasharray:1; stroke-dashoffset:0; animation:gambar .8s ease-in-out .7s both; }
+.g1 { stroke-dasharray:1; stroke-dashoffset:0; animation:gambar .5s ease-in-out .5s both; }
+.g2 { stroke-dasharray:1; stroke-dashoffset:0; animation:gambar .5s ease-in-out .9s both; }
+.g3 { stroke-dasharray:1; stroke-dashoffset:0; animation:gambar .5s ease-in-out 1.3s both; }
+.g4 { stroke-dasharray:1; stroke-dashoffset:0; animation:gambar .5s ease-in-out 1.7s both; }
+
+/* grid kuota slide 2 */
+.kuota { display:grid; grid-template-columns:repeat(8, 100px); gap:19px; margin-top:44px; flex:none; }
+.kuota svg { width:100px; height:100px; animation:muncul .45s cubic-bezier(.2,.9,.3,1.2) both; }
+.kuota svg:nth-child(8n+1) { animation-delay:.3s; } .kuota svg:nth-child(8n+2) { animation-delay:.4s; }
+.kuota svg:nth-child(8n+3) { animation-delay:.5s; } .kuota svg:nth-child(8n+4) { animation-delay:.6s; }
+.kuota svg:nth-child(8n+5) { animation-delay:.7s; } .kuota svg:nth-child(8n+6) { animation-delay:.8s; }
+.kuota svg:nth-child(8n+7) { animation-delay:.9s; } .kuota svg:nth-child(8n+8) { animation-delay:1s; }
+
+/* daftar slide 3 */
+.syarat { display:flex; flex-direction:column; flex:none; }
+.syarat .b { display:flex; align-items:center; gap:36px; height:208px; border-bottom:3px solid rgba(201,203,239,.3); }
+.syarat .b:last-child { border-bottom:0; }
+.syarat .b p { margin:0; font-size:48px; line-height:1.2; font-weight:700; color:var(--putih); text-wrap:pretty; }
+.syarat .b svg { flex:none; }
+</style>
+</head>
+<body>
+
+<!-- simbol segel kuota (digambar sendiri, tanpa teks, bukan logo resmi apa pun) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="segel" viewBox="0 0 100 100">
+      <g fill="#E8A33D">
+        <rect x="22" y="22" width="56" height="56" rx="12"/>
+        <rect x="22" y="22" width="56" height="56" rx="12" transform="rotate(30 50 50)"/>
+        <rect x="22" y="22" width="56" height="56" rx="12" transform="rotate(60 50 50)"/>
+      </g>
+      <path d="M36 51 L47 62 L66 39" fill="none" stroke="#14155E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!--
+KONSEP VISUAL: "segel yang dibagi". Satu benda jadi jangkar: segel bergerigi generik (tiga persegi membulat diputar, tanpa teks, tanpa bulan sabit, bukan logo halal atau BPJPH)
+berpusat centang emas. Cover: segel besar + pertanyaan 96 px, tanpa maskot (uji T-16). Slide 2: "1,35 juta" 220 px menempel ke 40 segel kecil (bergambar kuota, bukan skala).
+Slide 3: daftar empat kotak centang emas dengan garis pemisah. Slide 4: alur tiga langkah tanpa teks (ponsel isi sendiri, orang + kaca pembesar verifikasi, dokumen bercentang).
+Slide 5: tiga kolom daftar periksa 15 butir, empat pertama terisi emas = "baru sebagian dari 15". Penutup: maskot asli owner + ajakan.
+Teks persis hasil/naskah-T-21-20261120-v2.json (SHA256 76277aedaa35d2b7686dd05fa2c35bcddce8cb6a2405961ff96a2607bcb75856), tidak diubah.
+Peta (tipe | jangkar | motif):
+1 cover    | pertanyaan 96 "Sertifikat halal gratis: usahamu masuk kriteria?" | segel besar
+2 angka    | "1,35 juta" 220                                                | 40 segel kecil (segel: slide 1 dan 2)
+3 daftar   | "Cek empat syarat ini"                                         | empat kotak centang emas
+4 isi      | "Daftarnya online lewat SiHalal"                                | alur ponsel > pendamping > dokumen
+5 cara     | "Cek daftar lengkapnya dulu"                                    | daftar periksa 15 butir (kotak centang: slide 3 dan 5)
+6 penutup  | "Masuk kriteria atau belum, baru pasti setelah 15 poin dicek."  | maskot di cakram + panel ajakan
+Gerak: CSS ringan sekali jalan (segel muncul, centang tergambar, butir terisi bergantian), teks diam, selesai sebelum 3 detik. Bukan loop; tidak mengaku standar Ale penuh.
+-->
+
+<!-- Slide 1 cover -->
+<section class="slide">
+  <p class="wm besar">auto<i>aja</i>.agency</p>
+  <svg class="abs muncul" style="left:430px; top:170px; transform-origin:center" width="560" height="560" viewBox="0 0 600 600" aria-hidden="true">
+    <g stroke="#FFFFFF" stroke-width="14" fill="#FFFFFF" stroke-linejoin="round">
+      <rect x="135" y="135" width="330" height="330" rx="60"/>
+      <rect x="135" y="135" width="330" height="330" rx="60" transform="rotate(30 300 300)"/>
+      <rect x="135" y="135" width="330" height="330" rx="60" transform="rotate(60 300 300)"/>
+    </g>
+    <g fill="#2B2C8C">
+      <rect x="135" y="135" width="330" height="330" rx="60"/>
+      <rect x="135" y="135" width="330" height="330" rx="60" transform="rotate(30 300 300)"/>
+      <rect x="135" y="135" width="330" height="330" rx="60" transform="rotate(60 300 300)"/>
+    </g>
+    <circle class="e" cx="300" cy="300" r="150" stroke-width="7" stroke-dasharray="3 22"/>
+    <circle class="d" cx="300" cy="300" r="98"/>
+    <path class="gambar" pathLength="1" d="M252 304 L288 340 L352 262" fill="none" stroke="#14155E" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <div class="spasi"></div>
+  <h1>Sertifikat halal <b>gratis:</b> usahamu masuk kriteria?</h1>
+  <div class="garis"></div>
+  <p class="isi" style="max-width:860px; margin-bottom:96px">Kuotanya 1,35 juta. Geser untuk cek syaratnya.</p>
+  <p class="no">1/6</p>
+</section>
+
+<!-- Slide 2 angka -->
+<section class="slide">
+  <p class="wm">auto<i>aja</i>.agency</p>
+  <h2 class="angka">1,35 juta</h2>
+  <div class="kuota" aria-hidden="true">
+    <svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg>
+    <svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg>
+    <svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg>
+    <svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg>
+    <svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg><svg viewBox="0 0 100 100"><use href="#segel"/></svg>
+  </div>
+  <p class="isi" style="margin-top:44px; color:var(--putih); max-width:936px">kuota sertifikat halal gratis yang dibuka BPJPH untuk usaha mikro dan kecil</p>
+  <p class="src" data-sumber data-kecil>BPJPH, Program SEHATI 2026</p>
+  <p class="no">2/6</p>
+</section>
+
+<!-- Slide 3 daftar -->
+<section class="slide">
+  <p class="wm">auto<i>aja</i>.agency</p>
+  <h2 style="margin-top:44px">Cek empat syarat ini</h2>
+  <div class="garis"></div>
+  <div class="syarat">
+    <div class="b">
+      <svg width="84" height="84" viewBox="0 0 84 84" aria-hidden="true"><rect class="e" x="5" y="5" width="74" height="74" rx="18" stroke-width="8"/><path class="e g1" pathLength="1" d="M24 44 L37 57 L61 28" stroke-width="10"/></svg>
+      <p>Punya NIB (Nomor Induk Berusaha) mikro atau kecil</p>
+    </div>
+    <div class="b">
+      <svg width="84" height="84" viewBox="0 0 84 84" aria-hidden="true"><rect class="e" x="5" y="5" width="74" height="74" rx="18" stroke-width="8"/><path class="e g2" pathLength="1" d="M24 44 L37 57 L61 28" stroke-width="10"/></svg>
+      <p>Omzet setahun maksimal Rp15 miliar</p>
+    </div>
+    <div class="b">
+      <svg width="84" height="84" viewBox="0 0 84 84" aria-hidden="true"><rect class="e" x="5" y="5" width="74" height="74" rx="18" stroke-width="8"/><path class="e g3" pathLength="1" d="M24 44 L37 57 L61 28" stroke-width="10"/></svg>
+      <p>Maksimal satu tempat produksi dan satu outlet</p>
+    </div>
+    <div class="b">
+      <svg width="84" height="84" viewBox="0 0 84 84" aria-hidden="true"><rect class="e" x="5" y="5" width="74" height="74" rx="18" stroke-width="8"/><path class="e g4" pathLength="1" d="M24 44 L37 57 L61 28" stroke-width="10"/></svg>
+      <p>Bahan sudah dipastikan halal, produksi sederhana</p>
+    </div>
+  </div>
+  <p class="src" data-sumber data-kecil>BPJPH, Program SEHATI 2026</p>
+  <p class="no">3/6</p>
+</section>
+
+<!-- Slide 4 isi: alur daftar -->
+<section class="slide">
+  <p class="wm">auto<i>aja</i>.agency</p>
+  <h2 style="margin-top:44px">Daftarnya online lewat <b>SiHalal</b></h2>
+  <div class="garis"></div>
+  <p class="isi" style="max-width:936px">Kamu menyatakan sendiri kehalalan produkmu di aplikasi, lalu pendamping proses produk halal memverifikasinya. Mulai dari ptsp.halal.go.id.</p>
+  <div class="spasi"></div>
+  <svg class="naik" width="936" height="360" viewBox="0 0 936 360" aria-hidden="true" style="flex:none; margin-bottom:76px">
+    <!-- ponsel -->
+    <rect class="n2" x="10" y="10" width="236" height="340" rx="38" stroke="#FFFFFF" stroke-width="7"/>
+    <path class="r" d="M96 36 H160" stroke-width="7"/>
+    <circle class="e" cx="68" cy="100" r="22" stroke-width="6"/>
+    <path class="r" d="M110 94 H206 M110 118 H170" stroke-width="9" style="opacity:.8"/>
+    <path class="r" d="M44 186 H210 M44 226 H180" stroke-width="10" style="opacity:.6"/>
+    <rect class="d" x="44" y="268" width="166" height="46" rx="23"/>
+    <!-- panah 1 -->
+    <path class="e" d="M268 180 H320 M302 160 L324 180 L302 200" stroke-width="9"/>
+    <!-- pendamping + kaca pembesar -->
+    <circle class="n2" cx="468" cy="112" r="52" stroke="#FFFFFF" stroke-width="7"/>
+    <path class="n2" d="M360 300 C360 220 408 190 468 190 C528 190 576 220 576 300 Z" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round"/>
+    <circle class="e" cx="568" cy="150" r="42" stroke-width="10"/>
+    <path class="e" d="M598 180 L628 212" stroke-width="14"/>
+    <path class="e" d="M550 152 L564 166 L588 136" stroke-width="9"/>
+    <!-- panah 2 -->
+    <path class="e" d="M650 180 H702 M684 160 L706 180 L684 200" stroke-width="9"/>
+    <!-- dokumen -->
+    <rect class="n2" x="728" y="30" width="198" height="300" rx="26" stroke="#FFFFFF" stroke-width="7"/>
+    <path class="r" d="M762 80 H892 M762 118 H860 M762 156 H880" stroke-width="10" style="opacity:.8"/>
+    <circle class="d" cx="827" cy="250" r="44"/>
+    <path class="gambar" pathLength="1" d="M806 252 L822 268 L850 232" fill="none" stroke="#14155E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <p class="src" data-sumber data-kecil>BPJPH, Program SEHATI 2026</p>
+  <p class="no">4/6</p>
+</section>
+
+<!-- Slide 5 cara: daftar periksa 15 butir -->
+<section class="slide">
+  <p class="wm">auto<i>aja</i>.agency</p>
+  <h2 style="margin-top:44px">Cek daftar lengkapnya <b>dulu</b></h2>
+  <div class="garis"></div>
+  <p class="isi" style="max-width:936px">Empat syarat tadi baru sebagian dari 15 kriteria. Buka bpjph.halal.go.id, cari artikel kriteria Program SEHATI 2026, lalu cocokkan 15 poinnya dengan usahamu.</p>
+  <div class="spasi"></div>
+  <svg width="936" height="372" viewBox="0 0 936 372" aria-hidden="true" style="flex:none; margin-bottom:92px">
+    <!-- kolom 1: empat terisi emas, satu kosong -->
+    <g class="muncul" style="animation-delay:.2s"><rect class="d" x="4" y="4" width="52" height="52" rx="13"/><path d="M17 31 L26 40 L43 20" fill="none" stroke="#14155E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path class="s" d="M84 30 H260" stroke-width="12"/></g>
+    <g class="muncul" style="animation-delay:.5s"><rect class="d" x="4" y="80" width="52" height="52" rx="13"/><path d="M17 107 L26 116 L43 96" fill="none" stroke="#14155E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path class="s" d="M84 106 H230" stroke-width="12"/></g>
+    <g class="muncul" style="animation-delay:.8s"><rect class="d" x="4" y="156" width="52" height="52" rx="13"/><path d="M17 183 L26 192 L43 172" fill="none" stroke="#14155E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path class="s" d="M84 182 H250" stroke-width="12"/></g>
+    <g class="muncul" style="animation-delay:1.1s"><rect class="d" x="4" y="232" width="52" height="52" rx="13"/><path d="M17 259 L26 268 L43 248" fill="none" stroke="#14155E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path class="s" d="M84 258 H220" stroke-width="12"/></g>
+    <g style="opacity:.55"><rect class="r" x="6" y="310" width="48" height="48" rx="12" stroke-width="5"/><path class="r" d="M84 334 H240" stroke-width="12"/></g>
+    <!-- kolom 2 -->
+    <g style="opacity:.55">
+      <rect class="r" x="318" y="6" width="48" height="48" rx="12" stroke-width="5"/><path class="r" d="M396 30 H570" stroke-width="12"/>
+      <rect class="r" x="318" y="82" width="48" height="48" rx="12" stroke-width="5"/><path class="r" d="M396 106 H540" stroke-width="12"/>
+      <rect class="r" x="318" y="158" width="48" height="48" rx="12" stroke-width="5"/><path class="r" d="M396 182 H560" stroke-width="12"/>
+      <rect class="r" x="318" y="234" width="48" height="48" rx="12" stroke-width="5"/><path class="r" d="M396 258 H530" stroke-width="12"/>
+      <rect class="r" x="318" y="310" width="48" height="48" rx="12" stroke-width="5"/><path class="r" d="M396 334 H550" stroke-width="12"/>
+    </g>
+    <!-- kolom 3 -->
+    <g style="opacity:.55">
+      <rect class="r" x="630" y="6" width="48" height="48" rx="12" stroke-width="5"/><path class="r" d="M708 30 H880" stroke-width="12"/>
+      <rect class="r" x="630" y="82" width="48" height="48" rx="12" stroke-width="5"/><path class="r" d="M708 106 H850" stroke-width="12"/>
+      <rect class="r" x="630" y="158" width="48" height="48" rx="12" stroke-width="5"/><path class="r" d="M708 182 H870" stroke-width="12"/>
+      <rect class="r" x="630" y="234" width="48" height="48" rx="12" stroke-width="5"/><path class="r" d="M708 258 H840" stroke-width="12"/>
+      <rect class="r" x="630" y="310" width="48" height="48" rx="12" stroke-width="5"/><path class="r" d="M708 334 H860" stroke-width="12"/>
+    </g>
+  </svg>
+  <p class="src" data-sumber data-kecil>BPJPH, Program SEHATI 2026</p>
+  <p class="no">5/6</p>
+</section>
+
+<!-- Slide 6 penutup -->
+<section class="slide">
+  <p class="wm besar">auto<i>aja</i>.agency</p>
+  <h2 style="margin-top:44px">Masuk kriteria atau belum, baru pasti setelah <b>15 poin</b> dicek.</h2>
+  <div class="garis"></div>
+  <div class="kotak"><p style="color:var(--putih)">Dari empat syarat tadi, mana yang sudah kamu punya? Tulis di komentar.</p></div>
+  <div class="spasi"></div>
+  <div style="flex:none; display:flex; align-items:center; gap:32px; margin-bottom:84px">
+    <div class="naik" style="position:relative; width:320px; height:320px; flex:none">
+      <div style="position:absolute; left:0; top:0; width:320px; height:320px; border-radius:50%; background:var(--navy2)"></div>
+      <img src="../../../masuk/autoaja-aset/mascot_original_V2-removebg-preview.png" alt="" width="320" height="320" style="position:absolute; left:0; top:0; clip-path:inset(16px 0 0 16px)">
+    </div>
+    <div class="kotak emas" style="flex:1"><p>Follow atau repost postingan ini biar yang lain tau juga!</p></div>
+  </div>
+  <p class="no">6/6</p>
+</section>
+
+</body>
+</html>

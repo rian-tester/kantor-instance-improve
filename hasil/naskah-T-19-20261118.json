@@ -1,0 +1,38 @@
+{
+  "brand": "late30_studio",
+  "caption": "Satu video gameplay bisa jadi game yang bisa dimainkan di browser lewat repo video-to-game (MIT, 626 bintang di GitHub, dibaca 17/11/2026). Butuh agen coding seperti Claude Code dan API key fal yang ada biayanya, jadi cek biayanya dulu. Follow atau repost postingan ini biar yang lain tau juga! #gamedev #indiegame #claudecode #opensource #late30studio",
+  "slide": [
+    {
+      "teks": ["VIDEO GAMEPLAY", "GAME YANG BISA DIMAINKAN"],
+      "sumber": ""
+    },
+    {
+      "teks": ["video-to-game", "626 bintang di GitHub", "Lisensi MIT", "GitHub, dibaca 17/11/2026"],
+      "sumber": "GitHub, dibaca 17/11/2026"
+    },
+    {
+      "teks": ["BUKAN APLIKASI", "SKILL untuk agen coding", "kemampuan tambahan buat Claude Code"],
+      "sumber": ""
+    },
+    {
+      "teks": ["2 PERINTAH DI TERMINAL", "terminal = tempat mengetik perintah", "claude plugin marketplace add lovisdotio/video-to-game", "claude plugin install video-to-game@video-to-game"],
+      "sumber": ""
+    },
+    {
+      "teks": ["API KEY FAL", "kunci akses layanan pembuat aset", "ADA BIAYANYA"],
+      "sumber": ""
+    },
+    {
+      "teks": ["Turn gameplay.mp4 into a playable browser game with the video-to-game skill.", "GAMBAR", "MODEL 3D", "SUARA"],
+      "sumber": ""
+    },
+    {
+      "teks": ["SEKARANG KAMU BISA BIKIN VIDEO GAME DARI VIDEO", "contoh dari galeri repo", "github.com/lovisdotio/video-to-game, MIT"],
+      "sumber": "github.com/lovisdotio/video-to-game, MIT"
+    },
+    {
+      "teks": ["late30_studio", "FOLLOW ATAU REPOST POSTINGAN INI BIAR YANG LAIN TAU JUGA!"],
+      "sumber": ""
+    }
+  ]
+}

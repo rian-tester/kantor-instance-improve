@@ -1,0 +1,10 @@
+Naikin harga tiga puluh persen, untungmu cuma dua puluh tiga persen.
+Contoh hitungan: modal seratus ribu, dijual seratus tiga puluh ribu.
+Untung kotornya tiga puluh ribu, cuma dua puluh tiga persen dari harga jual.
+Markup itu untung dibagi modal. Margin itu untung dibagi harga jual.
+Pembaginya beda, jadi hasilnya beda.
+Mau margin tiga puluh persen? Bagi modal dengan nol koma tujuh, yaitu satu dikurangi nol koma tiga. Hasilnya sekitar seratus empat puluh tiga ribu.
+Contoh: toko online memotong dua puluh persen dari harga jual. Mau terima bersih seratus tiga puluh ribu?
+Bagi dengan nol koma delapan, bukan ditambah dua puluh persen.
+Coba hitung satu produkmu: harga dikurangi modal, dibagi harga, itu marginmu.
+Follow atau repost postingan ini biar yang lain tau juga!

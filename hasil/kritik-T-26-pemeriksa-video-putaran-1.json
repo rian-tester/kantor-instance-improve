@@ -1,0 +1,41 @@
+{
+  "task": "T-26",
+  "pemeriksa": "pemeriksa-video",
+  "putaran": 1,
+  "maksimal_putaran": 3,
+  "diperiksa": {
+    "berkas": ["hasil/video-T-26-20261123.mp4 (tidak dibuka, tak ada alat putar; angka teknis dari cek-hasil)", "hasil/video-T-26-20261123-f30.png", "-f130", "-f300", "-f470", "-f540", "-f760", "-f900", "-f1100", "-f1330", "video/src/T26.tsx", "video/naskah-T-26.json", "hasil/naskah-T-26-20261123-v2.md", "hasil/satpam-T-26-20261123-v2-putaran2.md", "brand/standar-reels.md", "hasil/2026-11-20-analisis-demo-blender-mcp-T26.md", "sosmed/terbit/20261123-late30-blender-mcp-reels.json"],
+    "revisi": "render hasil/video-T-26-20261123.mp4 (46,83 dtk) dan naskah beku v2",
+    "laporan": "hasil/pemeriksa-video-T-26-20261123.md"
+  },
+  "cakupan": "Frame diam, kode komposisi, naskah, waktu VO dari props. TIDAK dinilai: audio, gerak asli/transisi di MP4, 5 cut di dalam demo, lembar kontak 360 px.",
+  "skor": {
+    "cerita_payoff": {"skor": 4, "alasan": "Urutan jelas, payoff demo asli Ahuja ada; revisi di demo tak tampak dan bukti nyata baru di dtk 22,5."},
+    "hook": {"skor": 4, "alasan": "Janji 1 kalimat, tampil frame 0, tanpa logo; kabin awal gambar sendiri tanpa label."},
+    "ritme": {"skor": 3, "alasan": "Dari kode: adegan 7 diam 4,5 dtk, adegan 4 perintah ke-2 lengkap hanya 0,3 dtk. Kehalusan gerak belum dinilai."},
+    "transisi": {"skor": null, "alasan": "Belum dinilai: tidak ada rangkaian frame atau putar MP4; pan demo dan 5 cut belum dilihat."},
+    "kebaca_hp": {"skor": 3, "alasan": "Kredit dan sumber 30-32 px pudar, jendela demo bocor ke zona kanan IG, kosong 380-460 px di adegan 4 dan 5, isi chat demo tak terbaca."},
+    "fakta": {"skor": 4, "alasan": "Cocok naskah beku dan README, tak ada klaim kecepatan, kredit dan Meshy berbayar tampil. Syarat dan peringatan keamanan hanya di caption."},
+    "sinkron_vo_adegan": {"skor": 3, "alasan": "Adegan 7 meleset 1,3-2,8 dtk dari VO, revisi adegan 6 tak tampak, adegan 4 mepet."},
+    "audio": {"skor": null, "alasan": "Belum dinilai: tidak bisa mendengar."}
+  },
+  "masalah": [
+    {"id": "M1", "berat": "sedang", "lokasi": "Adegan 4, frame 478-487 (f470 masih 'insta'); T26.tsx baris 133-134", "kutipan": "n2 interpolate t [56, 92]", "perbaikan": "Selesaikan ketikan lebih awal (n1 t 8-34, n2 t 40-66) dan tahan >=45 frame, atau geser batas adegan."},
+    {"id": "M2", "berat": "sedang", "lokasi": "Adegan 6, t 176-270 (frame 842-936)", "kutipan": "VO: lalu diminta revisi lewat chat", "perbaikan": "Pan balik ke chat di t~205-215 dan tahan sampai VO selesai, atau ubah kalimat (naskah baru + Satpam)."},
+    {"id": "M3", "berat": "sedang", "lokasi": "Adegan 7, frame 1034 (kartu Meshy) dan 1078 (stempel); T26.tsx baris 232-233; f1100", "kutipan": "b = sp(t, 52, 18); stempel = sp(t, 96, 12)", "perbaikan": "b d~130, stempel d~150 (VO Meshy mulai frame 1118); isi gerak di t 108-130."},
+    {"id": "M4", "berat": "sedang", "lokasi": "Adegan 6 (kredit 30 px), adegan 8 (KREDIT 31 px), adegan 2 (sumber 32 px)", "kutipan": "Demo: Siddharth Ahuja / cuplikan demo dari pembuat repo (versi lama)", "perbaikan": "Naikkan ke >=36 px, warna krem."},
+    {"id": "M5", "berat": "sedang", "lokasi": "Semua adegan, Cap T19.tsx baris 402 (y 1580-1705)", "kutipan": "bottom: 215", "perbaikan": "Naikkan caption burn-in ke bottom >=330 px atau owner putuskan tetap seperti T-19."},
+    {"id": "M6", "berat": "ringan", "lokasi": "Adegan 4, y 1180-1560", "kutipan": "dua perintah di terminal", "perbaikan": "Tambah baris 'butuh: uv, Blender 3.0+, Python 3.10+' 36 px (sumber README)."},
+    {"id": "M7", "berat": "ringan", "lokasi": "Adegan 6, jendela demo 936 px, chip kanan x~985", "perbaikan": "Kecilkan ke 868 px atau geser chip kiri."},
+    {"id": "M8", "berat": "ringan", "lokasi": "Adegan 5, y 1100-1560; frame 572-640 tak ada bukti", "perbaikan": "Perkecil node atau besarkan isi; sediakan f600 dan f640 baru."},
+    {"id": "M9", "berat": "ringan", "lokasi": "Adegan 1, f30", "perbaikan": "Label kabin gambar sendiri 'ilustrasi'."},
+    {"id": "M10", "berat": "ringan", "lokasi": "Adegan 6 label", "perbaikan": "Tambah '(dipotong)' karena demo 9,7 dtk adalah sesi panjang yang disunting."},
+    {"id": "M11", "berat": "ringan", "lokasi": "Adegan 7, f1100", "kutipan": "BERBAYAR menyentuh 'pembuat model 3D'", "perbaikan": "Geser stempel ke kanan 20-40 px."},
+    {"id": "M12", "berat": "ringan", "lokasi": "Adegan 8 vs tabel naskah", "kutipan": "Kembali ke kubus awal... loop ke adegan 1", "perbaikan": "Samakan naskah dengan hasil, atau render loop."},
+    {"id": "M13", "berat": "keputusan owner", "lokasi": "Adegan 6, seluruh demo Ahuja", "kutipan": "Owner OK pakai (20/11/2026). Lisensi MIT repo tidak otomatis mencakup video ini", "perbaikan": "Tulis di Keputusan kamu bahwa izin hanya lisan dan ada risiko klaim hak cipta; cadangan ada; sebaiknya minta izin Ahuja."}
+  ],
+  "tidak_bisa_dinilai": ["audio dan lafal", "gerak dan transisi di MP4", "efek 5 cut di dalam demo", "lembar kontak 360 px", "kesamaan MP4 dengan frame PNG"],
+  "lolos": false,
+  "verdik": "BELUM LOLOS",
+  "catatan": "Skor tidak dinaikkan sendiri. Putaran 2 setelah M1-M5 dengan frame baru. Keputusan tayang dan izin demo tetap di owner."
+}

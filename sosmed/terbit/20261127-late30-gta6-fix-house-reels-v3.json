@@ -1,0 +1,10 @@
+{
+  "judul": "4 trik desain game dari perbaiki rumah GTA VI (reels, v3)",
+  "caption": "Perbaiki rumah di GTA VI ternyata menyimpan empat trik desain yang bisa kamu tiru: satu aksi satu tombol, hadiah beda tiap langkah, pilihan kecil seperti warna cat, dan deadline yang lunak. Urutan perbaikan dan deadline jemput Lucia di sini menurut video IGN (sumber tunggal, belum dikonfirmasi Rockstar), sedangkan empat triknya pembacaan kami. Klip: IGN (YouTube @IGN). Game: GTA VI, Rockstar Games. Follow atau repost postingan ini biar yang lain tau juga! #gta6 #gamedev #desaingame #indiegame #late30studio",
+  "media": ["hasil/video-T-29-20261127-v3.mp4"],
+  "akun": ["instagram:@late30_studio"],
+  "waktu": "2026-11-27 19:00",
+  "task": "T-29",
+  "labelAI": true,
+  "catatan": "Pengganti rencana v2 (20261127-late30-gta6-fix-house-reels) atas permintaan owner 21/11; v2 sudah dibatalkan owner di Repliz. v3 = v2 + label kecil dinaikkan + label 'contoh hadiah: pembacaan late30' di adegan 4. Reels 48,1 dtk, 1080x1920, 30 fps, -14,18 LUFS, peak -3,88 dBTP (video/cek-hasil.mjs). Klip IGN dipakai atas izin owner 20/11 (video dari kanal YouTube IGN); risiko klaim hak cipta Rockstar/IGN tetap, kredit tampil di tiap adegan berklip dan penutup. Fakta mekanik sumber tunggal IGN, semua berlabel 'menurut IGN'; empat trik = pembacaan late30. Suara digenerate AI (ElevenLabs lewat fal), jadi labelAI true. Pemeriksa video: hasil/pemeriksa-video-T-29-20261127-putaran2.md (putaran 2, lolos dengan catatan; v3 belum diperiksa ulang). BELUM DINILAI manusia: audio/lafal ('ai-ji-en', 'fixer-upper', 'Lucia') dan gerak loop klip. Tonton dan dengarkan dulu sebelum setuju. Usulan 19.00 WIB hari tayang."
+}

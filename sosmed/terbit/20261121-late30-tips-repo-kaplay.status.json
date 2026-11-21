@@ -1,0 +1,56 @@
+{
+ "status": "terjadwal",
+ "sidik": "2afb1ba27fbae1d032fffc0217dd1096d6b95c72d42337b27ae2d6b14a03c32e",
+ "disetujui": "2026-11-17T10:06:11.650Z",
+ "waktuTayang": "2026-11-21T12:00:00.000Z",
+ "dimajuin": false,
+ "token": "cd2be72100d4a45b1f17afcebf829e3f6bd8",
+ "media": [
+  {
+   "file": "hasil/carousel-T-22-20261121-v3/slide-01.png",
+   "sha": "4dbc73554cd237dd14f9d10d68eea9c722f137be8933151f2efe2a727c51e8fe",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/cd2be72100d4a45b1f17afcebf829e3f6bd8/1.png"
+  },
+  {
+   "file": "hasil/carousel-T-22-20261121-v3/slide-02.png",
+   "sha": "7be829d7213dfba69ab071ba13f454a7c97517f5d649fc31457cfe4a69c71fc0",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/cd2be72100d4a45b1f17afcebf829e3f6bd8/2.png"
+  },
+  {
+   "file": "hasil/carousel-T-22-20261121-v3/slide-03.png",
+   "sha": "bb746f46f2ce7dbdd18da0db6b0737a8dadbbd195da5b7c9180133a2daa496e1",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/cd2be72100d4a45b1f17afcebf829e3f6bd8/3.png"
+  },
+  {
+   "file": "hasil/carousel-T-22-20261121-v3/slide-04.png",
+   "sha": "2b58ae36598ccbddaede161eee42879c181dd38065ce277b17d6deab12c8dcf9",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/cd2be72100d4a45b1f17afcebf829e3f6bd8/4.png"
+  },
+  {
+   "file": "hasil/carousel-T-22-20261121-v3/slide-05.png",
+   "sha": "9ee7ae343f0604a8e7d4aeb8221e19c4b3f8360bb1fcb5e0f6256feca4ffa46c",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/cd2be72100d4a45b1f17afcebf829e3f6bd8/5.png"
+  },
+  {
+   "file": "hasil/carousel-T-22-20261121-v3/slide-06.png",
+   "sha": "724e4ca5141c4a84db023ad43e1951fdc2d97ec0e284606839db0f9318eec142",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/cd2be72100d4a45b1f17afcebf829e3f6bd8/6.png"
+  }
+ ],
+ "jadwal": [
+  {
+   "akunId": "6af0288bfc43f81b786740b4",
+   "platform": "instagram",
+   "username": "late30_studio",
+   "scheduleId": "6afc27137dbdee5939af62d9",
+   "status": "terjadwal"
+  }
+ ],
+ "diperbarui": "2026-11-17T10:06:11.944Z"
+}

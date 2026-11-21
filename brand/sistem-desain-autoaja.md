@@ -21,6 +21,7 @@ Kartu pengetahuan navy yang tenang dan tegas, bahasa UMKM sehari-hari. Tujuan en
 ## Font
 Satu keluarga: Liberation Sans lokal (Regular, Bold) lewat @font-face local(). Font asli feed belum diketahui; pengganti.
 Empat ukuran: 420 (angka jangkar), 96 (judul), 56 (isi, wordmark besar), 36 (label, wordmark, nomor). Judul bold, letter-spacing -3, line-height 1, balance; isi pretty.
+Pelajaran T-21 (2026-11-17): ukuran yang dipakai carousel T-21 sebenarnya 220 (angka jangkar, "1,35 juta" satu baris), 96 (judul), 48 (isi), 36 (wordmark, nomor, label sumber). Pakai set ini bila angka berupa kata panjang; 420/56 untuk angka pendek. Pelat logo asli (horizontal-trans-crop-logo.png): pelat putih 400x120 radius 28, logo 336 px, kiri atas x72 y72, tanpa titik samar (clip bawah 1 px). Wordmark teks di cover/penutup hanya span transparan di atas pelat.
 
 ## Tipe slide dan jangkar
 | Tipe | Jangkar | Susunan |

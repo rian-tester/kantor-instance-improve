@@ -1,0 +1,226 @@
+{
+  "jumlah_slide": 7,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 28,
+      "teks_render": "late30_studio\n\nKenapa angin di Ghost of Tsushima nunjukin arah?\n\nAngin awalnya bukan fitur navigasi. Pembuatnya bilang kamu boleh gak mengikutinya, dan timnya melanjutkannya di Ghost of Yōtei.\n\n1/7",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 38,
+      "teks_render": "late30_studio\n\nAwalnya angin bukan buat menunjuk arah\n\nKata Matt Vainio, artis efek visual di Sucker Punch, awalnya tim gak berniat bikin sistem angin di dunia game ini jadi penunjuk arah.\n\nPlayStation Blog, Matt Vainio, 12 Jan 2021\n\n2/7",
+      "sumber": [
+        {
+          "teks": "PlayStation Blog, Matt Vainio, 12 Jan 2021",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 45,
+      "teks_render": "late30_studio\n\nLalu Jason Connell bertanya\n\nLalu art director Jason Connell nanya ke Matt Vainio dan seorang engineer: bisa gak partikel (butiran kecil yang melayang di udara) jadi penunjuk arah buat quest, alias misi yang lagi kamu kejar?\n\nPlayStation Blog, Matt Vainio, 12 Jan 2021\n\n3/7",
+      "sumber": [
+        {
+          "teks": "PlayStation Blog, Matt Vainio, 12 Jan 2021",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 42,
+      "teks_render": "late30_studio\n\nKe mana mata pemain melihat?\nIkon dan kompas: mata ke layar\nAngin: mata ke dunia\n\nJason Connell bilang banyak orang cuma menatap kompas atau ikon. Angin dipakai supaya kamu tetap di dunia game.\n\nGame Informer, Jason Connell, 20 Mei 2021\n\n4/7",
+      "sumber": [
+        {
+          "teks": "Game Informer, Jason Connell, 20 Mei 2021",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 5,
+      "kata": 34,
+      "teks_render": "late30_studio\n\nBentuk partikelnya ikut tempat\n\nDi lapangan angin membawa bulu pampas (rumput berbulu halus) dan rumput, di hutan membawa daun, dan di area terbakar membawa abu.\n\nPlayStation Blog, Matt Vainio, 12 Jan 2021\n\n5/7",
+      "sumber": [
+        {
+          "teks": "PlayStation Blog, Matt Vainio, 12 Jan 2021",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 6,
+      "kata": 31,
+      "teks_render": "late30_studio\n\nAngin menunjuk, kamu yang cari jalan\n\nAngin menunjuk lurus ke tujuan, dan jalannya kamu cari sendiri. Jadi angin memberi arah, bukan rute.\n\nPlayStation Blog, Matt Vainio, 12 Jan 2021\n\n6/7",
+      "sumber": [
+        {
+          "teks": "PlayStation Blog, Matt Vainio, 12 Jan 2021",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 7,
+      "kata": 43,
+      "teks_render": "late30_studio\n\nAngin cuma petunjuk, boleh kamu abaikan\n\nKata Nate Fox dari Sucker Punch, angin memang menunjukkan arah, tapi kamu bebas gak mengikutinya. Timnya melanjutkan itu di Yōtei.\nGame apa yang pernah menuntun kamu lewat petunjuk halus?\n\nCOGconnected, Nate Fox, 24 Jul 2025\n\n7/7",
+      "sumber": [
+        {
+          "teks": "COGconnected, Nate Fox, 24 Jul 2025",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 5,
+      "gerak": false,
+      "strip": "strip-05.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 6,
+      "gerak": false,
+      "strip": "strip-06.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 7,
+      "gerak": false,
+      "strip": "strip-07.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "59ce38b6e2d36e3a90a37e9d789a68e4f8fa14108e274cdbb9134e05fc249c11",
+    "hp-01.png": "9395e753fbaf1eb202e5c505830f16edcf3b39b7b1b52d457b2baae078a9f095",
+    "hp-02.png": "a9fb45a2cecf22f4b81a7ae73059bf71b4961f6b11fdfe3e427fb8fd0d2fed19",
+    "hp-03.png": "941741a85c4175f9b2e997da963337c997b60b5167bc00ab5e96cf45fb38ee7f",
+    "hp-04.png": "4bb08d08f1c8e974861ebda4e33bdb6d957e505a51941e36504fe7e456c202cc",
+    "hp-05.png": "34b8f100da1125544bc7a9afbce4e6c3a60c68ae96974c5e74539a06e77a9719",
+    "hp-06.png": "e437b8ad49db6714782f3785d8bdddec2f918fae195481f830a6e12576dc7db7",
+    "hp-07.png": "705df382d3b573d7d5c89668732523de86aee7ace32cfc64287c19738abea033",
+    "kontak.png": "793573f5ac06bf425b8f90af063c73dfc094ced888935fff0a794264c391d967",
+    "slide-01.png": "5b1068720bcde7d4303d7d6e1c4b18cd57223fc3020a63b2e6ed7dbb2ad4bebe",
+    "slide-02.png": "6b6bf2d0e0cf81783c08c46f5fe3fd5ab38c7f9e28666d4ebf203e1e635e192a",
+    "slide-03.png": "244f143c505e69c3bf82acdd23f05ab4a67a136169d340fc9ad6f10fbb88cd2d",
+    "slide-04.png": "e2463366cef3cf609c0d6e4388408eb388a04a3169a677c2b59e58bf281e882c",
+    "slide-05.png": "1cff7d1a4eb2d1eaaa840ea1f6140cf8147524d0283db25a4f4dd1d5d71966f5",
+    "slide-06.png": "3a436921965d0c025a44ddeea320aa1e75b5c348d9347a7888300e5a25e3f075",
+    "slide-07.png": "aa15c209b00ab0ee8e99975c057c934dcad92eca69408f39954599e183e358f4",
+    "strip-01.png": "a6cc184568ed0c2bc493a24f7167cf23d7b8ea72d433f522297602edae8fb458",
+    "strip-02.png": "ac59bbb4baa049c5b51be82390b61ada15f041c4a99349a19c183d7bc239c731",
+    "strip-03.png": "fa13dcc257d5d8cf4dad7642603c351da80eb7dc91da20689da678eae8aef930",
+    "strip-04.png": "82e9d81fded43dc56db224f1ce453298c16385ae6557c16d825a74cb61c53d3c",
+    "strip-05.png": "e36e617e095ce197f59e6a816cb0b99c0ede64b0312d9f0a0434624faa2b192b",
+    "strip-06.png": "957466054313efb25eb2213be31b149e2835d106de3044c5edc5028696af1677",
+    "strip-07.png": "177f0baa5435689d232da2673006ca482459c30b16d53944e25e9807f0850e67"
+  },
+  "total_temuan": 0
+}

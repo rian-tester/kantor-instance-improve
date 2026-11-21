@@ -1,0 +1,58 @@
+{
+ "status": "tayang",
+ "sidik": "e34377f8404f09cbe2cb25454bc1e9cae9efb43e6c1ec069502b579239399355",
+ "disetujui": "2026-11-17T10:06:05.154Z",
+ "waktuTayang": "2026-11-20T12:00:00.000Z",
+ "dimajuin": false,
+ "token": "d7fdfee86951be359281d55616682b7306e0",
+ "media": [
+  {
+   "file": "hasil/carousel-T-21-20261120-v3/slide-01.png",
+   "sha": "0c8f50655a361e925a9f8e96e6dc7ffecb61b6c933297cb91e8b9c6023d8a09e",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/d7fdfee86951be359281d55616682b7306e0/1.png"
+  },
+  {
+   "file": "hasil/carousel-T-21-20261120-v3/slide-02.png",
+   "sha": "8a7565317c698a09ce7ac1f3b64ac531b75e596e21cac0247d62fd472266407e",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/d7fdfee86951be359281d55616682b7306e0/2.png"
+  },
+  {
+   "file": "hasil/carousel-T-21-20261120-v3/slide-03.png",
+   "sha": "1986a1e009d9a161857d2cf01bcea84e6bb49b8e90aa41a28934952cadaaf7e9",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/d7fdfee86951be359281d55616682b7306e0/3.png"
+  },
+  {
+   "file": "hasil/carousel-T-21-20261120-v3/slide-04.png",
+   "sha": "c69248b80da99e1f2aabfb417f2272b7fa7cb8ee7c6a925a1dff3df5c2d74010",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/d7fdfee86951be359281d55616682b7306e0/4.png"
+  },
+  {
+   "file": "hasil/carousel-T-21-20261120-v3/slide-05.png",
+   "sha": "a5ccdc17251adf5fd2cba35244ac925e715b7746587d5487a6cec067ab72fb49",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/d7fdfee86951be359281d55616682b7306e0/5.png"
+  },
+  {
+   "file": "hasil/carousel-T-21-20261120-v3/slide-06.png",
+   "sha": "4a1afc21f99096b808c6f2a0c916a3529af596bc595baf58acdddffdda3acddf",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/d7fdfee86951be359281d55616682b7306e0/6.png"
+  }
+ ],
+ "jadwal": [
+  {
+   "akunId": "6af02863fc43f81b7867405e",
+   "platform": "instagram",
+   "username": "autoaja.agency",
+   "scheduleId": "6afc270e3a2dd8aca9174029",
+   "status": "tayang",
+   "postId": "17920235484496760",
+   "tayangPada": "2026-11-20T12:16:19.079Z"
+  }
+ ],
+ "diperbarui": "2026-11-20T12:16:19.080Z"
+}

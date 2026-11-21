@@ -1,0 +1,221 @@
+{
+  "jumlah_slide": 7,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 18,
+      "teks_render": "late30_studio\n\nUnity 7 gak bawa bahasa baru, kata Unity\n\nEmpat rencana Unity 7, dan kapan Preview-nya keluar.\n\n1/7",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 28,
+      "teks_render": "late30_studio\n\nGak ada bahasa baru\n\nKata CEO Unity, Unity 7 adalah “direct continuation of Unity 6”, lanjutan langsung, dengan “no new language to learn”.\n\nUnity blog, 21/7/2026\n\n2/7",
+      "sumber": [
+        {
+          "teks": "Unity blog, 21/7/2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 30,
+      "teks_render": "late30_studio\n\nRencananya C# 14, .NET 10\n\nMenurut Unity, Unity 7 akan memakai .NET 10 dan C# 14. .NET itu platform berisi runtime, pustaka, kompiler, dan alat.\n\nUnity blog, 21/7/2026\n\n3/7",
+      "sumber": [
+        {
+          "teks": "Unity blog, 21/7/2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 35,
+      "teks_render": "late30_studio\n\nReload-nya dijanjikan lebih ringan\n\nReload itu memuat ulang kode setelah kamu edit. Menurut Unity, nantinya hanya yang perlu dimuat ulang.\n\nSekarang: seluruh domain dimuat ulang\nRencana Unity: hanya yang perlu\n\nUnity blog, 21/7/2026\n\n4/7",
+      "sumber": [
+        {
+          "teks": "Unity blog, 21/7/2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 5,
+      "kata": 24,
+      "teks_render": "late30_studio\n\nTanpa breaking changes\n\nBreaking changes itu perubahan yang bikin proyek lama gak jalan. Menurut Unity, Unity 7 gak membawanya.\n\nUnity blog, 21/7/2026\n\n5/7",
+      "sumber": [
+        {
+          "teks": "Unity blog, 21/7/2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 6,
+      "kata": 37,
+      "teks_render": "late30_studio\n\nPreview Desember, rilis penuh Q1\n\nMenurut Unity, Preview keluar Desember. Rilis penuh ditargetkan kuartal pertama tahun depan. Fitur dan jadwal bisa berubah tanpa pemberitahuan.\n\nDesember: Preview,\nQ1: rilis penuh,\njadwal bisa berubah\n\nUnity blog, 21/7/2026\n\n6/7",
+      "sumber": [
+        {
+          "teks": "Unity blog, 21/7/2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 7,
+      "kata": 33,
+      "teks_render": "late30_studio\n\nSampai Preview keluar, ini masih janji\n\nTanpa bahasa baru dan tanpa breaking changes: itu pernyataan Unity, belum kami uji sendiri. Buktinya baru ada saat Preview keluar.\nKamu pakai Unity versi berapa?\n\n7/7",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 5,
+      "gerak": false,
+      "strip": "strip-05.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 6,
+      "gerak": false,
+      "strip": "strip-06.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 7,
+      "gerak": false,
+      "strip": "strip-07.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "2c46fea324809e3ef93856047e8d070198376d44c93ce98803a15d151d03ae61",
+    "hp-01.png": "db5761eef3a782d0f65d2b7cee69c96de21e13ecc8b2ba301374d7fb38f24a7b",
+    "hp-02.png": "2a245462924b5e0198e6a4920e12086eee13cf4d4ec5774b109db1a24eb51da1",
+    "hp-03.png": "213afed31bb00a7115052ab1cd078039c87ed6f641608bed7ab9dc697375d260",
+    "hp-04.png": "37bbd66d84221d4060a31094a70ffe4da744cb6d4bf76b168dd5ab5879771baf",
+    "hp-05.png": "5d6214fb6f2b803138fe6927d5858d446acca96d27d61dd02513049bdc0556c4",
+    "hp-06.png": "e4a7108769df3e51a400f3b952778894dbc726a4bf3914db5d02df0ef0e5f59e",
+    "hp-07.png": "eff04346ad15f0b0a4547717eed73a1dfad2859862caa3949aa4d7882ec73682",
+    "kontak.png": "ddda59d9c26554675e9558d7a9ae5a5c56f1a85354e453a7b4f6b4b83923cbae",
+    "slide-01.png": "675040ef073dda8e654262661db685de90b88e784a1050372e779a35e7239709",
+    "slide-02.png": "c807b860981534d8c8c34e137524091d4677e8f6939f0fc0aa15c894806be3a8",
+    "slide-03.png": "ee58b376788d67977f95490eafee2840cfac06fa5d6c7f041e325cbc9b2b9108",
+    "slide-04.png": "e9b6ad45b23831a5bfc4308f99f9286702ec76d975a97df33f6ac36cd3fea637",
+    "slide-05.png": "e0caff22a2d2dd1cf834e232af7d2ab9091cc42d910bc0784051a8c585f4a242",
+    "slide-06.png": "c3b094dcd6d2d72b8dfb485ff356cc8c0c404127fdc91091bc9d148f51fed76f",
+    "slide-07.png": "39b283cd922c9246c8cbebd2e5ea25652f89b43e3062a7325482ae3a2a697bb8",
+    "strip-01.png": "61b458e7ac3f59026e2be60498bbe550c2a79afdf5804796e480b562955b993b",
+    "strip-02.png": "83e6e73f5970c7fdb44fb01e55f6bb8e1e38ac26dd5363eacbbf8567a7b5d34a",
+    "strip-03.png": "b7ddf0fa53aeeedd9338ef0f5de5b69afc6b64fd342c336fc9a02f21ab33d4ff",
+    "strip-04.png": "03bdfb48d01e9187b6dc7b8dd048775d5e34e243ecc8a0169671ba4b0e09cf78",
+    "strip-05.png": "597f477d19c0aee94ee9882ec9c63a25b34e8502cd2f2500f3591b10e448c10d",
+    "strip-06.png": "ebb59178575a6e326557095fd19e82a21a756f5816e16d7bfba1de737f065363",
+    "strip-07.png": "7b715929fc4bb1d1979975c37dffb0a99b87ca2bba6b5259777e66bdb924b578"
+  },
+  "total_temuan": 0
+}

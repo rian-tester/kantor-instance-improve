@@ -3,8 +3,8 @@ kode: T-08
 judul: Produksi harian sosmed (autoaja & late30 selang-seling)
 divisi: sosmed
 pegang: sari
-status: jalan
-update: 2026-11-11
+status: beres
+update: 2026-11-21
 ---
 
 ## Tujuan
@@ -17,6 +17,10 @@ Tiap pagi (detak 03.00–09.00 WIB) Sari menyiapkan 1 carousel untuk tayang mala
 - **Topik dipilih Sari sendiri** dari tema tetap, tanpa tanya owner. Owner menilai hasil akhirnya di Konten.
   - autoaja: engagement (bukan jualan, tanpa harga/produk): tips UMKM, program pemerintah (wajib bersumber), tips social media management, tips prompt. Jangan ulang topik 5 postingan terakhir.
   - late30: game dan 3D (hook gaya kejutan, bukan proses teknis kering). Cadangan ide: BANK-IDE.md (K3 Alien: Isolation, K4 suara Mark of the Ninja).
+- **Arah baru (owner 17/11): rasio late30 = 1 konten mekanik game : 4+ konten "tips repo".** Tips repo = bahas repo GitHub populer buat orang umum (baca README, buka terminal, `cd` + `npm install` sesuai README, ringkasan "sekarang kamu bisa ..."). Penutup BUKAN lagi prompt pesan, tapi ajakan follow/repost ("Follow atau repost postingan ini biar yang lain tau juga!"). Autoaja ikut alur yang sama tapi isinya tips UMKM unik (sumber pembiayaan, ide bisnis), BUKAN repo. **Aturan owner 17/11: JANGAN PERNAH pakai fal untuk bikin video (gambar bergerak).** Video tips repo dibikin dengan Remotion (aset sendiri, GIF dari repo/owner, atau video relevan yang di-download dengan lisensi/atribusi jelas). Suara (VO) lewat fal tetap boleh, owner mengizinkan untuk T-19 (cek harga dan batas belanja dulu). Tips repo berikutnya usahakan reels dengan konsep sama; owner akan memberi skill video analyzer. Isi repo harus dari README asli, jangan ngarang langkah. Contoh pertama: T-19 (late30 video-to-game), T-18 (autoaja).
+- **Standar reels (owner 20/11):** tiap reels (late30 dan autoaja) mengikuti `brand/standar-reels.md` (benchmark T-19 video-to-game) dan naskahnya wajib melampirkan tabel "Kebutuhan aset" (video/GIF/rekaman yang dibutuhkan, sumber, lisensi, siapa yang nyediain, cadangan) sebelum Satpam.
+- **Setuju di Konten = beres (owner 20/11):** task produksi harian langsung `beres` begitu rencana posting disetujui/terjadwal (cek `repliz.mjs rencana`), meski pertanyaan sampingan di "Keputusan kamu" belum terjawab. Sisanya jadi catatan di "Berikutnya", bukan alasan tetap `nunggu-kamu`. Revisi/batal dari owner tetap bukan beres.
+- **Standar ide usaha (owner 20/11):** konten autoaja bertema ide usaha/peluang niche mengikuti `brand/standar-ide-usaha.md` (benchmark T-23): potensi niche, hitung biaya modal, rumus balik modal (tanpa janji untung), langkah hari ini, tempat mulai. Semua bersumber atau berlabel perkiraan.
 - Alur tiap konten: ikut skill carousel (Penulis, cek bahasa, Satpam, Desainer, Kritikus). Pakai sistem desain yang sudah disetujui tiap akun.
 - **Batas Kritikus: maks 3 putaran.** Belum lolos setelah itu: tetap serahkan versi terbaik beserta catatan Kritikus di bagian Keputusan kamu (jangan berputar terus).
 - Rencana posting ditulis lewat skill posting-repliz dan `task: "<kode task baru hari itu>"`, usulan jam 19.00–21.45 WIB hari tayang. Owner setujui di Konten.
@@ -74,13 +78,35 @@ Tiap pagi (detak 03.00–09.00 WIB) Sari menyiapkan 1 carousel untuk tayang mala
 - 11/11 Desainer v1 (hasil/carousel-T-08-20261112/, QC nol) → Kritikus 1 BELUM LOLOS (ritme 3, orisinal 3, brand 3, craft 3; slide 2–5 kembar, cover tanpa logo asli). Desainer v2 (hasil/carousel-T-08-20261112-v2/, QC nol, teks sama dengan naskah beku) → Kritikus 2 skor 4 semua, tanpa masalah berat (hasil/kritik-T-08-20261112-putaran-2.md/.json). Alat cek-kritik.mjs tetap "Belum lolos" cuma karena `fakta_bersumber` tidak (batas craft 3); itu diizinkan di T-08 (saran praktis tanpa data), jadi json kritik gak kuubah.
 - 11/11 rencana posting ditulis: sosmed/terbit/20261112-autoaja-satu-pertanyaan-tiga-postingan.json (usulan Kam 12/11 19.00 @autoaja.agency), repliz.mjs rencana: "Nunggu kamu setujuin", tanpa ✗. Catatan Desainer: maskot dicabut dari cover (aturan motif maks 2 slide), navy/emas masih perkiraan, gerak CSS saja.
 - 11/11 Builder (permintaan owner): aturan "Selesai hari ini" diganti. T-08 sekarang standing order permanen yang melahirkan task baru `T-XX-produksi-sosmed-YYYYMMDD` tiap pagi (T-12 untuk 12/11, dst.), lalu langsung `parkir`. Berlaku mulai produksi late30 untuk tayang 13/11 (pagi 12/11). Produksi autoaja 12/11 yang sudah jalan di T-08 (rencana `task: "T-08"`) tetap di sini sampai disetujui.
+- 12/11 owner setujui rencana autoaja "satu pertanyaan, tiga postingan" di Konten (titipan owner), terjadwal Kam 12/11 19.00. Pertanyaan di Keputusan kamu dihapus.
+- 13/11 03.00 detak: task harian dibuat: T-13-produksi-sosmed-20261113 (autoaja, tayang 14/11). T-08 diparkir.
+- 14/11 03.00 detak: task harian dibuat: T-14-produksi-sosmed-20261114 (late30, tayang 15/11). T-08 tetap `jalan` sampai lewat 03.00, parkir di putaran berikut.
+- 15/11 03.00 detak: task harian dibuat: T-15-produksi-sosmed-20261115 (autoaja, tayang 16/11). T-08 diparkir.
+
+- 16/11 03.00 detak: task baru T-17-produksi-sosmed-20261116 dibuat (late30 untuk tayang 17/11). T-08 tetap `jalan` sampai lewat 03.00, parkir di detak berikutnya.
+- 17/11 03.00 detak: task baru T-18-produksi-sosmed-20261117 dibuat (autoaja untuk tayang 18/11). T-08 tetap `jalan` sampai lewat 03.00, parkir di detak berikutnya.
+- 17/11 (sesi owner): owner minta 4 konten digarap sekaligus, 1 task per konten: T-21 (autoaja tayang 20/11), T-22 (late30 carousel tips repo tayang 21/11), T-23 (autoaja tayang 22/11), T-24 (autoaja tayang 24/11). 23/11 = late30 reels (belum dikerjakan, owner putuskan hanya 23/11 yang reels). Detak harian JANGAN bikin task baru untuk tayang 20–24/11 selain 23/11; lanjutkan T-21..T-24 dulu. T-08 diparkir.
+- 20/11 (sesi owner) **skema format baru:** akun tetap gantian tiap hari, format gantian per akun (carousel/reels). autoaja: 20 carousel, 22 REELS, 24 carousel, 26 REELS. late30: 19 reels, 21 carousel, 23 REELS, 25 carousel, 27 REELS. Konten tayang 20/11 (SEHATI) tetap. T-23 (carousel cuci helm, 22/11) diparkir sebagai cadangan. Task produksi sampai Jum 27/11: T-25 (autoaja reels 22), T-26 (late30 reels 23), T-24 (autoaja carousel 24, sudah jadi), T-27 (late30 carousel 25), T-28 (autoaja reels 26), T-29 (late30 reels 27). **Ingat siklus berikutnya (mulai Jum 27/11): masukkan T-23 (carousel cuci helm, yatim, sudah jadi) ke slot carousel autoaja.** **Owner jalankan produksi 22–27/11 satu per satu di chat terpisah (`lanjut T-xx`). Detak/cron JANGAN memproduksi T-25..T-29 dan JANGAN bikin task baru untuk tayang 22–27/11.** Sari cuma ngurus jadwal dan task. Kalender: hasil/rencana-konten-20261120-sampai-20261127.md.
 
 ## Produksi terakhir
+- (rapikan 21/11: entri di bawah ini urut baru ke lama sampai 17/11, lalu 09–15/11 menyusul; isi tidak diubah)
+- 21/11 (detak): T-28 autoaja reels markup vs margin disetujui & terjadwal Kam 26/11 19.00; T-29 (late30 reels 27/11) juga terjadwal. Semua produksi 22–27/11 beres.
+- 20/11 (sesi owner, `kerjakan T-27`): late30 carousel tips repo Phaser (T-27), tayang usulan 25/11 19.00, rencana sosmed/terbit/20261125-late30-tips-repo-phaser.json, Kritikus 3 lolos penuh. Berikutnya: T-28 (autoaja reels 26/11) dan T-29 (late30 reels 27/11), dijalankan owner.
+- 20/11 (sesi owner): skema reels/carousel baru, produksi sampai 27/11 lewat T-25..T-29. Produksi dijalankan owner manual per task (T-25 paling mendesak, tayang 22/11), bukan oleh detak.
+- 17/11 (sesi owner): autoaja untuk 20/11 (T-21), late30 21/11 (T-22, carousel), autoaja 22/11 (T-23), autoaja 24/11 (T-24). Berikutnya: 23/11 late30 reels, lalu 25/11 late30 carousel.
+- 17/11 (sesi owner, `lanjut T-19`): late30 format tips repo (reels video-to-game, T-19), tayang usulan 19/11 19.00, rencana sosmed/terbit/20261119-late30-video-to-game-reels.json. Berikutnya: autoaja untuk tayang 20/11 (tips UMKM unik).
+- 17/11: autoaja (pembiayaan UMi, tips UMKM unik, T-18), tayang usulan 18/11 19.00, rencana sosmed/terbit/20261118-autoaja-pembiayaan-umi.json. Berikutnya: late30 untuk tayang 19/11, format tips repo (T-19 video-to-game, reels, parkir sampai owner bilang lanjut).
+- 16/11: late30 (T-17, 007 First Light), tayang usulan 17/11 19.00, rencana sosmed/terbit/20261117-late30-007-first-light.json. Berikutnya: autoaja untuk tayang 18/11 (uji jangkauan T-16 pada autoaja).
 - 09/11: autoaja (tips catat 3 angka), tayang usulan 10/11 19.00, rencana sosmed/terbit/20261110-autoaja-catat-3-angka.json.
 - 10/11: late30 (Mark of the Ninja, cincin suara), tayang usulan 11/11 19.00, rencana sosmed/terbit/20261111-late30-mark-of-the-ninja.json. Sudah tayang 11/11 19.06.
 - 11/11: autoaja (satu pertanyaan pembeli jadi tiga postingan), tayang usulan 12/11 19.00, rencana sosmed/terbit/20261112-autoaja-satu-pertanyaan-tiga-postingan.json. Berikutnya: late30 untuk tayang 13/11 (K3 Alien: Isolation atau ide lain di BANK-IDE.md).
+- 13/11: autoaja (SAPA UMKM potongan 50%, T-13), tayang 14/11 19.00, rencana sosmed/terbit/20261114-autoaja-sapa-umkm-potongan-50.json.
+- 14/11: late30 (Unity 7 gak perlu belajar ulang, T-14), disetujui owner, tayang 15/11 19.00, rencana sosmed/terbit/20261115-late30-unity-7.json. Berikutnya: autoaja untuk tayang 16/11.
+- 14/11: late30 (Unity 7, T-14), tayang usulan 15/11 19.00, rencana sosmed/terbit/20261115-late30-unity-7.json. Berikutnya: autoaja untuk tayang 16/11.
 
+- 15/11: autoaja (kalender konten seminggu, 3 jenis konten, T-15), tayang usulan 16/11 19.00, rencana sosmed/terbit/20261116-autoaja-kalender-konten.json. Berikutnya: late30 untuk tayang 17/11.
 - 12/11: late30 (Alien: Isolation), tayang usulan 13/11 19.00, dikerjakan di T-12 (rencana sosmed/terbit/20261113-late30-alien-isolation.json). Berikutnya: autoaja untuk tayang 14/11 (riset cadangan: hasil/2026-11-12-riset-autoaja-konten-20261113.md, topik SAPA UMKM).
+- 13/11: autoaja (SAPA UMKM, potongan biaya marketplace 50%), disetujui owner, tayang 14/11 19.00, dikerjakan di T-13 (rencana sosmed/terbit/20261114-autoaja-sapa-umkm-potongan-50.json). Berikutnya: late30 untuk tayang 15/11 (ide cadangan: Unity 7 atau BANK-IDE.md).
 
 ## Hasil
 hasil/carousel-T-08-20261112-v2/ (autoaja satu pertanyaan jadi tiga postingan, usulan tayang 12/11, Kritikus 2 skor 4 semua)
@@ -93,12 +119,12 @@ hasil/carousel-T-08-20261110-v2/ (versi lama, putaran 2)
 hasil/carousel-T-08-20261110/ (versi lama, putaran 1)
 
 ## Keputusan kamu
-1. Setujuin "Satu pertanyaan pembeli, jadi tiga postingan" (autoaja, usulan Kam 12/11 19.00) di halaman Konten?
-   Kenapa: pratinjau, caption, dan pilihan jam ada di sana. Catatan: Kritikus 2 skor 4 semua tanpa masalah berat, tapi tanpa fakta bersumber (saran praktis, diizinkan T-08).
-a) Udah, aku setujuin di Konten (rekomendasi: semua pemeriksaan lolos)
-b) Mau diubah dulu: tulis catatannya lewat tombol Minta revisi di Konten
 
 ## Berikutnya
+- (21/11, keputusan owner) **T-08 PENSIUN, status `beres`** (sebelumnya `parkir`; diganti atas pertanyaan owner). Aturan "T-08 tidak pernah beres" di atas sudah tidak berlaku. Cron 02.55 yang membalik T-08 jadi `jalan` sudah dihapus (diuji `crontab -l`). Task ini tinggal arsip, JANGAN dibangunin lagi. Aturan produksi pindah ke `sop/produksi-konten-mingguan.md`; produksi sekarang atas permintaan owner per task (1 task per konten).
+- (21/11, Builder, atas permintaan owner) **Persiapan konten sampai Jum 27/11 SELESAI.** Semua task produksi sudah `beres` dan terjadwal di Konten: T-25 (autoaja reels 22/11), T-26 (late30 reels 23/11), T-24 (autoaja carousel 24/11), T-27 (late30 carousel 25/11), T-28 (autoaja reels 26/11), T-29 (late30 reels 27/11). Gak ada kerjaan produksi yang nunggu. T-08 diparkir. Catatan: cron 02.55 masih membalik `parkir` jadi `jalan`, jadi Sari tetap bangun tiap pagi; lihat pertanyaan Builder ke owner di chat 21/11 soal siklus berikutnya (mulai 28/11, T-23 cuci helm = cadangan slot carousel autoaja).
+- Sisa T-29: v3 video belum dijadwalkan (yang terjadwal v2); owner putuskan pakai v2 atau ganti v3 sebelum 27/11.
+- (15/11, dari T-16, jawaban owner 2a) **Uji jangkauan 15/11–29/11:** ubah SATU hal di cover/format di SATU akun (usul: autoaja, cover pakai pertanyaan/angka besar sebagai hook), akun lain tetap seperti biasa sebagai pembanding. Catat tanggal postingan yang kena uji di task produksi harian. 29/11 bandingin reach/followers vs baseline ±8% (hasil/analisis-konten-20261115.md).
 - (10/11 11.20) Late30 K4 putaran 2: pilih rekomendasi tanpa nunggu owner untuk "cincin biru": Penulis ganti kata jadi "cincin kuning" (lewat cek bahasa + Satpam ulang singkat), plus ganti "main lebih proaktif" & kalimat "Di artikelnya tertulis…". Desainer revisi v2 dari daftar masalah di hasil/kritik-T-08-20261111-putaran-1.md (cover diperbesar + nama game, slide 3 tanda tanya, slide 4 chip jawaban, slide 5 kontras garis, slide 6 beda dari slide 4). Lalu Kritikus putaran 2 (maks 3), lalu tulis rencana posting @late30_studio 11/11 19.00, isi "Produksi terakhir", set `parkir`, pindahkan 2 titipan builder (izin-lewat-jam-9 dan pilihan-owner-late30-a) ke selesai/. Cek jatah mingguan dulu; kalau mendekati 85% berhenti dan kabari owner.
 - (10/11) Lanjut late30: Satpam naskah hasil/naskah-T-08-20261111-draf.json (minta cek ulang sumber Game Developer 2/8/2012 & Game Informer 15/10/2012 lewat WebFetch kalau bisa), perbaiki, lalu Desainer, Kritikus, rencana posting.
 - Warna: tulis hex navy/emas dari aset asli ke `brand/acuan/autoaja-acuan.md` setelah Builder bikin alat baca warna (minta lewat kotak-masuk/builder). Kerja produksi gak nunggu ini.

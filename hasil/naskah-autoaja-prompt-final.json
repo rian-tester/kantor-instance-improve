@@ -1,0 +1,69 @@
+{
+  "brand": "autoaja.agency",
+  "caption": "Kalau hasil gambar AI belum sesuai, coba lengkapi promptmu dengan lima unsur di slide ini. Simpan sebagai pengingat sebelum menulis prompt. Lalu ceritakan di komentar unsur apa yang paling sering kamu lupa. #UMKM #fotoproduk #promptAI #kontenUMKM",
+  "slide": [
+    {
+      "teks": [
+        "autoaja.agency",
+        "Foto produk AI melenceng? Coba lima unsur ini.",
+        "Prompt adalah kalimat perintah yang kamu tulis ke Gemini atau GPT. Geser untuk lima unsurnya dan satu pertanyaan di akhir.",
+        "1/6"
+      ],
+      "sumber": ""
+    },
+    {
+      "teks": [
+        "autoaja.agency",
+        "Ada 5 unsur dalam satu prompt",
+        "AI membaca petunjuk dari tulisanmu. Coba sebut produk, bahan atau warna, cahaya, latar, dan sudut foto produkmu, supaya petunjuknya lengkap.",
+        "2/6"
+      ],
+      "sumber": ""
+    },
+    {
+      "teks": [
+        "autoaja.agency",
+        "Prompt biasa vs prompt jelas",
+        "Prompt biasa (contoh): Buatkan foto toples keripik.",
+        "Prompt jelas (contoh): Buatkan foto toples kaca berisi keripik singkong cokelat keemasan, cahaya jendela pagi, di atas meja kayu, dari sudut miring.",
+        "Contoh ilustrasi, bukan hasil asli.",
+        "3/6"
+      ],
+      "sumber": ""
+    },
+    {
+      "teks": [
+        "autoaja.agency",
+        "Unsur 1 sampai 3",
+        "Unsur 1, produk: sebut bendanya, misalnya toples keripik.",
+        "Unsur 2, bahan atau warna: kaca bening, keripik cokelat keemasan.",
+        "Unsur 3, cahaya: cahaya jendela pagi yang lembut.",
+        "Contoh ilustrasi, bukan hasil asli.",
+        "4/6"
+      ],
+      "sumber": ""
+    },
+    {
+      "teks": [
+        "autoaja.agency",
+        "Unsur 4 dan 5",
+        "Unsur 4, latar: meja kayu terang dengan kain polos.",
+        "Unsur 5, sudut: dari depan, atau miring dari atas.",
+        "Tulis seolah kamu menjelaskan ke fotografer yang belum pernah melihat produkmu.",
+        "Contoh ilustrasi, bukan hasil asli.",
+        "5/6"
+      ],
+      "sumber": ""
+    },
+    {
+      "teks": [
+        "autoaja.agency",
+        "Kerangka prompt: produk, bahan, cahaya, latar, sudut",
+        "Simpan kerangka ini untuk dicek sebelum menulis prompt.",
+        "Dari lima unsur tadi, unsur apa yang paling sering kamu lupa tulis? Jawab di komentar.",
+        "6/6"
+      ],
+      "sumber": ""
+    }
+  ]
+}

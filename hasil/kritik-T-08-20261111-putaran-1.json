@@ -1,0 +1,143 @@
+{
+  "putaran": 1,
+  "cakupan": "diam",
+  "gambar_dibuka": [
+    "slide-01.png", "slide-02.png", "slide-03.png", "slide-04.png", "slide-05.png", "slide-06.png",
+    "hp-01.png", "hp-02.png", "hp-03.png", "hp-04.png", "hp-05.png", "hp-06.png",
+    "strip-01.png", "strip-02.png", "strip-03.png", "strip-04.png", "strip-05.png", "strip-06.png",
+    "kontak.png", "grid.png"
+  ],
+  "render_sha256": {
+    "grid.png": "e3b1c29f97ab1746300c03393c930a82bafa132f3e6e6fd5e891efeada63b996",
+    "hp-01.png": "9bf89e9eca8a1723b0b27b08b821bd12bd0adb5df202eb1e67aca1da928c7740",
+    "hp-02.png": "090591aac8974d42fb381f8db0d1b4284b5a888cf1dde942bc98842896208ba2",
+    "hp-03.png": "8455b3a3305c5c9d5bb283212758458e1843e0acafd059c6797e66f10ab1165e",
+    "hp-04.png": "7eab2ddc1606a97a7a61772540f5881aea64838190dba1f248a1e8fe235bc8ce",
+    "hp-05.png": "dd6e00c55ea3a9e2f8189daf57de7938cdb585b3a1f9c2650defc2f2c63d4755",
+    "hp-06.png": "1859dfd2965159b09e4baa1f031ceb86ae60a55ba1471c11c7406f2b05211d42",
+    "kontak.png": "30776ad8c80947c82c58bf88b565b01e2b88a87734ee74cd1e01019e6b863baa",
+    "slide-01.png": "65d151a52f864c01a15dd2a06ea6998de2b1fb371491cebaee2694f56867f7d5",
+    "slide-02.png": "4961bec5273ffc4c053ee41a07bf420739e671fe4d5c8b3469ee3fee9055ddd5",
+    "slide-03.png": "d5629c3c53b3654d32ee2fc14f16e535d470f75c4ae80aac63320a08de3f3697",
+    "slide-04.png": "208d8c7cc63b0190b9e15603533f7a9d4409756145e24674fa31ec4659627631",
+    "slide-05.png": "6630703fefdb14bb6d4e60281e6ffcf1620a9c2f4426e11a681b48572aac4ff6",
+    "slide-06.png": "9b2a41ba91509212a0ed2bdbc4c6f57e065daece958d1afe4b4d9971fa002d33",
+    "strip-01.png": "60bc07168c0bab567a24825205a0b296653860605abe0f1008fbaacb9c10b4ba",
+    "strip-02.png": "5af34cc75fb06d198ffbb0240f877f4c2ad56253cf5bedfc68da95fbf291ae7d",
+    "strip-03.png": "f51df7209e3ea4141f93f65761db34b525c34e5fbb4a11d2fe144006c7c1203d",
+    "strip-04.png": "b011710204ca7a57e5e81e9771d117c1b8a46e5d57b4f3da4f519603ca810498",
+    "strip-05.png": "0b58ced61d243a85b2bb17e636b8b6c7c9e81296f6712c0c36bd38e711408b31",
+    "strip-06.png": "d1e1a4b51e50b42002e483851f66fe47de0901e011231b508024d20efb9b5adf"
+  },
+  "skor": {
+    "hierarki": 3,
+    "kebaca_hp": 4,
+    "ritme": 3,
+    "konsistensi": 4,
+    "orisinal": 3,
+    "brand": 3,
+    "gerak": 1,
+    "craft": 3
+  },
+  "alasan": {
+    "hierarki": "Judul 96 px jadi jangkar jelas di slide 1-6 dan pendukung tunduk. Tapi dua hal menahan: (a) slide 4, perbandingan Awalnya/Akhirnya memakai cincin kuning, cincin putus-putus dan bintang pink tanpa legenda; pembaca tidak tahu mana 'efek' dan mana 'jangkauan suara asli' (x105-490, y585-795), jadi banding tanpa penanda; slide 2 titik pink isi dan titik pink garis (x483-540,y727-783 dan x845-905,y852-915) juga tanpa penanda. (b) slide 6, logo late30 (x110-975, y985-1190) jauh lebih besar dan lebih berat dari ajakan 40 px merah (y683-775) yang justru payoff; mata mendarat di logo dulu.",
+    "kebaca_hp": "hp-01..06 dan grid.png: judul 96 px terbaca di thumbnail 412 px, janji cover 40 px terbaca, isi 32 px ~12 px di HP masih terbaca walau tipis, label sumber 28 px mono ~10,7 px terbaca satu baris. Cover lolos grid. Catatan kecil: teks kartu slide 4 dan isi slide 2/3 di HP mendekati batas bawah; titik pink slide 2 kecil di HP.",
+    "ritme": "Enam tipe memang berbeda (cover node, poin dengan diagram, poin visual-atas, banding dua kartu, fakta bidang kuning, penutup gelap/krem) dan slide 5 kuning jadi jeda yang bagus. Tapi: cover bukan stop-scroll untuk orang asing, tidak ada nama game, tidak ada cincin (hook utamanya), ilustrasi ninja kecil di kartu bawah (x75-540, y930-1275) seperti kartu judul biasa; penutup slide 6 mengulang isi slide 4 ('ukurannya sama dengan jangkauan suara asli' = 'Tim menyamakan efek cincin dengan jangkauan suara yang asli'), hanya 'jujur' dan pertanyaan yang baru. Slide 2 dan 3 sama-sama judul+isi+satu ilustrasi lebar, hanya urutan dibalik.",
+    "konsistensi": "Margin 72, wordmark kiri atas y68, nomor kanan atas, label sumber kiri bawah, ukuran 96/40/32/28 stabil, 'kamu' dan 'gak' konsisten, tidak ada 'aja/saja' atau 'tidak' bercampur, warna sesuai token. Detail kecil: slide 3 mulai bingkai di y140 sementara judul slide lain y160; slide 5 dan 6 wordmark/nomor berganti warna (wajar). Cincin slide 2 terpotong di tepi kiri bingkai (x72).",
+    "orisinal": "Ilustrasi buatan sendiri (siluet ninja, penjaga, cincin, peta denah) tanpa tangkapan layar atau ikon stok, dan metafora denah cincin sesuai isi; ini poin kuat. Tapi cover memakai susunan sistem Graph yang sama dengan T-07 (node judul + node ilustrasi + node lockup, kabel pin) hampir persis, ninja dan penjaga adalah figur kotak generik yang bukan karakter asli game, dan cover tidak punya satu gambar yang hanya bisa milik cerita ini (cincin suara). Motif sama maksimal 2 slide: lolos. Skor 3 karena cover terasa pengisian template.",
+    "brand": "Lockup kubus kawat + 'late30' ada di cover (kartu kanan bawah) dan penutup, wordmark kiri atas di semua slide, palet gelap-kuning-pink-krem sesuai token, rasa node-editor muncul di cover dan slide 4. Tapi penutup_payoff_brand tidak lolos: slide 6 bukan payoff yang menyambung dunia brand (game dirancang diam-diam), hanya logo besar, dan tidak ada gambar cincin/ninja di penutup sehingga cerita dan brand tidak bertemu. Slide 2, 3, 5 lebih mirip konten generik daripada Graph. Aturan sistem: banding sebaiknya punya 'vs' dan chip jawaban; slide 4 tidak.",
+    "gerak": "Cakupan diam. strip-01..06 enam frame identik, nol animasi (qc.json gerak false 6/6), diakui Desainer. Tidak dihapus dari rubrik: skor 1.",
+    "craft": "(a) Slide 2 judul 'Cincin biru melebar' tapi semua cincin digambar kuning, teks dan gambar bertentangan di slide yang jadi dasar seluruh cerita (Desainer mengakui, belum ada keputusan owner); (b) slide 6 'main lebih proaktif' terdengar terjemahan dari 'proactive play' dan tidak berlabel sumber walau Satpam sudah meminta (catatan 1); slide 5 'Di artikelnya tertulis clarity was the point, alias kejelasan' terdengar seperti laporan; 'Cincin baru berguna setelah jujur' menyuruh pembaca menebak. (c) slide 3 tanda tanya ada di antara ninja dan penjaga, terbaca bahwa tokoh game yang bingung, bukan pemain nyata; (d) slide 5 celah kosong y380-600 dan y1040-1240, ruang tidak bekerja. Sumber slide 2-5 satu baris dan terbaca; teks PNG sama dengan naskah dan qc.json 0 temuan. Karena bahasa_alami false dan ada konflik warna teks-gambar: craft 3."
+  },
+  "pertanyaan_wajib": {
+    "logo": true,
+    "dunia_brand": true,
+    "brand_tanpa_footer": true,
+    "cover_grid": true,
+    "cover_stop_scroll": false,
+    "cover_janji": true,
+    "fakta_bersumber": true,
+    "jangkar_tiap_slide": true,
+    "penutup_payoff_brand": false,
+    "empat_tipe": true,
+    "suara_konsisten": true,
+    "motif_maks_dua": true,
+    "bahasa_alami": false,
+    "cek_bahasa_nol": true,
+    "angka_banding_jelas": false,
+    "teks_sesuai_naskah": true,
+    "sumber_satu_baris": true,
+    "post_brand": true
+  },
+  "bukti_wajib": {
+    "logo": "Slide 1: wordmark 'late30_studio' kiri atas (y68) + lockup kubus kawat 'late30' di kartu kanan bawah (x580-1005, y930-1275). Slide 6: wordmark yang sama + lockup besar (x110-975, y985-1190).",
+    "dunia_brand": "Slide 1: node-editor (judul + dua kartu + kabel pin kuning/pink) dan adegan ninja-penjaga (x75-540, y930-1275). Slide 6: lockup kubus kawat di bidang krem; tidak ada adegan, jadi dunia ada tapi hanya lewat lockup (spesifikasi sistem 6/7). Lolos dengan catatan.",
+    "brand_tanpa_footer": "Slide 1 tanpa wordmark atas: kartu lockup 'late30' tetap ada. Slide 6: lockup besar. Ketahuan brand late30.",
+    "cover_grid": "grid.png dan hp-01.png: 'Game ninja ini menggambar suaramu, tapi awalnya salah' (kata 'suaramu,' kuning) terbaca di 412 px; subjudul 'Geser: kenapa cincinnya...' kecil tapi terbaca di hp-01.",
+    "cover_stop_scroll": "Slide 1: tidak ada nama game (Mark of the Ninja hanya muncul di slide 2 teks kecil), tidak ada cincin suara yang jadi inti cerita, dan 'Game ninja ini' tanpa gambar ikonik; ilustrasi ninja kecil di kartu bawah. Orang asing akan membaca sebagai judul artikel, bukan visual yang menghentikan jempol. Tidak lolos.",
+    "cover_janji": "Slide 1: 'Geser: kenapa cincinnya baru berguna setelah diperbaiki.' Dibayar slide 4 (Awalnya/Akhirnya) dan slide 6. Janji jelas walau 'cincinnya' belum dikenal pembaca baru di cover.",
+    "fakta_bersumber": "Slide 2 dan 5: 'Game Developer, 2 Agu 2012'; slide 3 dan 4: 'Game Informer, 15 Okt 2012'. hasil/satpam-T-08-20261111-ulang.md membuka kedua sumber dengan WebFetch (kutipan 'spreading blue ring', 'clarity was the point', 'emerged out of people not being able to make sense of the game', 'match the noise radii exactly') dan mendukung klaim. Batas: ringkasan alat, bukan teks penuh. Saya tidak membuka sumber sendiri. Catatan: slide 6 klaim 'main lebih proaktif' tanpa label.",
+    "jangkar_tiap_slide": "1 'Game ninja ini menggambar suaramu...'; 2 'Cincin biru melebar tiap ada suara'; 3 'Idenya muncul dari pemain yang bingung'; 4 'Cincinnya sama terus, lalu dibetulkan'; 5 'Yang dikejar tim: kejelasan'; 6 'Cincin baru berguna setelah jujur'. Semua 96 px.",
+    "penutup_payoff_brand": "Slide 6: sub 'Ukurannya sama dengan jangkauan suara asli, jadi pemain bisa langsung main lebih proaktif.' mengulang slide 4. 'jujur' di judul tidak dijelaskan; ajakan 'Pernah ketahuan musuh tanpa tahu sebabnya? Game apa waktu itu?' bagus untuk komen, tapi payoff baru dan hubungan ke brand (game dirancang diam-diam) hanya tersirat, tidak terlihat. Satpam catatan 3 juga menyebut ini. Tidak lolos.",
+    "empat_tipe": "Cover (1), poin dengan diagram (2), poin visual-atas (3), banding dua kartu (4), fakta bidang kuning (5), penutup gelap/krem (6): enam tipe.",
+    "suara_konsisten": "Slide 3 'gak bisa memahami', slide 5 'gak kelihatan', 'suaramu' slide 1. Tidak ada 'tidak', 'aja', 'saja', 'lu', 'Anda'.",
+    "motif_maks_dua": "Node+kabel+pin slide 1 dan 4; cincin slide 2 dan 4; lockup slide 1 dan 6; ninja+penjaga slide 1 dan 3. Tidak ada motif di tiga slide.",
+    "bahasa_alami": "Tidak lolos: slide 6 'langsung main lebih proaktif' (terjemahan 'proactive play'); slide 5 'Di artikelnya tertulis clarity was the point, alias kejelasan' (laporan); slide 6 'Cincin baru berguna setelah jujur' (judul abstrak). Slide 1-4 wajar dibaca keras.",
+    "cek_bahasa_nol": "hasil/satpam-T-08-20261111-ulang.md: 'python3 alat/cek-bahasa.py --json --naskah ...-final.json: keluaran [] (nol temuan)'; desain-revisi-1.md: cek-naskah lolos true. Saya tidak menjalankan ulang (tanpa shell di sesi ini). Sari wajib konfirmasi lewat cek-kritik.mjs. Nol temuan tidak membuktikan bahasa alami.",
+    "angka_banding_jelas": "Slide 4: tiga lingkaran per kartu (kuning, putus-putus abu, bintang pink) tidak berlegenda; 'Awalnya' memperlihatkan cincin kuning sama besar dengan cincin putus-putus di sekitarnya hanya pada satu cincin, pembaca harus menebak bahwa putus-putus = jangkauan asli. Slide 2: titik pink tidak diberi nama (penjaga yang mendengar vs di luar). Tanpa caption, banding tidak sepenuhnya dimengerti.",
+    "teks_sesuai_naskah": "Teks slide-01..06.png cocok dengan teks_render qc.json dan naskah-T-08-20261111-final.json (SHA naskah ca7520a9... sama dengan desain-revisi-1.md dan Satpam), termasuk 'Cincin biru melebar tiap ada suara' dan 'Pernah ketahuan musuh tanpa tahu sebabnya? Game apa waktu itu?'. Kontras teks tidak ada temuan (cek_manual_kontras 0).",
+    "sumber_satu_baris": "Slide 2-5: label mono 28 px satu baris ('Game Developer, 2 Agu 2012' / 'Game Informer, 15 Okt 2012') terbaca di hp-02..05. Slide 1 dan 6 tanpa label; slide 6 memuat klaim bersumber (lihat bahasa).",
+    "post_brand": "Cover dan penutup memakai lockup + node-editor + palet token, terbaca post late30_studio, bukan catatan kaki. Slide 2, 3, 5 lebih netral."
+  },
+  "masalah": [
+    {
+      "slide": 2,
+      "berat": true,
+      "masalah": "Judul 'Cincin biru melebar tiap ada suara' sementara semua cincin digambar kuning (x140-590, y610-1135); teks dan gambar bertentangan di slide dasar cerita. Cincin luar juga terpotong di tepi kiri bingkai (x72).",
+      "perbaikan": "Keputusan owner: tambah satu aksen biru (mis. #4DA3FF) hanya untuk cincin suara di slide 2 dan 4, atau minta Penulis ganti 'biru' lewat Satpam. Kalau biru dipakai, gambar cincin luar utuh: geser pusat 40 px ke kanan (cx 365), atau kecilkan radius luar ke 235 px."
+    },
+    {
+      "slide": 1,
+      "berat": true,
+      "masalah": "Cover seperti kartu judul: 'Game ninja ini' tanpa nama game, tanpa cincin suara, ilustrasi ninja kecil di kartu bawah (x75-540, y930-1275) dan kartu lockup sama besar dengan ilustrasi (x580-1005). Orang asing tidak punya alasan visual berhenti.",
+      "perbaikan": "Ganti isi kartu kiri bawah dengan adegan lebar: ninja dengan cincin kuning/biru melebar ke penjaga (ilustrasi slide 2 diperkecil) di tinggi >= 420 px, lockup diperkecil jadi pelat 300 px di sudut atau dipindah ke atas kanan; munculkan nama 'Mark of the Ninja' sebagai label mono 28 px di atas judul (butuh naskah baru lewat Penulis dan Satpam, bukan Desainer)."
+    },
+    {
+      "slide": 4,
+      "berat": false,
+      "masalah": "Dua kartu memuat cincin kuning, cincin putus-putus, bintang pink (x105-490 dan x645-990, y585-795) tanpa penanda; pembaca tidak tahu mana efek dan mana jangkauan asli. Kartu 'Awalnya' punya ruang kosong y1000-1105. Tidak ada chip jawaban kuning (sistem 7).",
+      "perbaikan": "Tambah label mono 28 px 'efek' dan 'suara asli' di dalam kartu (naskah lewat Penulis dan Satpam) atau tipiskan legenda dua titik kecil di bawah ilustrasi; pastikan putus-putus selalu = suara asli dan hanya satu cincin kuning di 'Akhirnya'. Kurangi tinggi kartu 70 px supaya celah bawah hilang."
+    },
+    {
+      "slide": 6,
+      "berat": false,
+      "masalah": "Payoff mengulang slide 4; logo (x110-975, y985-1190) lebih besar dari ajakan 40 px merah (y683-775) dan ada jarak kosong y800-985.",
+      "perbaikan": "Kecilkan lockup ke lebar 600 px dan taruh di y1150; naikkan ajakan jadi 56 px dan beri bidang/garis kuning; gambar satu cincin kuning/biru kecil menyentuh penjaga di bidang krem sebagai bukti visual 'jujur' (menyambung ke cover dan slide 2). Tambah label 'Game Developer, 2 Agu 2012' bila klaim 'proaktif' dipertahankan, atau pangkas klaimnya."
+    },
+    {
+      "slide": 6,
+      "berat": false,
+      "masalah": "'main lebih proaktif' terdengar terjemahan dari 'proactive play'; 'Cincin baru berguna setelah jujur' abstrak.",
+      "perbaikan": "Usul ke Penulis: 'jadi pemain bisa langsung main lebih berani' atau 'jadi pemain langsung tahu kapan harus diam'; judul 'Cincin baru berguna setelah ukurannya jujur'. Lewat Satpam."
+    },
+    {
+      "slide": 5,
+      "berat": false,
+      "masalah": "Celah kosong y380-600 dan y1040-1240; garis putus-putus olive (x72-505, y625-750) di atas kuning kontrasnya rendah; kalimat 'Di artikelnya tertulis clarity was the point, alias kejelasan' terbaca seperti laporan.",
+      "perbaikan": "Naikkan diagram ke y480-640 dan perbesar skalanya 1,3x supaya mengisi bidang; gelapkan garis putus ke #11131A dengan opacity 0,6; usul Penulis: 'Katanya, tujuan utamanya: kejelasan.' (Satpam)."
+    },
+    {
+      "slide": 3,
+      "berat": false,
+      "masalah": "Tanda tanya berada di antara ninja dan penjaga (x470-610, y185-425) terbaca bahwa karakter game yang bingung, padahal judul bilang pemain yang bingung. Pita gelap dalam bingkai di bawah lantai (y548-608) terasa berat dan kosong; bingkai mulai y140 bukan y160.",
+      "perbaikan": "Pindahkan tanda tanya ke atas kepala satu figur 'pemain' (siluet pegang gamepad), hapus penjaga; potong pita lantai ke 20 px; mulai bingkai di y160 supaya satu baris dengan judul slide lain."
+    },
+    {
+      "slide": 2,
+      "berat": false,
+      "masalah": "Titik pink terisi dan titik pink garis (x483-540,y727-783 dan x845-905,y852-915) tidak punya penanda; dinding dengan celah (x715-745) tanpa fungsi cerita.",
+      "perbaikan": "Beri label mono 28 px 'terdengar' dan 'aman' dekat tiap titik, atau jadikan satu garis putus kuning dari cincin ke titik pink terisi; atau warnai hanya musuh yang terkena cincin."
+    }
+  ],
+  "lolos": false
+}

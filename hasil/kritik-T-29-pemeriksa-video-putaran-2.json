@@ -1,0 +1,15 @@
+{
+  "task": "T-29",
+  "putaran": 2,
+  "diperiksa": ["hasil/video-T-29-20261127-v2.mp4 (tidak diputar, tanpa shell)", "video/src/T29.tsx", "hasil/video-T-29-v2-f340.png", "hasil/video-T-29-v2-f1040.png", "hasil/video-T-29-f1200.png", "hasil/video-T-29-v2-f1290.png"],
+  "cakupan": "frame diam + kode; gerak, audio, lembar kontak belum diperiksa",
+  "skor": {"hook": 4, "payoff": 4, "interaktif": 4, "satu_dunia": 4, "fakta": 4, "kredit": 4, "keterbacaan_hp": 4, "zona_aman": 4, "ritme": 4, "audio_vs_layar": null},
+  "masalah": [
+    {"berat": "sedang", "lokasi": "T29.tsx S3/S6/S7 'ilustrasi', 'bukan kode game asli' 26 px redup", "perbaikan": "naik ke >=36 px krem"},
+    {"berat": "sedang", "lokasi": "adegan 4 tiga hadiah tanpa label", "perbaikan": "tambah 'Menurut IGN' atau 'contoh versi kami'"},
+    {"berat": "sedang", "lokasi": "durasi 48,1 dtk vs 44; klip IGN ±30 dtk", "perbaikan": "keputusan owner"}
+  ],
+  "verdik": "LOLOS DENGAN CATATAN",
+  "lolos": false,
+  "alasan_lolos_false": "Audio vs layar belum dinilai; butuh orang menonton MP4 dengan suara."
+}

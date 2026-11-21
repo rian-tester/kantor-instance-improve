@@ -4,7 +4,7 @@ judul: Laporan pemakaian harian (token, alat, agen, jatah)
 divisi: keuangan
 pegang: laras
 status: jalan
-update: 2026-11-09
+update: 2026-11-16
 ---
 ## Tujuan
 Tiap malam jam 23.55 WIB Laras bikin laporan statistik pemakaian Claude kantor hari itu, simpan lokal + di folder Hasil Drive kantor, kirim notif ke owner. Task tetap, tidak ditutup. Ikutin `sop/laporan-pemakaian.md`.
@@ -20,12 +20,45 @@ Tiap malam jam 23.55 WIB Laras bikin laporan statistik pemakaian Claude kantor h
 
 - 09/11 laporan pertama jadi: `hasil/laporan-pemakaian-2026-11-09.md`. Drive belum: folder `Hasil` gak ketemu di bawah folder kantor (pencarian kosong), gak dibikin otomatis di putaran detak. Bagian "per akun" belum diisi dari T-08.
 
+- 12/11 laporan 12/11 jadi: `hasil/laporan-pemakaian-2026-11-12.md` (keluar 268.621, naik ±2,1x dari 11/11 yang tertahan jatah). Notif ditahan sampai 07.00. Drive belum disimpan (folder `Hasil` belum ketemu, gak dibikin di putaran detak). Persen jatah belum terbaca di log.
+
+- 14/11 Builder bikin laporan susulan 10/11 & 11/11 (Laras gagal/ngalah karena jatah mingguan 100%, reset 13/11 06.00 WIB), "per akun" diisi dari T-08. Folder `Hasil` sekarang ada di KANTOR-AI (id 1nBrywStUx40HCsIncGY3kuG64Gry9HhO, dibuat 14/11 02.01). Owner minta tunggu, lagi beresin sama Laras: laporan belum disimpan ke Drive.
+
+- 15/11 laporan 15/11 jadi lokal: `hasil/laporan-pemakaian-2026-11-15.md` (keluar 213.370, turun ±10% dari 14/11). Drive belum disimpan (nunggu owner). Laporan 13/11 & 14/11 belum ada. Notif ditahan, gak dikirim (jam 22.00–07.00).
+
+- 16/11 laporan 16/11 jadi lokal: `hasil/laporan-pemakaian-2026-11-16.md` (keluar 176.573, turun ±17% dari 15/11; mingguan 96%). Drive belum disimpan (nunggu owner). Notif ditahan (jam 22.00–07.00).
+
+- 17/11 owner minta laporan khusus pemakaian Claude buat produksi T-18: `hasil/laporan-T-18-pemakaian-claude-2026-11-17.md` (agen ±122.400 token keluar, total hari ±185.100 sementara). Tanpa nominal rupiah, kantor pakai jatah langganan.
+
+- 17/11 owner minta T-18 dan T-19 dipisah: T-18 final (agen 10 panggilan, 75 pesan, ±122.400 token keluar), T-19 PENDING sampai task selesai. Obrolan/detak gak bisa dipisah per task.
+
+- 17/11 owner minta T-19 dihitung terpisah (T-19 belum beres, angka sementara): hasil/laporan-T-19-pemakaian-claude-2026-11-17.md (agen 7 panggilan, 92 pesan, ±145.000 token keluar; fal est. US$0,107).
+
+- 17/11 T-19 beres (owner setujuin). Laporan final T-18 dan T-19 (biaya USD, proses, alat, API eksternal) disimpan lokal dan ke Drive folder Hasil: T-18 https://docs.google.com/document/d/1r3UyyQLwPFyUdx2tboOrCGBat76UORuc-DJu8TAjZeI/edit , T-19 https://docs.google.com/document/d/1o2t_hpwn1GKYnjq-tDUwcgOEEzXQaicLyPmFyFQ3c0E/edit . Estimasi: T-18 US$2,67–3,38; T-19 US$6,92–9,52 + fal US$0,107.
+
+- 21/11 Laras nyusul laporan yang bolong: 13/11, 14/11, 17/11 (harian resmi), dan 20/11 (angka dari statistik-pemakaian.jsonl). 20/11 naik ±20% dari 17/11 (keluar 1.141.912), fal est. US$0,44, mingguan 98%. 20/11 udah di Drive folder Hasil: https://docs.google.com/document/d/1ZtQ-jeRSEXtZ3P3nSP02ZL1fnh1XW4RpJTxWEUD_F1Y/edit . 13/14/17 baru lokal. Statistik 18/11 & 19/11 gak ada.
+
 ## Hasil
+hasil/laporan-pemakaian-2026-11-20.md
+hasil/laporan-pemakaian-2026-11-17.md
+hasil/laporan-pemakaian-2026-11-14.md
+hasil/laporan-pemakaian-2026-11-13.md
+hasil/laporan-final-T-18-biaya-claude-2026-11-17.md
+hasil/laporan-final-T-19-biaya-claude-fal-2026-11-17.md
+hasil/laporan-T-19-pemakaian-claude-2026-11-17.md
+hasil/laporan-T-18-pemakaian-claude-2026-11-17.md
+hasil/laporan-pemakaian-2026-11-16.md
+hasil/laporan-pemakaian-2026-11-15.md
+hasil/laporan-pemakaian-2026-11-12.md
+hasil/laporan-pemakaian-2026-11-11.md
+hasil/laporan-pemakaian-2026-11-10.md
 hasil/laporan-pemakaian-2026-11-09.md
 
 ## Keputusan kamu
 
 ## Berikutnya
-- Cari folder `Hasil` di Drive (cek 4 folder lain yang diizinkan satpam); kalau memang gak ada, bikin di dalam folder kantor lalu simpan "Laporan Laras 2026-11-09".
-- Laporan berikutnya: malam 10/11 jam 23.55.
+- Aturan owner 21/11: kerjaan yang terlewat karena kuota habis diselesaikan hari berikutnya pas kuota ada (lihat SOP bagian 4b). Tiap putaran: cek laporan yang bolong dulu, baru laporan hari itu.
+- Masih bolong: simpan laporan 13/11, 14/11, 17/11 ke Drive folder Hasil. 18/11 & 19/11 gak ada statistik.
+- Tunggu owner selesai beresin sama Laras, baru simpan laporan 09–11/11 ke folder `Hasil` di Drive (sudah ada).
+- Laporan berikutnya: malam 13/11 jam 23.55.
 - Pantau 3 hari pertama: angka cocok dengan statistik, Drive masuk ke folder Hasil, notif sampai jam 07.00.

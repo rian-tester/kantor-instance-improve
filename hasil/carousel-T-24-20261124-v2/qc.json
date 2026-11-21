@@ -1,0 +1,190 @@
+{
+  "jumlah_slide": 6,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 17,
+      "teks_render": "autoaja.agency\n\nNIB itu bayar atau gratis?\n\nPlus syarat dasar yang perlu kamu cek sebelum NIB terbit.\n\n1/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 32,
+      "teks_render": "autoaja.agency\n\nPenerbitan NIB gak ada biayanya\n\nNIB singkatan dari Nomor Induk Berusaha. Menurut standar pelayanan resmi, penerbitan NIB di sistem OSS gak ada biayanya.\n\nKementerian Investasi dan Hilirisasi/BKPM, 22 Agu 2024\n\n2/6",
+      "sumber": [
+        {
+          "teks": "Kementerian Investasi dan Hilirisasi/BKPM, 22 Agu 2024",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 28,
+      "teks_render": "autoaja.agency\n\nNIB itu\nidentitas usahamu\n\nNIB adalah identitas resmi untuk memulai atau menjalankan usaha di Indonesia. Kamu bisa mulai dari situs oss.go.id.\n\noss.go.id, diakses 17 Nov 2026\n\n3/6",
+      "sumber": [
+        {
+          "teks": "oss.go.id, diakses 17 Nov 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 31,
+      "teks_render": "autoaja.agency\n\nSyarat dasar yang perlu kamu cek\n\nKegiatan usahamu sesuai dengan tata ruang\n\nPersetujuan lingkungan sudah terpenuhi\n\nKalau sudah terpenuhi, NIB terbit otomatis\n\nKementerian Investasi dan Hilirisasi/BKPM, 22 Agu 2024\n\n4/6",
+      "sumber": [
+        {
+          "teks": "Kementerian Investasi dan Hilirisasi/BKPM, 22 Agu 2024",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 5,
+      "kata": 35,
+      "teks_render": "autoaja.agency\n\nMulai dari oss.go.id\n\nBuka oss.go.id dan lihat panduan di sana. Yang gratis itu penerbitan NIB. Biaya izin lain belum dibahas di sini, jadi cek dulu ke sumber resminya.\n\noss.go.id, diakses 17 Nov 2026\n\n5/6",
+      "sumber": [
+        {
+          "teks": "oss.go.id, diakses 17 Nov 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 6,
+      "kata": 32,
+      "teks_render": "autoaja.agency\n\nJadi penerbitan NIB gratis. Tinggal syarat dasarnya.\n\nUsahamu sudah punya NIB, atau masih ragu di syarat dasarnya? Tulis di komentar.\n\nFollow atau repost postingan ini biar yang lain tau juga!\n\n6/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": true,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": true,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": true,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": true,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 5,
+      "gerak": true,
+      "strip": "strip-05.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 6,
+      "gerak": true,
+      "strip": "strip-06.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "e439e009908d6f2552e1ccce7713f3bf0991ca44d2cd2d93d6ad2872dd2f89da",
+    "hp-01.png": "ca27d9703263fae67dd591bcc8b74b014d3f053aab1189d89538eba65d428d24",
+    "hp-02.png": "23fe0d198dd297f2913b677aa0caa473f408e8a1eb5b5b1b3085c90df8a439c8",
+    "hp-03.png": "948ad144f9174e3b57fbb3ccfc3afa47e4023f3c4a4cd2769e960f679cba8c6b",
+    "hp-04.png": "5970b3d77e61f760e5165dfb1c3a446068ed8b0da219ad42f06869f1bcdc56bd",
+    "hp-05.png": "e24fe0c21585226f075340f04405d6fd6f510af26f370191429c98ee8a105b46",
+    "hp-06.png": "0be64286e9850006e74b5c6a53a7e925e7a852b5d1f011e156b037f3235d0630",
+    "kontak.png": "fcabb1f1bdd74349ea4e2c0288bef30f72c64e1afd8507cb2b6761e2e55e61d2",
+    "slide-01.png": "29bc9ec04bf890f1081e1b2632420f41a209d94f27a4a702f4905ca2b021ac3c",
+    "slide-02.png": "72d4def87cd5690aa1926b4daadd7ea6e2f17a1e5c9b4cbc7b25988f679b6277",
+    "slide-03.png": "bb16f9818a65fce102dd211ce78df41571014c2a73bc71a0cedaf9a5044ed7f5",
+    "slide-04.png": "5f41dbded20d68dda53e09825be9ca41cf24aa9c7a543d347ae5ee58d65204ea",
+    "slide-05.png": "8c72287c732b72493a0ee7e64483c4d0ca5d11309c8a1eafc7458df31691ab1d",
+    "slide-06.png": "f4b16b340619dc81446c7a0834bf270be31302cb4829970caaff03df8515e11c",
+    "strip-01.png": "35a96dcb19634758bfaa5f5e939139a629b9559b61d418d1a157a26eab50b3f2",
+    "strip-02.png": "52ccb4b5bb13f70a84f1b6088d9afc2e702a11ec8b2a0832d73dbbd1ce3bb832",
+    "strip-03.png": "726968a47795779cf2fcff24b1c945635bc37793ce53c9e9e03907d212cb3639",
+    "strip-04.png": "c9ea8db21cbaa7044ecd8445f0444c9bcbc3c2fea9c0021a1bec5f84d9630745",
+    "strip-05.png": "b2cc6939cc03bf2f3844be8af9fcf806266f65dd2fdceaf887456a3eb9e48652",
+    "strip-06.png": "5a6de9fa01c5a5e3a866320079d52ac2c756de740147b3b6d2c8fe72aabfa4e7"
+  },
+  "total_temuan": 0
+}

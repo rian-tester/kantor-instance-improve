@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<style>
+/* autoaja.agency T-15 20261116 v2. Satu keluarga Liberation Sans lokal. Ukuran: 96 / 56 / 44 / 36 (empat tingkat).
+   Warna PERKIRAAN (sistem-desain-autoaja): navy #14155E, navy2 #2B2C8C, emas #E8A33D, redup #C9CBEF. */
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; }
+.wm { font-size:36px; font-weight:700; letter-spacing:-.2px; line-height:48px; margin:0; flex:none; }
+.wm i { font-style:normal; color:var(--emas); }
+.no { position:absolute; right:72px; bottom:72px; font-size:36px; line-height:48px; color:var(--redup); margin:0; }
+h1, h2 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; text-wrap:balance; }
+h1 b, h2 b { color:var(--emas); }
+.garis { width:140px; height:8px; background:var(--emas); margin:32px 0; flex:none; }
+.isi { font-size:56px; line-height:1.2; margin:0; color:var(--redup); text-wrap:pretty; }
+.sedang { font-size:44px; line-height:1.28; margin:0; color:var(--redup); text-wrap:pretty; }
+.abs { position:absolute; display:block; }
+.spasi { flex:1; }
+.pelat { position:absolute; background:var(--putih); border-radius:20px; display:flex; align-items:center; justify-content:center; left:72px; bottom:72px; width:260px; height:84px; }
+.pelat img { display:block; }
+svg .s, svg .e, svg .ef, svg .sf { vector-effect:non-scaling-stroke; stroke-width:7px; stroke-linecap:round; stroke-linejoin:round; }
+.s { fill:none; stroke:var(--putih); }
+.e { fill:none; stroke:var(--emas); }
+.ef { fill:var(--navy); stroke:var(--emas); }
+.sf { fill:var(--navy); stroke:var(--putih); }
+.d { fill:var(--emas); }
+.t { stroke-width:4px !important; }
+.kartu { flex:none; border-radius:24px; padding:36px 40px; display:flex; align-items:center; gap:36px; min-height:232px; }
+.kartu svg { flex:none; }
+.kartu p { margin:0; font-size:56px; line-height:1.15; font-weight:700; color:var(--putih); text-wrap:pretty; }
+.kartu p b { display:block; font-size:36px; line-height:1.4; color:var(--emas); }
+.sulit { background:var(--navy2); border:5px dashed var(--redup); }
+.mudah { background:var(--navy); border:6px solid var(--emas); }
+.hari { font-size:44px; line-height:1.25; margin:0; color:var(--putih); text-wrap:pretty; }
+.hari b { color:var(--emas); }
+.kunci { font-size:56px; line-height:1.18; font-weight:700; color:var(--putih); display:block; text-wrap:balance; }
+.huruf { fill:none; stroke-width:12; stroke-linecap:round; stroke-linejoin:round; }
+.cta { border:4px solid var(--emas); border-radius:20px; padding:36px 40px 40px; flex:none; margin:0 0 128px; }
+.cta .sedang { color:var(--putih); font-size:44px; }
+
+/* gerak: masuk lalu diam. Semua selesai sebelum 2,6 detik; teks tidak bergerak. */
+@keyframes masuk { from { transform:translateX(170px); opacity:0; } to { transform:none; opacity:1; } }
+@keyframes naik { from { transform:translateY(60px); opacity:0; } to { transform:none; opacity:1; } }
+@keyframes nyala { from { fill:#2B2C8C; } to { fill:#E8A33D; } }
+@keyframes hurufNyala { from { stroke:#C9CBEF; } to { stroke:#14155E; } }
+@keyframes pop { from { transform:scale(.2); opacity:0; } to { transform:none; opacity:1; } }
+@keyframes isi { from { transform:scaleX(0); } to { transform:scaleX(1); } }
+.m-masuk { animation:masuk .7s cubic-bezier(.2,.8,.2,1) both; }
+.m-naik { animation:naik .6s cubic-bezier(.2,.8,.2,1) 1.9s both; }
+.kotak-on rect { animation:nyala .45s ease-out both; }
+.kotak-on .huruf { animation:hurufNyala .45s ease-out both; }
+.kotak-on.k1 rect, .kotak-on.k1 .huruf { animation-delay:.4s; }
+.kotak-on.k2 rect, .kotak-on.k2 .huruf { animation-delay:1.1s; }
+.kotak-on.k3 rect, .kotak-on.k3 .huruf { animation-delay:1.8s; }
+.titik { transform-box:fill-box; transform-origin:center; animation:pop .4s cubic-bezier(.2,.9,.3,1.4) both; }
+.titik.t1 { animation-delay:.3s; } .titik.t2 { animation-delay:.9s; } .titik.t3 { animation-delay:1.5s; }
+.tirai { transform-box:fill-box; transform-origin:left center; animation:isi 1.8s linear .3s both; }
+</style>
+</head>
+<body>
+
+<!--
+KONSEP VISUAL v2: "kalender kebiasaan" di atas kartu pengetahuan navy @autoaja.agency. Satu aksen emas, garis 7 px seragam, tanpa foto/UI karangan.
+Tiga jenis konten = tiga ikon garis berbeda; kalender seminggu = tujuh kotak hari (S S R K J S M, digambar sebagai garis, bukan teks) dengan tiga kotak emas (Senin, Rabu, Jumat).
+Maskot dan logo dari masuk/autoaja-aset (milik owner). Tidak ada foto, angka, atau UI karangan.
+Teks persis hasil/naskah-T-15-20261116-v4.json (SHA256 be4cd5e63aa62162787393ce2059014b625dd655f3a0f7dfaa6f823dafa6519a), tidak diubah.
+Beda dari v1 (kritik putaran 1): cover tanpa kartu logo menempel antena (kartu logo pindah kiri bawah, ekor api memudar halus + garis jejak emas),
+slide 2 ikon besar di bawah teks (cakram, tanpa panel), slide 3 panel penuh lebar di atas judul, slide 4 kartu lebih besar + kalimat bawah 44 putih,
+slide 5 kotak 190 px berhuruf hari + kalimat kunci 56, slide 6 garis titik tiga hari menuju maskot 340 px.
+Peta (tipe | jangkar | motif):
+1 cover    | judul 96 "3 jenis" emas | maskot terbang + cakram emas + garis jejak, logo kiri bawah
+2 poin     | judul 96 "Jenis 1: edukasi" | buku catatan bergaris titik emas, di atas cakram navy2
+3 poin     | judul 96 "Jenis 2: bukti asli" | kotak paket + centang di panel penuh lebar
+4 banding  | judul 96 "susah vs gampang" | dua kartu atas-bawah, kiri putus/redup, kanan emas, panah emas
+5 fakta    | kalimat kunci 56 putih + judul 96 | tujuh kotak hari, tiga emas (kalender)
+6 penutup  | judul 96 "Tiga hari" emas | tiga titik emas S R J menuju maskot berdiri, logo kiri bawah (titik bertaut)
+Tipe: cover, poin, banding, fakta, penutup (5). Motif: maskot di slide 1 dan 6 (maks dua), lainnya sekali.
+Gerak (CSS, selesai sebelum 2,6 dtk, teks diam): s1 maskot masuk 0,7 dtk lalu diam; s5 tiga kotak emas menyala berurutan; s6 garis titik terisi, tiga titik muncul, maskot naik. Cakupan: gerak ada, tanpa audio.
+-->
+
+<!-- Slide 1 cover -->
+<section class="slide">
+  <p class="wm">auto<i>aja</i>.agency</p>
+  <div class="abs" style="left:520px; top:190px; width:440px; height:440px; border-radius:50%; background:var(--emas)"></div>
+  <svg class="abs" style="left:72px; top:392px" width="520" height="300" viewBox="0 0 520 300" aria-hidden="true">
+    <defs>
+      <linearGradient id="jejak" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#E8A33D" stop-opacity="0"/><stop offset="1" stop-color="#E8A33D" stop-opacity="1"/></linearGradient>
+      <linearGradient id="jejak2" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#C9CBEF" stop-opacity="0"/><stop offset="1" stop-color="#C9CBEF" stop-opacity=".8"/></linearGradient>
+    </defs>
+    <rect x="0" y="130" width="400" height="8" rx="4" fill="url(#jejak)"/>
+    <rect x="90" y="172" width="330" height="5" rx="2.5" fill="url(#jejak2)"/>
+    <rect x="150" y="92" width="270" height="5" rx="2.5" fill="url(#jejak2)"/>
+    <rect x="210" y="212" width="210" height="5" rx="2.5" fill="url(#jejak2)"/>
+  </svg>
+  <img class="abs m-masuk" src="../../../masuk/autoaja-aset/flying-removebg-preview.png" alt="" width="540" height="540" style="left:462px; top:140px; -webkit-mask-image:linear-gradient(to right, transparent 0, rgba(0,0,0,.45) 14%, #000 30%), linear-gradient(to top, transparent 0, #000 14%); -webkit-mask-composite:source-in; mask-image:linear-gradient(to right, transparent 0, rgba(0,0,0,.45) 14%, #000 30%), linear-gradient(to top, transparent 0, #000 14%); mask-composite:intersect">
+  <div class="spasi"></div>
+  <h1>Seminggu cukup <b>3 jenis</b> konten</h1>
+  <div class="garis"></div>
+  <p class="isi" style="margin-bottom:136px; max-width:800px">Lengkap dengan hari-harinya, tinggal tiru.</p>
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop.png" alt="" width="220" height="59"></div>
+  <p class="no">1/6</p>
+</section>
+
+<!-- Slide 2 poin: edukasi (teks dulu, ikon besar di cakram bawah) -->
+<section class="slide">
+  <p class="wm">auto<i>aja</i>.agency</p>
+  <h2 style="margin-top:56px">Jenis 1: <b>edukasi</b></h2>
+  <div class="garis"></div>
+  <p class="isi" style="max-width:936px">Bagikan satu tips kecil dari usahamu, misalnya cara merawat barang yang kamu jual. Tulis pakai bahasa sehari-hari.</p>
+  <div class="abs" style="left:458px; top:753px; width:500px; height:500px; border-radius:50%; background:var(--navy2)"></div>
+  <svg class="abs" style="left:428px; top:770px" width="560" height="466" viewBox="298 16 340 283" aria-hidden="true">
+    <rect class="sf" x="318" y="30" width="300" height="260" rx="22" style="stroke-width:9px"/>
+    <path class="s t" d="M318 100 H618 M318 160 H618 M318 220 H618" style="opacity:.45; stroke-width:5px !important"/>
+    <path class="s t" d="M366 30 V290" style="opacity:.45; stroke-width:5px !important"/>
+    <circle class="d" cx="342" cy="70" r="10"/>
+    <circle class="d" cx="342" cy="130" r="10"/>
+    <circle class="d" cx="342" cy="190" r="10"/>
+    <path class="e" d="M400 70 H560 M400 130 H520" style="stroke-width:9px"/>
+    <path class="s" d="M400 190 H480" style="stroke-width:9px"/>
+  </svg>
+  <p class="no">2/6</p>
+</section>
+
+<!-- Slide 3 poin: bukti asli (panel penuh lebar dulu, judul sesudahnya) -->
+<section class="slide">
+  <p class="wm">auto<i>aja</i>.agency</p>
+  <div class="abs" style="left:0; top:168px; width:1080px; height:560px; background:var(--navy2)">
+    <svg width="1080" height="560" viewBox="205 18 604 313" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+      <path class="sf" d="M318 110 L468 54 L618 110 V250 L468 306 L318 250 Z" style="stroke-width:9px"/>
+      <path class="s" d="M318 110 L468 166 L618 110 M468 166 V306" style="stroke-width:9px"/>
+      <path class="e t" d="M393 82 L543 138" style="stroke-width:7px !important"/>
+      <circle class="ef" cx="650" cy="94" r="46" style="fill:#E8A33D"/>
+      <path class="s" d="M630 94 L644 108 L672 78" style="stroke:#14155E; stroke-width:10px"/>
+    </svg>
+  </div>
+  <div class="spasi"></div>
+  <h2>Jenis 2: <b>bukti asli</b></h2>
+  <div class="garis"></div>
+  <p class="sedang" style="margin-bottom:96px; border-left:12px solid var(--emas); padding-left:32px; color:var(--putih)">Foto pesanan yang siap kirim, atau chat pelanggan yang udah kamu minta izinnya. Pakai yang asli, bukan chat karangan.</p>
+  <p class="no">3/6</p>
+</section>
+
+<!-- Slide 4 banding -->
+<section class="slide">
+  <p class="wm">auto<i>aja</i>.agency</p>
+  <h2 style="margin-top:44px; line-height:1.08; letter-spacing:-2px">Jenis 3: ajak ngobrol, susah <b>vs</b> gampang dijawab</h2>
+  <div class="kartu sulit" style="margin-top:44px">
+    <svg width="110" height="110" viewBox="0 0 110 110" aria-hidden="true"><path class="s" d="M12 80 C12 20 70 10 60 50 C52 80 20 60 40 40 C60 22 98 40 96 90" style="opacity:.8"/></svg>
+    <p><b style="color:var(--redup)">Susah dijawab:</b> Gimana pendapatmu soal produk kami?</p>
+  </div>
+  <svg style="flex:none; align-self:center; margin:14px 0" width="84" height="84" viewBox="0 0 76 76" aria-hidden="true">
+    <circle cx="38" cy="38" r="35" fill="#E8A33D"/>
+    <path d="M38 18 V56 M24 42 L38 56 L52 42" fill="none" stroke="#14155E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <div class="kartu mudah">
+    <svg width="110" height="110" viewBox="0 0 110 110" aria-hidden="true"><circle class="s" cx="30" cy="55" r="22"/><circle class="ef" cx="80" cy="55" r="22" style="fill:#E8A33D"/></svg>
+    <p><b>Gampang dijawab:</b> Pedas atau gak pedas?</p>
+  </div>
+  <p class="sedang" style="margin-top:36px; max-width:800px; color:var(--putih)">Pilih pertanyaan yang bisa dijawab sambil antre.</p>
+  <p class="no">4/6</p>
+</section>
+
+<!-- Slide 5 kalender -->
+<section class="slide">
+  <p class="wm">auto<i>aja</i>.agency</p>
+  <h2 style="margin-top:40px">Contoh kalender seminggu</h2>
+  <svg style="flex:none; margin-top:40px" width="936" height="190" viewBox="0 0 936 190" aria-hidden="true">
+    <g class="kotak-on k1"><rect x="0" y="0" width="120" height="190" rx="20" fill="#E8A33D"/><path class="huruf" transform="translate(60 95) scale(1.3)" d="M20 -28 C8 -40 -22 -36 -22 -16 C-22 2 22 -4 22 18 C22 38 -10 42 -22 30"/></g>
+    <g><rect x="136" y="0" width="120" height="190" rx="20" fill="#2B2C8C"/><path class="huruf" transform="translate(196 95) scale(1.3)" stroke="#C9CBEF" style="opacity:.85" d="M20 -28 C8 -40 -22 -36 -22 -16 C-22 2 22 -4 22 18 C22 38 -10 42 -22 30"/></g>
+    <g class="kotak-on k2"><rect x="272" y="0" width="120" height="190" rx="20" fill="#E8A33D"/><path class="huruf" transform="translate(332 95) scale(1.3)" d="M-18 36 V-36 H6 C28 -36 28 4 6 4 H-18 M6 4 L22 36"/></g>
+    <g><rect x="408" y="0" width="120" height="190" rx="20" fill="#2B2C8C"/><path class="huruf" transform="translate(468 95) scale(1.3)" stroke="#C9CBEF" style="opacity:.85" d="M-18 -36 V36 M18 -36 L-18 6 M-4 -8 L20 36"/></g>
+    <g class="kotak-on k3"><rect x="544" y="0" width="120" height="190" rx="20" fill="#E8A33D"/><path class="huruf" transform="translate(604 95) scale(1.3)" d="M14 -36 V16 C14 44 -22 44 -22 20"/></g>
+    <g><rect x="680" y="0" width="120" height="190" rx="20" fill="#2B2C8C"/><path class="huruf" transform="translate(740 95) scale(1.3)" stroke="#C9CBEF" style="opacity:.85" d="M20 -28 C8 -40 -22 -36 -22 -16 C-22 2 22 -4 22 18 C22 38 -10 42 -22 30"/></g>
+    <g><rect x="816" y="0" width="120" height="190" rx="20" fill="#2B2C8C"/><path class="huruf" transform="translate(876 95) scale(1.3)" stroke="#C9CBEF" style="opacity:.85" d="M-24 36 V-36 L0 4 L24 -36 V36"/></g>
+  </svg>
+  <div class="garis"></div>
+  <p class="hari"><b>Senin,</b> posting satu tips edukasi</p>
+  <p class="hari" style="margin-top:12px"><b>Rabu,</b> posting bukti asli</p>
+  <p class="hari" style="margin-top:12px"><b>Jumat,</b> posting pertanyaan ajak ngobrol</p>
+  <div class="spasi"></div>
+  <p style="margin:0 0 96px; max-width:936px"><span class="sedang" style="display:block; margin-bottom:16px">Hari lain boleh kosong.</span> <span class="kunci">Menurutku, tiga postingan lebih enak dijalani daripada tujuh.</span></p>
+  <p class="no">5/6</p>
+</section>
+
+<!-- Slide 6 penutup -->
+<section class="slide">
+  <p class="wm">auto<i>aja</i>.agency</p>
+  <h2 style="margin-top:56px"><b>Tiga hari</b> itu udah cukup buat mulai.</h2>
+  <svg class="abs" style="left:0; top:510px" width="1080" height="360" viewBox="0 0 1080 360" aria-hidden="true">
+    <defs><mask id="tirai" maskUnits="userSpaceOnUse" x="0" y="0" width="1080" height="360"><rect class="tirai" x="60" y="100" width="680" height="120" fill="#fff"/></mask></defs>
+    <path d="M120 180 H736" stroke="#E8A33D" stroke-width="10" stroke-linecap="round" stroke-dasharray="0 24" mask="url(#tirai)"/>
+    <g class="titik t1"><circle cx="120" cy="180" r="46" fill="#E8A33D"/><path class="huruf" transform="translate(120 180) scale(.62)" stroke="#14155E" d="M20 -28 C8 -40 -22 -36 -22 -16 C-22 2 22 -4 22 18 C22 38 -10 42 -22 30"/></g>
+    <g class="titik t2"><circle cx="330" cy="180" r="46" fill="#E8A33D"/><path class="huruf" transform="translate(330 180) scale(.62)" stroke="#14155E" d="M-18 36 V-36 H6 C28 -36 28 4 6 4 H-18 M6 4 L22 36"/></g>
+    <g class="titik t3"><circle cx="540" cy="180" r="46" fill="#E8A33D"/><path class="huruf" transform="translate(540 180) scale(.62)" stroke="#14155E" d="M14 -36 V16 C14 44 -22 44 -22 20"/></g>
+  </svg>
+  <div class="abs m-naik" style="left:688px; top:520px; width:340px; height:340px; border-radius:50%; background:var(--navy2)"></div>
+  <img class="abs m-naik" src="../../../masuk/autoaja-aset/mascot_original_V2-removebg-preview.png" alt="" width="340" height="340" style="left:688px; top:520px; clip-path:inset(0 0 0 30px)">
+  <div class="spasi"></div>
+  <div class="cta">
+    <p class="sedang">Tulis satu tips kecil untuk Senin ini.</p>
+  </div>
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop.png" alt="" width="220" height="59"></div>
+  <p class="no">6/6</p>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,134 @@
+{
+  "cakupan": "diam",
+  "putaran": 2,
+  "gambar_dibuka": [
+    "slide-01.png","slide-02.png","slide-03.png","slide-04.png","slide-05.png","slide-06.png","slide-07.png",
+    "hp-01.png","hp-02.png","hp-03.png","hp-04.png","hp-05.png","hp-06.png","hp-07.png",
+    "strip-01.png","strip-02.png","strip-03.png","strip-04.png","strip-05.png","strip-06.png","strip-07.png",
+    "kontak.png","grid.png"
+  ],
+  "skor": {
+    "hierarki": 4,
+    "kebaca_hp": 4,
+    "ritme": 4,
+    "konsistensi": 4,
+    "orisinal": 3,
+    "brand": 3,
+    "gerak": 1,
+    "craft": 4
+  },
+  "alasan": {
+    "hierarki": "Tiap slide satu judul 96 px jadi fokus (cover 'Kenapa angin di Ghost of Tsushima nunjukin arah?' dengan 'angin' kuning; slide 6 'cari jalan' kuning), isi 32 px jelas lebih kecil. Cover kini judul menang atas ilustrasi (ilustrasi tanpa bar kop). Banding slide 4 punya penanda: dua kartu sama tinggi, label 'Ikon dan kompas: mata ke layar' vs 'Angin: mata ke dunia', lingkaran dua arah di celah. Catatan kecil: judul slide 3 'Lalu Jason Connell bertanya' hanya teaser, isi pertanyaannya di paragraf; slide 7 punya tiga tingkat teks gelap padat (judul, isi, ajakan kuning) sehingga ajakan agak berebut dengan isi.",
+    "kebaca_hp": "hp-01..07 (412 px): judul, isi (sekitar 12 px) dan label sumber mono (sekitar 10,7 px) terbaca tanpa zoom. Cover di grid.png dan hp-01: judul tiga baris terbaca, lockup terbaca, ilustrasi terpisah rapi dari judul dan tidak menyatu. Subjudul cover di sel grid jadi tekstur tapi bukan teks kunci. Catatan kecil: label sumber abu di gelap (slide 3, 4, 5, 6) tipis; ikon tiga panel slide 5 kecil di HP.",
+    "ritme": "Tujuh tipe berbeda: cover peta+judul, fakta kuning penuh, pertanyaan+gelembung, banding dua kartu, tiga panel tempat, peta lurus vs berkelok (ilustrasi di atas), penutup gelap/krem terbelah. Slide 3, 4, 5 masih berstruktur mirip (judul, ilustrasi, isi) tapi tidak lebih dari tiga berturut dan slide 6 membalik urutan. Cover kini menyebut game, satu adegan besar tanpa kop UI; sel cover di grid masih kalah menonjol dari slide 2 kuning tetapi tidak lemah. Penutup membayar janji cover (kebebasan tidak mengikuti angin, Yōtei) dan punya lockup merah besar di krem. Catatan: ilustrasi penutup (chevron di atas pita bertitik) abstrak, kurang menggambarkan 'boleh diabaikan'.",
+    "konsistensi": "Margin 72 px, wordmark kiri atas, nomor kanan atas, sumber mono satu baris kiri bawah dengan format sama (media, nama, tanggal) di slide 2-7, kisi titik, token warna dan dua keluarga huruf stabil. 'kamu' dan 'gak' konsisten, tidak ada 'tidak'. Catatan kecil: register kata kerja campur (nunjukin slide 1, menunjuk slide 2, 6, menunjukkan slide 7; judul 'bertanya' vs isi 'nanya' slide 3; Satpam sudah mencatatnya).",
+    "orisinal": "Sudut spesifik (angin jadi penunjuk arah, partikel ikut tempat, lurus vs berkelok) dan daun kini dua slide (1 dan 5), jadi masalah putaran 1 itu beres. Tetapi motif_maks_dua tetap saya jawab tidak: panah/penanda tujuan berkepala kuning muncul di slide 1 (panah + pin), 3 (panah + belah ketupat), 4 (dua panah mata), 6 (panah + belah ketupat) dan 7 (tiga chevron); titik/partikel muncul di slide 1, 2, 3, 5, 7 (pita bertitik). Sistem desain bagian 14 membatasi dua slide. Sebagian wajar karena topiknya 'arah' dan 'partikel', tetapi aturannya tidak punya pengecualian tema. Ilustrasi slide 2 (tanda tanya), 3 (dua siluet + gelembung) dan 4 (mata + kompas) masih bergaya ikon pustaka dan bukan tangkapan editor milik owner. SVG buatan sendiri diterima owner, nilai jujur saya 3.",
+    "brand": "Wordmark late30_studio di tujuh slide, lockup kubus kawat + 'late30' di cover (y1170) dan penutup (besar, merah di krem y1060-1180). Dunia brand (kubus kawat, game dev, kartu berkop mirip node di slide 4) hadir, dan tanpa footer cover dan penutup tetap ketahuan late30. Tetapi cover sekarang peta panah-pin tanpa wujud editor/node/graph, sehingga rasa 'studio 3D/graph' hanya datang dari lockup. Sesuai aturan satu 'tidak' (motif_maks_dua) brand maksimal 3.",
+    "gerak": "Statis. qc.json animasi gerak=false di tujuh slide dan strip-01..07 berisi enam bingkai identik. Dicatat 1 sesuai keputusan owner (cakupan diam); strip bukan bukti MP4.",
+    "craft": "Mesin nol (qc.json total_temuan 0, galat_halaman kosong). Teks di PNG tujuh slide sama dengan teks_render qc.json dan hasil/naskah-T-07-angin-final.json, tidak ada teks baru di gambar; 'Yōtei' bermakron benar di slide 1 dan 7. Satpam ulang-2 mencatat SHA dd0aee3e...ca4 cocok dan cek-bahasa nol. Label sumber satu baris dengan format seragam. Kontras aman. Bahasa wajar dibaca keras: kalimat terjemahan putaran 1 (slide 2, 3, 7) sudah diperbaiki. Catatan kecil: serpihan titik kanan bawah slide 2 masih ada dan ruang kanan kosong; chevron merah muda slide 7 menyentuh tepi pita hitam; 'Pembuatnya' di sub-hook cover samar sampai slide 7; lingkaran panah slide 4 sudah tidak menimpa node; kolom isi slide 7 masih sekitar 710 px sementara ajakan 936 px."
+  },
+  "render_sha256": {
+    "grid.png": "59ce38b6e2d36e3a90a37e9d789a68e4f8fa14108e274cdbb9134e05fc249c11",
+    "hp-01.png": "9395e753fbaf1eb202e5c505830f16edcf3b39b7b1b52d457b2baae078a9f095",
+    "hp-02.png": "4418a634538695b30514b2d154547c1a9b537bc0e7ee3d131dc7174757c819ae",
+    "hp-03.png": "547ef6175e67abf5cc05573c10209a2155f3b522a21bfa34677b2ca888988cea",
+    "hp-04.png": "bf4a8c7211dd1b6269f499acb101b19b72a7f3fa122a165b1c7182f7f90fa210",
+    "hp-05.png": "34b8f100da1125544bc7a9afbce4e6c3a60c68ae96974c5e74539a06e77a9719",
+    "hp-06.png": "e437b8ad49db6714782f3785d8bdddec2f918fae195481f830a6e12576dc7db7",
+    "hp-07.png": "172b53345df9ccd7cb57a9f7ad62a1aba945918f8d641bdb921fe2caa96b807c",
+    "kontak.png": "8a2618e78588e4ab465243fe3f99a7d529c14ce9270319871d6c773fba633c39",
+    "slide-01.png": "5b1068720bcde7d4303d7d6e1c4b18cd57223fc3020a63b2e6ed7dbb2ad4bebe",
+    "slide-02.png": "e9bc577ff9f91e60fd62bc99c898c34b8fd52ef2217a612e4ef189cc398a44c2",
+    "slide-03.png": "1e3cfa05092391b7aad60ba45efe849a90d88721386c17c958608345067bfcc6",
+    "slide-04.png": "8cc8a686d03621d14a75301f6d2742d6d4ce804578f48ddb0cca2a823c9cd9f4",
+    "slide-05.png": "1cff7d1a4eb2d1eaaa840ea1f6140cf8147524d0283db25a4f4dd1d5d71966f5",
+    "slide-06.png": "3a436921965d0c025a44ddeea320aa1e75b5c348d9347a7888300e5a25e3f075",
+    "slide-07.png": "17059931e84c431e1bb4a9d3cc20a868e44247db89d7ef29aac3e689005a74d7",
+    "strip-01.png": "a6cc184568ed0c2bc493a24f7167cf23d7b8ea72d433f522297602edae8fb458",
+    "strip-02.png": "a46c1866508b5caaa646b33019ac01b9e9d2be9ffa44b760f7c7575c78b0daf3",
+    "strip-03.png": "41ad4be404917e49fa3248c8ffa111c7f3fb10f58274c93c3c71e89607064c06",
+    "strip-04.png": "8b2aca49a843e81c623ae3b44f220f56d44c2220a349c8d487b87709a7b8f6c9",
+    "strip-05.png": "e36e617e095ce197f59e6a816cb0b99c0ede64b0312d9f0a0434624faa2b192b",
+    "strip-06.png": "957466054313efb25eb2213be31b149e2835d106de3044c5edc5028696af1677",
+    "strip-07.png": "17ba16e9d1e470a00083c9db26f4228e8ee31504994af85bd8265fbd0abe12d0"
+  },
+  "pertanyaan_wajib": {
+    "logo": true,
+    "dunia_brand": true,
+    "brand_tanpa_footer": true,
+    "cover_grid": true,
+    "cover_stop_scroll": true,
+    "cover_janji": true,
+    "fakta_bersumber": true,
+    "jangkar_tiap_slide": true,
+    "penutup_payoff_brand": true,
+    "empat_tipe": true,
+    "suara_konsisten": true,
+    "motif_maks_dua": false,
+    "bahasa_alami": true,
+    "cek_bahasa_nol": true,
+    "angka_banding_jelas": true,
+    "teks_sesuai_naskah": true,
+    "sumber_satu_baris": true,
+    "post_brand": true
+  },
+  "bukti_wajib": {
+    "logo": "Slide 1: wordmark 'late30_studio' kiri atas dan lockup kubus kawat + 'late30' (y1180-1260). Slide 7: wordmark kiri atas dan lockup besar merah di bidang krem (y1060-1180).",
+    "dunia_brand": "Cover: lockup kubus kawat + peta panah/pin dalam kartu gelap berkisi titik. Penutup: lockup besar + pita bertitik. Dunia game dev hadir lewat topik; rasa editor/graph hanya lewat kubus kawat dan kartu berkop di slide 4. Lemah tapi ada.",
+    "brand_tanpa_footer": "Label sumber dan nomor ditutup: slide 1 dan 7 masih menampilkan lockup kubus kawat 'late30' besar dan wordmark mono; kuning/gelap/kisi titik konsisten di slide 2-6.",
+    "cover_grid": "grid.png dan hp-01.png: 'Kenapa angin di Ghost of Tsushima nunjukin arah?' tiga baris terbaca di sel kecil, 'angin' kuning; ilustrasi di atas terpisah jelas dari judul; lockup terbaca. Subjudul 32 px hanya tekstur di grid.",
+    "cover_stop_scroll": "Slide 1: satu adegan lebar (panah kuning putus-putus, pin tujuan, daun kuning/merah, titik angin) tanpa bar kop; judul menyebut game 'Ghost of Tsushima' dan menanyakan hal spesifik. Orang yang kenal game berhenti; yang tidak kenal tetap dapat pertanyaan konkret. Ilustrasi masih bergaya ikon vektor, jadi bukan 5.",
+    "cover_janji": "Janji cover: 'Angin awalnya bukan fitur navigasi. Pembuatnya bilang kamu boleh gak mengikutinya, dan timnya melanjutkannya di Ghost of Yōtei.' Dibayar slide 2 (awalnya bukan buat menunjuk arah) dan slide 7 (Nate Fox: bebas gak mengikutinya; Yōtei).",
+    "fakta_bersumber": "Label slide 2, 3, 5, 6: PlayStation Blog, Matt Vainio, 12 Jan 2021; slide 4: Game Informer, Jason Connell, 20 Mei 2021; slide 7: COGconnected, Nate Fox, 24 Jul 2025. Saya tidak membuka ulang sumber; mengandalkan hasil/satpam-T-07-angin-ulang.md dan ulang-2.md (sumber dibaca, kutipan Fox cocok). Slide 6 'Jadi angin memberi arah, bukan rute' parafrase yang dahulu dinilai Satpam kurang kuat.",
+    "jangkar_tiap_slide": "Judul 96 px tiap slide: S1 pertanyaan inti, S2 'Awalnya angin bukan buat menunjuk arah', S3 'Lalu Jason Connell bertanya' (teaser, isi di paragraf), S4 'Ke mana mata pemain melihat?', S5 'Bentuk partikelnya ikut tempat', S6 'Angin menunjuk, kamu yang cari jalan', S7 'Angin cuma petunjuk, boleh kamu abaikan'. Cukup, S3 paling lemah.",
+    "penutup_payoff_brand": "Slide 7: 'Angin cuma petunjuk, boleh kamu abaikan' + Nate Fox bebas gak mengikutinya + Yōtei + ajakan kuning 'Game apa yang pernah menuntun kamu lewat petunjuk halus?' + lockup besar. Fakta terkuat (Fox) dijanjikan cover.",
+    "empat_tipe": "Tujuh tipe: cover (1), fakta kuning (2), pertanyaan+siluet (3), banding dua kartu (4), tiga panel (5), peta (6), penutup terbelah (7).",
+    "suara_konsisten": "'kamu' dan 'gak' di slide 1, 2, 3, 7; tidak ada 'tidak/anda/lu' (Satpam ulang-2 butir 7). Catatan kecil: 'bertanya' (judul S3) vs 'nanya' (isi S3); 'nunjukin' vs 'menunjuk'/'menunjukkan'.",
+    "motif_maks_dua": "Daun: slide 1 dan 5 saja (patuh, beres). Pin/kabel berkepala: slide 1 (pin) dan 6 (belah ketupat) plus belah ketupat di slide 3, kop kartu slide 4: sekitar tiga sampai empat slide. Panah kuning berkepala: slide 1, 3, 4, 6; chevron slide 7. Titik/partikel: slide 1, 2, 3, 5, 7. Lebih dari dua; sebagian inheren topik. Dijawab tidak.",
+    "bahasa_alami": "Slide 2: 'Kata Matt Vainio, artis efek visual di Sucker Punch, awalnya tim gak berniat bikin sistem angin di dunia game ini jadi penunjuk arah.' Slide 3: 'Lalu art director Jason Connell nanya ke Matt Vainio dan seorang engineer: bisa gak partikel (...) jadi penunjuk arah buat quest, alias misi yang lagi kamu kejar?' Slide 7: 'tapi kamu bebas gak mengikutinya.' Terbaca seperti orang bicara; kalimat laporan putaran 1 sudah diganti. Catatan kecil: 'Pembuatnya' (S1) samar, 'boleh gak mengikutinya' agak baku.",
+    "cek_bahasa_nol": "hasil/satpam-T-07-angin-ulang-2.md: python3 alat/cek-bahasa.py --json --naskah hasil/naskah-T-07-angin-final.json -> [] dengan SHA dd0aee3e0cb2c94d77565ff4838858cde370589cc53beeaea411897b65ebeca4. Saya tanpa Bash dan tidak menjalankan ulang; mengandalkan catatan Satpam.",
+    "angka_banding_jelas": "Tidak ada angka. Banding slide 4: dua kartu sama tinggi, label 'Ikon dan kompas: mata ke layar' vs 'Angin: mata ke dunia', lingkaran panah dua arah di celah (tidak menimpa tepi kartu). Slide 6: garis kuning lurus vs merah berkelok dijelaskan judul dan isi.",
+    "teks_sesuai_naskah": "Teks PNG slide 1-7 sama baris demi baris dengan teks_render qc.json dan hasil/naskah-T-07-angin-final.json (termasuk 'Yōtei' bermakron di S1 dan S7 dan label sumber slide 4 dan 6 yang kini seragam). Tidak ada teks baru di gambar; ikon, tanda tanya, panah berupa bentuk SVG. Hash file tidak saya hitung; Satpam ulang-2 mencatat cocok.",
+    "sumber_satu_baris": "Label mono satu baris di slide 2-7, terpanjang 'PlayStation Blog, Matt Vainio, 12 Jan 2021' (x72-785), terbaca di hp-02..07 (sekitar 10,7 px). qc.json baris=1 semua.",
+    "post_brand": "Terbaca sebagai post late30: lockup besar cover dan penutup, kuning/gelap/kisi titik, wordmark tiap slide; sumber hanya satu baris kecil; batas bukti ada di caption."
+  },
+  "masalah": [
+    {
+      "slide": 1,
+      "berat": false,
+      "masalah": "motif_maks_dua: panah/penanda tujuan berkepala kuning di slide 1, 3, 4, 6 (plus chevron 7), dan titik/partikel di slide 1, 2, 3, 5, 7. Menahan orisinal dan brand di 3.",
+      "perbaikan": "Desainer: batasi panah berkepala besar hanya di slide 1 dan 6; slide 4 ganti panah pandangan mata dengan garis putus tanpa kepala atau berkas sinar tipis; slide 3 ganti belah ketupat dengan kotak kecil bertanda tanya; slide 7 ganti chevron dengan satu bentuk daun merah yang jatuh keluar jalur. Titik: hapus pita bertitik slide 7 (ganti garis polos) dan kurangi titik di slide 3. Atau owner menerima motif ini sebagai tema topik (persetujuan manual)."
+    },
+    {
+      "slide": 7,
+      "berat": false,
+      "masalah": "Chevron merah muda (x330-360, y930-960) menyentuh tepi atas pita hitam; ilustrasi penutup abstrak dan tidak menggambarkan 'boleh diabaikan'; kolom judul/isi sekitar 710-780 px sedangkan ajakan 936 px, kanan atas kosong.",
+      "perbaikan": "Desainer: naikkan chevron 24 px dari pita atau potong bersih di tepi; jadikan salah satu chevron berbelok keluar jalur agar makna 'bebas tak mengikuti' terbaca; samakan kolom isi ke 860 px."
+    },
+    {
+      "slide": 2,
+      "berat": false,
+      "masalah": "Serpihan titik di kanan bawah panel (x870-955, y760-910) berdiri sendiri dan ruang kanan panel kosong; tanda tanya kuning tetap ikon generik.",
+      "perbaikan": "Desainer: hapus serpihan, geser tanda tanya ke tengah-kanan 200 px lebih besar atau satukan dengan jalur titik."
+    },
+    {
+      "slide": 3,
+      "berat": false,
+      "masalah": "Judul 'bertanya' vs isi 'nanya' (register beda, dicatat Satpam); ilustrasi dua siluet + gelembung ikon pustaka; judul hanya teaser tanpa isi pertanyaan.",
+      "perbaikan": "Sari/Penulis (hash baru + Satpam ulang): judul 'Lalu Jason Connell nanya' atau isi 'bertanya'. Desainer: beri siluet ketiga (engineer) agar sama dengan teks."
+    },
+    {
+      "slide": 1,
+      "berat": false,
+      "masalah": "Sub-hook 'Pembuatnya bilang kamu boleh gak mengikutinya' samar siapa pembuatnya dan terasa baku; cover di grid.png masih kalah menahan mata dibanding slide 2 kuning.",
+      "perbaikan": "Sari/Penulis: bila terbukti, 'Nate Fox, orang Sucker Punch, bilang kamu boleh gak ngikutin' (Satpam ulang). Desainer: besarkan panah kuning cover 20 persen agar jadi satu fokus di sel grid."
+    },
+    {
+      "slide": 4,
+      "berat": false,
+      "masalah": "Label sumber abu mono di gelap (slide 3-6) tipis di HP; ruang 120 px kosong antara isi dan sumber di slide 4.",
+      "perbaikan": "Desainer: naikkan label sumber ke #D0CDC4 atau pindah isi 24 px ke bawah."
+    }
+  ],
+  "lolos": false
+}

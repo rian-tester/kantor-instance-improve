@@ -1,0 +1,71 @@
+{
+  "jumlah_slide": 2,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 10,
+      "teks_render": "late30_studio\n\n1/2 contoh\n\nKenapa alien ini terasa selalu tahu posisimu?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 32,
+      "teks_render": "late30_studio\n\n2/2 contoh\n\nAlien gak pernah dikasih tahu posisimu\n\nAda sistem direktur yang tahu posisimu. Tapi dia cuma mengarahkan alien ke area umum.\n\narea umum\nkamu\n\nGame Developer, Thompson, 20 Mei 2020",
+      "sumber": [
+        {
+          "teks": "Game Developer, Thompson, 20 Mei 2020",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "e2bd06d940e38ac9a83fe3a63fe7ebeb3d6f8f73840d656bfb782dc9ba160837",
+    "hp-01.png": "8b4749833db4e142ca4f7c68044e929025bbc08ef74f39b993e2430dee3ba9a6",
+    "hp-02.png": "c7ca37555c00ba938e238fde289f768adde9c23ba72b7ecb54a3def77e88c78a",
+    "kontak.png": "7571fb51ee0dacf995b26f7e0de59a9a649548240bcf3424317db9a2864721ba",
+    "slide-01.png": "340334aead14837e2fbfb8373aaab3df5b4cd28362db431841b69b9d0c66e50d",
+    "slide-02.png": "009163eade4049e2d73b673c82e852b99e4cae182baf435b2e74b69750a5bf8a",
+    "strip-01.png": "f18e100a49212dbabcb3a8ff39d80371ec0126898a56cd4c8d4743592ab1e1b5",
+    "strip-02.png": "71e459378ac246a2ed14fb050606d046a52c2b3e35e7fff52af0f5cfd110865e"
+  },
+  "total_temuan": 0
+}

@@ -1,0 +1,170 @@
+{
+  "jumlah_slide": 6,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 17,
+      "teks_render": "autoaja.agency\n\nSatu pertanyaan pembeli, jadi tiga postingan.\n\nBiar kamu gak perlu cari ide baru tiap hari.\n\n1/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 23,
+      "teks_render": "autoaja.agency\n\nTiap hari bingung mau posting apa?\n\nCoba buka chat pembeli kemarin. Pertanyaan yang muncul berulang itu udah bisa jadi ide konten.\n\n2/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 27,
+      "teks_render": "autoaja.agency\n\nPostingan 1 dari 3\n\nJawab singkat di satu foto\n\nSatu foto dan satu kalimat jawaban di caption. Cukup untuk pembeli yang cuma mau tahu cepat.\n\n3/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 28,
+      "teks_render": "autoaja.agency\n\nPostingan 2 dari 3\n\nJawab lengkap di satu carousel\n\nCoba pecah jawaban yang sama jadi carousel, satu poin per slide. Isinya tetap sama, cuma lebih rinci.\n\n4/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 5,
+      "kata": 26,
+      "teks_render": "autoaja.agency\n\nPostingan 3 dari 3\n\nJawab sendiri lewat story\n\nBisa rekam kamu menjawab di story, pakai suara sendiri. Ponsel aja cukup, gak perlu alat khusus.\n\n5/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 6,
+      "kata": 26,
+      "teks_render": "autoaja.agency\n\nIde minggu depan mungkin udah ada di chat kamu\n\nCoba catat satu pertanyaan dari chat hari ini, lalu pakai untuk tiga hari ke depan.\n\n6/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": true,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": true,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": true,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": true,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 5,
+      "gerak": true,
+      "strip": "strip-05.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 6,
+      "gerak": true,
+      "strip": "strip-06.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "693e81c6862b8a7bcc92c8fd8f3a8e94ddd8fe359e3c53a67241df9a122a5fd7",
+    "hp-01.png": "c8216b8b1f99e124c95bbced3ad8f3a54d1101907219fe3ca7d3cd2697ba0f40",
+    "hp-02.png": "3f17472e1c2975c905b8bd941b3c9631fa819e3a4151a0154da8fcd36b5c20df",
+    "hp-03.png": "f31dfebfdbce24959a14ed1bce20cf024ee4de67e6c271e181fc06568736bbc6",
+    "hp-04.png": "a6bb7f56c515fc4918d0b5b2f85a044329412d256b33f6c434e0244d63fa8531",
+    "hp-05.png": "4ae123bfd4cb23f78dc69fda610232ced991f624604281b5a6b6c3baf3a960b5",
+    "hp-06.png": "8dfb7ecc6f6c510c63db6be83bb4c2c30766f4bd8a6b94604b8877a20927245e",
+    "kontak.png": "24f46cc120f80ef5e52b744663585d011386e20e88b5ea4201eddccfa51eae70",
+    "slide-01.png": "7d0117ae68362314d719fea9c279a9560429e6110eba2ad3c1e4d76d3a86217c",
+    "slide-02.png": "a67aeb2b79db6d66f784899b5bed70331507aaf2223b0c45495978514d1a1f6f",
+    "slide-03.png": "ff9a9fd2f472d54648ee79867faeabb8b983e5505cbb14c72892f55ae88413bd",
+    "slide-04.png": "49744a01024ef89c45f0970011d577f85afd8b3f670e5e5641d78023ff439fb9",
+    "slide-05.png": "05db03d7c85955a437df46b687b9e98b089839685e6ffcdf000c4f40b8761572",
+    "slide-06.png": "bcbeec98fb9a2fa2431ad722c20dd1aeecb5938f51d4af455730b9b0239c7e36",
+    "strip-01.png": "369262fa12105f40667b6b0df69839e6eded5246d5b52df892cc30682ccbac8f",
+    "strip-02.png": "1740604fc058dc7e932114c491400be44705c74857aa18dee983f52cf65e276b",
+    "strip-03.png": "ba3b1e3a37733729e84f46cd4ad1602b7b36fef3f84131851cafe7d2064b89ab",
+    "strip-04.png": "fc909d335a863b677df2855860e941f6b09bd26208795990c6cae645db1f47ad",
+    "strip-05.png": "ec8f77290c66bf3ebe1fc0ec15439bd71c2b411da60826f04359a6ad89d1eef0",
+    "strip-06.png": "ac59a11707d0f5b002b983135ea675538c0e67693cc0a4d86b458d19f14824b4"
+  },
+  "total_temuan": 0
+}

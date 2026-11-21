@@ -1,0 +1,170 @@
+{
+  "jumlah_slide": 6,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 30,
+      "teks_render": "autoaja.agency\n\nFoto produk AI melenceng? Coba lima unsur ini.\n\nPrompt adalah kalimat perintah yang kamu tulis ke Gemini atau GPT. Geser untuk lima unsurnya dan satu pertanyaan di akhir.\n\n1/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 28,
+      "teks_render": "autoaja.agency\n\nAda 5 unsur dalam satu prompt\n\nAI membaca petunjuk dari tulisanmu. Coba sebut produk, bahan atau warna, cahaya, latar, dan sudut foto produkmu, supaya petunjuknya lengkap.\n\n2/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 41,
+      "teks_render": "autoaja.agency\n\nPrompt biasa vs prompt jelas\n\nPrompt biasa (contoh):\nBuatkan foto toples keripik.\n\nPrompt jelas (contoh):\nBuatkan foto toples kaca berisi keripik singkong cokelat keemasan, cahaya jendela pagi, di atas meja kayu, dari sudut miring.\n\nContoh ilustrasi, bukan hasil asli.\n\n3/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 37,
+      "teks_render": "autoaja.agency\n\nUnsur 1 sampai 3\n\nUnsur 1, produk:\nsebut bendanya, misalnya toples keripik.\n\nUnsur 2, bahan atau warna:\nkaca bening, keripik cokelat keemasan.\n\nUnsur 3, cahaya:\ncahaya jendela pagi yang lembut.\n\nContoh ilustrasi, bukan hasil asli.\n\n4/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 5,
+      "kata": 40,
+      "teks_render": "autoaja.agency\n\nUnsur 4 dan 5\n\nUnsur 4, latar:\nmeja kayu terang dengan kain polos.\n\nUnsur 5, sudut:\ndari depan, atau miring dari atas.\n\nTulis seolah kamu menjelaskan ke fotografer yang belum pernah melihat produkmu.\n\nContoh ilustrasi, bukan hasil asli.\n\n5/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 6,
+      "kata": 32,
+      "teks_render": "autoaja.agency\n\nKerangka prompt:\nproduk,\nbahan,\ncahaya,\nlatar,\nsudut\n\nSimpan kerangka ini untuk dicek sebelum menulis prompt.\n\nDari lima unsur tadi, unsur apa yang paling sering kamu lupa tulis? Jawab di komentar.\n\n6/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": true,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": true,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": true,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": true,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 5,
+      "gerak": true,
+      "strip": "strip-05.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 6,
+      "gerak": true,
+      "strip": "strip-06.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "22a9bec58e5295d02628412f93c9ceca3af4657c466b548919a1b773e4e10e76",
+    "hp-01.png": "181b08643cee7124d012d4c01cdf4091c0e0b7c7310563193caefec1c982def3",
+    "hp-02.png": "1eca487eda605218174f82ee4a7a7b3b18189d386a85313c1070b3e0230de95e",
+    "hp-03.png": "46cea549f371688241169cd66b48c84ccb6c8ac80d0314afbf07df28a1f803bf",
+    "hp-04.png": "4ae12ddebde5cd80454c16f889693e0bf8438b0f8ed99d71d86c3eda09e37532",
+    "hp-05.png": "24482f0803680627e75f998c018826e38369f639bdfca23342ecfa667723d1c1",
+    "hp-06.png": "2876ef6807fd20c29e8731b764e1127d116af6125638a18c7bed77704c61db79",
+    "kontak.png": "1a90d762afa6fff1d934d9d653013b0d1aaf4c70f9fa93122b16e0e913c18fd7",
+    "slide-01.png": "331e95b293b3b34d01bad6bedc1d09bead7d36e078c1bebfae1e04998cfc35a4",
+    "slide-02.png": "e2f92c4fb6276c03f43c048af7c01fbed0b8298c51c8e81245c1d7d28bec42fb",
+    "slide-03.png": "d853549de93273e21fa5288e29759644ab9e3180347bd05765a68ba19bbdf47e",
+    "slide-04.png": "0c9755a03b9a4307662319e38b4be7737a3658d6d52772e974dd4b240b2b48cd",
+    "slide-05.png": "24b63dfffa6a7ea7adc89fe7671c0bc134429486281c662adda0022993b036e4",
+    "slide-06.png": "4e4b1178b62fef9a5528138c024074f83c8563eadddd61346d3791c554e0922a",
+    "strip-01.png": "fb58f02767d9105ece37c10dcacec2da88435dd7a346872febd212a0ebd107ea",
+    "strip-02.png": "d67a2c0a34d74fae2505a95b422ec6f8138cd23a0f6af642c3c98746d6fc03ea",
+    "strip-03.png": "1ac84e97b44e152a379f568ec98d17ec8c09c38503442e0e76735b5eb89ab9b3",
+    "strip-04.png": "b7fd2da69af51e05746e5e61fc5089f4b633b6ffaa8a2713094e4606dc3bd405",
+    "strip-05.png": "f679ceeda26e78414248350e3e19b069fa13799633cd5c41b2e1e32aaf9cc671",
+    "strip-06.png": "dfac22d8b7ed9372f068d0b5258bad930eaf9e7561b474e8b877f73fb59a0e2a"
+  },
+  "total_temuan": 0
+}

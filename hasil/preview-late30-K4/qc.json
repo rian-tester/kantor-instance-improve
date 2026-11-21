@@ -1,0 +1,71 @@
+{
+  "jumlah_slide": 2,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 9,
+      "teks_render": "late30_studio\n\n1/2 contoh\n\nKenapa game stealth ini menggambar suaramu?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 29,
+      "teks_render": "late30_studio\n\n2/2 contoh\n\nLahir dari tester yang bingung\n\nEfek suaranya awalnya generik. Lalu dibuat cocok persis dengan jangkauan suaranya.\n\nAwalnya generik\nDibuat cocok persis\n\nGame Informer, 15 Okt 2012",
+      "sumber": [
+        {
+          "teks": "Game Informer, 15 Okt 2012",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "8c035f84757396c8024f9c706d9017e2d61bb03466f5daac75242d5dfba2189a",
+    "hp-01.png": "1e51bfc4586335e94b4529d4b819e3157b64a76e5541d2572e154d9bfdfc9d4e",
+    "hp-02.png": "c19af9794c33bd59f336373b3a23f0f987c9a78e528813998e6b37b37fd0029d",
+    "kontak.png": "59b14af2d796137e1e54bfaf4174cf348f122cfabf5a9f2fae1cf39488691665",
+    "slide-01.png": "311c6054230beff0664118153c2072aecceb0aff81cf0fdf3458fb29e315498f",
+    "slide-02.png": "cdcd6307a63e09b0d8981baac89ad6df1b07a4cc41ef7e8572ea366f89f2706f",
+    "strip-01.png": "37c5eb4cb2f3950ffc2752244162d2d8829f095c5ea015fe7911d6cc6b719687",
+    "strip-02.png": "03b2239322b195f0c7d23bbb69eca1394c75e82e2e1d450594fb0714340b2656"
+  },
+  "total_temuan": 0
+}

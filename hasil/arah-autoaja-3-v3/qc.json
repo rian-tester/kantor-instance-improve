@@ -1,0 +1,144 @@
+{
+  "jumlah_slide": 5,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 23,
+      "teks_render": "autoaja · WhatsApp Broadcast + Reply Agent\nBalasan otomatis, tanpa biaya per-chat.\n\nMulai 1,25jt/bln, konsultasi gratis.\n\n99+\nKak, ready?\nHarganya berapa?\n\nIni hanya contoh percakapan",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 25,
+      "teks_render": "Balasan otomatis, langsung jalan.\nHarganya berapa?\nbalasan otomatis\nMulai 1,25jt/bln, setup gratis.\n\nIni hanya contoh percakapan\n\nDikelola penuh tim kami\nautoaja · WhatsApp Broadcast + Reply Agent",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 13,
+      "teks_render": "24/7\n\nPesan masuk jam berapa pun, langsung dibalas.\nautoaja · WhatsApp Broadcast + Reply Agent",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 27,
+      "teks_render": "Balas chat: manual vs autoaja.\nSEBELUM, DIBALAS SECARA MANUAL\n\nChat dibalas satu-satu, sendirian.\n\nSESUDAH, DIBALAS OLEH AUTOAJA\n\nSetup gratis, tagihan bisa diprediksi.\n\nautoaja · WhatsApp Broadcast + Reply Agent",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 5,
+      "kata": 33,
+      "teks_render": "autoaja · WhatsApp Broadcast + Reply Agent\n\nSetup gratis untuk kamu\n\nDikelola penuh tim kami\n\nCocok untuk toko, warung, dan bisnis keluarga\n\nKonsultasi gratis lewat chat WhatsApp, tanpa kewajiban.\n\nMulai 1,25jt/bln\n\nChat kami di WhatsApp",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": true,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": true,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": true,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": true,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 5,
+      "gerak": true,
+      "strip": "strip-05.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "ab00d8a8d67246cc4b606ca91ba48cc7aef8471cb1ef0b377c36f508a586dfc3",
+    "hp-01.png": "afef12fbe539c8c99f55e9043b9eeb2142cb8d0a8436659c41ee41c16d8d5211",
+    "hp-02.png": "a4def43263859d4295370f3b041c0140beb1405af28b22fc70c250e451917741",
+    "hp-03.png": "22a3d42f2ef6b6936d36c57a2643abe0524c8785dfd5adbbbe84355d4b568b43",
+    "hp-04.png": "00ad68cdec9c75803cf25ca724b20add16846937e96f5e6588c909c2e273f448",
+    "hp-05.png": "75ea15c2e261770762e4a831563111bbbb95c5121445fab7fe066af97b7ca6db",
+    "kontak.png": "f13a77fd54564dbdadb3f6ee89f77a65206a0459f18e5fcc9b2184166cca5637",
+    "slide-01.png": "278553a8c54a6bacb45cd6654626bd433eab8c5392eb1d7400f7280d508a944a",
+    "slide-02.png": "85cf992c50888d727dc490f22b5d9294a59b34dd52ff1e01d83924c7d78efd26",
+    "slide-03.png": "34262a316dee504a900cf98a44fcde586b828216eb0a0f0a4afc3841fe4880a9",
+    "slide-04.png": "b0b562186e27466cee89d44ffe545bf439d5b6969e03435c14d48e077ca13060",
+    "slide-05.png": "d0036ac27fa38b14822b88e0f32e735e662edb9e08d0b3ae5ddba0212f555317",
+    "strip-01.png": "c1e9f06ffbfbfbf1187489f57da5a48a59f17757154445f44583f40c43fb14d1",
+    "strip-02.png": "192665f67e7f372b3a6685da014649c1eaee9efbd581d5ae7caa6e617c9b0a6b",
+    "strip-03.png": "0d4b98823510ccdce1fe15e3ff704d44a8476fd01b854c18d2b5ccdf4898f26b",
+    "strip-04.png": "1e140dedc77d5baa1465f59eab540c939312b7b3bc0b7849645ee4283a2a71d0",
+    "strip-05.png": "e54ac35dfba65f9dcb8036cb56dee96b22b5ab48464871c62c691dd8db7ba834"
+  },
+  "total_temuan": 0
+}

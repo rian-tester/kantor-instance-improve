@@ -3,8 +3,8 @@ kode: T-11
 judul: Landing page late30_studio (versi dummy)
 divisi: web
 pegang: dimas
-status: parkir
-update: 2026-11-11
+status: beres
+update: 2026-11-14
 ---
 ## Tujuan
 Satu landing page late30_studio di `web/pratinjau/`, tampil di link pratinjau, layak tayang secara desain, dengan kontak dummy. Selesai kalau `node alat/web.mjs ukur` bersih, foto HP + laptop sudah dicek, dan owner dapat link pratinjau. Belum diterbitkan: kontak dummy harus diganti dulu (lihat Aturan).
@@ -54,6 +54,7 @@ web/pratinjau/gambar/share.jpg
 (kosong, owner udah jawab semua)
 
 ## Berikutnya
-- Diparkir 11/11 atas permintaan owner (jawaban dashboard 19:24: "batalkan dan parkir"). Font Archivo + JetBrains Mono dan kontak dummy belum diputuskan.
+- **14/11 owner minta `beres`** (lewat chat Builder). Ringkasan: halaman pratinjau jadi (`web/pratinjau/index.html`, foto HP + laptop ada), `web.mjs ukur` bersih. BELUM diterbitkan: kontak masih DUMMY dan font Archivo + JetBrains Mono belum disetujui. Kalau mau lanjut, bikin task baru (ganti kontak asli + terbit), bukan buka ulang task ini.
+- (Riwayat) Diparkir 11/11 atas permintaan owner (jawaban dashboard 19:24: "batalkan dan parkir"). Font Archivo + JetBrains Mono dan kontak dummy belum diputuskan.
 - Cara lanjut: `lanjut T-11`, tanyain ulang font + kontak asli, ganti dummy, `node alat/web.mjs ukur`, foto ulang, lalu minta owner pencet Terbitkan di dashboard (Dimas gak nerbitin sendiri).
 - Kalau owner kasih karya/tangkapan editor sendiri, ganti 3 ilustrasi placeholder di bagian contoh carousel.

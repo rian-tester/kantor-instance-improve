@@ -1,0 +1,180 @@
+{
+  "jumlah_slide": 6,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 18,
+      "teks_render": "autoaja.agency\n\nBiaya marketplace bisa dipotong 50%, begini daftarnya\n\nEmpat langkah menurut Katadata, buat kamu yang jualan online.\n\n1/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 28,
+      "teks_render": "autoaja.agency\n\n50%\n\nPotongan minimal untuk biaya layanan marketplace, bagi usaha yang lolos verifikasi di platform SAPA UMKM dari Kementerian UMKM.\n\nKata Jubir Kementerian UMKM, 28/8 (Katadata, 31/8/2026)\n\n2/6",
+      "sumber": [
+        {
+          "teks": "Kata Jubir Kementerian UMKM, 28/8 (Katadata, 31/8/2026)",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 29,
+      "teks_render": "autoaja.agency\n\nSebelum daftar, cek syaratnya\n\nProduk yang kamu jual harus produk dalam negeri. Marketplace juga memastikan usahamu gak masuk pengguna berisiko tinggi. Artikelnya gak menjelaskan maksudnya.\n\nKatadata, 31/8/2026\n\n3/6",
+      "sumber": [
+        {
+          "teks": "Katadata, 31/8/2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 26,
+      "teks_render": "autoaja.agency\n\nLangkah 1 dari 4\n\nDaftar di SAPA UMKM\n\nSiapkan data usaha, nama marketplace, ID merchant (nomor identitas tokomu di marketplace), dan produk yang dijual.\n\n4/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 5,
+      "kata": 29,
+      "teks_render": "autoaja.agency\n\nLangkah 2 dan 3 dari 4\n\nKamu perlu lolos dua kali verifikasi\n\nVerifikasi pertama dari SAPA UMKM, mengecek status usaha dan kelengkapan persyaratan. Lalu marketplace memverifikasi usahamu.\n\n5/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 6,
+      "kata": 31,
+      "teks_render": "autoaja.agency\n\nLangkah 4: potongan baru jalan setelah verifikasi dan aktivasi selesai\n\nLangkah terakhir ini bikin daftar aja belum cukup. Kamu udah sampai langkah berapa? Simpan urutannya buat dicek pas daftar.\n\n6/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": true,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": true,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": true,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": true,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 5,
+      "gerak": true,
+      "strip": "strip-05.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 6,
+      "gerak": true,
+      "strip": "strip-06.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "4b16abbd7f082ae01326c926a9b0226ecb65d37c02cbc02ef06b37dd0f186a00",
+    "hp-01.png": "87e4db844289c04865a297c33f462753c7c22419c2956e124501b33d5f6b0140",
+    "hp-02.png": "1bd0149ed6c2163390f3e43819af2e855d0262f30ebcbc5a203acd285a7d4a85",
+    "hp-03.png": "fa2abf55cc48cd74636b9b071896c9e95efc954d2938de5e9bd571cc4395c6e3",
+    "hp-04.png": "6a57d2073e8e52687af50b50bf7bc015273fb070fe623d337c8e6ce461669977",
+    "hp-05.png": "358d1212ce9cb2ea36ec195a410ad0e8cca5f23b82d669429c6d780c829cb21f",
+    "hp-06.png": "997b6f741f38fe88438548db034d93359f9caf14748ba7e8d5a0981bdfd81e70",
+    "kontak.png": "1b82492e3584a15352593b34c1945880d4b88f9250dbc220243b6303f5a86639",
+    "slide-01.png": "eb7180427ed004da93345de87a7d8fb9987f9c6ece750ec626469403317a83bd",
+    "slide-02.png": "8f9b381d0fc62a1589285989c576614aedaccacb2625276cb894f337d79b8171",
+    "slide-03.png": "814be2951ce20316759e70ccd82a2f4770db33105bd6dd715631ea665373a229",
+    "slide-04.png": "7515cbb3144ac17167762ecc762ad8a4bce3cdda385683ed726f5171572b3758",
+    "slide-05.png": "6eb09760c643d3a6095609d7e45cf6df96fb178c3a8f1aa75881c5563f14ed8c",
+    "slide-06.png": "1ea3229e393e611ccbb7350aebcaa67163c46cdcdfe40885c042f2366830db45",
+    "strip-01.png": "3a94a9d968a7cbe2c49c7f46df2162723212c37bed81f355d122e296b88e8ca2",
+    "strip-02.png": "93206d117d469aef6391c927821e23381e1f36b52adc50dfa99efa4b6907260e",
+    "strip-03.png": "abb25acda8608db5cf021ee141ba49492939b7eb5cc866da694ff64afe1d778c",
+    "strip-04.png": "caa19bf302df91a60966c08f691ecd19ed3e6780eeb0bb751ceb28134b0d5caf",
+    "strip-05.png": "1ed35d3f9bf11109e1ad545b6a9faa2373b68e74ada22aa3482a31cc5fdc1023",
+    "strip-06.png": "67f39caf8bc5ae5a27989bd63b4a38f39b2578af27947f2dafd3f9d2ad21eb38"
+  },
+  "total_temuan": 0
+}

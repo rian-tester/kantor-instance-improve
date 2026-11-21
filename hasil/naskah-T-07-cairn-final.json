@@ -1,0 +1,74 @@
+{
+  "brand": "late30_studio",
+  "caption": "Batu di Cairn ikut menentukan di mana pemain boleh memasang piton. Sumber: blog Unity oleh Anthony Beyer (The Game Bakers), 17 Apr 2026. Batas bukti: hanya satu artikel yang dibaca, ditulis oleh pembuat gamenya sendiri. #gamedev #technicalart #Cairn #shader",
+  "slide": [
+    {
+      "teks": [
+        "late30_studio",
+        "Batu di Cairn bukan cuma tampilan",
+        "Geser, kamu akan tahu tugas lain batunya selain terlihat bagus.",
+        "1/7"
+      ],
+      "sumber": ""
+    },
+    {
+      "teks": [
+        "late30_studio",
+        "Piton itu semacam titik simpan",
+        "Piton adalah paku logam yang dipasang pemain di dinding, fungsinya seperti titik simpan. Memasangnya boleh dilewati, jadi kamu tetap bisa memanjat tanpa piton.",
+        "Unity Blog, Anthony Beyer, 17 Apr 2026",
+        "2/7"
+      ],
+      "sumber": "Unity Blog, Anthony Beyer, 17 Apr 2026"
+    },
+    {
+      "teks": [
+        "late30_studio",
+        "Ada area dinding yang melarang piton",
+        "Tim Cairn ingin melarang pemasangan piton di area tertentu supaya rute lebih sulit. Jadi game perlu tahu bagian dinding mana yang terlarang.",
+        "Unity Blog, Anthony Beyer, 17 Apr 2026",
+        "3/7"
+      ],
+      "sumber": "Unity Blog, Anthony Beyer, 17 Apr 2026"
+    },
+    {
+      "teks": [
+        "late30_studio",
+        "Cara pertama: peta datar 2D",
+        "Awalnya area terlarang ditandai lewat peta datar 2D yang diproyeksikan ke dinding. Satu peta untuk seluruh gunung, jadi presisinya rendah.",
+        "Unity Blog, Anthony Beyer, 17 Apr 2026",
+        "4/7"
+      ],
+      "sumber": "Unity Blog, Anthony Beyer, 17 Apr 2026"
+    },
+    {
+      "teks": [
+        "late30_studio",
+        "Cara kedua: peta area 3D",
+        "Lalu tim memakai peta area 3D yang dibuat saat game berjalan. Masalah barunya, CPU (otak utama komputer) gak bisa membaca peta itu.",
+        "Unity Blog, Anthony Beyer, 17 Apr 2026",
+        "5/7"
+      ],
+      "sumber": "Unity Blog, Anthony Beyer, 17 Apr 2026"
+    },
+    {
+      "teks": [
+        "late30_studio",
+        "Aturan piton membaca nilai yang sama dengan batu",
+        "Solusinya compute shader, program kecil di GPU (kartu grafis). Hasilnya memakai nilai yang sama dengan shader batu, yaitu program yang mewarnai batu di layar.",
+        "Unity Blog, Anthony Beyer, 17 Apr 2026",
+        "6/7"
+      ],
+      "sumber": "Unity Blog, Anthony Beyer, 17 Apr 2026"
+    },
+    {
+      "teks": [
+        "late30_studio",
+        "Satu data, dua tugas",
+        "Batu yang kamu lihat dan aturan piton ternyata memakai nilai yang sama. Kalau kamu bikin game panjat, bagian dinding mana yang akan kamu larang untuk piton?",
+        "7/7"
+      ],
+      "sumber": ""
+    }
+  ]
+}

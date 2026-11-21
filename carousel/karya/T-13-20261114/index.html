@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<style>
+/* autoaja.agency T-13 20261114. Satu keluarga Liberation Sans lokal. Empat tingkat ukuran: 420 / 96 / 56 / 30.
+   Warna PERKIRAAN (sistem-desain-autoaja): navy #14155E, navy2 #2B2C8C, emas #E8A33D, redup #C9CBEF. */
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; }
+.atas { height:48px; flex:none; display:flex; align-items:center; }
+.wm { font-size:30px; font-weight:700; letter-spacing:-.2px; line-height:1; margin:0; }
+.wm i { font-style:normal; color:var(--emas); }
+.no { position:absolute; right:72px; bottom:72px; font-size:30px; line-height:1; color:var(--redup); margin:0; }
+h1, h2 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; text-wrap:balance; }
+.garis { width:140px; height:8px; background:var(--emas); margin:32px 0; flex:none; transform-origin:left center; animation:tarik .5s ease-out both; }
+.isi { font-size:56px; line-height:1.2; margin:0; color:var(--redup); text-wrap:pretty; }
+.label { font-size:30px; line-height:1.1; font-weight:700; color:var(--emas); margin:0; letter-spacing:.3px; }
+.angka { font-size:420px; line-height:.9; font-weight:700; letter-spacing:-14px; color:var(--emas); margin:0; }
+.sumber { position:absolute; left:72px; bottom:72px; width:800px; font-size:30px; line-height:34px; margin:0; color:var(--redup); white-space:nowrap; }
+svg .s, svg .e, svg .ef, svg .sf { vector-effect:non-scaling-stroke; stroke-width:6px; stroke-linecap:round; stroke-linejoin:round; }
+.s { fill:none; stroke:var(--putih); }
+.e { fill:none; stroke:var(--emas); }
+.ef { fill:var(--navy); stroke:var(--emas); }
+.sf { fill:var(--navy); stroke:var(--putih); }
+.d { fill:var(--emas); }
+.t { stroke-width:4px !important; }
+.spasi { flex:1; }
+.bar { border-left:12px solid var(--emas); padding-left:32px; }
+.panel { background:var(--navy2); border-radius:24px; overflow:hidden; position:relative; flex:none; }
+.panel svg, .panel > img { position:absolute; display:block; }
+.pelat { position:absolute; background:var(--putih); border-radius:20px; display:flex; align-items:center; justify-content:center; }
+.pelat img { display:block; }
+.cta { background:var(--emas); border-radius:16px; padding:28px 32px 32px; flex:none; margin:24px 0 88px; }
+.cta .isi { color:var(--navy); font-weight:700; }
+@keyframes naik { from { transform:translateY(36px); } to { transform:none; } }
+@keyframes diam { from { opacity:0; } to { opacity:1; } }
+@keyframes fade { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:none; } }
+@keyframes tarik { from { transform:scaleX(0); } to { transform:none; } }
+@keyframes muncul { from { opacity:0; transform:translateY(-30px); } to { opacity:1; transform:none; } }
+@keyframes terbang { from { opacity:0; transform:translate(-80px,50px); } to { opacity:1; transform:none; } }
+.n0 { animation:naik .5s cubic-bezier(.2,.8,.3,1) both; }
+.diam { animation:diam .4s ease-out both; }
+.f1 { animation:fade .5s ease-out .4s both; }
+.terbang { animation:terbang .8s cubic-bezier(.2,.8,.3,1) both; }
+.k { animation:muncul .4s ease-out both; }
+.k1 { animation-delay:.1s; } .k2 { animation-delay:.3s; } .k3 { animation-delay:.5s; } .k4 { animation-delay:.7s; }
+</style>
+</head>
+<body>
+
+<!-- KONSEP: kartu pengetahuan navy ala feed @autoaja.agency, satu aksen emas, garis 6 px seragam.
+     Cerita: potongan 50% (angka emas raksasa) lalu jalur empat langkah yang digambar sebagai urutan: kotak produk, formulir,
+     dua centang berurutan, lalu penutup dengan lintasan empat titik yang titik terakhirnya menyala. Penutup tidak melebihkan:
+     daftar saja belum cukup. Logo dan maskot asli owner di cover dan penutup, tidak digambar ulang.
+     Peta (tipe | jangkar | motif):
+     1 cover   | judul 96 | panel logo + maskot terbang | logo, maskot
+     2 angka   | 50% (420) emas | angka raksasa + label sumber | angka raksasa
+     3 poin    | judul 96 | kotak produk dalam negeri + tameng | kotak
+     4 langkah | label + judul 96 | formulir berisi data usaha | formulir
+     5 langkah | label + judul 96 | dua centang berurutan | centang
+     6 penutup | judul 96 + ajakan | panel logo + maskot, lintasan empat titik | logo, maskot, lintasan
+     Motif sama maks dua slide (logo 1,6; maskot 1,6). Tipe: cover, angka, poin, langkah, penutup = lima. -->
+
+<!-- Slide 1 cover -->
+<section class="slide">
+  <div class="atas"><p class="wm">auto<i>aja</i>.agency</p></div>
+  <div class="panel" style="margin-top:24px; height:410px">
+    <div class="pelat f1" style="left:32px; top:50px; width:420px; height:140px"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop.png" alt="" width="350" height="93"></div>
+    <img class="terbang" src="../../../masuk/autoaja-aset/flying-removebg-preview.png" alt="" width="380" height="380" style="left:540px; top:15px; -webkit-mask-image:linear-gradient(to right, transparent 0, #000 24%), linear-gradient(to top, transparent 0, #000 14%); -webkit-mask-composite:source-in; mask-image:linear-gradient(to right, transparent 0, #000 24%), linear-gradient(to top, transparent 0, #000 14%); mask-composite:intersect">
+    <svg width="936" height="470" viewBox="0 0 936 470" aria-hidden="true">
+      <g class="k k3"><path class="s t" d="M60 320 H400" style="opacity:.5"/><circle class="d" cx="60" cy="320" r="14"/><circle class="d" cx="173" cy="320" r="14"/><circle class="d" cx="287" cy="320" r="14"/><circle class="d" cx="400" cy="320" r="14"/></g>
+    </svg>
+  </div>
+  <div class="spasi"></div>
+  <h1 class="diam">Biaya marketplace bisa dipotong 50%, begini daftarnya</h1>
+  <div class="garis"></div>
+  <p class="isi f1" style="margin-bottom:96px; max-width:760px">Empat langkah menurut Katadata, buat kamu yang jualan online.</p>
+  <p class="no">1/6</p>
+</section>
+
+<!-- Slide 2 angka -->
+<section class="slide">
+  <div class="atas"><p class="wm">auto<i>aja</i>.agency</p></div>
+  <p class="angka n0" style="margin-top:48px">50%</p>
+  <div class="garis" style="margin:36px 0 40px"></div>
+  <p class="isi f1">Potongan minimal untuk biaya layanan marketplace, bagi usaha yang lolos verifikasi di platform SAPA UMKM dari Kementerian UMKM.</p>
+  <div class="spasi"></div>
+  <p class="sumber" data-sumber data-kecil>Kata Jubir Kementerian UMKM, 28/8 (Katadata, 31/8/2026)</p>
+  <p class="no">2/6</p>
+</section>
+
+<!-- Slide 3 poin: syarat -->
+<section class="slide">
+  <div class="atas"><p class="wm">auto<i>aja</i>.agency</p></div>
+  <h2 class="n0" style="margin-top:56px">Sebelum daftar, cek syaratnya</h2>
+  <div class="garis"></div>
+  <svg style="flex:none; margin-top:8px" width="936" height="250" viewBox="0 0 936 250" aria-hidden="true">
+    <g class="k k1">
+      <path class="sf" d="M40 80 L140 36 L240 80 V190 L140 234 L40 190 Z"/>
+      <path class="s" d="M40 80 L140 124 L240 80 M140 124 V234"/>
+      <path class="e t" d="M90 58 L190 102"/>
+    </g>
+    <g class="k k2"><path class="e" d="M300 135 H420"/><path class="e" d="M396 111 L420 135 L396 159"/></g>
+    <g class="k k3">
+      <path class="ef" d="M600 36 L720 74 V150 C720 200 670 226 600 246 C530 226 480 200 480 150 V74 Z"/>
+      <path class="e" d="M550 138 L588 176 L656 100"/>
+    </g>
+  </svg>
+  <div class="spasi"></div>
+  <p class="isi f1 bar" style="margin-bottom:120px">Produk yang kamu jual harus produk dalam negeri. Marketplace juga memastikan usahamu gak masuk pengguna berisiko tinggi. Artikelnya gak menjelaskan maksudnya.</p>
+  <p class="sumber" data-sumber data-kecil>Katadata, 31/8/2026</p>
+  <p class="no">3/6</p>
+</section>
+
+<!-- Slide 4 langkah 1: formulir -->
+<section class="slide">
+  <div class="atas"><p class="wm">auto<i>aja</i>.agency</p></div>
+  <p class="label" style="margin-top:64px">Langkah 1 dari 4</p>
+  <h2 class="n0" style="margin-top:24px">Daftar di SAPA UMKM</h2>
+  <div class="garis" style="margin:32px 0"></div>
+  <svg style="flex:none" width="936" height="290" viewBox="0 0 936 420" preserveAspectRatio="none" aria-hidden="true">
+    <g class="k k1"><rect class="sf" x="3" y="3" width="930" height="414" rx="28"/>
+      <path class="e" d="M44 64 H260"/>
+      <rect class="s" x="44" y="104" width="400" height="60" rx="12"/><path class="s t" d="M64 134 H260" style="opacity:.6"/>
+      <rect class="s" x="492" y="104" width="400" height="60" rx="12"/><path class="s t" d="M512 134 H680" style="opacity:.6"/>
+    </g>
+    <g class="k k2"><rect class="s" x="44" y="196" width="400" height="60" rx="12"/><path class="s t" d="M64 226 H300" style="opacity:.6"/>
+      <rect class="s" x="492" y="196" width="400" height="60" rx="12"/><path class="s t" d="M512 226 H640" style="opacity:.6"/></g>
+    <g class="k k3"><rect class="s" x="44" y="288" width="848" height="60" rx="12"/><path class="s t" d="M64 318 H420" style="opacity:.6"/></g>
+    <g class="k k4"><path class="e t" d="M44 382 H760"/></g>
+  </svg>
+  <div class="spasi"></div>
+  <p class="isi f1" style="margin-bottom:96px; max-width:800px">Siapkan data usaha, nama marketplace, ID merchant (nomor identitas tokomu di marketplace), dan produk yang dijual.</p>
+  <p class="no">4/6</p>
+</section>
+
+<!-- Slide 5 langkah 2 dan 3: dua centang -->
+<section class="slide">
+  <div class="atas"><p class="wm">auto<i>aja</i>.agency</p></div>
+  <p class="label" style="margin-top:64px">Langkah 2 dan 3 dari 4</p>
+  <h2 class="n0" style="margin-top:24px">Kamu perlu lolos dua kali verifikasi</h2>
+  <div class="garis"></div>
+  <svg style="flex:none" width="936" height="300" viewBox="0 0 936 300" aria-hidden="true">
+    <g class="k k1"><circle class="sf" cx="150" cy="150" r="120"/><path class="e" style="stroke-width:14px" d="M92 152 L136 196 L212 106"/></g>
+    <g class="k k2"><path class="e" d="M300 150 H636"/><path class="e" d="M610 124 L636 150 L610 176"/></g>
+    <g class="k k3"><circle class="ef" cx="786" cy="150" r="120"/><path class="e" style="stroke-width:14px" d="M728 152 L772 196 L848 106"/></g>
+  </svg>
+  <div class="spasi"></div>
+  <p class="isi f1" style="margin-bottom:96px; max-width:800px">Verifikasi pertama dari SAPA UMKM, mengecek status usaha dan kelengkapan persyaratan. Lalu marketplace memverifikasi usahamu.</p>
+  <p class="no">5/6</p>
+</section>
+
+<!-- Slide 6 penutup -->
+<section class="slide">
+  <div class="atas"><p class="wm">auto<i>aja</i>.agency</p></div>
+  <div class="panel" style="margin-top:16px; height:180px">
+    <div class="pelat f1" style="left:32px; top:20px; width:400px; height:140px"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop.png" alt="" width="330" height="88"></div>
+    <img class="terbang" src="../../../masuk/autoaja-aset/flying-removebg-preview.png" alt="" width="180" height="180" style="left:700px; top:0; -webkit-mask-image:linear-gradient(to right, transparent 0, #000 24%), linear-gradient(to top, transparent 0, #000 14%); -webkit-mask-composite:source-in; mask-image:linear-gradient(to right, transparent 0, #000 24%), linear-gradient(to top, transparent 0, #000 14%); mask-composite:intersect">
+  </div>
+  <svg style="flex:none; margin-top:20px" width="936" height="40" viewBox="0 0 936 40" aria-hidden="true">
+    <path class="s t" d="M20 20 H916" style="opacity:.5"/>
+    <circle class="d" cx="20" cy="20" r="14"/><circle class="d" cx="320" cy="20" r="14"/><circle class="d" cx="620" cy="20" r="14"/>
+    <circle class="ef" cx="916" cy="20" r="14" style="fill:#E8A33D"/>
+  </svg>
+  <h2 class="n0" style="margin-top:24px">Langkah 4: potongan baru jalan setelah verifikasi dan aktivasi selesai</h2>
+  <div class="spasi"></div>
+  <div class="cta">
+    <p class="isi">Langkah terakhir ini bikin daftar aja belum cukup. Kamu udah sampai langkah berapa? Simpan urutannya buat dicek pas daftar.</p>
+  </div>
+  <p class="no">6/6</p>
+</section>
+
+</body>
+</html>

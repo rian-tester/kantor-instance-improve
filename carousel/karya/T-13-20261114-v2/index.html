@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<style>
+/* autoaja.agency T-13 20261114 v2. Satu keluarga Liberation Sans lokal. Empat tingkat ukuran: 420 / 96 / 56 / 30.
+   Warna PERKIRAAN (sistem-desain-autoaja): navy #14155E, navy2 #2B2C8C, emas #E8A33D, redup #C9CBEF. */
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; }
+.atas { height:48px; flex:none; display:flex; align-items:center; order:0; }
+.wm { font-size:30px; font-weight:700; letter-spacing:-.2px; line-height:1; margin:0; }
+.wm i { font-style:normal; color:var(--emas); }
+.no { position:absolute; right:72px; bottom:72px; font-size:30px; line-height:1; color:var(--redup); margin:0; }
+h1, h2 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; text-wrap:balance; }
+h1 b { color:var(--emas); }
+.garis { width:140px; height:8px; background:var(--emas); margin:32px 0; flex:none; transform-origin:left center; animation:tarik .5s ease-out both; }
+.isi { font-size:56px; line-height:1.2; margin:0; color:var(--redup); text-wrap:pretty; }
+.label { font-size:30px; line-height:1.1; font-weight:700; color:var(--emas); margin:0; letter-spacing:.3px; }
+.angka { font-size:420px; line-height:.9; font-weight:700; letter-spacing:-14px; color:var(--emas); margin:0; }
+.sumber { position:absolute; left:72px; bottom:72px; width:800px; font-size:30px; line-height:34px; margin:0; color:var(--redup); white-space:nowrap; }
+svg .s, svg .e, svg .ef, svg .sf { vector-effect:non-scaling-stroke; stroke-width:6px; stroke-linecap:round; stroke-linejoin:round; }
+.s { fill:none; stroke:var(--putih); }
+.e { fill:none; stroke:var(--emas); }
+.ef { fill:var(--navy); stroke:var(--emas); }
+.sf { fill:var(--navy); stroke:var(--putih); }
+.d { fill:var(--emas); }
+.t { stroke-width:4px !important; }
+.spasi { flex:1; order:4; }
+.bar { border-left:12px solid var(--emas); padding-left:32px; }
+.panel { background:var(--navy2); border-radius:24px; overflow:hidden; position:relative; flex:none; }
+.pelat { position:absolute; background:var(--putih); border-radius:20px; display:flex; align-items:center; justify-content:center; }
+.pelat img { display:block; }
+.cta { background:var(--emas); border-radius:16px; padding:28px 32px 32px; flex:none; margin:0 0 88px; order:6; }
+.cta .isi { color:var(--navy); font-weight:700; }
+.abs { position:absolute; display:block; }
+@keyframes naik { from { transform:translateY(36px); } to { transform:none; } }
+@keyframes diam { from { opacity:0; } to { opacity:1; } }
+@keyframes fade { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:none; } }
+@keyframes tarik { from { transform:scaleX(0); } to { transform:none; } }
+@keyframes turun { from { opacity:0; transform:translateY(-30px); } to { opacity:1; transform:none; } }
+@keyframes terbang { 0% { opacity:0; transform:translate(-260px,260px) scale(.6); } 60% { opacity:1; transform:translate(14px,-14px) scale(1.04); } 100% { opacity:1; transform:none; } }
+@keyframes pop { 0% { opacity:0; transform:scale(.3); } 70% { transform:scale(1.06); } 100% { opacity:1; transform:none; } }
+@keyframes geser { from { opacity:0; transform:translateX(-120px); } to { opacity:1; transform:none; } }
+@keyframes bangkit { from { opacity:0; transform:translateY(160px); } to { opacity:1; transform:none; } }
+@keyframes isi { from { transform:scaleX(0); } to { transform:none; } }
+@keyframes jejak { from { stroke-dashoffset:400; } to { stroke-dashoffset:0; } }
+.n0 { animation:naik .5s cubic-bezier(.2,.8,.3,1) both; }
+.diam { animation:diam .4s ease-out both; }
+.f1 { animation:fade .5s ease-out .4s both; }
+.terbang { animation:terbang .9s cubic-bezier(.2,.8,.3,1) both; }
+.lingkar { animation:pop .5s ease-out both; transform-origin:center; }
+.k { animation:turun .4s ease-out both; }
+.p1 { animation:pop .5s ease-out .2s both; transform-box:fill-box; transform-origin:center; }
+.p2 { animation:pop .5s ease-out .6s both; transform-box:fill-box; transform-origin:center; }
+.g { animation:geser .6s cubic-bezier(.2,.8,.3,1) both; }
+.bk { animation:bangkit .8s cubic-bezier(.2,.8,.3,1) .1s both; }
+.k1 { animation-delay:.1s; } .k2 { animation-delay:.3s; } .k3 { animation-delay:.5s; } .k4 { animation-delay:.7s; }
+.jejak { stroke-dasharray:400; animation:jejak .6s ease-out .5s both; }
+.isian { transform-origin:left center; animation:isi .9s cubic-bezier(.3,.7,.3,1) .5s both; }
+</style>
+</head>
+<body>
+
+<!-- KONSEP v2: kartu pengetahuan navy ala feed @autoaja.agency, satu aksen emas, garis 6 px seragam.
+     Cerita: cover maskot terbang membawa janji 50% (emas di judul), angka raksasa dengan batang separuh terisi,
+     syarat, jalur empat langkah dengan visual berbeda tiap slide, penutup maskot berdiri di ujung lintasan.
+     Logo asli owner di cover; wordmark teks kecil di cover dipindah ke kaki agar tidak dobel dengan logo.
+     Penutup tanpa kartu logo (wordmark teks di kepala), maskot berdiri 340 px, beda modul dari cover.
+     Peta (tipe | jangkar | motif):
+     1 cover   | judul 96 (50% emas) | maskot terbang + lingkar emas + garis kecepatan, logo | maskot terbang, logo
+     2 angka   | 50% (420) emas | angka raksasa + batang separuh terisi | batang
+     3 poin    | judul 96 | panel di atas: kotak produk + tameng, judul di bawahnya | kotak, tameng
+     4 langkah | label + judul 96 | bilah empat segmen + formulir | formulir
+     5 langkah | label + judul 96 | dua lingkar centang besar di atas judul | centang
+     6 penutup | judul 96 + ajakan | lintasan empat titik naik menuju maskot berdiri | maskot berdiri, lintasan
+     Motif sama maks dua slide. Tipe: cover, angka, poin, langkah, penutup = lima. -->
+
+<!-- Slide 1 cover -->
+<section class="slide">
+  <div class="atas">
+    <p class="wm abs" style="left:72px; bottom:72px; top:auto">auto<i>aja</i>.agency</p>
+    <div class="pelat f1" style="left:72px; top:72px; width:340px; height:112px"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop.png" alt="" width="290" height="77"></div>
+  </div>
+  <svg class="abs" style="left:72px; top:230px" width="400" height="340" viewBox="0 0 400 340" aria-hidden="true">
+    <path class="e jejak" d="M10 330 L190 150" style="stroke-width:6px"/>
+    <path class="s jejak" d="M10 250 L130 130" style="opacity:.55; stroke-width:4px"/>
+    <path class="s jejak" d="M110 330 L230 210" style="opacity:.55; stroke-width:4px"/>
+  </svg>
+  <div class="abs lingkar" style="left:560px; top:140px; width:420px; height:420px; border-radius:50%; background:var(--emas); animation-delay:.1s"></div>
+  <img class="abs terbang" src="../../../masuk/autoaja-aset/flying-removebg-preview.png" alt="" width="500" height="500" style="left:500px; top:90px; -webkit-mask-image:linear-gradient(to right, transparent 0, #000 22%), linear-gradient(to top, transparent 0, #000 12%); -webkit-mask-composite:source-in; mask-image:linear-gradient(to right, transparent 0, #000 22%), linear-gradient(to top, transparent 0, #000 12%); mask-composite:intersect">
+  <div class="spasi"></div>
+  <h1 class="diam" style="order:5">Biaya marketplace bisa dipotong <b>50%</b>, begini daftarnya</h1>
+  <div class="garis" style="order:5"></div>
+  <p class="isi f1" style="order:5; margin-bottom:80px">Empat langkah menurut Katadata, buat kamu yang jualan online.</p>
+  <p class="no">1/6</p>
+</section>
+
+<!-- Slide 2 angka -->
+<section class="slide">
+  <div class="atas"><p class="wm">auto<i>aja</i>.agency</p></div>
+  <p class="angka n0" style="order:1; margin-top:96px">50%</p>
+  <svg style="order:2; flex:none; margin:32px 0 48px" width="936" height="64" viewBox="0 0 936 64" aria-hidden="true">
+    <rect class="sf" x="3" y="3" width="930" height="58" rx="29"/>
+    <rect class="d isian" x="3" y="3" width="465" height="58" rx="29"/>
+  </svg>
+  <p class="isi f1" style="order:3">Potongan minimal untuk biaya layanan marketplace, bagi usaha yang lolos verifikasi di platform SAPA UMKM dari Kementerian UMKM.</p>
+  <div class="spasi"></div>
+  <p class="sumber" data-sumber data-kecil>Kata Jubir Kementerian UMKM, 28/8 (Katadata, 31/8/2026)</p>
+  <p class="no">2/6</p>
+</section>
+
+<!-- Slide 3 poin: syarat (visual di atas judul) -->
+<section class="slide">
+  <div class="atas"><p class="wm">auto<i>aja</i>.agency</p></div>
+  <div class="panel g" style="order:1; margin-top:24px; height:300px">
+    <svg width="936" height="300" viewBox="0 0 936 300" aria-hidden="true">
+      <g>
+        <path class="sf" d="M90 100 L190 56 L290 100 V210 L190 254 L90 210 Z"/>
+        <path class="s" d="M90 100 L190 144 L290 100 M190 144 V254"/>
+        <path class="e t" d="M140 78 L240 122"/>
+      </g>
+      <g><path class="e" d="M370 150 H490"/><path class="e" d="M466 126 L490 150 L466 174"/></g>
+      <g>
+        <path class="ef" d="M720 50 L820 84 V160 C820 210 775 236 720 256 C665 236 620 210 620 160 V84 Z"/>
+        <path class="e" d="M670 148 L706 184 L772 110"/>
+      </g>
+    </svg>
+  </div>
+  <h2 class="f1" style="order:2; margin-top:40px">Sebelum daftar, cek syaratnya</h2>
+  <div class="garis" style="order:3"></div>
+  <div class="spasi"></div>
+  <p class="isi f1 bar" style="order:5; margin-bottom:120px">Produk yang kamu jual harus produk dalam negeri. Marketplace juga memastikan usahamu gak masuk pengguna berisiko tinggi. Artikelnya gak menjelaskan maksudnya.</p>
+  <p class="sumber" data-sumber data-kecil>Katadata, 31/8/2026</p>
+  <p class="no">3/6</p>
+</section>
+
+<!-- Slide 4 langkah 1: bilah segmen + formulir -->
+<section class="slide">
+  <div class="atas"><p class="wm">auto<i>aja</i>.agency</p></div>
+  <svg style="order:1; flex:none; margin-top:40px" width="936" height="20" viewBox="0 0 936 20" aria-hidden="true">
+    <rect class="d isian" x="0" y="0" width="222" height="20" rx="10"/>
+    <rect x="238" y="0" width="222" height="20" rx="10" fill="#2B2C8C"/>
+    <rect x="476" y="0" width="222" height="20" rx="10" fill="#2B2C8C"/>
+    <rect x="714" y="0" width="222" height="20" rx="10" fill="#2B2C8C"/>
+  </svg>
+  <p class="label" style="order:2; margin-top:32px">Langkah 1 dari 4</p>
+  <h2 class="n0" style="order:3; margin-top:24px">Daftar di SAPA UMKM</h2>
+  <svg style="order:4; flex:none; margin-top:40px" width="936" height="290" viewBox="0 0 936 420" preserveAspectRatio="none" aria-hidden="true">
+    <g class="k k1"><rect class="sf" x="3" y="3" width="930" height="414" rx="28"/>
+      <path class="e" d="M44 64 H260"/>
+      <rect class="s" x="44" y="104" width="400" height="60" rx="12"/><path class="s t" d="M64 134 H260" style="opacity:.6"/>
+      <rect class="s" x="492" y="104" width="400" height="60" rx="12"/><path class="s t" d="M512 134 H680" style="opacity:.6"/>
+    </g>
+    <g class="k k2"><rect class="s" x="44" y="196" width="400" height="60" rx="12"/><path class="s t" d="M64 226 H300" style="opacity:.6"/>
+      <rect class="s" x="492" y="196" width="400" height="60" rx="12"/><path class="s t" d="M512 226 H640" style="opacity:.6"/></g>
+    <g class="k k3"><rect class="s" x="44" y="288" width="848" height="60" rx="12"/><path class="s t" d="M64 318 H420" style="opacity:.6"/></g>
+    <g class="k k4"><path class="e t" d="M44 382 H760"/></g>
+  </svg>
+  <div class="spasi"></div>
+  <p class="isi f1" style="order:5; margin-bottom:96px; max-width:800px">Siapkan data usaha, nama marketplace, ID merchant (nomor identitas tokomu di marketplace), dan produk yang dijual.</p>
+  <p class="no">4/6</p>
+</section>
+
+<!-- Slide 5 langkah 2 dan 3: dua lingkar centang di atas -->
+<section class="slide">
+  <div class="atas"><p class="wm">auto<i>aja</i>.agency</p></div>
+  <svg style="order:1; flex:none; margin-top:24px" width="936" height="330" viewBox="0 0 936 330" aria-hidden="true">
+    <g class="p1"><circle class="sf" cx="165" cy="165" r="150"/><path class="e" style="stroke-width:18px" d="M95 168 L148 222 L240 108"/></g>
+    <path class="e" d="M345 165 H590" style="opacity:.6"/><path class="e" d="M566 141 L590 165 L566 189" style="opacity:.6"/>
+    <g class="p2"><circle class="ef" cx="771" cy="165" r="150"/><path class="e" style="stroke-width:18px" d="M701 168 L754 222 L846 108"/></g>
+  </svg>
+  <p class="label" style="order:2; margin-top:40px">Langkah 2 dan 3 dari 4</p>
+  <h2 class="n0" style="order:3; margin-top:24px">Kamu perlu lolos dua kali verifikasi</h2>
+  <div class="spasi"></div>
+  <p class="isi f1" style="order:5; margin-bottom:96px; max-width:800px">Verifikasi pertama dari SAPA UMKM, mengecek status usaha dan kelengkapan persyaratan. Lalu marketplace memverifikasi usahamu.</p>
+  <p class="no">5/6</p>
+</section>
+
+<!-- Slide 6 penutup -->
+<section class="slide">
+  <div class="atas"><p class="wm">auto<i>aja</i>.agency</p></div>
+  <h2 class="diam" style="order:1; margin-top:32px">Langkah 4: potongan baru jalan setelah verifikasi dan aktivasi selesai</h2>
+  <svg class="abs" style="left:72px; top:560px" width="520" height="300" viewBox="0 0 520 300" aria-hidden="true">
+    <path class="s t" d="M30 270 L170 200 L310 130 L450 60" style="opacity:.5"/>
+    <circle class="d p1" cx="30" cy="270" r="16"/><circle class="d p1" cx="170" cy="200" r="16" style="animation-delay:.4s"/><circle class="d p1" cx="310" cy="130" r="16" style="animation-delay:.6s"/>
+    <circle class="ef p2" cx="450" cy="60" r="22" style="fill:#E8A33D; animation-delay:.8s"/>
+  </svg>
+  <img class="abs bk" src="../../../masuk/autoaja-aset/mascot_original_V2-removebg-preview.png" alt="" width="360" height="360" style="left:600px; top:510px; clip-path:inset(0 0 0 40px)">
+  <div class="spasi"></div>
+  <div class="cta">
+    <p class="isi">Langkah terakhir ini bikin daftar aja belum cukup. Kamu udah sampai langkah berapa? Simpan urutannya buat dicek pas daftar.</p>
+  </div>
+  <p class="no">6/6</p>
+</section>
+
+</body>
+</html>

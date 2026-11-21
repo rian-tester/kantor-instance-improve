@@ -35,6 +35,12 @@ rupiah. Persen jatah itu seluruh akun, gak bisa dipisah per manajer."
    Tulis link `viewUrl` di T-09. Drive gagal/belum nyambung: bilang di laporan, laporan lokal tetap jadi.
 3. Notif: `bash notif.sh "Laporan pemakaian" "<ringkasan 1 kalimat>"`. Notif jam 22.00–07.00 ditahan dan dikirim 07.00.
 
+## 4b. Susulan kalau kuota habis
+Putaran 23.55 bisa ngalah (jatah habis) atau gagal. Tiap putaran Laras berikutnya, **sebelum laporan hari itu**, cek
+`hasil/laporan-pemakaian-*.md`: tiap hari yang punya baris di `statistik-pemakaian.jsonl` tapi laporannya belum ada =
+bikin susulan (judul "(susulan)"), simpan Drive kalau bisa, catat di T-09. Hari tanpa baris statistik: tulis di catatan
+"statistik gak ada", jangan ngarang. Kalau kuota masih habis, biarin; dicoba lagi putaran besok.
+
 ## 5. Siapa mutusin
 - AI sendiri: baca, ringkas, banding, nandain yang janggal.
 - Owner: apa pun soal ngurangin pemakaian (matiin detak, ubah batas jatah), bayar, & ganti langganan.

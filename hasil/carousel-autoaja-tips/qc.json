@@ -1,0 +1,170 @@
+{
+  "jumlah_slide": 6,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 22,
+      "teks_render": "autoaja.agency\n\nPosting tiap hari, tapi tetap sepi?\n\nAda empat hal yang bisa kamu cek, plus satu pertanyaan sebelum posting. Geser ya.\n\n1/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 32,
+      "teks_render": "autoaja.agency\n\nHal\n1\ndari 4\nSatu postingan, satu pesan\n\nKalau satu gambar memuat info stok, jam buka, dan cerita sekaligus, orang bisa bingung mau ingat apa. Pilih satu saja untuk ditonjolkan.\n\n2/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 40,
+      "teks_render": "autoaja.agency\n\nHal 2 dari 4\n\nMulai dari isinya, bukan basa-basi\n\nSebelum (contoh):\n\nHalo kakak-kakak semua, selamat pagi, hari ini kami mau kasih info.\n\nSesudah (contoh):\n\nCara bikin kue ulang tahun yang rapi, ini langkahnya.\n\nContoh ilustrasi, bukan postingan asli.\n\n3/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 35,
+      "teks_render": "autoaja.agency\n\nHal 3 dari 4\n\nBalas komentar dalam tiga langkah\n\nLangkah 1:\n\nbaca semua komentar di hari yang sama.\n\nLangkah 2:\n\nbalas pakai nama orangnya.\n\nLangkah 3:\n\ntutup dengan pertanyaan kecil yang mudah dijawab.\n\n4/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 5,
+      "kata": 31,
+      "teks_render": "autoaja.agency\n\nHal 4 dari 4\n\nTunjukkan proses, bukan hanya hasil\n\nFoto dapur, meja kerja, atau tangan yang sedang membuat pesanan bisa memancing pertanyaan, dan pertanyaan itu bahan untuk kamu jawab.\n\n5/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 6,
+      "kata": 33,
+      "teks_render": "autoaja.agency\n\nTanyakan ini sebelum posting\n\nSetelah orang membaca postinganmu, apa yang bisa mereka lakukan? Menyimpan, membalas, atau datang ke tokomu.\n\nSimpan untuk dicek lagi, lalu ceritakan hal yang kamu lewatkan di komentar.\n\n6/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": true,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": true,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": true,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": true,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 5,
+      "gerak": true,
+      "strip": "strip-05.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 6,
+      "gerak": true,
+      "strip": "strip-06.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "0b2a8e793fde416cb0663e37a7928d51011e2b9eee390347dc92e65bb617122a",
+    "hp-01.png": "c61f966a1d1f60895038e3b853c04356209808d3fca4d41100f8e1a6e8c21231",
+    "hp-02.png": "02d436acee9419d4620808da1615d1ae62fced97b701442b177fc9b32d1ee2b5",
+    "hp-03.png": "37b36ec3377aed6445075b8b1acec87601f756c24e17e41a9dc8d6b97437ba98",
+    "hp-04.png": "f774f027ebecc785e4ab0de242f15787343f150cb78d76d9403d9ed47e411ae1",
+    "hp-05.png": "8f724d4bc466c80ad4fc6f7362e92378a556f732dadbf36e3b97fb8fab07f413",
+    "hp-06.png": "e8fa71569c1389953a06e358125b1b6588ee292e27a794f2bebfc7f0e68dddba",
+    "kontak.png": "2919ed6ebc4f28122da03755ed2a8f664284a3482c2c20d370afdda7b4bbd37d",
+    "slide-01.png": "70a527d379bb0279b6847dc7eb623ec98687e81162b91a0b0b2206467e54bf64",
+    "slide-02.png": "0900aa2c1610e72596b081d54da933ab91ab1f2ea5f9329bd5678b629a3d3262",
+    "slide-03.png": "6068c42c14baa60e3e8f25375c0d5b4e392fb475a461261c6d17dbefb98547c8",
+    "slide-04.png": "aced67c800724a6c41625feaa66ae7233518d465e3f0166d802f6ca1a40985d0",
+    "slide-05.png": "1f86ec75880cdce82ef481e196850bd91c004639e3fcef757a1fdd3f2e378f48",
+    "slide-06.png": "34a9b61468ba95602a43f90891bf1a1a8a04dbdf6e167251158fc632f0db4787",
+    "strip-01.png": "bd63ff9573d2bf9ffdb759f44f1de667bc6cd7a93ca4589a8c4c86e627439031",
+    "strip-02.png": "cd6f8a9d9b54beed4c6633b807555862823906f2d545598fd702f6b23beac621",
+    "strip-03.png": "42bca3be6232e1e244011ee96d6697821e76e915ebaf6f92437ce84bd487d0af",
+    "strip-04.png": "b181852abc8b6ad9e5153314893244e9d8fb55cd86ed36e979075ebd97e1d123",
+    "strip-05.png": "d8892e2ef2ac523302179465b91def145369214ca40635a488b3935f562ac78d",
+    "strip-06.png": "79d04a53a9d7aa9c84b86a25edc4c79bb9583fe66ca4d9b51205b1155ec6d961"
+  },
+  "total_temuan": 0
+}

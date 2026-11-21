@@ -1,0 +1,8 @@
+Video gameplay bisa diubah jadi game yang beneran bisa kamu mainkan.
+Repo GitHub-nya bernama video-to-game, berlisensi MIT, dengan 626 bintang saat dibaca 17 November 2026.
+Isinya skill, yaitu kemampuan tambahan buat agen coding seperti Claude Code.
+Pasangnya lewat dua perintah di terminal, jendela tempat kamu mengetik perintah.
+Siapkan API key fal, kunci akses layanan pembuat aset, yang ada biayanya.
+Lalu kasih prompt ke agen, dan dia mempelajari videonya, membuat gambar, model tiga D, dan suara, kemudian menulis game-nya.
+Nah, sekarang kamu bisa bikin video game dari video.
+Follow atau repost postingan ini biar yang lain tau juga!

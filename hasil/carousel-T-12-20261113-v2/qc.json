@@ -1,0 +1,190 @@
+{
+  "jumlah_slide": 6,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 21,
+      "teks_render": "late30_studio\n\nAlien di\nAlien: Isolation\ngak tahu\nposisi pastimu\n\nGeser: siapa yang tahu posisimu, dan apa yang bisa kamu lakuin.\n\n1/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 28,
+      "teks_render": "late30_studio\n\nAlien dikendalikan dua sistem\n\nSatu sistem mengatur perilaku alien. Satu lagi sistem terpisah bernama direktur, yang tahu posisi alien dan posisimu.\n\nGame Developer, 20 Mei 2020\n\n2/6",
+      "sumber": [
+        {
+          "teks": "Game Developer, 20 Mei 2020",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 30,
+      "teks_render": "late30_studio\n\nDirektur tahu\nposisimu, alien\ngak tahu\ntitik pastinya\n\nDirektur selalu tahu posisi alien dan posisimu. Tapi dia gak memberi tahu alien titik pastinya.\n\nGame Developer, 20 Mei 2020\n\n3/6",
+      "sumber": [
+        {
+          "teks": "Game Developer, 20 Mei 2020",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 33,
+      "teks_render": "late30_studio\n\nAlien harus mencari sendiri\n\nAlien memakai inderanya sendiri. Makin lama kamu kelihatan di area pandangnya, makin kuat tanda keberadaanmu buat dia. Suara keras juga jadi musuhmu.\n\nGame Developer, 20 Mei 2020\n\n4/6",
+      "sumber": [
+        {
+          "teks": "Game Developer, 20 Mei 2020",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 5,
+      "kata": 30,
+      "teks_render": "late30_studio\n\nAlien juga bisa lupa\n\nApa yang alien tangkap dari inderanya makin lama makin memudar. Akhirnya dia bisa lupa apa yang tadi dia rasakan.\n\nGame Developer, 20 Mei 2020\n\n5/6",
+      "sumber": [
+        {
+          "teks": "Game Developer, 20 Mei 2020",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 6,
+      "kata": 31,
+      "teks_render": "late30_studio\n\nYang bisa kamu lakuin\n\nJadi kamu bisa coba: gak lama kelihatan, gak berisik, dan ingat alien bisa lupa.\n\nKalau alien tahu posisi pastimu, menurutmu game ini masih seram? Kenapa?\n\n6/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": true,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": true,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": true,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": true,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 5,
+      "gerak": true,
+      "strip": "strip-05.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 6,
+      "gerak": true,
+      "strip": "strip-06.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "4a63a02465f8806b4e1b8696a54483b87283cc9b213e553bce8f1d827b638398",
+    "hp-01.png": "f29def7d9d437d83142ad9042c016899f45cfd22aef56b3dd1111df307e323c6",
+    "hp-02.png": "db19089dc7eaa6f76c828806d4a10f788570e06cca6f60f48d70a75709224f9f",
+    "hp-03.png": "50fa1a8c792042fb4c704aaa9cee086511df64cbf0d94172dd2b9517a904fa20",
+    "hp-04.png": "5f27cb898f4f8aa102148a8945f361d1b09b30d7a199c749ce36318a6f8bb5f0",
+    "hp-05.png": "c524c82dce0da8a663289dddb0030b4327a8c86293b6810ce556b53b7014d4df",
+    "hp-06.png": "bc00e407687c1a4b8403e8b768fad0ff82b9f2b49c9bfb5509e70bdb38289005",
+    "kontak.png": "9b38bdd4f2f4313054828f4cff8bebbbce52c518d05e97379e984a8595ce1392",
+    "slide-01.png": "7758a487be0744dad7b860458c27b0cb3f29e4e4671b2c7f575e85e388c52f30",
+    "slide-02.png": "433292bd9bf812f680809f5fc08e28670d2991756d8cb780be7f9e064837921c",
+    "slide-03.png": "797bbf40174fa43bf32c88f0cd1d0d695328de4a2fb101b61fd8ad92fc6ff9a1",
+    "slide-04.png": "6b2421859254d514f252f49a4b3633bcfd3245064cf980cfd9cd1bf084a53c31",
+    "slide-05.png": "869e1e4b63ddb6c700f46ac8d02698b9c7b3c99cd16c5a7d965b1743fc6ed341",
+    "slide-06.png": "5ce12e86422f7b534270aef915aee897d5beb584c3ed05577f9b30fdd238f2a8",
+    "strip-01.png": "f76b5d5c11b20e445cd6120f1292a8ad2c3c5b35aaddcb4582123f2a9dbd190e",
+    "strip-02.png": "6f51762f85d0bee8f0070b0f8154678c8493f9860265fcf448bae39802cc7f37",
+    "strip-03.png": "88b3cbcc456952b9b896d7f703c1bd7b10121c1b862080866cc746bb1539f795",
+    "strip-04.png": "a6462c1bc4aeedc41791fc39cb571b18a28acd69493c38dd048211c2921312da",
+    "strip-05.png": "b4f7e809579b364792bc2b3630ff467f993b3b7df4b5551c764cd7afa92a5983",
+    "strip-06.png": "3a03ebe5acc884ba5a06e81bf18d79594e2d78291e677abe823e73455f9a0205"
+  },
+  "total_temuan": 0
+}

@@ -1,0 +1,190 @@
+{
+  "jumlah_slide": 6,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 17,
+      "teks_render": "late30_studio\n\nGame ninja ini menggambar suaramu, tapi awalnya salah\n\nGeser: kenapa cincinnya baru berguna setelah diperbaiki.\n\n1/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 27,
+      "teks_render": "late30_studio\n\nCincin biru melebar tiap ada suara\n\nCincin itu menunjukkan persis seberapa jauh suara tadi terdengar di Mark of the Ninja.\n\nGame Developer, 2 Agu 2012\n\n2/6",
+      "sumber": [
+        {
+          "teks": "Game Developer, 2 Agu 2012",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 28,
+      "teks_render": "late30_studio\n\nIdenya muncul dari pemain yang bingung\n\nNels Anderson, lead designer-nya, bilang cincin ini lahir dari pemain yang gak bisa memahami game-nya.\n\nGame Informer, 15 Okt 2012\n\n3/6",
+      "sumber": [
+        {
+          "teks": "Game Informer, 15 Okt 2012",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 30,
+      "teks_render": "late30_studio\n\nCincinnya sama terus, lalu dibetulkan\nAwalnya\n\nEfek cincin selalu sama, apa pun suaranya.\n\nAkhirnya\n\nTim menyamakan efek cincin dengan jangkauan suara yang asli.\n\nGame Informer, 15 Okt 2012\n\n4/6",
+      "sumber": [
+        {
+          "teks": "Game Informer, 15 Okt 2012",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 5,
+      "kata": 30,
+      "teks_render": "late30_studio\n\nYang dikejar tim: kejelasan\n\nStealth itu main mengendap-endap, dan aturannya biasanya nyaris gak kelihatan. Di artikelnya tertulis clarity was the point, alias kejelasan.\n\nGame Developer, 2 Agu 2012\n\n5/6",
+      "sumber": [
+        {
+          "teks": "Game Developer, 2 Agu 2012",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 6,
+      "kata": 30,
+      "teks_render": "late30_studio\n\nCincin baru berguna setelah jujur\n\nUkurannya sama dengan jangkauan suara asli, jadi pemain bisa langsung main lebih proaktif.\n\nPernah ketahuan musuh tanpa tahu sebabnya? Game apa waktu itu?\n\n6/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 5,
+      "gerak": false,
+      "strip": "strip-05.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 6,
+      "gerak": false,
+      "strip": "strip-06.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "e3b1c29f97ab1746300c03393c930a82bafa132f3e6e6fd5e891efeada63b996",
+    "hp-01.png": "9bf89e9eca8a1723b0b27b08b821bd12bd0adb5df202eb1e67aca1da928c7740",
+    "hp-02.png": "090591aac8974d42fb381f8db0d1b4284b5a888cf1dde942bc98842896208ba2",
+    "hp-03.png": "8455b3a3305c5c9d5bb283212758458e1843e0acafd059c6797e66f10ab1165e",
+    "hp-04.png": "7eab2ddc1606a97a7a61772540f5881aea64838190dba1f248a1e8fe235bc8ce",
+    "hp-05.png": "dd6e00c55ea3a9e2f8189daf57de7938cdb585b3a1f9c2650defc2f2c63d4755",
+    "hp-06.png": "1859dfd2965159b09e4baa1f031ceb86ae60a55ba1471c11c7406f2b05211d42",
+    "kontak.png": "30776ad8c80947c82c58bf88b565b01e2b88a87734ee74cd1e01019e6b863baa",
+    "slide-01.png": "65d151a52f864c01a15dd2a06ea6998de2b1fb371491cebaee2694f56867f7d5",
+    "slide-02.png": "4961bec5273ffc4c053ee41a07bf420739e671fe4d5c8b3469ee3fee9055ddd5",
+    "slide-03.png": "d5629c3c53b3654d32ee2fc14f16e535d470f75c4ae80aac63320a08de3f3697",
+    "slide-04.png": "208d8c7cc63b0190b9e15603533f7a9d4409756145e24674fa31ec4659627631",
+    "slide-05.png": "6630703fefdb14bb6d4e60281e6ffcf1620a9c2f4426e11a681b48572aac4ff6",
+    "slide-06.png": "9b2a41ba91509212a0ed2bdbc4c6f57e065daece958d1afe4b4d9971fa002d33",
+    "strip-01.png": "60bc07168c0bab567a24825205a0b296653860605abe0f1008fbaacb9c10b4ba",
+    "strip-02.png": "5af34cc75fb06d198ffbb0240f877f4c2ad56253cf5bedfc68da95fbf291ae7d",
+    "strip-03.png": "f51df7209e3ea4141f93f65761db34b525c34e5fbb4a11d2fe144006c7c1203d",
+    "strip-04.png": "b011710204ca7a57e5e81e9771d117c1b8a46e5d57b4f3da4f519603ca810498",
+    "strip-05.png": "0b58ced61d243a85b2bb17e636b8b6c7c9e81296f6712c0c36bd38e711408b31",
+    "strip-06.png": "d1e1a4b51e50b42002e483851f66fe47de0901e011231b508024d20efb9b5adf"
+  },
+  "total_temuan": 0
+}

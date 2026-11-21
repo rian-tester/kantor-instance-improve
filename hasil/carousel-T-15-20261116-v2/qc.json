@@ -1,0 +1,170 @@
+{
+  "jumlah_slide": 6,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 12,
+      "teks_render": "autoaja.agency\n\nSeminggu cukup 3 jenis konten\n\nLengkap dengan hari-harinya, tinggal tiru.\n\n1/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 22,
+      "teks_render": "autoaja.agency\n\nJenis 1: edukasi\n\nBagikan satu tips kecil dari usahamu, misalnya cara merawat barang yang kamu jual. Tulis pakai bahasa sehari-hari.\n\n2/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 25,
+      "teks_render": "autoaja.agency\n\nJenis 2: bukti asli\n\nFoto pesanan yang siap kirim, atau chat pelanggan yang udah kamu minta izinnya. Pakai yang asli, bukan chat karangan.\n\n3/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 30,
+      "teks_render": "autoaja.agency\n\nJenis 3: ajak ngobrol, susah vs gampang dijawab\n\nSusah dijawab:\nGimana pendapatmu soal produk kami?\n\nGampang dijawab:\nPedas atau gak pedas?\n\nPilih pertanyaan yang bisa dijawab sambil antre.\n\n4/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 5,
+      "kata": 31,
+      "teks_render": "autoaja.agency\n\nContoh kalender seminggu\n\nSenin, posting satu tips edukasi\n\nRabu, posting bukti asli\n\nJumat, posting pertanyaan ajak ngobrol\n\nHari lain boleh kosong.\nMenurutku, tiga postingan lebih enak dijalani daripada tujuh.\n\n5/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 6,
+      "kata": 16,
+      "teks_render": "autoaja.agency\n\nTiga hari itu udah cukup buat mulai.\n\nTulis satu tips kecil untuk Senin ini.\n\n6/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": true,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 5,
+      "gerak": true,
+      "strip": "strip-05.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 6,
+      "gerak": true,
+      "strip": "strip-06.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "42475a83208ce562432954c30ea0520b5206a2c31d2540d829a16eb520124f6b",
+    "hp-01.png": "08ddf2e7a06c1d8ef442af63b5ab5ea0efc6e8c518f07c148d74390108adb3f6",
+    "hp-02.png": "ef878a40db15a15cec31aea3a19330b3200929cf57d00ec99ea40f4ae01919dc",
+    "hp-03.png": "f72bc2d3e028f500767865a8e975cd7a3e734afbed2dd91aa300968d3f06ea4f",
+    "hp-04.png": "af29e4b157089744739a92236fa17c333ecd55f78e1c99ce653783ab0a5bd04b",
+    "hp-05.png": "d74dc1ce61bdc11d0d277f935b59bcdcd5edde0c5508550dd957e93f374bb08e",
+    "hp-06.png": "40e48bc2352891d59da02f6c4213d23128c06dd132d5014bf04636f014fc9fdc",
+    "kontak.png": "f3b53fd2e5583a08916f8e26f3486bf284034683b3b239ab99523639c78fbe11",
+    "slide-01.png": "389c32e9f5fa7a9f1166b6e5618d179bdb3f438160d4815e8c4537479fc8ab07",
+    "slide-02.png": "11935a0fb9e414248481219dd66f82b75b5abc80ff888efca182d3657ade9517",
+    "slide-03.png": "f5febf121f6dc08b511d851ba09cb778c397167db1a9688b2ddb4ee875f84abf",
+    "slide-04.png": "3c21348279e73f1c48a99ad73f15b047a24ba9c99fa41c832d6db991c6529274",
+    "slide-05.png": "ab0d3eafc9de5ed8bde4dc312a971379650002202394dd51fd45411d62b170ca",
+    "slide-06.png": "3997afea9243c8ef8516289cc164898f1dd7ef3021129dd0350b075c03fcc418",
+    "strip-01.png": "5554b91739d2686d6d4f306dc54b581cc0a8ddf199e9e381088bb811ef94b5f5",
+    "strip-02.png": "ec876b96cc7df062bb1a807f5acd5dc400731945175d150edadb94abdf6f3a1a",
+    "strip-03.png": "e67a8219c07f234bcd4fc8082715c1369306e29ec236a284eeb93b8d97a33ff5",
+    "strip-04.png": "fbe3c764d277bd14c535d376440a8fbf69a8b9731e54eb3ea31315ca9edf3078",
+    "strip-05.png": "0a915da02aa2f804c90ba4c08944ca067569ab3c513144b3810d8591f5fad326",
+    "strip-06.png": "9244f7660a372bbd3df7df72bc00bf1c7d14974e95e37dbe2f400bcf7ddc4ee7"
+  },
+  "total_temuan": 0
+}

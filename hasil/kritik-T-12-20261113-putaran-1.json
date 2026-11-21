@@ -1,0 +1,143 @@
+{
+  "putaran": 1,
+  "cakupan": "diam",
+  "gambar_dibuka": [
+    "slide-01.png", "slide-02.png", "slide-03.png", "slide-04.png", "slide-05.png", "slide-06.png",
+    "hp-01.png", "hp-02.png", "hp-03.png", "hp-04.png", "hp-05.png", "hp-06.png",
+    "strip-01.png", "strip-02.png", "strip-03.png", "strip-04.png", "strip-05.png", "strip-06.png",
+    "kontak.png", "grid.png"
+  ],
+  "render_sha256": {
+    "grid.png": "0dbdb9e55ab9b595e5c8f5cc4b601700c74c5821383a2302eb727d47596672b8",
+    "hp-01.png": "afcb7eb2163d9eaabe6a6cabb962ababe1b951067ce18b7972b2edac78100e6e",
+    "hp-02.png": "3369ebfef01fa0c5b486c62e5959d150bc933e77202b1f5458b4893ca3d7f0c3",
+    "hp-03.png": "3cdcb81d3b341ac1b556dad62e059d79537ae395d9a7e04dbf2a85d5a444c5ba",
+    "hp-04.png": "67e15f25b871f998de729f3e31b42e31eb5739d169a4248a52f6a29791df840d",
+    "hp-05.png": "a6b820ca807084ef66804f082ce9d91e29a4cefd25f3eebd3df52809e3ff895b",
+    "hp-06.png": "6ce769cdd9b922bed5a109926847fb53cb6dd2525b77cf17f30ccf153271af25",
+    "kontak.png": "9c2be4dccba4f00f96d2ac22df91aa3f6b658ef90f8dd6cb6bbc10c4a6b2ccce",
+    "slide-01.png": "2fccfa2dd0cb19474df76bb535e537eb08482f41197a9e0c932f5c067b3312be",
+    "slide-02.png": "23f8ee72df5cb8810f9fb711d3987dbe530b0be01d8c4518e72ba8fd1aad282a",
+    "slide-03.png": "9efabd12e80f47959050e05ccae35a70069917a6d5f52e5d55e9991d8a864658",
+    "slide-04.png": "f7640906fda860f8f02a037b32641f7fb426e857836c0182c59ecf7b5ea47f03",
+    "slide-05.png": "1885a068c4ca83c9ea89693c552ce1f932105b0bad1feb0695c60e9771322a8f",
+    "slide-06.png": "a09f0a93d4fbda0dbe7cb8f5fbff57008b081ae1c6261edb8dcbedd8a630aa5a",
+    "strip-01.png": "62ecb318ed25b2b2f5c742ce253b6da99d03afce0bfa3856b5b089444bbf48ff",
+    "strip-02.png": "1fffab8eec936ad811cc555a76eb4dcdd90d59a6e8f14c80cacc6599b0df86ee",
+    "strip-03.png": "7ce1cf1b1cc4b01f6bb3162a52c85d1cd07fa3aff5c7bbc0716a28d5a42ffa98",
+    "strip-04.png": "6a667455e26351e7179c5ffd199e611ecd2b153dd48597ef7492de5b403ca9f6",
+    "strip-05.png": "84ba7225a94ff3a03c080271f96759b3a75dfea0c65ba5b9581d02670a0957fb",
+    "strip-06.png": "d079a528860fb061dc82dcbeb47032dfd6106e0e496f82b549b1fcf75f035fa9"
+  },
+  "skor": {
+    "hierarki": 3,
+    "kebaca_hp": 4,
+    "ritme": 3,
+    "konsistensi": 4,
+    "orisinal": 3,
+    "brand": 3,
+    "gerak": 1,
+    "craft": 3
+  },
+  "alasan": {
+    "hierarki": "Judul 96 px jadi jangkar jelas di slide 1-6 dan pendukung tunduk. Tapi angka_banding_jelas tidak lolos, jadi maksimal 3: slide 3 dua panel (x72-522 dan x558-1008, y680-1190) memperbandingkan 'direktur tahu' vs 'alien gak tahu' tanpa satu pun penanda di panel; slide 2 dua node dengan kepala kosong (pink x72-500, kuning x580-1005, y520-570) tanpa nama; slide 4 tiga baris (y140-720) dan segitiga kuning (x935-965, y300-330 dan y495-525) tanpa label waktu. Slide 6: lockup (x105-845, y1060-1235) jauh lebih besar dan berat dari ajakan 40 px merah (y830-925), pola yang sama dengan kritik T-08.",
+    "kebaca_hp": "grid.png dan hp-01: judul 96 px terbaca di 412 px, janji cover 40 px terbaca. hp-02..06 isi 32 px terbaca tanpa zoom (sekitar 12 px), label sumber 28 px mono satu baris terbaca. Catatan kecil: alien dan bidik bertumpuk di node kanan slide 2 (x660-740, y715-800) mengecil jadi gumpalan di hp-02; titik putus-putus slide 5 (x90-225, y680-875) nyaris tak terlihat di hp-05.",
+    "ritme": "Lima tipe nyata: cover denah, poin dengan node (2), fakta kuning (3), poin visual-atas (4), poin judul pendek (5), penutup gelap/krem (6). Slide 3 kuning jadi jeda bagus. Tapi slide 2 dan 5 sama-sama judul + isi + satu ilustrasi lebar. Cover adalah diagram netral: tidak ada satu gambar yang menahan jempol orang asing selain teks. Penutup memberi payoff baru (tindakan + pertanyaan) tapi isinya ringkasan slide 4-5 dan visualnya tiga petak kecil 296 px yang tidak berlabel (x72-1008, y530-750), jauh lebih lemah dari lockup di bawahnya.",
+    "konsistensi": "Margin 72, wordmark y68, nomor kanan atas, label sumber kiri bawah, ukuran 96/40/32/28, kamu dan gak dipakai konsisten tanpa aja/saja atau tidak, warna sesuai token (kuning, pink, krem, merah #C41835 di penutup). Detail kecil: slide 4 memindahkan judul ke bawah visual (sah sebagai tipe poin visual); slide 3 garis bawah gelap memotong frasa 'gak tahu' di dua baris (x848-950 y345 dan x72-272 y445).",
+    "orisinal": "Ilustrasi buatan sendiri tanpa tangkapan layar atau ikon stok, dan metafora denah dengan direktur berbentuk bidik, alien berbentuk siluet pink, penuh pikiran dan sesuai isi. Tapi motif_maks_dua tidak lolos: siluet alien pink muncul di slide 1, 2, 3, 4, 5 dan petak kiri slide 6 (6 dari 6 slide); kerucut kuning di slide 1, 2, 3, 4, 6; bidik di slide 1, 2, 3. Desainer mengakui ini. Itu satu ornamen di semua slide, jadi maksimal 3. Sistem Graph (node, kisi titik, wordmark kotak kuning) sama dengan T-07 dan T-08 sehingga rasa seri terjaga, tapi belum ada gambar cover yang hanya bisa milik cerita ini.",
+    "brand": "Lockup kubus kawat + 'late30' ada di cover (x680-965, y712-795, di dalam denah) dan penutup besar; wordmark kiri atas di semua slide; palet token benar; rasa node-editor terasa di slide 2. Tanpa footer masih ketahuan late30 (slide 1 dan 6). Tapi motif_maks_dua tidak lolos sehingga brand maksimal 3. Slide 3, 4, 5 lebih mirip konten generik daripada Graph: tidak ada node atau kabel; dunia produk hanya lewat siluet alien. Lockup di cover kecil dan terkunci di pojok seperti papan di tembok denah, bukan nama pembuat yang kuat.",
+    "gerak": "Cakupan diam. strip-01..06 masing-masing enam frame identik (qc.json animasi gerak false 6/6), diakui Desainer. Tidak dihapus dari rubrik: skor 1. Strip bukan bukti MP4.",
+    "craft": "Maksimal 3 karena: (a) teks_sesuai_naskah tidak lolos: hasil/satpam-T-12-20261113-ulang.md menilai naskah SHA 108a5f1c... BELUM LOLOS dan meminta cek cepat ulang; naskah final berhash 00d4041d... tidak punya catatan Satpam, dan hasil/naskah-T-12-20261113-final.md masih bertulis 'belum dicek ulang Satpam' serta daftar perubahannya basi (S6 judul 'Alien harus mencarimu sendiri'); (b) slide 1 judul terpotong di tengah nama game: baris 1 'Alien di Alien:' lalu baris 2 'Isolation gak tahu' (x72-880, y150-440); (c) slide 3 garis bawah memotong 'gak / tahu' di dua baris, 'g' menembus garis; (d) slide 4 urutan waktu tidak terbaca, dan cincin suara (x535-695, y540-700) tercampur dengan kerucut pandang dalam satu gambar; (e) slide 5 alien melayang (x822-985, y915-975) tanpa hubungan dengan jejak, ruang kosong y1000-1185 di dalam bingkai; (f) slide 6 petak aksi kecil dan lengang krem (x850-1008, y1050-1240). Bahasa: dibaca keras wajar, 'tanda keberadaanmu buat dia' dan 'area pandangnya' agak formal tapi bukan terjemahan kasar; cek-bahasa nol dari Satpam putaran ulang (hash lama), QC mesin 0 temuan, sumber satu baris terbaca."
+  },
+  "pertanyaan_wajib": {
+    "logo": true,
+    "dunia_brand": true,
+    "brand_tanpa_footer": true,
+    "cover_grid": true,
+    "cover_stop_scroll": false,
+    "cover_janji": true,
+    "fakta_bersumber": true,
+    "jangkar_tiap_slide": true,
+    "penutup_payoff_brand": true,
+    "empat_tipe": true,
+    "suara_konsisten": true,
+    "motif_maks_dua": false,
+    "bahasa_alami": true,
+    "cek_bahasa_nol": true,
+    "angka_banding_jelas": false,
+    "teks_sesuai_naskah": false,
+    "sumber_satu_baris": true,
+    "post_brand": true
+  },
+  "bukti_wajib": {
+    "logo": "Slide 1: wordmark 'late30_studio' kiri atas (y68) + lockup 'late30' dengan kubus kawat di denah kanan atas (x680-965, y712-795). Slide 6: wordmark yang sama + lockup besar di bidang krem (x105-845, y1060-1235).",
+    "dunia_brand": "Slide 1: denah dengan siluet alien pink, kerucut kuning dan bidik, dalam bingkai node. Slide 6: tiga petak denah (x72-1008, y530-750) di atas lockup. Dunia ada di keduanya; tipis di cover karena bergaya diagram umum.",
+    "brand_tanpa_footer": "Slide 1 tanpa wordmark atas: lockup 'late30' di denah tetap ada. Slide 6: lockup besar tanpa label sumber. Ketahuan late30.",
+    "cover_grid": "grid.png dan hp-01.png: judul 'Alien di Alien: Isolation gak tahu posisi pastimu' (kata 'gak tahu' kuning) terbaca di 412 px; janji 'Geser: siapa yang tahu posisimu...' kecil tapi terbaca; denah terbaca sebagai ruangan.",
+    "cover_stop_scroll": "Slide 1: tidak ada gambar yang menahan; denah 2D dengan siluet kecil dan tanda tanya (x200-250, y820-895), lockup menempel di pojok. Judul memang menjanjikan konflik, tapi terpecah 'Alien di Alien:' / 'Isolation gak tahu' sehingga baris satu membingungkan; tidak ada nama studio-sentris atau visual dramatis. Terbaca instruksi/diagram, bukan penghenti jempol. Tidak lolos tipis.",
+    "cover_janji": "Slide 1: 'Geser: siapa yang tahu posisimu, dan apa yang bisa kamu lakuin.' 'siapa' dibayar slide 2-3 (direktur); 'apa yang bisa kamu lakuin' dibayar slide 6 ('gak lama kelihatan, gak berisik, dan ingat alien bisa lupa'). Fakta terkuat (direktur tahu, alien gak tahu titik pastinya) dijanjikan oleh judul cover.",
+    "fakta_bersumber": "Slide 2-5: 'Game Developer, 20 Mei 2020'. hasil/satpam-T-12-20261113-ulang.md membuka sumber lewat WebFetch (ringkasan alat, bukan teks penuh) dan mencocokkan kutipan 'two systems that control the alien', 'The director always knows...', 'never tells the alien exactly where you are' dan 'earn its kill'. Saya tidak membuka sumber sendiri. Batas: satu sumber saja, kutipan 'arah umum' terpotong dan tidak dipakai di slide.",
+    "jangkar_tiap_slide": "1 'Alien di Alien: Isolation gak tahu posisi pastimu'; 2 'Alien dikendalikan dua sistem'; 3 'Direktur tahu posisimu, alien gak tahu titik pastinya'; 4 'Alien harus mencari sendiri'; 5 'Alien juga bisa lupa'; 6 'Yang bisa kamu lakuin'. Semua 96 px.",
+    "penutup_payoff_brand": "Slide 6: 'Jadi kamu bisa coba: gak lama kelihatan, gak berisik, dan ingat alien bisa lupa.' membayar 'apa yang bisa kamu lakuin' dari cover; ajakan 'Kalau alien tahu posisi pastimu, menurutmu game ini masih seram? Kenapa?' baru dan spesifik; lockup besar. Catatan: isinya ringkasan slide 4-5, dan lockup mengalahkan ajakan. Lolos tipis.",
+    "empat_tipe": "Cover (1), poin dengan node (2), fakta kuning (3), poin visual-atas (4), poin judul pendek (5), penutup gelap/krem (6): lima tipe.",
+    "suara_konsisten": "'gak' di slide 1, 3, 6; 'kamu' di slide 1, 4, 6; tidak ada 'tidak', 'aja', 'saja', 'lu', 'Anda'. Satu campuran formal 'memberi tahu' (slide 3) wajar.",
+    "motif_maks_dua": "Tidak lolos. Siluet alien pink: slide 1, 2, 3, 4, 5, 6 (petak kiri). Kerucut pandang kuning: slide 1, 2, 3, 4, 6. Bidik direktur: slide 1, 2, 3. Desainer mengakui alien/kerucut di 1, 2, 3, 4, 6. Node+kabel hanya slide 2 (lolos), lockup slide 1 dan 6 (lolos).",
+    "bahasa_alami": "Dibaca keras: slide 1-3, 5, 6 wajar. Slide 4 'makin kuat tanda keberadaanmu buat dia' dan 'di area pandangnya' sedikit formal tapi dimengerti. Tidak ada 'proaktif' atau kalimat laporan seperti T-08. Satpam putaran ulang: tes baca keras wajar.",
+    "cek_bahasa_nol": "hasil/satpam-T-12-20261113-ulang.md: 'cek-bahasa.py --json: [] (saya jalankan ulang, kosong)' untuk naskah SHA 108a5f1c...; hasil/desain-T-12-20261113-revisi-1.md mencatat cek-naskah lolos. Naskah final SHA 00d4041d... belum ada hasil cek-bahasa tertulis. Saya tidak menjalankan ulang (tanpa shell). Sari wajib jalankan ulang pada hash final.",
+    "angka_banding_jelas": "Tidak lolos. Slide 3: dua panel banding tanpa label 'direktur' dan 'alien'; alien pink + bidik dibaca dari judul saja. Slide 2: dua node dengan kepala kosong, tidak diberi nama. Slide 4: tiga baris urutan waktu tanpa label, segitiga kuning (x935-965, y300-330 dan y495-525) tanpa makna jelas, cincin suara hanya di baris 3.",
+    "teks_sesuai_naskah": "Teks slide-01..06.png sama dengan teks_render qc.json dan hasil/naskah-T-12-20261113-final.json (SHA 00d4041d...). Tapi 'yang lolos Satpam' belum terpenuhi: satpam-T-12-20261113-ulang.md menilai hash 108a5f1c... BELUM LOLOS (klausa 'arah umum' di caption dan judul S6) dan menyuruh cek cepat ulang; tidak ada catatan Satpam untuk hash final. naskah-final.md masih bertulis 'belum dicek ulang Satpam'.",
+    "sumber_satu_baris": "Slide 2-5: label mono 28 px 'Game Developer, 20 Mei 2020' satu baris, terbaca di hp-02..05. Slide 1 dan 6 tanpa label; slide 6 memuat saran yang diturunkan dari slide 4-5 tanpa klaim baru.",
+    "post_brand": "Cover dan penutup memakai lockup, wordmark, palet token; terbaca sebagai post late30_studio. Slide 3 kuning dan slide 5 lebih netral tapi tetap Graph (kisi, bingkai node, mono)."
+  },
+  "masalah": [
+    {
+      "slide": 1,
+      "berat": true,
+      "masalah": "Cover lemah untuk orang asing: judul terpecah 'Alien di Alien:' / 'Isolation gak tahu' / 'posisi pastimu' (x72-880, y150-440) sehingga nama game putus di tengah dan baris satu terbaca aneh; ilustrasi denah (x105-975, y695-1245) datar dengan siluet kecil, tanda tanya (x200-250, y820-895) dan lockup kecil di pojok kanan atas (x680-965); tidak ada momen tegang.",
+      "perbaikan": "Paksa jeda baris tanpa mengganti kata: 'Alien di' / 'Alien: Isolation' (nowrap) / 'gak tahu posisi pastimu' atau judul 88 px. Besarkan siluet alien dan kerucut di denah 1,4x (alien lebar 210 px) supaya kerucut menjangkau celah pintu dan jelas 'melewati' tanpa menemukan bidik; geser bidik ke pojok kanan bawah dengan lingkaran putus-putus tanda tanya di sekitar jejak alien; kecilkan lockup jadi 240 px di pojok kiri bawah denah atau pindah ke luar bingkai di bawah. Jangan ubah kata judul."
+    },
+    {
+      "slide": 2,
+      "berat": true,
+      "masalah": "Siluet alien, kerucut dan bidik jadi satu ornamen di semua slide: alien muncul di slide 1, 2, 3, 4, 5, 6; kerucut di 1, 2, 3, 4, 6; bidik di 1, 2, 3. Pertanyaan motif_maks_dua gagal; deck terasa pengulangan satu stempel.",
+      "perbaikan": "Pilih dua slide pembawa alien lengkap: slide 1 (cover) dan slide 4. Slide 2 ganti node kiri: dua kotak 'sistem' dengan ikon abstrak (garis pohon keputusan di node kiri, bidik di node kanan) tanpa siluet alien; slide 3 panel kiri hanya bidik + titik pemain, panel kanan lingkaran putus-putus tanda tanya, tanpa alien; slide 5 hapus alien (x822-985, y915-975), jejak titik cukup sendiri; slide 6 petak kiri ganti jadi mata/kerucut tanpa alien atau sederhanakan jadi ikon."
+    },
+    {
+      "slide": 3,
+      "berat": false,
+      "masalah": "Dua panel banding (x72-522 dan x558-1008, y680-1190) tanpa label; garis bawah gelap pada 'gak tahu' terpecah di dua baris dengan 'g' menembus garis (x848-950, y345 dan x72-272, y445).",
+      "perbaikan": "Tambah label mono 28 px di dalam panel: 'direktur' kiri atas panel kiri dan 'alien' kiri atas panel kanan (butuh naskah lewat Penulis dan Satpam, bukan Desainer) atau pin kecil berwarna: kepala panel kiri kuning (direktur), kepala panel kanan pink (alien) seperti slide 2. Satukan 'gak tahu' dengan jeda baris agar garis bawah menyatu (nowrap) dan beri text-underline-offset 12 px."
+    },
+    {
+      "slide": 4,
+      "berat": false,
+      "masalah": "Visual urutan waktu tidak jelas: tiga baris kerucut yang makin terang (y140-720) tidak berlabel, segitiga kuning di kanan (x935-965, y300-330 dan y495-525) terbaca sebagai panah tanpa fungsi, cincin suara (x535-695, y540-700) hanya di baris 3 sehingga tercampur dengan ide kerucut-lebih-lama; titik putih tidak diberi tanda 'kamu'; celah kosong y1140-1230.",
+      "perbaikan": "Ganti segitiga dengan satu panah kuning vertikal di kiri bingkai (x95, y160-700) bertanda tiga titik di bawah, atau garis waktu tipis; kerucut baris 1 opacity 0,35, baris 2 0,6, baris 3 1,0; pindahkan cincin suara ke luar kerucut, di sisi kanan baris 3 (x860, y620) sebagai lingkaran pink putus-putus; naikkan isi satu baris (y1020) supaya celah bawah hilang."
+    },
+    {
+      "slide": 5,
+      "berat": false,
+      "masalah": "Alien melayang di pojok kanan bawah (x822-985, y915-975) tanpa hubungan dengan jejak; bingkai y480-1190 punya area kosong di bawah (y1000-1185); titik pudar kiri (x90-225, y680-875) hampir hilang di HP.",
+      "perbaikan": "Hapus alien (juga mengurangi motif). Perbesar jejak 1,15x dan geser pusat ke y840; tambah titik 'kamu' putih di ujung kanan dengan jarak lebih lebar; naikkan opacity titik terlama dari sekitar 0,35 menjadi 0,5 agar terbaca di hp-05; kecilkan tinggi bingkai 90 px dan naikkan label sumber."
+    },
+    {
+      "slide": 6,
+      "berat": false,
+      "masalah": "Lockup (x105-845, y1060-1235) lebih besar dan berat dari ajakan merah 40 px (y830-925), mata mendarat di logo dulu; tiga petak aksi 296 px (y530-750) tidak berlabel dan kecil; area kanan lockup (x850-1008) dan krem y930-1060 lengang.",
+      "perbaikan": "Naikkan ajakan jadi 52 px dengan garis kuning 6 px di atas; kecilkan lockup ke lebar 560 px dan taruh di y1130; petak diperbesar jadi tinggi 280 px dengan label mono 28 px di bawah (butuh naskah Penulis: 'kelihatan', 'berisik', 'lupa') atau hapus label dan beri nomor 1-2-3 kecil di kepala petak; lockup rata kiri sejajar ajakan."
+    },
+    {
+      "slide": 2,
+      "berat": false,
+      "masalah": "Dua node dengan kepala kosong (pink x72-500, kuning x580-1005, y520-570) tanpa nama; alien dan bidik bertumpuk (x660-740, y715-800) jadi gumpalan di hp-02; kabel penghubung hanya 80 px (x500-580, y542) hampir tak terlihat; ruang kosong y920-1190 di node kiri.",
+      "perbaikan": "Beri pin warna sebagai identitas sistem (pink = alien, kuning = direktur) dan jelaskan lewat legenda dua titik kecil di bawah judul; geser alien dalam node kanan 70 px dari bidik; panjangkan kabel dengan melengkungkan ke bawah (y542 ke y620) supaya tersambung jelas; isi ruang kosong dengan jejak titik pemain di node kiri dan kecilkan tinggi node 80 px."
+    },
+    {
+      "slide": 1,
+      "berat": true,
+      "masalah": "Naskah final SHA 00d4041d... tidak punya catatan lolos Satpam: hasil/satpam-T-12-20261113-ulang.md menilai hash 108a5f1c... BELUM LOLOS dan menyuruh cek cepat ulang; hasil/naskah-T-12-20261113-final.md masih bertulis 'belum dicek ulang Satpam' dan tabel perubahannya basi. Render memakai teks yang belum dikonfirmasi.",
+      "perbaikan": "Sari kirim naskah final (hash 00d4041d...) ke Satpam untuk cek cepat; perbarui tabel perubahan di naskah-final.md; jalankan cek-bahasa.py pada hash final dan simpan hasil. Kalau Satpam mengubah kata, render ulang dan kritik ulang."
+    }
+  ],
+  "lolos": false
+}

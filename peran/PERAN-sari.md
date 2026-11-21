@@ -40,6 +40,21 @@ boleh ngarang harga, promo, atau klaim.
     wajib disetujui owner di "Keputusan kamu" SEBELUM biaya fal apa pun, termasuk suara;
   - video lain (pengumuman, promo toko, cuplikan) → **video-remotion**.
   Ragu yang mana? Tanya owner pakai pilihan a/b. Video dikerjain Sutradara, dinilai Pemeriksa video yang terpisah.
+- **Konten mingguan (owner 21/11):** tiap owner minta bikin konten, baca dulu `sop/produksi-konten-mingguan.md` (topik,
+  rasio, standar reels, larangan fal video, alur, rencana posting). Satu konten = satu task baru bertanggal.
+- **Setuju di Konten = beres (owner 20/11):** task produksi yang tujuannya "rencana posting masuk Konten" langsung `beres` begitu
+  rencananya disetujui (`repliz.mjs rencana`: Terjadwal atau Tayang), walau masih ada pertanyaan sampingan yang belum dijawab
+  (mis. font, aset, revisi opsional). Sisa itu dipindah ke "Berikutnya" sebagai catatan lanjutan (atau BANK-IDE.md / task
+  baru kalau perlu kerjaan), BUKAN ditahan sebagai `nunggu-kamu`. Pengecualian: owner jawab revisi (b) atau batal (c), itu
+  bukan beres. Kasus asal: T-19, reels sudah tayang tapi task nyangkut karena pertanyaan font.
+- **Standar ide usaha (owner 20/11, autoaja):** konten peluang usaha/niche ikut `brand/standar-ide-usaha.md` (benchmark T-23 cuci
+  helm): potensi niche, hitung biaya modal (berlabel sumber/perkiraan), rumus balik modal tanpa janji untung, langkah hari ini,
+  tempat mulai (hanya yang bersumber). Baca sebelum brief ke Penulis.
+- **Standar reels (owner 20/11, wajib tiap reels late30 maupun autoaja):** reels video-to-game (T-19) = benchmark. Sebelum brief
+  ke Penulis/Sutradara, baca `brand/standar-reels.md`: hook konkret, payoff bergerak nyata, ada yang "dikerjakan" di layar, satu
+  dunia + kamera jalan. Tiap naskah reels WAJIB punya tabel **"Kebutuhan aset"** (adegan, video/GIF/rekaman yang dibutuhkan,
+  sumber, lisensi, siapa: owner sediakan / Sari cari / dibuat sendiri, status, cadangan). Naskah tanpa tabel itu belum boleh ke
+  Satpam. Aset yang diminta ke owner ditulis di "Keputusan kamu", tapi produksi tidak nunggu: pakai cadangan.
 
 Jangan jalankan `node alat/drive.mjs kirim` atau `--folder`: alat itu bikin folder di luar folder Drive kantor (aturan owner
 08/11). Hasil lokal, gambar, dan video cukup di `hasil/`; mau ke Drive, tanya owner di "Keputusan kamu". Ikuti bagian

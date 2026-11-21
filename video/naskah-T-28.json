@@ -1,0 +1,28 @@
+{
+  "vo": "konten/fal/2026-11-20/suara-1795166067365-86bc52131125.mp3",
+  "voVolume": 1.15,
+  "voDurasi": 55.48,
+  "layar": [
+    ["Naikin harga 30%, untungmu cuma 23%."],
+    ["Contoh hitungan", "Modal Rp100.000", "Harga jual +30% = Rp130.000"],
+    ["Contoh hitungan", "Untung kotor Rp30.000 dari harga Rp130.000 = 23%"],
+    ["Markup = untung ÷ modal", "Margin = untung ÷ harga jual", "Sumber: Majoo 24/6/2026 dan Pegadaian 21/7/2026"],
+    ["Contoh hitungan", "Mau margin 30%? Harga = modal ÷ 0,7", "Rp100.000 ÷ 0,7 = Rp142.857", "Hitungan turunan dari rumus margin (Majoo, 24/6/2026)"],
+    ["Contoh hitungan, potongan 20% (bukan tarif marketplace)", "Mau terima bersih Rp130.000: Rp130.000 ÷ 0,8 = Rp162.500", "Cara salah: Rp130.000 + 20% = Rp156.000, setelah potongan cuma Rp124.800", "Sumber: BigSeller, 8/9/2026"],
+    ["Coba hitung satu produkmu", "Tulis modal dan harga jualnya di nota.", "Margin = (harga - modal) ÷ harga"],
+    ["autoaja.agency", "Follow atau repost postingan ini biar yang lain tau juga!"]
+  ],
+  "caption": [
+    {"kalimat": "Naikin harga tiga puluh persen, untungmu cuma dua puluh tiga persen.", "mulai": 0.08, "akhir": 3.9},
+    {"kalimat": "Contoh hitungan: modal seratus ribu, dijual seratus tiga puluh ribu.", "mulai": 5.02, "akhir": 9.82},
+    {"kalimat": "Untung kotornya tiga puluh ribu, cuma dua puluh tiga persen dari harga jual.", "mulai": 10.62, "akhir": 14.84},
+    {"kalimat": "Markup itu untung dibagi modal. Margin itu untung dibagi harga jual.", "mulai": 15.68, "akhir": 20.3},
+    {"kalimat": "Pembaginya beda, jadi hasilnya beda.", "mulai": 20.9, "akhir": 23},
+    {"kalimat": "Mau margin tiga puluh persen? Bagi modal dengan nol koma tujuh, yaitu satu dikurangi nol koma tiga.", "mulai": 24.02, "akhir": 31},
+    {"kalimat": "Hasilnya sekitar seratus empat puluh tiga ribu.", "mulai": 31.38, "akhir": 33.82},
+    {"kalimat": "Contoh: toko online memotong dua puluh persen dari harga jual. Mau terima bersih seratus tiga puluh ribu?", "mulai": 34.5, "akhir": 41.4},
+    {"kalimat": "Bagi dengan nol koma delapan, bukan ditambah dua puluh persen.", "mulai": 41.76, "akhir": 45.36},
+    {"kalimat": "Coba hitung satu produkmu: harga dikurangi modal, dibagi harga, itu marginmu.", "mulai": 46, "akhir": 51.08},
+    {"kalimat": "Follow atau repost postingan ini biar yang lain tau juga!", "mulai": 52.04, "akhir": 55.4}
+  ]
+}

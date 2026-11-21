@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<style>
+/* autoaja.agency T-23 20261122 v3. Satu keluarga Liberation Sans lokal. Empat tingkat ukuran: 168 (angka) / 96 (judul) / 56 (isi, ajakan) / 36 (label, wordmark, nomor, sumber). Aksen tunggal emas. */
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; }
+.wm { font-size:36px; font-weight:700; letter-spacing:-.2px; line-height:48px; margin:0; flex:none; }
+.wm i { font-style:normal; color:var(--emas); }
+.wm.besar { font-size:56px; line-height:64px; }
+.no { position:absolute; right:72px; bottom:72px; font-size:36px; line-height:48px; color:var(--redup); margin:0; }
+.src { position:absolute; left:72px; bottom:72px; font-size:36px; line-height:48px; color:var(--redup); margin:0; white-space:nowrap; }
+h1, h2 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; text-wrap:balance; }
+h1 b, h2 b { color:var(--emas); }
+.garis { width:140px; height:8px; background:var(--emas); margin:32px 0; flex:none; }
+.isi { font-size:56px; line-height:1.2; margin:0; color:var(--redup); text-wrap:pretty; }
+.abs { position:absolute; display:block; }
+.spasi { flex:1; }
+.s { fill:none; stroke:var(--putih); stroke-width:7px; stroke-linecap:round; stroke-linejoin:round; }
+.e { fill:none; stroke:var(--emas); stroke-width:7px; stroke-linecap:round; stroke-linejoin:round; }
+.sf { fill:var(--navy); stroke:var(--putih); stroke-width:7px; stroke-linecap:round; stroke-linejoin:round; }
+.ef { fill:var(--emas); stroke:var(--emas); stroke-width:7px; stroke-linejoin:round; }
+.d { fill:var(--emas); }
+.angka { font-size:168px; line-height:1; letter-spacing:-7px; white-space:nowrap; margin:0; font-weight:700; color:var(--emas); }
+.band { display:flex; align-items:center; gap:40px; border-radius:24px; padding:0 44px; height:280px; flex:none; box-sizing:border-box; }
+.band p { margin:0; font-size:56px; line-height:1.15; font-weight:700; text-wrap:balance; }
+.band.a { background:var(--navy2); }
+.band.a p { color:var(--putih); }
+.band.b { background:var(--emas); }
+.band.b p { color:var(--navy); }
+
+/* Gerak masuk: elemen bergerak sekali (selesai < 3 dtk), teks diam. Uap slide 4 berulang halus. */
+@keyframes kiri { from { opacity:0; transform:translateX(-24px); } to { opacity:1; transform:none; } }
+@keyframes kanan { from { opacity:0; transform:translateX(40px); } to { opacity:1; transform:none; } }
+@keyframes naik { from { opacity:0; transform:translateY(28px); } to { opacity:1; transform:none; } }
+@keyframes pop { from { opacity:0; transform:scale(.4); } to { opacity:1; transform:scale(1); } }
+@keyframes fade { from { opacity:0; } to { opacity:1; } }
+@keyframes lebar { from { transform:scaleX(0); } to { transform:scaleX(1); } }
+.m-kiri { animation:kiri .5s ease-out both; }
+.m-kanan { animation:kanan .6s ease-out both; }
+.m-naik { animation:naik .6s ease-out both; }
+.m-fade { animation:fade .6s ease-out both; }
+.m-garis { transform-origin:left center; animation:lebar .6s ease-out both; }
+.pop { transform-box:fill-box; transform-origin:center; animation:pop .45s cubic-bezier(.2,1.4,.5,1) both; }
+.t1 { animation-delay:.2s; } .t2 { animation-delay:.4s; } .t3 { animation-delay:.6s; } .t4 { animation-delay:.8s; }
+.t5 { animation-delay:1s; } .t6 { animation-delay:1.2s; } .t7 { animation-delay:1.4s; }
+@keyframes kilau { 0% { opacity:0; transform:scale(.3) rotate(-30deg); } 60% { opacity:1; transform:scale(1.15) rotate(0); } 100% { opacity:1; transform:scale(1); } }
+.kilau { transform-box:fill-box; transform-origin:center; animation:kilau .9s ease-out both; }
+.k1 { animation-delay:1.4s; } .k2 { animation-delay:1.7s; } .k3 { animation-delay:2s; }
+@keyframes uap { 0% { opacity:0; transform:translateY(24px) scale(.7); } 40% { opacity:.95; } 100% { opacity:0; transform:translateY(-70px) scale(1.25); } }
+.uap { transform-box:fill-box; transform-origin:center; animation:uap 1.2s ease-out 2 both; fill:var(--putih); animation-delay:.6s; }
+.u2 { animation-delay:.9s; } .u3 { animation-delay:1.2s; }
+@keyframes gambar { from { stroke-dashoffset:var(--p); } to { stroke-dashoffset:0; } }
+.cek { stroke-dasharray:var(--p); stroke-dashoffset:0; animation:gambar .5s ease-out both; }
+.c1 { animation-delay:.5s; } .c2 { animation-delay:1.1s; } .c3 { animation-delay:1.7s; }
+@keyframes sapu { 0% { transform:translateX(-120px); opacity:0; } 20% { opacity:.6; } 100% { transform:translateX(420px); opacity:0; } }
+.sapu { animation:sapu 1.2s ease-in-out .7s 1 both; }
+@keyframes noda { 0%,30% { opacity:.9; } 100% { opacity:0; } }
+.noda { animation:noda 1.6s ease-in-out .7s both; }
+</style>
+</head>
+<body>
+
+<!--
+KONSEP VISUAL v3: "helm yang kembali bersih". Sistem navy autoaja, satu benda khas helm full-face garis putih, visor emas, noda disapu kilau.
+Cover = pertanyaan besar + helm bernoda disapu bersih + logo horizontal asli di pelat putih lebih kecil, TANPA maskot (uji T-16).
+Maskot asli hanya di penutup: siluet bebas tanpa kotak, dicrop sebelum ponsel, roket utuh; gelembung komentar berisi mesin steam (gema modal slide 4).
+Perbaikan v3 dari kritik putaran 2: pelat logo kecil, lingkaran slide 2 diperbesar, pita slide 3 lebih tinggi + ikon sikat, ikon slide 4 lebih besar + nosel panjang, slide 5 helm diganti rumah/motor/komunitas, slide 6 maskot tanpa alas kotak.
+Teks persis hasil/naskah-T-23-20261122-v2.json (SHA256 a9e58de7ad3ab0342f087a8b417671985163bc839e452210ffdf0bcb4e6b3e4e), tidak diubah.
+Peta (tipe | jangkar | motif):
+1 cover    | judul 96 pertanyaan | helm bernoda disapu + logo horizontal
+2 isi      | judul 96 "dipakai hampir tiap hari" | tujuh lingkaran 4+3, enam bernoda satu emas
+3 banding  | judul 96 "cuci motor vs cuci helm" | dua pita: roda motor kiri, sikat busa kanan
+4 angka    | angka 168 "Rp2-5 juta" | mesin steam bernosel, botol, rak, kurung emas
+5 cara     | judul 96 "tiga helm dulu" | rumah, motor, komunitas bertitik 1-3, centang berurutan
+6 penutup  | judul 96 "coba hitung" | maskot siluet + gelembung mesin steam + panel ajakan 56
+Tipe: cover, isi, banding, angka, cara, penutup (6). Motif helm: slide 1 saja (dan di sikat tidak). Lingkaran: slide 2.
+-->
+
+<!-- Slide 1 cover -->
+<section class="slide">
+  <p class="wm besar">auto<i>aja</i>.agency</p>
+  <div class="abs m-fade" style="left:72px; top:300px; width:300px; background:#FFFFFF; border-radius:24px; padding:28px 30px; box-sizing:border-box; animation-delay:.3s">
+    <img src="../../../masuk/autoaja-aset/horizontal-trans-crop.png" alt="" width="240" style="display:block; width:240px; height:auto">
+  </div>
+  <svg class="abs m-kiri" style="left:480px; top:150px" width="530" height="450" viewBox="0 0 424 360" aria-hidden="true">
+    <path class="sf" d="M84 302 C58 300 40 284 40 258 L40 226 C36 120 138 40 252 48 C350 56 394 150 390 240 C388 282 368 302 340 302 Z"/>
+    <path class="ef" d="M48 206 C66 150 128 116 226 116 L300 116 C318 116 322 136 308 146 L198 206 C150 228 90 232 48 218 Z"/>
+    <g class="noda" fill="#C9CBEF">
+      <circle cx="120" cy="164" r="10"/><circle cx="170" cy="150" r="7"/><circle cx="230" cy="138" r="9"/><circle cx="268" cy="128" r="6"/>
+      <circle cx="96" cy="196" r="7"/><circle cx="200" cy="184" r="8"/>
+      <circle cx="170" cy="84" r="9"/><circle cx="290" cy="100" r="7"/><circle cx="330" cy="200" r="10"/><circle cx="270" cy="250" r="8"/>
+    </g>
+    <path class="sapu" d="M120 124 L160 124 L110 214 L76 214 Z" fill="#FFFFFF" opacity=".5"/>
+    <path class="s" d="M48 240 C92 248 124 266 134 302"/>
+    <path class="s" d="M236 262 H320 M236 282 H320"/>
+    <path class="e" d="M176 62 C236 50 306 66 346 118"/>
+    <path class="d kilau k1" d="M346 6 L357 40 L391 51 L357 62 L346 96 L335 62 L301 51 L335 40 Z"/>
+    <path class="d kilau k2" d="M44 56 L50 76 L70 82 L50 88 L44 108 L38 88 L18 82 L38 76 Z"/>
+    <path class="d kilau k3" d="M400 170 L405 184 L419 189 L405 194 L400 208 L395 194 L381 189 L395 184 Z"/>
+  </svg>
+  <div class="spasi"></div>
+  <h1>Cuci motor banyak yang buka, cuci helm <b>jarang?</b></h1>
+  <div class="garis m-garis" style="animation-delay:.9s"></div>
+  <p class="isi" style="max-width:900px; margin-bottom:190px">Geser buat lihat alasan, perkiraan modal, dan cara mulainya.</p>
+  <p class="no">1/6</p>
+</section>
+
+<!-- Slide 2 isi -->
+<section class="slide">
+  <p class="wm">auto<i>aja</i>.agency</p>
+  <h2 style="margin-top:44px">Dipakai <b>hampir tiap hari</b>, jarang dibersihkan rutin</h2>
+  <div class="garis"></div>
+  <p class="isi" style="max-width:936px">Helm dipakai hampir tiap hari, tapi menurut CNBC Indonesia jarang dibersihkan rutin karena prosesnya merepotkan.</p>
+  <div class="spasi"></div>
+  <svg width="936" height="340" viewBox="0 0 936 340" aria-hidden="true" style="flex:none; margin-bottom:112px">
+    <defs>
+      <g id="noda" fill="#C9CBEF" opacity=".8">
+        <circle cx="-22" cy="-14" r="7"/><circle cx="12" cy="12" r="9"/><circle cx="-4" cy="-30" r="5"/><circle cx="26" cy="-18" r="6"/><circle cx="-16" cy="22" r="5"/>
+      </g>
+    </defs>
+    <g fill="#2B2C8C" stroke="#FFFFFF" stroke-width="6">
+      <circle class="pop t1" cx="78" cy="80" r="75"/><circle class="pop t2" cx="340" cy="80" r="75"/>
+      <circle class="pop t3" cx="602" cy="80" r="75"/><circle class="pop t4" cx="858" cy="80" r="75"/>
+      <circle class="pop t5" cx="209" cy="262" r="75"/><circle class="pop t6" cx="471" cy="262" r="75"/>
+    </g>
+    <g class="m-fade" style="animation-delay:.9s">
+      <use href="#noda" transform="translate(78 80) scale(1.25)"/><use href="#noda" transform="translate(340 80) scale(1.25)"/><use href="#noda" transform="translate(602 80) scale(1.25)"/><use href="#noda" transform="translate(858 80) scale(1.25)"/>
+      <use href="#noda" transform="translate(209 262) scale(1.25)"/><use href="#noda" transform="translate(471 262) scale(1.25)"/>
+    </g>
+    <circle class="pop t7 ef" cx="733" cy="262" r="75" style="fill:#E8A33D"/>
+    <path class="kilau k1" d="M733 216 L745 250 L779 262 L745 274 L733 308 L721 274 L687 262 L721 250 Z" fill="#14155E"/>
+  </svg>
+  <p class="src" data-sumber data-kecil>CNBC Indonesia, 6 Jan 2026</p>
+  <p class="no">2/6</p>
+</section>
+
+<!-- Slide 3 banding -->
+<section class="slide">
+  <p class="wm">auto<i>aja</i>.agency</p>
+  <h2 style="margin-top:44px">Yang dilirik UMKM: cuci motor <b>vs</b> cuci helm</h2>
+  <div class="garis" style="margin-bottom:76px"></div>
+  <div class="band a m-kiri" style="animation-delay:.1s">
+    <svg width="120" height="120" viewBox="0 0 150 150" aria-hidden="true" style="flex:none">
+      <circle class="s" cx="75" cy="75" r="56"/>
+      <circle class="s" cx="75" cy="75" r="14"/>
+      <path class="s" d="M75 19 V61 M75 89 V131 M19 75 H61 M89 75 H131" style="stroke-width:5px"/>
+    </svg>
+    <p>Cuci motor: banyak pelaku UMKM tertarik membuka</p>
+  </div>
+  <div style="height:28px; flex:none"></div>
+  <div class="band b m-kanan" style="animation-delay:.5s">
+    <!-- sikat busa -->
+    <svg width="120" height="120" viewBox="0 0 150 150" aria-hidden="true" style="flex:none">
+      <g fill="none" stroke="#14155E" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="20" y="76" width="96" height="30" rx="10" fill="#14155E"/>
+        <path d="M44 76 V50 H92 V76"/>
+        <path d="M32 106 V124 M52 106 V124 M72 106 V124 M92 106 V124 M108 106 V124" stroke-width="7"/>
+      </g>
+      <circle cx="116" cy="34" r="14" fill="none" stroke="#14155E" stroke-width="7"/>
+      <circle cx="132" cy="62" r="8" fill="#14155E"/>
+      <circle cx="94" cy="22" r="7" fill="#14155E"/>
+    </svg>
+    <p>Usaha cuci helm: masih sering dianggap remeh</p>
+  </div>
+  <p class="src" data-sumber data-kecil>CNBC Indonesia, 6 Jan 2026</p>
+  <p class="no">3/6</p>
+</section>
+
+<!-- Slide 4 angka -->
+<section class="slide">
+  <p class="wm">auto<i>aja</i>.agency</p>
+  <p class="angka m-fade" style="margin-top:96px">Rp2–5 juta</p>
+  <svg class="m-garis" width="936" height="44" viewBox="0 0 936 44" aria-hidden="true" style="flex:none; margin-top:8px; animation-delay:.4s">
+    <path class="e" d="M6 6 V30 H930 V6 M468 30 V44" style="stroke-width:6px"/>
+  </svg>
+  <svg width="936" height="400" viewBox="0 0 936 400" aria-hidden="true" style="flex:none; margin-top:60px">
+    <!-- mesin steam bertuas, selang panjang dan nosel -->
+    <g transform="translate(0 50) scale(1.15)"><g class="m-naik" style="animation-delay:.6s">
+      <rect class="sf" x="10" y="130" width="190" height="130" rx="20"/>
+      <path class="s" d="M50 130 V96 H140 V130"/>
+      <circle class="d" cx="105" cy="195" r="18"/>
+      <path class="e" d="M200 190 H250 C300 190 300 250 282 270 C266 288 292 292 316 268"/>
+      <path class="ef" d="M306 256 L340 274 L318 298 Z"/>
+      <circle class="uap" cx="64" cy="70" r="16"/>
+      <circle class="uap u2" cx="104" cy="52" r="12"/>
+      <circle class="uap u3" cx="144" cy="70" r="16"/>
+    </g></g>
+    <!-- botol cairan -->
+    <g transform="translate(400 30) scale(1.15)"><g class="m-naik" style="animation-delay:.9s">
+      <path class="sf" d="M50 120 H140 V250 C140 262 132 270 120 270 H70 C58 270 50 262 50 250 Z"/>
+      <path class="s" d="M70 120 V90 H120 V120"/>
+      <path class="s" d="M70 90 V60 H140 L160 72"/>
+      <path class="e" d="M64 190 H126"/>
+      <path class="ef" d="M64 215 H126 V248 H64 Z"/>
+    </g></g>
+    <!-- rak pengering -->
+    <g transform="translate(640 56) scale(1.05)"><g class="m-naik" style="animation-delay:1.2s">
+      <path class="s" d="M10 250 V30 M260 250 V30"/>
+      <path class="s" d="M10 40 H260 M10 140 H260"/>
+      <path class="e" d="M10 240 H260"/>
+      <path class="s" d="M50 140 V250 M130 140 V250 M210 140 V250" style="stroke-width:4px; stroke-dasharray:2 12"/>
+    </g></g>
+  </svg>
+  <div class="spasi" style="min-height:24px"></div>
+  <p class="isi" style="max-width:936px; margin-bottom:104px">Perkiraan CNBC Indonesia untuk modal awal: mesin steam kecil, cairan pembersih, dan rak pengering.</p>
+  <p class="src" data-sumber data-kecil>CNBC Indonesia, 6 Jan 2026</p>
+  <p class="no">4/6</p>
+</section>
+
+<!-- Slide 5 cara -->
+<section class="slide">
+  <p class="wm">auto<i>aja</i>.agency</p>
+  <h2 style="margin-top:44px">Mulai dari tiga helm <b>dulu</b></h2>
+  <div class="garis"></div>
+  <p class="isi" style="max-width:936px">Coba cuci helm tetangga, ojek langganan, atau teman komunitas motor. Catat langkahnya biar hasilnya sama tiap kali.</p>
+  <div class="spasi"></div>
+  <svg width="936" height="300" viewBox="0 0 936 300" aria-hidden="true" style="flex:none; margin-bottom:190px">
+    <path class="e m-garis" d="M130 40 H806" style="stroke-width:6px; stroke-dasharray:4 18; animation-delay:.2s"/>
+    <!-- rumah (tetangga) -->
+    <g transform="translate(100 160)"><g class="pop t1">
+      <path class="s" d="M-66 8 L0 -54 L66 8"/>
+      <path class="sf" d="M-46 -6 V58 H46 V-6"/>
+      <path class="e" d="M-12 58 V22 H12 V58"/>
+    </g></g>
+    <!-- motor (ojek) -->
+    <g transform="translate(468 160)"><g class="pop t3">
+      <circle class="sf" cx="-50" cy="34" r="28"/>
+      <circle class="sf" cx="50" cy="34" r="28"/>
+      <path class="s" d="M-50 34 L-14 -8 H32 L50 34 M-14 -8 L-26 -32 H-6 M32 -8 L26 -36 H52"/>
+      <path class="e" d="M-30 -14 H8"/>
+      <path class="ef" d="M-12 6 H22 V22 H-12 Z"/>
+    </g></g>
+    <!-- komunitas -->
+    <g transform="translate(836 160)"><g class="pop t5">
+      <circle class="sf" cx="-48" cy="-16" r="18"/>
+      <circle class="sf" cx="48" cy="-16" r="18"/>
+      <path class="sf" d="M-76 54 C-76 18 -20 18 -20 54 Z"/>
+      <path class="sf" d="M20 54 C20 18 76 18 76 54 Z"/>
+      <circle class="ef" cx="0" cy="-30" r="20"/>
+      <path class="ef" d="M-28 58 C-28 16 28 16 28 58 Z"/>
+    </g></g>
+    <!-- penanda nomor: 1, 2, 3 titik di lingkaran emas -->
+    <g class="pop t2"><circle class="d" cx="100" cy="40" r="30"/><circle cx="100" cy="40" r="7" fill="#14155E"/></g>
+    <g class="pop t4"><circle class="d" cx="468" cy="40" r="30"/><circle cx="454" cy="40" r="7" fill="#14155E"/><circle cx="482" cy="40" r="7" fill="#14155E"/></g>
+    <g class="pop t6"><circle class="d" cx="836" cy="40" r="30"/><circle cx="822" cy="50" r="7" fill="#14155E"/><circle cx="850" cy="50" r="7" fill="#14155E"/><circle cx="836" cy="30" r="7" fill="#14155E"/></g>
+    <!-- centang bergilir -->
+    <path class="e cek c1" d="M60 268 L84 288 L130 246" style="--p:120; stroke-width:12px"/>
+    <path class="e cek c2" d="M428 268 L452 288 L498 246" style="--p:120; stroke-width:12px"/>
+    <path class="e cek c3" d="M796 268 L820 288 L866 246" style="--p:120; stroke-width:12px"/>
+  </svg>
+  <p class="no">5/6</p>
+</section>
+
+<!-- Slide 6 penutup -->
+<section class="slide">
+  <p class="wm besar">auto<i>aja</i>.agency</p>
+  <h2 style="margin-top:48px">Coba hitung jasa di <b>sekitarmu</b></h2>
+  <div class="garis"></div>
+  <p class="isi" style="max-width:936px">Jasa apa di sekitarmu yang orang malas mengerjakan? Tulis di komentar, lalu coba kira-kira modal awalnya seperti tadi.</p>
+  <div class="spasi"></div>
+  <div style="flex:none; display:flex; align-items:flex-end; gap:0; margin-bottom:96px; height:440px">
+    <!-- maskot siluet: dicrop sebelum ponsel, roket utuh, halo lingkaran (bukan kotak) -->
+    <div class="m-naik" style="position:relative; width:250px; height:400px; flex:none; animation-delay:.2s">
+      <div style="position:absolute; left:-20px; top:40px; width:300px; height:300px; border-radius:50%; background:var(--navy2)"></div>
+      <img src="../../../masuk/autoaja-aset/mascot_original_V2-removebg-preview.png" alt="" style="position:absolute; left:-56px; top:0; width:440px; height:440px; max-width:none; clip-path:inset(0 145px 0 56px)">
+    </div>
+    <div style="position:relative; flex:1; align-self:flex-end">
+      <!-- gelembung komentar berisi mesin steam (gema modal slide 4) -->
+      <svg class="abs m-kanan" style="left:-24px; top:-132px; animation-delay:.6s" width="200" height="130" viewBox="0 0 200 130" aria-hidden="true">
+        <path d="M24 6 H176 C188 6 194 12 194 24 V82 C194 94 188 100 176 100 H80 L44 126 L52 100 H24 C12 100 6 94 6 82 V24 C6 12 12 6 24 6 Z" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+        <g transform="translate(68 -2) scale(.3)">
+          <rect x="10" y="130" width="190" height="130" rx="20" fill="#14155E" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round"/>
+          <path d="M50 130 V96 H140 V130" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="105" cy="195" r="22" fill="#E8A33D"/>
+        </g>
+      </svg>
+      <div class="m-kanan" style="background:var(--emas); border-radius:24px; padding:40px; animation-delay:.9s">
+        <p style="margin:0; font-size:56px; line-height:1.1; font-weight:700; color:var(--navy); text-wrap:balance">Follow atau repost postingan ini biar yang lain tau juga!</p>
+      </div>
+    </div>
+  </div>
+  <p class="no">6/6</p>
+</section>
+
+</body>
+</html>

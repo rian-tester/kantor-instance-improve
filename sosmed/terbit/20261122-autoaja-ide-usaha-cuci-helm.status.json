@@ -1,0 +1,56 @@
+{
+ "status": "terjadwal",
+ "sidik": "335d65ee8e18b5b905e378410626bb69c2c51f3a965d5ea1c03d5612a8d2b62f",
+ "disetujui": "2026-11-20T03:36:57.063Z",
+ "waktuTayang": "2026-11-28T12:00:00.000Z",
+ "dimajuin": false,
+ "token": "962131ce16d54a36e50677ed10b15b96ab54",
+ "media": [
+  {
+   "file": "hasil/carousel-T-23-20261122-v3/slide-01.png",
+   "sha": "ada61f6ce4ce72ae1156c920248abe276d14e6592f11b405082d13ffafb8ba12",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/962131ce16d54a36e50677ed10b15b96ab54/1.png"
+  },
+  {
+   "file": "hasil/carousel-T-23-20261122-v3/slide-02.png",
+   "sha": "46a3b3d683501af7dd5ae5c3706bd0eb3e605c2488b4c2edbb0c1b6617b861fe",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/962131ce16d54a36e50677ed10b15b96ab54/2.png"
+  },
+  {
+   "file": "hasil/carousel-T-23-20261122-v3/slide-03.png",
+   "sha": "12144fa43239e72c8fa188ac7b40a13fdc19f92560c6b73ff896efb99c62535d",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/962131ce16d54a36e50677ed10b15b96ab54/3.png"
+  },
+  {
+   "file": "hasil/carousel-T-23-20261122-v3/slide-04.png",
+   "sha": "6cbfab4ce7646ef8f4100bd6ae87e71e01e7d3d62b7f8d7c5344fc59996fddda",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/962131ce16d54a36e50677ed10b15b96ab54/4.png"
+  },
+  {
+   "file": "hasil/carousel-T-23-20261122-v3/slide-05.png",
+   "sha": "9486ada8f32710c8d345257b1b96550bfe32774772acb82275f8456a0bf1e46c",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/962131ce16d54a36e50677ed10b15b96ab54/5.png"
+  },
+  {
+   "file": "hasil/carousel-T-23-20261122-v3/slide-06.png",
+   "sha": "4efc772cb35479e41ca4d49e46276713070f2e728c19c4a41e69150130088ea6",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/962131ce16d54a36e50677ed10b15b96ab54/6.png"
+  }
+ ],
+ "jadwal": [
+  {
+   "akunId": "6af02863fc43f81b7867405e",
+   "platform": "instagram",
+   "username": "autoaja.agency",
+   "scheduleId": "6affc059857c4e011091655e",
+   "status": "terjadwal"
+  }
+ ],
+ "diperbarui": "2026-11-20T03:36:57.445Z"
+}

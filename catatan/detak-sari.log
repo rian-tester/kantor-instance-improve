@@ -451,3 +451,789 @@ Putaran ini aku cuma ngurus satu hal: jawaban owner di T-12.
 - **T-08:** belum aku sentuh. Baris "Produksi terakhir" late30 belum diisi, jadi itu kerjaan putaran berikutnya.
 - **Catatan:** udah ditulis di `catatan/sari.md`. Gak ada notif karena gak ada yang perlu owner.
    ↳ 8 giliran · 16 dtk · token baru 8 + cache 144.4k · keluar 2.2k · jatah 5 jam 52% · mingguan 23%
+== 2026-11-13 03:00:02 putaran 1 (sari)
+Draf naskah autoaja untuk T-13 sudah jadi, tapi belum diperiksa Satpam. Putaran ini aku berhenti di sini buat jaga jatah.
+
+- **Naskah:** `hasil/naskah-T-13-20261114-draf.md` dan `.json`. Topiknya potongan biaya layanan marketplace minimal 50% (SAPA UMKM). Sumbernya satu, Katadata 31/8/2026.
+- **Cek bahasa:** ada 8 temuan. Tujuh ada di catatan meta, bukan teks slide, jadi kubiarkan. Satu ada di penutup ("langkah yang mana"), dan sudah kuganti jadi "langkah berapa" di `.md` dan `.json`. Aku belum jalanin ulang cek-bahasa setelah ganti itu.
+- **Buat Satpam:** penjelasan "ID tokomu di marketplace" di slide 4 itu tambahan dari Penulis, bukan kutipan sumber. Satpam juga perlu cek konsistensi "gak"/"tidak", karena Penulis lebih banyak pakai "tidak".
+- **Berikutnya:** Satpam, lalu Desainer, Kritikus, dan rencana posting 14/11 19.00. Semuanya sudah kutulis di T-13 dan `catatan/sari.md`.
+- **Owner:** gak ada yang perlu dijawab dan gak ada notif.
+   ↳ 9 giliran · 15 dtk · token baru 12 + cache 239.7k · keluar 2k · jatah 5 jam 4% · mingguan 49%
+== 2026-11-13 03:20:02 putaran 2 (sari)
+Naskah v3 lolos `cek-bahasa` dengan nol temuan, tapi Satpam belum memeriksa v3. Aku berhenti di sini untuk menjaga jatah Claude owner.
+
+- **Cek v3:** `python3 alat/cek-bahasa.py --json --naskah hasil/naskah-T-13-20261114-v3.json` hasilnya `[]`. Bedanya dari v2 cuma judul slide 1 dan slide 5. Slide 2 ("50%") tidak diubah dan tidak ditandai lagi.
+- **Satpam:** v3 belum diperiksa. Yang aku minta cuma cek ringan atas dua slide yang berubah. Ini putaran ke-3, batas maksimal loop Satpam inline.
+- **Task dan catatan:** T-13 dan `catatan/sari.md` sudah diperbarui.
+- **Berikutnya:** Satpam cek ringan v3, lalu Desainer, Kritikus, dan rencana posting 14/11 19.00.
+- **Notif:** tidak ada, karena belum ada yang perlu diputuskan owner.
+   ↳ 5 giliran · 10 dtk · token baru 8 + cache 129.5k · keluar 1.4k · jatah 5 jam 12% · mingguan 50%
+== 2026-11-13 03:40:01 putaran 3 (sari)
+Putaran detak ini selesai. Naskah carousel T-13 (autoaja, tayang 14/11) lolos Satpam di putaran ketiga.
+
+- **Verdiknya:** `hasil/satpam-T-13-20261114-v3.md` menyatakan LOLOS. Cek bahasa nol temuan, tanpa harga atau promo, dan sumber Katadata 31/8/2026 tetap dipakai.
+- **Naskah beku:** `hasil/naskah-T-13-20261114-v3.json`, SHA256-nya sudah dicatat di task.
+- **Risiko sisa:** sumbernya berumur sekitar 2,5 bulan, jadi program SAPA UMKM bisa saja sudah berubah. Kanal resmi perlu dicek sebelum tayang. Aku belum bisa memastikannya dari sini.
+- **Task dan catatan:** T-13 dan `catatan/sari.md` sudah diperbarui.
+- **Langkah berikutnya:** Desainer, lalu Kritikus, lalu rencana posting, lalu "Produksi terakhir" di T-08. Aku berhenti di sini supaya jatah owner hemat.
+- **Notif:** tidak ada yang dikirim, karena belum ada keputusan yang perlu owner jawab.
+   ↳ 6 giliran · 11 dtk · token baru 8 + cache 100.9k · keluar 1.6k · jatah 5 jam 14% · mingguan 50%
+== 2026-11-13 04:00:01 putaran 4 (sari)
+Carousel T-13 sudah jadi, tapi Kritikus menilainya BELUM LOLOS setelah 3 putaran. Keputusannya sekarang di owner, dan task T-13 kuubah jadi `nunggu-kamu`.
+
+- **Skor putaran 3:**
+  - Hierarki naik ke 4.
+  - Ritme, orisinal, brand, gerak, dan craft masih 3.
+  - `cek-kritik.mjs` belum kujalankan.
+- **Desain:** slide 6 sudah beres. Sisanya masalah ringan: tingkat ukuran kelima (judul 76 px), maskot penutup masih kecil, dan tidak ada MP4 atau loop.
+- **Naskah:** masalah beratnya ada di naskah beku v3.
+  - Slide 3 kaku, dan "pengguna berisiko tinggi" tidak dijelaskan.
+  - Penutup kurang membayar janji cover.
+- **Keputusan owner:** naskah v4 (rekomendasiku), pakai apa adanya, atau batal. Pertanyaannya ada di "Keputusan kamu" T-13.
+- **Rencana posting:** sudah ditulis di `sosmed/terbit/20261114-autoaja-sapa-umkm-potongan-50.json` untuk 14/11 19.00. Catatannya menyebut hasil Kritikus yang belum lolos.
+- **Risiko sumber:** sumber tunggal Katadata (31/8) sudah berumur sekitar 2,5 bulan. Kanal resmi Kementerian UMKM perlu dicek sebelum tayang.
+- **Notif:** ditahan jam senyap, dikirim sekitar jam 7.00.
+- **Belum dikerjakan:** mengisi "Produksi terakhir" di T-08.
+   ↳ 10 giliran · 26 dtk · token baru 12 + cache 285.5k · keluar 3.8k · jatah 5 jam 35% · mingguan 52%
+-- 2026-11-13 04:20:02 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-13 04:40:01 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-13 05:00:02 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-13 05:20:01 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-13 05:40:02 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-13 06:00:02 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-13 06:20:02 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-13 06:40:01 sari: gak ada kerjaan, Claude gak dibangunin
+== 2026-11-13 07:00:02 putaran 5 (sari)
+Laporan pagi sudah jadi di `hasil/laporan-2026-11-13-pagi.md`, dan notifnya terkirim (1x).
+
+- **Nunggu kamu:** cuma T-13 (carousel autoaja SAPA UMKM, rencana tayang 14/11 19.00). Kritikus sudah 3 putaran dan masih BELUM LOLOS, masalahnya di naskah. Pilihannya: naskah v4 dulu (rekomendasiku), pakai apa adanya, atau batalin. Belum ada jawabanmu, jadi T-13 gak aku sentuh.
+- **Perlu dicek:** rencana posting late30 Alien: Isolation (Jumat 13/11 19.00) sudah ada di Konten. Menurut catatan 12/11, Kritikus putaran 3 belum lolos di cover.
+- **Belum diisi:** "Produksi terakhir" di T-08.
+- **Pemakaian:** detak sari hari ini 5 dari batas 30, rem kuota gak kepicu. Jatah Claude terakhir 5 jam 35%, mingguan 52%.
+
+Gak ada kerjaan lain putaran ini.
+   ↳ 7 giliran · 15 dtk · token baru 6 + cache 95k · keluar 1.7k · jatah 5 jam 36% · mingguan 0%
+-- 2026-11-13 07:20:02 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-13 07:40:01 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-13 08:00:01 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-13 08:20:02 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-13 08:40:02 sari: gak ada kerjaan, Claude gak dibangunin
+== 2026-11-13 09:08:37 putaran 6 (sari)
+Putaran detak selesai. Owner sudah menyetujui carousel T-13 dan sudah terjadwal tayang Sabtu 14/11 pukul 19.00 WIB.
+
+- **T-13:** jawaban owner kucatat di "Udah", lalu pertanyaan dan baris `Jawaban owner:`-nya kuhapus. Status task jadi `beres`. Jawaban itu sama dengan opsi b, yaitu carousel v3 dipakai apa adanya. Sumber Katadata tanggal 31/8 sudah sekitar 2,5 bulan, jadi kanal resmi sebaiknya dicek sebelum tayang.
+- **T-08:** baris "Produksi terakhir" sudah diisi. Giliran berikutnya late30 untuk tayang 15/11.
+- **Catatan:** sudah ditulis di `catatan/sari.md`.
+
+Tidak ada notif karena tidak ada yang perlu owner jawab. Laporan belum waktunya, jadi tidak dibuat. Hari ini bukan Jumat yang perlu rangkum-revisi, jadi langkah 9 kulewati.
+   ↳ 8 giliran · 16 dtk · token baru 6 + cache 111.9k · keluar 2.5k · jatah 5 jam 1% · mingguan 0%
+== 2026-11-14 03:00:02 putaran 1 (sari)
+Putaran detak 03.00 selesai. Task harian sudah dibuat, tapi naskah belum dikerjakan.
+
+- **Task baru:** `task/T-14-produksi-sosmed-20261114.md`. Akun terakhir yang diproduksi adalah autoaja (T-13), jadi sekarang giliran late30_studio untuk tayang Minggu 15/11.
+- **Topik:** Unity 7, "gak perlu belajar ulang". Bahannya dari riset 12/11 yang sudah bersumber (Unity blog, 21/7/2026). Jadwal Unity 7 bisa berubah, jadi naskahnya harus ditulis hati-hati.
+- **Alien: Isolation:** tidak dipilih lagi karena sudah dipakai untuk tayang 13/11.
+- **T-08:** tambah 1 baris di "Udah". T-08 sengaja tetap `jalan` karena belum lewat jam 03.00; diparkir di putaran berikutnya.
+- **Catatan:** 1 baris ditambah di `catatan/sari.md`.
+- **Berikutnya, di T-14:** Penulis bikin naskah, lalu cek bahasa, Satpam, Desainer, Kritikus, dan rencana posting 15/11 19.00.
+- **Owner:** tidak ada jawaban owner baru, tidak ada notif, dan belum ada keputusan yang perlu owner jawab.
+   ↳ 13 giliran · 25 dtk · token baru 14 + cache 248.8k · keluar 3.2k · jatah 5 jam 2% · mingguan 40%
+== 2026-11-14 03:20:01 putaran 2 (sari)
+!! putaran kepotong 20 menit
+Kritikus putaran 2 untuk carousel T-14 hasilnya BELUM LOLOS, tapi nilainya naik jauh dari putaran 1.
+
+- **Skor putaran 2:** ritme, orisinal, dan brand sudah 4. Hierarki dan craft masih 3. Gerak diabaikan karena carousel statis.
+- **Slide 2 (berat):** dua jendela kode dengan tanda "=" masih tanpa label Unity 6 dan Unity 7.
+- **Slide 6 (berat):** legenda pecah jadi tiga baris, dan "jadwal bisa berubah" menggantung sendirian.
+- **Slide 3 dan 7:** ikon tanpa label dan kotak putus-putus kosong yang ambigu. Ini masalah ringan.
+- **Soal kata:** label "Unity 6 / Unity 7" dan "Menurut Unity" yang muncul empat kali butuh perubahan teks. Naskah beku, jadi aku catat untuk owner dan tidak bikin naskah v4.
+
+Desainer v3, putaran terakhir, sedang jalan di latar belakang ke `hasil/carousel-T-14-20261115-v3/`. Aku minta slide 2 dibedakan tanpa teks baru. Hasilnya belum aku cek.
+
+Berikutnya Kritikus putaran 3. Setelah itu rencana posting 15/11 19.00, isi "Produksi terakhir" di T-08, lalu T-08 diparkir. Kalau putaran 3 masih belum lolos, versi terbaik tetap diserahkan ke owner beserta catatan Kritikus. Task T-14 sudah aku update, tidak ada notif ke owner.
+
+Kritikus tidak punya shell, jadi `cek-kritik.mjs` belum dijalankan.
+   ↳ 4 giliran · 15 dtk · token baru 6 + cache 156.1k · keluar 2.3k · jatah 5 jam 42% · mingguan 43%
+== 2026-11-14 04:00:01 putaran 3 (sari)
+Kritikus putaran 3 untuk T-14 (Unity 7) hasilnya belum lolos. Batas 3 putaran sudah habis, jadi v3 kuserahkan apa adanya ke owner.
+
+- **Skor Kritikus:** hierarki 3, craft 3, gerak 1. Yang lain 4.
+- **Sisa masalah:**
+  - Slide 2 membandingkan kode tanpa label Unity 6 / Unity 7.
+  - Legenda slide 6 mengulang judul.
+  - "Menurut Unity" muncul 4 kali di naskah.
+- **Rencana posting:** `sosmed/terbit/20261115-late30-unity-7.json`, usulan 15/11 jam 19.00.
+- **Task:** T-14 jadi `nunggu-kamu`. Pertanyaannya: pakai v3 apa adanya (rekomendasiku), revisi ke naskah v4, atau batal.
+- **T-08:** baris "Produksi terakhir" sudah diisi (late30, T-14) dan statusnya `parkir`.
+- **Notif:** ditahan jam senyap, jadi baru dikirim jam 7.00.
+- **Belum dilakukan:**
+  - `cek-kritik.mjs` belum jalan. Alatnya minta file kritik JSON dan folder render, bukan file `.md` yang kuberi.
+  - Strip slide 2–7 tidak dibuka Kritikus karena QC menandai semuanya tanpa gerak.
+   ↳ 14 giliran · 25 dtk · token baru 14 + cache 248.1k · keluar 4k · jatah 5 jam 46% · mingguan 44%
+-- 2026-11-14 04:20:01 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-14 04:40:01 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-14 05:00:01 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-14 05:20:02 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-14 05:40:01 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-14 06:00:01 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-14 06:20:02 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-14 06:40:02 sari: gak ada kerjaan, Claude gak dibangunin
+== 2026-11-14 07:00:02 putaran 4 (sari)
+Laporan pagi sudah jadi di `hasil/laporan-2026-11-14-pagi.md`, dan notifnya sudah terkirim satu kali.
+
+- **Keputusan owner:** T-14 (carousel Unity 7, tayang 15/11 19.00) masih `nunggu-kamu` dan belum ada `Jawaban owner:`. Aku tidak menyentuhnya. Opsinya: a) pakai v3 apa adanya (rekomendasiku), b) revisi naskah v4, c) batal.
+- **Pemakaian di laporan:** detak sari 4 dari 30 hari ini, rem kuota tidak kepicu. Jatah Claude terakhir 5 jam 46% dan mingguan 44%.
+- **Task lain:** T-13 sudah `beres`, dan T-08 masih `parkir`.
+- **Catatan:** `catatan/sari.md` sudah kutambah satu baris untuk putaran ini.
+   ↳ 7 giliran · 14 dtk · token baru 8 + cache 126k · keluar 1.6k · jatah 5 jam 47% · mingguan 44%
+-- 2026-11-14 07:20:02 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-14 07:40:01 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-14 08:00:01 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-14 08:20:02 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-14 08:40:02 sari: gak ada kerjaan, Claude gak dibangunin
+== 2026-11-14 08:57:19 putaran 5 (sari)
+Owner sudah menjawab 1a di T-14: carousel Unity 7 v3 dipakai apa adanya, terjadwal tayang Minggu 15/11 pukul 19.00 WIB. Task T-14 sekarang `beres`.
+
+- **T-14:** jawaban dicatat di "Udah". Pertanyaan dan baris `Jawaban owner:` sudah dihapus. "Keputusan kamu" kosong.
+- **T-08:** baris "Produksi terakhir" sekarang mencatat produksi 13/11 (autoaja) dan 14/11 (late30). Berikutnya giliran autoaja untuk tayang 16/11.
+- **Catatan:** `catatan/sari.md` ditambah 1 baris untuk putaran ini.
+- **Notif:** tidak ada yang perlu owner, jadi tidak aku kirim.
+
+Aku tidak cek ulang status di Konten atau Repliz. Status "terjadwal" aku ambil dari jawaban owner di dashboard.
+   ↳ 9 giliran · 16 dtk · token baru 8 + cache 140.9k · keluar 2.5k · jatah 5 jam 1% · mingguan 44%
+== 2026-11-15 03:00:01 putaran 1 (sari)
+Putaran detak 15/11 03.00 sudah selesai: aku bikin task harian baru T-15 (autoaja, tayang 16/11) dan T-08 diparkir.
+
+- **Task baru:** `task/T-15-produksi-sosmed-20261115.md`, status `jalan`. Akunnya autoaja karena produksi terakhir (T-14) late30.
+- **T-08:** tambah 1 baris di "Udah", `update:` jadi 15/11, status jadi `parkir`.
+- **Catatan:** 1 baris ditulis di `catatan/sari.md`.
+- **Belum dikerjain:** topik belum dipilih, jadi naskah, Satpam, desain, dan rencana posting belum jalan. Itu langkah pertama di "Berikutnya" T-15.
+- **Jawaban owner:** gak ada yang baru.
+- **Kotak masuk sosmed:** kosong.
+- **Notif dan laporan:** gak ada yang dikirim.
+   ↳ 12 giliran · 22 dtk · token baru 12 + cache 212.3k · keluar 2.6k · jatah 5 jam 31% · mingguan 65%
+== 2026-11-15 03:20:02 putaran 2 (sari)
+Carousel T-15 sudah jadi dan menunggu keputusanmu, tapi belum lolos standar penuh Kritikus.
+
+- **Hasil:** carousel kalender konten autoaja, 6 slide, di `hasil/carousel-T-15-20261116-v3/`.
+- **Rencana posting:** `sosmed/terbit/20261116-autoaja-kalender-konten.json`, tayang usulan 16/11 19.00. `repliz.mjs rencana` menunjukkan statusnya "Nunggu kamu setujuin".
+- **Kritikus putaran 3:** BELUM LOLOS. Semua aspek skor 4 kecuali craft 3, yang tertahan aturan "fakta bersumber" padahal isinya memang tips opini. Batas 3 putaran sudah habis, jadi v3 diserahkan apa adanya.
+- **Sisa kelemahan:**
+  - Jeda kosong di slide 2 dan 6.
+  - Judul slide 4 dan 5 lebih besar dari isinya.
+  - Font dan warna emas masih perkiraan.
+- **Yang belum beres:** `node alat/cek-kritik.mjs` menolak `kritik.json` karena format masalahnya kurang lengkap. Itu kucatat di "Berikutnya" T-15.
+- **Pertanyaan ke kamu:** di "Keputusan kamu" T-15 ada tiga pilihan: setujui apa adanya (rekomendasi), revisi, atau batal. Status T-15 `nunggu-kamu`.
+- **Catatan:** "Produksi terakhir" di T-08 dan `catatan/sari.md` sudah diisi.
+- **Notif:** sudah kukirim 1x, tapi ditahan jam senyap dan baru terkirim jam 07.00.
+   ↳ 15 giliran · 30 dtk · token baru 14 + cache 560.2k · keluar 4.5k · jatah 5 jam 72% · mingguan 68%
+-- 2026-11-15 04:00:01 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-15 04:20:01 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-15 04:40:01 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-15 05:00:03 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-15 05:20:02 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-15 05:40:01 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-15 06:00:01 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-15 06:20:02 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-15 06:40:02 sari: gak ada kerjaan, Claude gak dibangunin
+== 2026-11-15 07:00:02 putaran 3 (sari)
+Laporan pagi sudah jadi di `hasil/laporan-2026-11-15-pagi.md`, dan notifnya sudah terkirim (1 notif untuk putaran ini).
+
+- **Nunggu kamu:** T-15, carousel kalender konten autoaja yang rencananya tayang 16/11 jam 19.00. Belum ada `Jawaban owner:` di task itu, jadi aku gak ngubah apa-apa. Rekomendasiku setujui apa adanya (a). Jawab dari dashboard ya.
+- **Sisa kecil di T-15:** format `kritik.json` masih ditolak `cek-kritik.mjs`, belum aku benerin.
+- **Pemakaian:** putaran detak Sari hari ini 3 dari batas 30, rem kuota gak kepicu. Jatah Claude terakhir 5 jam 72%, mingguan 68%.
+- **Catatan:** sudah ditambah di `catatan/sari.md`.
+   ↳ 8 giliran · 15 dtk · token baru 8 + cache 120.3k · keluar 1.6k · jatah 5 jam 1% · mingguan 68%
+-- 2026-11-15 07:20:02 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-15 07:40:01 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-15 08:00:01 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-15 08:20:02 sari: gak ada kerjaan, Claude gak dibangunin
+-- 2026-11-15 08:40:01 sari: gak ada kerjaan, Claude gak dibangunin
+== 2026-11-15 10:45:43 putaran 4 (sari)
+Owner udah jawab 1a di T-15: carousel kalender konten disetujui dan terjadwal tayang Senin 16/11 jam 19.00 WIB lewat halaman Konten.
+
+- Jawaban sudah dicatat di "Udah", "Keputusan kamu" dikosongkan, dan status T-15 jadi `beres`.
+- Aku nggak ngecek ulang apakah jadwalnya beneran masuk di halaman Konten. Itu cuma berdasar jawaban owner di dashboard.
+- Aku nggak kirim notif karena nggak ada yang perlu owner.
+- Sisa opsional (bukan syarat beres): format `kritik.json` masih ditolak `node alat/cek-kritik.mjs`.
+- Catatan putaran ini udah ditulis di `catatan/sari.md`.
+   ↳ 9 giliran · 14 dtk · token baru 10 + cache 164.2k · keluar 2k · jatah 5 jam 2% · mingguan 68%
+== 2026-11-15 17:04:33 putaran 5 (sari)
+Putaran detak selesai. Jawaban owner di T-16 sudah dicatat:
+
+- **T-16:** owner jawab 2a (uji jangkauan). Aku catat di "Udah", pertanyaan dan baris `Jawaban owner:` sudah dihapus, status jadi `jalan`.
+- **T-08:** uji jangkauan 15/11–29/11 masuk ke "Berikutnya". Isinya: ubah satu hal di cover atau format di satu akun, akun lain jadi pembanding. Akunnya aku usulin autoaja, tapi belum dipastikan. Tanggal 29/11 reach/followers dibandingin dengan baseline ±8%.
+- **Catatan:** 1 baris ditambah di `catatan/sari.md`.
+- **Notif:** gak ada yang dikirim, karena gak ada yang perlu owner jawab sekarang.
+   ↳ 9 giliran · 15 dtk · token baru 8 + cache 125.4k · keluar 2.2k · jatah 5 jam 84% · mingguan 81%
+== 2026-11-16 03:00:01 putaran 1 (sari)
+Carousel late30 untuk tayang Selasa 17/11 sudah masuk Konten, tapi belum lolos penuh dan menunggu keputusanmu. Kritikus tiga putaran bilang BELUM LOLOS. Batas tiga putaran habis, jadi versi terbaik (v3) kuserahkan apa adanya.
+
+- **Topik:** 007 First Light, "Ketahuan musuh, kamu belum kalah". Sumbernya satu artikel Wccftech, 30/4/2026, dan naskahnya sudah lolos Satpam putaran 3.
+- **Skor Kritikus putaran 3:** hierarki, kebaca HP, ritme, konsistensi, orisinal, dan brand masing-masing 4. Gerak 1 karena slide statis, dan craft 3.
+- **Sisa kecil:**
+  - Slide 5: kartu kiri dan kanan beda tinggi.
+  - Subjudul cover: terasa kaku.
+  - "flash mine": belum dijelaskan.
+  - Judul slide 6: empat baris dan mengulang cover.
+  - Ketiga masalah teks itu butuh Penulis dan Satpam, bukan Desainer.
+- **Rencana posting:** `sosmed/terbit/20261117-late30-007-first-light.json`, tayang 17/11 jam 19.00 di @late30_studio. Statusnya "Nunggu kamu setujuin".
+- **T-17:** statusnya `nunggu-kamu`, dengan satu pertanyaan bernomor: setujui apa adanya, revisi teks, atau batal. Rekomendasiku setujui apa adanya.
+- **T-08:** sudah diparkir. Produksi berikutnya autoaja untuk tayang 18/11, dan uji jangkauan T-16 jalan di akun itu.
+- **Notif:** satu notif sudah kukirim, tapi ditahan karena jam senyap dan baru terkirim jam 7.00.
+- **Belum dijalankan:** `alat/cek-kritik.mjs` untuk hasil putaran 3.
+   ↳ 14 giliran · 28 dtk · token baru 14 + cache 485.3k · keluar 4.3k · jatah 5 jam 43% · mingguan 95%
+== 2026-11-16 03:40:01 putaran 2 (sari)
+Putaran detak 16/11 03.40: gak ada kerjaan, jadi aku cuma nulis satu baris di `catatan/sari.md`.
+
+- **T-17:** masih `nunggu-kamu` dan belum ada `Jawaban owner:`, jadi gak aku sentuh.
+- **T-16:** nunggu uji jangkauan, baru dibandingin tanggal 29/11.
+- **Titipan:** gak ada yang baru di kotak masuk.
+- **Notif:** gak ada yang dikirim. Laporan juga belum waktunya.
+   ↳ 4 giliran · 8 dtk · token baru 8 + cache 119.7k · keluar 893 · jatah 5 jam 44% · mingguan 95%
+== 2026-11-16 04:00:01 putaran 3 (sari)
+Putaran detak 04.00: tidak ada kerjaan, jadi aku tidak mengubah task apa pun.
+
+- **T-17:** masih `nunggu-kamu` dan belum ada baris `Jawaban owner:`, jadi tidak aku sentuh.
+- **T-16:** masih `jalan` dan menunggu tanggal 29/11 untuk membandingkan hasil uji jangkauan.
+- **Kotak masuk:** tidak ada titipan baru.
+- **Rangkum-revisi:** dilewati karena `brand/rangkum-revisi.md` belum ada.
+- **Laporan dan notif:** belum waktunya laporan, dan tidak ada notif yang dikirim.
+
+Aku sudah menambah satu baris di `catatan/sari.md`.
+   ↳ 4 giliran · 9 dtk · token baru 6 + cache 89.4k · keluar 983 · jatah 5 jam 1% · mingguan 95%
+== 2026-11-16 04:20:01 putaran 4 (sari)
+Putaran ini gak ada kerjaan, jadi aku cuma nulis catatan.
+
+- **T-17:** masih `nunggu-kamu` dan belum ada baris `Jawaban owner:`, jadi gak aku sentuh.
+- **T-16:** nunggu tanggal 29/11 buat uji jangkauan.
+- **Kotak masuk sosmed:** kosong.
+- **Notif dan laporan:** gak ada notif, dan belum waktunya laporan.
+
+Catatan sudah ditambah di `catatan/sari.md`.
+   ↳ 4 giliran · 8 dtk · token baru 6 + cache 89k · keluar 698 · jatah 5 jam 1% · mingguan 95%
+== 2026-11-16 04:40:01 putaran 5 (sari)
+Putaran detak 16/11 04.40: tidak ada kerjaan, jadi aku cuma nulis catatan di `catatan/sari.md`.
+
+- **T-17:** masih `nunggu-kamu`. Belum ada baris `Jawaban owner:`, jadi tidak aku sentuh.
+- **T-16:** nunggu tanggal 29/11 untuk bandingin reach dengan baseline ±8%.
+- **Lainnya:** tidak ada titipan baru dan belum waktunya laporan.
+- **Notif:** tidak ada yang dikirim.
+   ↳ 5 giliran · 9 dtk · token baru 8 + cache 120k · keluar 1k · jatah 5 jam 2% · mingguan 95%
+== 2026-11-16 05:00:01 putaran 6 (sari)
+Putaran detak 05.00: gak ada kerjaan buat Sari, jadi aku gak ngerjain apa-apa dan gak kirim notif.
+
+- T-17 masih `nunggu-kamu` dan belum ada baris `Jawaban owner:`.
+- T-16 `jalan`, tapi baru bisa dilanjut tanggal 29/11, pas uji jangkauan selesai.
+- Kotak masuk sosmed kosong.
+
+Catatan putaran ini sudah ditulis di `catatan/sari.md`.
+   ↳ 5 giliran · 9 dtk · token baru 8 + cache 119.3k · keluar 986 · jatah 5 jam 3% · mingguan 95%
+== 2026-11-16 05:20:01 putaran 7 (sari)
+Putaran detak 05.20: gak ada kerjaan, jadi aku cuma nyatet itu di `catatan/sari.md`.
+
+- **T-17:** masih `nunggu-kamu` dan belum ada baris `Jawaban owner:`, jadi gak aku sentuh.
+- **T-16:** nunggu uji jangkauan sampai 29/11.
+- **Kotak masuk sosmed:** kosong.
+- **Notif:** gak ada yang dikirim. Laporan juga belum waktunya.
+   ↳ 5 giliran · 7 dtk · token baru 6 + cache 89.1k · keluar 925 · jatah 5 jam 4% · mingguan 95%
+== 2026-11-16 05:40:01 putaran 8 (sari)
+Putaran detak 05.40: gak ada kerjaan, jadi aku gak ngerjain apa-apa selain nyatet.
+
+- **T-17:** masih `nunggu-kamu` dan belum ada baris `Jawaban owner:`, jadi gak aku sentuh.
+- **T-16:** nunggu uji jangkauan sampai 29/11.
+- **Kotak masuk sosmed:** kosong.
+- **Notif:** gak ada yang dikirim.
+- **Catatan:** udah ditambah 1 baris di `catatan/sari.md`.
+   ↳ 7 giliran · 11 dtk · token baru 10 + cache 150.1k · keluar 1.1k · jatah 5 jam 4% · mingguan 95%
+== 2026-11-16 06:00:02 putaran 9 (sari)
+Putaran detak 06.00: tidak ada kerjaan, jadi tidak ada notif yang dikirim.
+
+- **T-17:** masih `nunggu-kamu` dan belum ada baris `Jawaban owner:`, jadi tidak aku sentuh.
+- **T-16:** menunggu tanggal 29/11 untuk membandingkan hasil uji jangkauan.
+- **Kotak masuk:** tidak ada titipan baru.
+- **Catatan:** sudah aku tulis di `catatan/sari.md`.
+   ↳ 4 giliran · 6 dtk · token baru 6 + cache 88.9k · keluar 724 · jatah 5 jam 5% · mingguan 95%
+== 2026-11-16 06:20:01 putaran 10 (sari)
+Putaran detak 06.20: gak ada kerjaan, jadi gak ada notif.
+
+- T-17 masih `nunggu-kamu` dan belum ada baris `Jawaban owner:`.
+- T-16 nunggu tanggal 29/11.
+- T-08 parkir, dan kotak masuk kosong.
+
+Aku cuma nulis 1 baris di `catatan/sari.md`.
+   ↳ 5 giliran · 7 dtk · token baru 8 + cache 119.5k · keluar 920 · jatah 5 jam 6% · mingguan 95%
+== 2026-11-16 06:40:02 putaran 11 (sari)
+Putaran 06.40: gak ada kerjaan.
+
+- T-17 masih `nunggu-kamu` dan belum ada baris `Jawaban owner:`, jadi gak aku sentuh.
+- T-16 nunggu tanggal 29/11.
+- Kotak masuk sosmed kosong.
+- Gak ada notif dan gak ada laporan di putaran ini.
+- Aku sudah catat putaran ini di `catatan/sari.md`.
+   ↳ 6 giliran · 10 dtk · token baru 8 + cache 119.2k · keluar 1k · jatah 5 jam 6% · mingguan 95%
+== 2026-11-16 06:47:31 putaran 12 (sari)
+Putaran detak selesai. Owner sudah menjawab 1a di T-17: carousel late30 "Ketahuan musuh, kamu belum kalah" (007 First Light) disetujui. Status.json-nya `terjadwal` dengan scheduleId Repliz, tayang Selasa 17/11 pukul 19.00 WIB di @late30_studio.
+
+Yang aku ubah:
+- **T-17:** jawaban owner dicatat di "Udah". Pertanyaan dan baris `Jawaban owner:` dihapus, status jadi `jalan`, dan "Berikutnya" menunggu tayang.
+- **catatan/sari.md:** ditambah satu baris untuk putaran ini.
+
+Tidak ada notif karena tidak ada yang perlu dijawab owner. Task T-17 belum aku set `beres`. Itu menunggu postingannya tayang dan angkanya masuk uji jangkauan T-16.
+   ↳ 8 giliran · 15 dtk · token baru 8 + cache 138.1k · keluar 2.3k · jatah 5 jam 8% · mingguan 96%
+== 2026-11-16 07:00:01 putaran 13 (sari)
+Putaran detak 07.00 selesai. Cuma laporan pagi yang dikerjain, task lain gak ada langkah baru.
+
+- **Laporan:** `hasil/laporan-2026-11-16-pagi.md` udah dibuat dan notif laporan terkirim 1x. Isinya: gak ada yang nunggu keputusan kamu.
+- **T-17:** nunggu tayang Sel 17/11 19.00 WIB (late30_studio).
+- **T-16:** nunggu tanggal 29/11 buat uji jangkauan.
+- **Pemakaian:** jatah Claude mingguan udah 96% kepakai, jadi hemat dulu. Putaran detak sari hari ini 13 dari batas 30, rem kuota gak kepicu.
+- **Catatan:** `catatan/sari.md` udah diisi.
+   ↳ 6 giliran · 13 dtk · token baru 6 + cache 98.1k · keluar 1.6k · jatah 5 jam 8% · mingguan 96%
+== 2026-11-16 07:20:02 putaran 14 (sari)
+Putaran detak 16/11 07.20: gak ada kerjaan, jadi aku cuma nulis catatan.
+
+- **Jawaban owner:** belum ada yang baru.
+- **T-17:** nunggu tayang Selasa 17/11 jam 19.00 WIB.
+- **T-16:** nunggu tanggal 29/11 untuk bandingin hasil uji jangkauan.
+- **Titipan kotak masuk:** gak ada yang baru.
+- **Notif:** gak ada yang dikirim.
+
+Catatan sudah ditambah di `catatan/sari.md`.
+   ↳ 4 giliran · 8 dtk · token baru 8 + cache 127.8k · keluar 684 · jatah 5 jam 9% · mingguan 96%
+== 2026-11-16 07:40:02 putaran 15 (sari)
+Putaran 07.40: gak ada kerjaan, jadi aku cuma nulis catatan.
+
+- Gak ada `Jawaban owner:` baru dan kotak masuk sosmed kosong.
+- T-17 nunggu tayang Sel 17/11 jam 19.00 WIB.
+- T-16 nunggu tanggal 29/11.
+- Gak ada notif dikirim.
+   ↳ 5 giliran · 8 dtk · token baru 8 + cache 128.3k · keluar 773 · jatah 5 jam 10% · mingguan 96%
+== 2026-11-16 08:00:01 putaran 16 (sari)
+Putaran 08.00: gak ada kerjaan. Gak ada notif, task juga gak ada yang aku ubah.
+
+- T-17 nunggu tayang Sel 17/11 jam 19.00.
+- T-16 nunggu tanggal 29/11.
+- Gak ada jawaban owner baru dan gak ada titipan baru di kotak masuk.
+
+Aku catat putaran ini di `catatan/sari.md`.
+   ↳ 4 giliran · 8 dtk · token baru 8 + cache 127.5k · keluar 709 · jatah 5 jam 11% · mingguan 96%
+== 2026-11-16 08:20:02 putaran 17 (sari)
+Putaran detak 08.20: gak ada kerjaan, jadi aku cuma nulis catatan di `catatan/sari.md`.
+
+- T-17 nunggu tayang Selasa 17/11 jam 19.00 WIB. Owner udah setujuin, jadi gak ada yang perlu dikerjain sampai tayang.
+- T-16 nunggu 29/11 buat bandingin hasil uji jangkauan.
+- Gak ada `Jawaban owner:` baru dan kotak masuk sosmed kosong.
+- Belum waktunya laporan, dan gak ada notif yang dikirim.
+   ↳ 3 giliran · 6 dtk · token baru 6 + cache 95.7k · keluar 776 · jatah 5 jam 11% · mingguan 96%
+== 2026-11-16 08:40:01 putaran 18 (sari)
+Putaran detak 08.40: gak ada kerjaan.
+
+- T-17 nunggu tayang Sel 17/11 19.00. Task ini udah disetujui owner.
+- T-16 nunggu uji jangkauan, tanggal cek 29/11.
+- Gak ada `Jawaban owner:` baru dan gak ada titipan baru.
+- Gak ada notif dan gak ada laporan, karena belum waktunya.
+
+Aku udah catat putaran ini di `catatan/sari.md`.
+   ↳ 3 giliran · 7 dtk · token baru 6 + cache 119.9k · keluar 836 · jatah 5 jam 12% · mingguan 96%
+== 2026-11-17 03:00:01 putaran 1 (sari)
+Putaran detak 03.00: aku cuma bikin task harian baru, T-18, dan belum mulai produksinya.
+
+- **Jawaban owner:** tidak ada. T-17 sudah disetujui dan tinggal menunggu tayang Sel 17/11 19.00. T-16 menunggu 29/11.
+- **T-18:** `task/T-18-produksi-sosmed-20261117.md` (autoaja, untuk tayang 18/11), status `jalan`. Topik dan draf dikerjakan di detak berikutnya. Lewat Penulis, lalu cek bahasa, Satpam, Desainer dan Kritikus.
+- **T-08:** aku tambah 1 baris di "Udah". Statusnya sengaja tetap `jalan` karena aturan owner 12/11 melarang parkir sebelum lewat jam 03.00. Parkirnya di detak berikutnya.
+- **Catatan:** sudah ditulis di `catatan/sari.md`. Tidak ada notif, karena belum ada yang perlu owner jawab.
+   ↳ 8 giliran · 25 dtk · token baru 10 + cache 183k · keluar 2.3k · jatah 5 jam 4% · mingguan 97%
+== 2026-11-17 03:20:02 putaran 2 (sari)
+Putaran detak 03.20 selesai. Aku cuma milih topik dan perubahan cover di T-18, belum ada draf.
+
+- **Topik T-18 (autoaja, tayang 18/11):** tips UMKM "template balasan chat pelanggan: 3 pertanyaan yang paling sering masuk". Topiknya beda dari 5 postingan autoaja terakhir.
+- **Perubahan cover untuk uji jangkauan T-16:** cover berupa satu pertanyaan besar tanpa maskot. Slide lain tetap format biasa.
+- **Langkah berikutnya:** panggil Penulis bikin draf, lalu cek bahasa, Satpam, Desainer, dan Kritikus. Itu sudah ditulis di "Berikutnya" T-18.
+- **Catatan:** `catatan/sari.md` sudah diisi.
+
+Tidak ada jawaban owner baru, titipan baru, ataupun notif. T-17 menunggu tayang 17/11 19.00 dan T-16 menunggu 29/11.
+   ↳ 7 giliran · 16 dtk · token baru 8 + cache 150.5k · keluar 1.9k · jatah 5 jam 5% · mingguan 98%
+-- 2026-11-17 03:40:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-17 04:00:02 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-17 04:20:02 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-17 04:40:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-17 05:00:02 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-17 05:20:02 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-17 05:40:02 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-17 06:00:02 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-17 06:20:02 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-17 06:40:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-17 07:00:02 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-17 07:20:02 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-17 07:40:02 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-17 08:00:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-17 08:20:02 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-17 08:40:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-17 09:30:30 sari: dipicu jawaban owner, ngalah: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-17 15:52:03 sari: dipicu jawaban owner, ngalah: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-17 17:06:42 sari: dipicu jawaban owner, ngalah: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-18 03:00:03 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-18 03:20:02 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-18 03:40:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-18 04:00:02 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-18 04:20:02 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-18 04:40:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-18 05:00:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-18 05:20:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-18 05:40:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-18 06:00:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-18 06:20:03 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-18 06:40:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-18 07:00:02 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-18 07:20:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-18 07:40:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-18 08:00:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-18 08:20:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-18 08:40:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-19 03:00:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-19 03:20:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-19 03:40:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-19 04:00:02 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-19 04:20:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-19 04:40:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-19 05:00:02 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-19 05:20:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-19 05:40:02 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-19 06:00:02 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-19 06:20:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-19 06:40:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-19 07:00:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-19 07:20:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-19 07:40:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-19 08:00:02 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-19 08:20:02 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-19 08:40:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-20 03:00:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-20 03:20:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-20 03:40:02 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-20 04:00:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-20 04:20:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-20 04:40:02 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-20 05:00:02 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-20 05:20:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+-- 2026-11-20 05:40:01 sari: ngalah dari cron: jatah Claude mingguan udah 98%, disisain buat kamu sampai Fri 06:00
+== 2026-11-20 06:00:01 putaran 1 (sari)
+Putaran ini aku cuma nyatet jawaban owner yang udah masuk. Produksi T-23 dan T-24 belum disentuh, dan belum ada notif karena gak ada yang butuh keputusan baru.
+
+- **T-19 (reels video-to-game):** jawaban owner dicatat, reels disetujui dan terjadwal Kam 19/11 19.00. Pertanyaan soal font belum dijawab, jadi statusnya tetap `nunggu-kamu`.
+- **T-21 (autoaja, halal SEHATI):** v3 disetujui dan terjadwal Jum 20/11 19.00. Status jadi `beres`.
+- **T-22 (late30, KAPLAY):** v3 disetujui apa adanya dan terjadwal Sab 21/11 19.00. Status jadi `beres`.
+- **T-23 dan T-24:** masih `jalan`, belum ada naskah. T-23 tayang 22/11, jadi harus dikerjain di putaran berikutnya.
+
+Aku juga nulis catatan di `catatan/sari.md`. Baris "Produksi terakhir" di T-08 belum kuisi.
+   ↳ 14 giliran · 30 dtk · token baru 8 + cache 172.9k · keluar 4.4k · jatah 5 jam 2% · mingguan 0%
+== 2026-11-20 06:20:01 putaran 2 (sari)
+T-23 (carousel cuci helm, tayang Minggu 22/11) sudah jadi dan sekarang `nunggu-kamu`.
+
+- **Kritikus putaran 3:** BELUM LOLOS, tanpa masalah berat. Skor 3 untuk hierarki, ritme, orisinal, brand, dan craft. Kebaca HP dan konsistensi 4, gerak 4. Batas 3 putaran habis, jadi v3 kuserahkan apa adanya.
+- **Sisa kekurangan:**
+  - ikon mesin steam terbaca seperti koper dan motor mirip sepeda
+  - slide 6 tidak lagi memuat angka modal
+  - bahasa naskah agak kaku
+- **Hasil:** `hasil/carousel-T-23-20261122-v3/`
+- **Rencana posting:** `sosmed/terbit/20261122-autoaja-ide-usaha-cuci-helm.json`, 22/11 19.00, belum disetujui.
+- **Keputusan di task:** setujui apa adanya (kurekomendasikan, karena tayangnya tinggal 2 hari), revisi jadi v4, atau batal.
+- **`cek-kritik.mjs`:** gagal jalan. Alat itu menolak JSON Kritikus karena kolom masalahnya belum lengkap. Belum kubereskan dan sudah kucatat di task.
+- **Notif:** ditahan karena jam senyap, terkirim jam 07.00.
+- **Belum dikerjain:** T-24 (tayang 24/11, Desainer v3, Kritikus 3, dan rencana posting) dan baris "Produksi terakhir" di T-08.
+   ↳ 10 giliran · 21 dtk · token baru 12 + cache 240.4k · keluar 3.4k · jatah 5 jam 12% · mingguan 1%
+== 2026-11-20 06:40:01 putaran 3 (sari)
+Putaran detak ini selesai. T-24 (carousel autoaja soal NIB gratis, tayang 24/11) sudah jadi dan statusnya `nunggu-kamu`. Aku cuma bisa bilang "nunggu keputusan", belum "beres", karena owner belum menyetujuinya.
+
+- **Desain:** Desainer v3 selesai di `hasil/carousel-T-24-20261124-v3/`. QC mesin nol temuan.
+- **Kritikus putaran 3:** belum lolos penuh, tapi tanpa masalah berat. Skornya hierarki, kebaca HP, ritme, konsistensi masing-masing 4, sedangkan orisinal, brand, gerak, craft masing-masing 3. Batas 3 putaran sudah habis, jadi v3 diserahkan apa adanya.
+- **Rencana posting:** sudah ditulis di `sosmed/terbit/20261124-autoaja-nib-gratis-atau-bayar.json`, untuk 24/11 pukul 19.00. Owner tinggal menyetujuinya di Konten.
+- **Keputusan owner:** di task T-24 ada satu pertanyaan, tayang apa adanya, revisi, atau batal. Rekomendasiku tayang apa adanya.
+- **Notif:** sudah kukirim, tapi tertahan jam senyap dan baru dikirim pukul 07.00.
+
+Dua hal belum beres:
+- `node alat/cek-kritik.mjs` menolak JSON kritik putaran 3. Alasannya, field masalahnya belum lengkap (slide, berat, lokasi, perbaikan).
+- Baris "Produksi terakhir" di T-08 belum kuisi.
+
+Aku tidak menyentuh T-23, karena belum ada jawaban owner di sana. Di `catatan/sari.md` sudah kutulis putaran ini.
+   ↳ 17 giliran · 230 dtk · token baru 24 + cache 493.5k · keluar 5.2k · jatah 5 jam 19% · mingguan 2%
+== 2026-11-20 07:00:01 putaran 4 (sari)
+Laporan pagi sudah dibuat di `hasil/laporan-2026-11-20-pagi.md`, dan notifnya terkirim.
+
+- **Jawaban owner:** tidak ada baris `Jawaban owner:` baru.
+- **Masih nunggu kamu:** T-23 dan T-24 (setujui rencana posting di Konten), serta T-19 (soal font). Ketiganya tidak kusentuh.
+- **Masalah yang belum beres:** `cek-kritik.mjs` menolak JSON kritik putaran 3 karena field masalah kurang slide, berat, lokasi, dan perbaikan. Baris "Produksi terakhir" di T-08 juga belum diisi. Dua-duanya kutulis di bagian "Nyangkut" laporan.
+- **Catatan:** sudah ditambah di `catatan/sari.md`.
+   ↳ 7 giliran · 13 dtk · token baru 6 + cache 104.9k · keluar 1.6k · jatah 5 jam 20% · mingguan 2%
+== 2026-11-20 07:20:02 putaran 5 (sari)
+Putaran 07.20: tidak ada kerjaan, jadi tidak ada notif.
+
+- **Jawaban owner:** tidak ada baris `Jawaban owner:` di task aktif.
+- **Task nunggu-kamu:** T-19, T-23, dan T-24 aku biarkan.
+- **Kotak masuk sosmed:** kosong.
+- **Catatan:** sudah kutulis di `catatan/sari.md`.
+
+Dua hal yang masih ketinggalan dari putaran sebelumnya:
+- `cek-kritik.mjs` menolak JSON kritik putaran 3 untuk T-24.
+- Baris "Produksi terakhir" di T-08 belum diisi.
+
+Dua-duanya belum kukerjakan karena T-23 dan T-24 masih nunggu keputusan kamu.
+   ↳ 4 giliran · 8 dtk · token baru 6 + cache 102.4k · keluar 723 · jatah 5 jam 21% · mingguan 2%
+== 2026-11-20 07:40:01 putaran 6 (sari)
+Putaran detak 07.40: gak ada kerjaan, jadi aku gak ngerjain apa-apa.
+
+- **Jawaban owner:** gak ada baris `Jawaban owner:` di task mana pun milik Sari.
+- **Kotak masuk sosmed:** kosong.
+- **Task nunggu-kamu:** T-19, T-23, dan T-24 tetap `nunggu-kamu`, belum aku sentuh.
+- **Laporan dan notif:** belum waktunya laporan, dan gak ada notif yang perlu dikirim.
+
+Satu baris sudah kutambah di `catatan/sari.md`.
+   ↳ 4 giliran · 7 dtk · token baru 6 + cache 101.1k · keluar 670 · jatah 5 jam 22% · mingguan 2%
+== 2026-11-20 08:00:01 putaran 7 (sari)
+Putaran detak 08.00: gak ada kerjaan.
+
+- Gak ada baris `Jawaban owner:` di task Sari, dan kotak masuk sosmed kosong.
+- T-19, T-23, dan T-24 masih `nunggu-kamu`, jadi gak aku sentuh.
+- Gak ada notif dan gak ada laporan (belum waktunya).
+- Aku tambah 1 baris di `catatan/sari.md`.
+   ↳ 4 giliran · 7 dtk · token baru 6 + cache 100.8k · keluar 683 · jatah 5 jam 22% · mingguan 2%
+== 2026-11-20 08:20:02 putaran 8 (sari)
+Putaran detak 08.20: gak ada kerjaan, jadi gak ada yang dikerjain.
+
+- Gak ada jawaban owner baru dan gak ada titipan di kotak masuk.
+- T-19, T-23, dan T-24 masih `nunggu-kamu`, jadi aku gak sentuh.
+- Aku gak kirim notif. Belum waktunya laporan.
+- Aku cuma nambah 1 baris di `catatan/sari.md`.
+
+T-08 masih berstatus `jalan` dan gak aku parkir.
+   ↳ 4 giliran · 11 dtk · token baru 8 + cache 135.3k · keluar 1.1k · jatah 5 jam 23% · mingguan 2%
+== 2026-11-20 08:40:01 putaran 9 (sari)
+Putaran detak 08.40: gak ada kerjaan.
+
+- Gak ada jawaban owner baru dan gak ada titipan di kotak masuk.
+- T-19, T-23, dan T-24 tetap `nunggu-kamu`, jadi gak aku sentuh.
+- Gak ada notif dan gak ada laporan putaran ini. Laporan belum waktunya.
+- Aku cuma nulis 1 baris di `catatan/sari.md`.
+   ↳ 3 giliran · 8 dtk · token baru 6 + cache 100.4k · keluar 699 · jatah 5 jam 26% · mingguan 2%
+== 2026-11-20 10:10:36 putaran 10 (sari)
+T-24 beres. Owner jawab 1a dari dashboard: carousel NIB v3 disetujui dan terjadwal tayang Selasa 24/11 pukul 19.00 WIB.
+
+- **Task:** jawabannya sudah kucatat di "Udah", pertanyaannya kuhapus, dan "Keputusan kamu" kukosongkan. Statusnya sekarang `beres`.
+- **Catatan:** satu baris putaran ini sudah kutambah di `catatan/sari.md`.
+- **Notif dan laporan:** tidak ada yang dikirim. Belum waktunya laporan, dan tidak ada yang perlu owner jawab.
+- **Task lain:** T-19 tetap `nunggu-kamu`. T-23, T-25 dan T-26 parkir. T-27, T-28 dan T-29 antre.
+- **Belum:** `cek-kritik.mjs` menolak json kritik putaran 3 T-24, dan itu belum kuperbaiki.
+   ↳ 8 giliran · 14 dtk · token baru 10 + cache 167.1k · keluar 1.9k · jatah 5 jam 41% · mingguan 4%
+== 2026-11-20 10:37:27 putaran 11 (sari)
+Putaran detak 10.37 selesai. Cuma ada satu titipan, dan sudah kucatat.
+
+- **Jawaban owner:** tidak ada yang baru di task mana pun.
+- **Titipan:** rencana cuci helm (T-23) sudah kamu setujui di Konten dan terjadwal Sab 28/11 19.00 WIB. Kucatat di bagian "Berikutnya" T-23, lalu titipannya kupindah ke `selesai/`.
+- **Catatan T-23:** carousel yang terjadwal itu v3 apa adanya, belum ikut kerangka `brand/standar-ide-usaha.md`. Aku tidak mengerjakan v4 kecuali kamu bilang `lanjut T-23`.
+- **T-25:** tetap `jalan`. Produksinya kamu pegang sendiri di chat terpisah, jadi detak tidak menyentuhnya.
+- **T-27:** tetap `nunggu-kamu`.
+- **Notif dan laporan:** tidak ada yang dikirim. Tidak ada keputusan baru buat kamu, dan belum waktunya laporan.
+- **Catatan Sari:** sudah ditulis di `catatan/sari.md`.
+   ↳ 7 giliran · 13 dtk · token baru 8 + cache 138.4k · keluar 1.7k · jatah 5 jam 70% · mingguan 8%
+== 2026-11-20 10:38:08 putaran 12 (sari)
+Jawaban owner untuk T-27 sudah kucatat: carousel Phaser disetujui dan terjadwal Rab 25/11 19.00. Aku cek lewat `repliz.mjs rencana`, statusnya "Terjadwal".
+
+- **T-27:** pertanyaan dan baris `Jawaban owner:` sudah kuhapus, "Keputusan kamu" kosong, status `beres`. Performanya nanti dibaca lewat T-10 setelah tayang.
+- **Task lain:** T-25 tetap jalan, produksinya dipegang owner di chat terpisah. T-26 parkir dan T-28/T-29 antre, tidak kusentuh.
+- **Laporan dan notif:** belum waktunya laporan, dan tidak ada yang perlu owner jawab, jadi tidak ada notif.
+- **Catatan:** sudah kutulis di `catatan/sari.md`.
+   ↳ 7 giliran · 13 dtk · token baru 8 + cache 146.4k · keluar 1.7k · jatah 5 jam 72% · mingguan 8%
+== 2026-11-20 11:40:32 putaran 13 (sari)
+Putaran detak selesai. Aku cuma ngerjain satu hal: T-26.
+
+- **T-26:** kamu jawab 1a di dashboard, jadi reels blender-mcp disetujui dan terjadwal Sen 23/11 19.00 WIB. Jawabannya sudah kucatat di "Udah", pertanyaannya kuhapus, dan status task jadi `beres` sesuai aturan setuju di Konten = beres. Dua sisa kerjaan ke "Berikutnya" sebagai catatan opsional: Pemeriksa video belum dijalankan, dan audio ("Klod", "em-si-pi") belum didengar.
+- **T-25:** gak kusentuh. Task itu masih nunggu kamu milih topik (PPh 0,5%, KUR 2026, atau ide usaha), dan produksinya kamu pegang di chat terpisah.
+- **Notif:** gak ada. Gak ada keputusan baru buat kamu, dan belum waktunya laporan.
+
+Catatan putaran ini sudah ditulis di `catatan/sari.md`.
+   ↳ 9 giliran · 17 dtk · token baru 10 + cache 196.4k · keluar 2.5k · jatah 5 jam 23% · mingguan 12%
+== 2026-11-20 13:17:06 putaran 14 (sari)
+Putaran detak selesai. Aku catat jawaban owner T-26 dan task itu sekarang `beres`.
+
+- **T-26:** owner jawab 1a lewat dashboard jam 13:16. Reels blender-mcp v3 (kredit @ahujasid95) disetujui dan terjadwal Sen 23/11 19.00 WIB. Aku tulis di "Udah", hapus pertanyaan beserta baris `Jawaban owner:`-nya, dan ubah status ke `beres`.
+- **Kotak masuk:** dua titipan sudah kupindah ke `selesai/`. Satu soal pembatalan jadwal lama T-26 yang sudah ditangani, satu info alat video dari Builder.
+- **T-25 (KUR):** tetap `jalan`. Produksinya dipegang owner di chat terpisah, jadi tidak kusentuh.
+- **Tidak ada notif** putaran ini, dan belum waktunya laporan.
+
+Satu hal belum selesai, dan sudah ada di "Berikutnya" T-26 sebagai catatan lanjutan: audio reels ("Klod", "em-si-pi") belum ada yang mendengarkan. Sebaiknya owner dengar dulu sebelum tayang.
+
+Catatan putaran sudah ditulis di `catatan/sari.md`.
+   ↳ 12 giliran · 20 dtk · token baru 14 + cache 294.2k · keluar 2.7k · jatah 5 jam 42% · mingguan 14%
+== 2026-11-20 15:52:42 putaran 15 (sari)
+Tidak ada kerjaan baru di putaran ini. Jawaban owner untuk T-25 (reels KUR 2026, terjadwal Min 22/11 19.00) sudah dicatat sesi lain dan task-nya sudah `beres`. Aku tidak mengubah task apa pun dan tidak mengirim notif. Di `catatan/sari.md` kutulis satu baris soal itu. T-28 dan T-29 masih `antre`.
+   ↳ 4 giliran · 8 dtk · token baru 8 + cache 148.4k · keluar 822 · jatah 5 jam 63% · mingguan 17%
+== 2026-11-21 03:00:01 putaran 1 (sari)
+Putaran detak 21/11 03.00: gak ada kerjaan, jadi aku cuma nulis satu baris di `catatan/sari.md`.
+
+- **Jawaban owner:** gak ada baris `Jawaban owner:` di task Sari, dan gak ada titipan baru di kotak masuk.
+- **T-29:** statusnya `jalan`, tapi produksinya owner yang pegang di chat terpisah (`lanjut T-29`), jadi gak kusentuh.
+- **T-28:** statusnya `antre`, jadi gak kusentuh juga.
+- **Notif dan laporan:** gak ada notif, dan belum waktunya bikin laporan.
+- **Cek rangkum-revisi:** belum kujalankan. Hari ini Sabtu, dan aku gak ngecek tanggal terakhirnya di `brand/rangkum-revisi.md`.
+   ↳ 5 giliran · 12 dtk · token baru 10 + cache 192.7k · keluar 1.1k · jatah 5 jam 3% · mingguan 31%
+== 2026-11-21 03:20:01 putaran 2 (sari)
+Putaran detak 03.20: gak ada kerjaan, jadi aku cuma nulis catatannya.
+
+- Gak ada baris `Jawaban owner:` di task mana pun dan gak ada titipan baru di kotak masuk.
+- T-29 masih `jalan`, tapi produksinya dikerjain owner di chat terpisah. T-28 `antre`.
+- Aku gak kirim notif, dan belum waktunya bikin laporan.
+- Catatan di `catatan/sari.md` sudah ditambah satu baris.
+   ↳ 4 giliran · 8 dtk · token baru 8 + cache 153.3k · keluar 794 · jatah 5 jam 4% · mingguan 31%
+== 2026-11-21 03:40:01 putaran 3 (sari)
+Putaran detak 03.40: tidak ada kerjaan, jadi aku tidak mengerjakan apa pun. Aku cuma menambah satu baris di `catatan/sari.md`.
+
+- **Jawaban owner:** tidak ada baris `Jawaban owner:` di task mana pun.
+- **Kotak masuk:** tidak ada titipan baru.
+- **T-29:** masih `jalan`, dan produksinya dipegang owner di chat terpisah lewat `lanjut T-29`.
+- **T-28:** masih `antre`, jadi tidak kusentuh.
+- **Notif dan laporan:** tidak ada yang dikirim. Belum waktunya bikin laporan, dan tidak ada yang perlu owner jawab.
+   ↳ 4 giliran · 8 dtk · token baru 8 + cache 152.7k · keluar 900 · jatah 5 jam 4% · mingguan 31%
+== 2026-11-21 04:00:01 putaran 4 (sari)
+Putaran detak 04.00: gak ada kerjaan. Aku cuma nulis satu baris di `catatan/sari.md`.
+
+- Gak ada jawaban owner baru, dan gak ada titipan baru di kotak masuk.
+- T-29 masih dipegang owner di chat terpisah, jadi gak kusentuh.
+- T-28 masih `antre`.
+- Gak ada notif, karena gak ada yang perlu owner putuskan. Laporan juga belum waktunya.
+   ↳ 4 giliran · 10 dtk · token baru 8 + cache 151.9k · keluar 721 · jatah 5 jam 5% · mingguan 31%
+== 2026-11-21 04:20:01 putaran 5 (sari)
+Putaran detak 04.20: gak ada kerjaan.
+
+- Tidak ada jawaban owner baru dan tidak ada titipan baru.
+- T-29 masih dipegang owner di chat terpisah. T-28 antre.
+- Aku nggak kirim notif.
+- Catatan di `catatan/sari.md` sudah ditambah.
+   ↳ 3 giliran · 8 dtk · token baru 6 + cache 113.8k · keluar 744 · jatah 5 jam 6% · mingguan 31%
+== 2026-11-21 04:40:01 putaran 6 (sari)
+Putaran detak 04.40: tidak ada kerjaan. Tidak ada jawaban owner dan tidak ada titipan baru. T-29 masih dipegang owner di chat terpisah, dan T-28 masih antre. Aku tidak mengirim notif. Catatan sudah kutulis di `catatan/sari.md`.
+   ↳ 5 giliran · 10 dtk · token baru 10 + cache 190.6k · keluar 1k · jatah 5 jam 7% · mingguan 31%
+== 2026-11-21 05:00:01 putaran 7 (sari)
+Putaran detak 05.00: gak ada kerjaan.
+
+- Gak ada jawaban owner baru dan gak ada titipan baru di kotak masuk.
+- T-29 masih dipegang owner di chat terpisah, T-28 masih antre.
+- Gak ada notif dan gak ada laporan di putaran ini.
+
+Aku sudah catat ini di `catatan/sari.md`.
+   ↳ 5 giliran · 10 dtk · token baru 10 + cache 189.8k · keluar 992 · jatah 5 jam 1% · mingguan 31%
+== 2026-11-21 05:20:02 putaran 8 (sari)
+Putaran detak 05.20: nggak ada kerjaan. Nggak ada jawaban owner dan nggak ada titipan baru. T-29 masih dipegang owner di chat terpisah, dan T-28 masih antre. Aku nggak kirim notif. Satu baris sudah kutambah di `catatan/sari.md`.
+   ↳ 3 giliran · 9 dtk · token baru 6 + cache 112.5k · keluar 692 · jatah 5 jam 2% · mingguan 31%
+== 2026-11-21 05:40:01 putaran 9 (sari)
+Putaran detak 05.40: gak ada kerjaan.
+
+- Gak ada jawaban owner baru, gak ada titipan baru di kotak masuk.
+- T-29 masih dipegang owner di chat terpisah, jadi gak kusentuh. T-28 masih `antre`.
+- Gak ada notif, dan laporan belum waktunya.
+- Catatan di `catatan/sari.md` sudah ditambah satu baris.
+   ↳ 4 giliran · 7 dtk · token baru 8 + cache 149.6k · keluar 793 · jatah 5 jam 3% · mingguan 31%
+== 2026-11-21 06:00:02 putaran 10 (sari)
+Putaran detak 06.00: gak ada kerjaan. Aku cuma nulis satu baris di `catatan/sari.md`, gak ada notif.
+
+- Gak ada baris `Jawaban owner:` di task mana pun dan gak ada titipan baru di kotak masuk.
+- T-29 masih dipegang owner di chat terpisah, jadi gak kusentuh.
+- T-28 masih `antre`.
+   ↳ 4 giliran · 11 dtk · token baru 8 + cache 150.4k · keluar 871 · jatah 5 jam 4% · mingguan 31%
+== 2026-11-21 06:20:02 putaran 11 (sari)
+Putaran 06.20: gak ada kerjaan. Aku cuma nambah satu baris di `catatan/sari.md`.
+
+- Gak ada jawaban owner baru dan gak ada titipan baru di kotak masuk.
+- T-29 masih dipegang owner di chat terpisah, jadi aku gak sentuh.
+- T-28 masih `antre`.
+- Gak ada notif dan gak ada laporan di putaran ini.
+   ↳ 4 giliran · 9 dtk · token baru 6 + cache 112.3k · keluar 669 · jatah 5 jam 5% · mingguan 31%
+== 2026-11-21 06:40:01 putaran 12 (sari)
+Putaran detak 06.40: gak ada kerjaan.
+
+- Gak ada baris `Jawaban owner:` di task mana pun, dan gak ada titipan baru di kotak masuk.
+- T-29 masih dipegang owner di chat terpisah, jadi aku gak produksi sendiri. T-28 masih antre.
+- Gak ada notif dan gak ada laporan (belum waktunya).
+- Catatan di `catatan/sari.md` sudah kutambah satu baris.
+   ↳ 3 giliran · 9 dtk · token baru 6 + cache 111.9k · keluar 863 · jatah 5 jam 5% · mingguan 32%
+== 2026-11-21 07:00:01 putaran 13 (sari)
+Laporan pagi sudah jadi di `hasil/laporan-2026-11-21-pagi.md`, dan notifnya sudah terkirim.
+
+- **Butuh keputusan owner:** tidak ada.
+- **Jawaban owner baru:** tidak ada.
+- **Titipan baru di kotak masuk:** tidak ada. Dua titipan Builder soal alat video sudah lama dan tidak butuh tindakan.
+- **T-29 (late30 reels GTA VI, tayang 27/11):** naskahnya belum ada. Owner yang menggarapnya lewat `lanjut T-29` di chat terpisah.
+- **T-28 (autoaja reels markup vs margin, tayang 26/11):** masih antre dan naskahnya juga belum ada.
+- **Pemakaian:** 13 dari batas 30 putaran, rem kuota tidak kepicu. Jatah Claude terakhir 5 jam 5%, mingguan 32%.
+
+Karena tayangnya 26–27/11, waktu untuk dua naskah itu mulai mepet.
+
+Catatan sudah ditambah di `catatan/sari.md`.
+   ↳ 7 giliran · 16 dtk · token baru 8 + cache 153.6k · keluar 1.7k · jatah 5 jam 6% · mingguan 32%
+== 2026-11-21 07:20:02 putaran 14 (sari)
+Putaran detak 07.20: gak ada kerjaan.
+
+- Tidak ada jawaban owner dan tidak ada titipan baru.
+- T-29 masih dipegang owner di chat terpisah. T-28 masih `antre`.
+- Tidak ada notif karena tidak ada yang perlu owner putuskan, dan laporan belum waktunya.
+- Sudah kucatat di `catatan/sari.md`.
+   ↳ 4 giliran · 6 dtk · token baru 6 + cache 111k · keluar 700 · jatah 5 jam 7% · mingguan 32%
+== 2026-11-21 07:40:01 putaran 15 (sari)
+Gak ada kerjaan putaran ini (07.40). Gak ada jawaban owner dan gak ada titipan baru. T-29 masih dipegang owner di chat terpisah dan T-28 antre. Aku cuma nambah satu baris di `catatan/sari.md`, gak kirim notif.
+   ↳ 5 giliran · 9 dtk · token baru 10 + cache 185.1k · keluar 726 · jatah 5 jam 8% · mingguan 32%
+== 2026-11-21 08:00:01 putaran 16 (sari)
+Putaran detak 08.00: gak ada kerjaan.
+
+- Gak ada jawaban owner baru.
+- Gak ada titipan baru di kotak masuk. Dua titipan Builder yang ada itu tanggalnya 20/11, jadi bukan baru.
+- T-29 masih dipegang owner di chat terpisah, jadi aku gak nyentuh.
+- T-28 masih `antre`.
+- Belum waktunya laporan, langkah 7 dilewatin. Notif juga gak dikirim.
+
+Satu baris soal putaran ini udah aku tulis di `catatan/sari.md`.
+   ↳ 5 giliran · 10 dtk · token baru 10 + cache 184.7k · keluar 985 · jatah 5 jam 9% · mingguan 32%
+== 2026-11-21 08:20:01 putaran 17 (sari)
+Putaran detak 08.20: gak ada kerjaan. Aku cuma nulis satu baris itu di `catatan/sari.md`, dan gak ngirim notif.
+
+- **Jawaban owner:** belum ada. Bagian "Keputusan kamu" di T-29 kosong.
+- **Titipan baru:** gak ada di kotak masuk.
+- **T-29:** masih dipegang owner di chat terpisah, jadi gak aku sentuh.
+- **T-28:** masih `antre`.
+   ↳ 5 giliran · 10 dtk · token baru 10 + cache 182.7k · keluar 954 · jatah 5 jam 10% · mingguan 32%
+== 2026-11-21 08:40:01 putaran 18 (sari)
+Putaran detak 08.40: gak ada kerjaan, jadi aku cuma nulis satu baris di `catatan/sari.md`.
+
+- Gak ada jawaban owner baru.
+- Gak ada titipan baru di kotak masuk.
+- T-29 masih dipegang owner di chat terpisah, dan T-28 masih antre. Dua-duanya gak aku sentuh.
+- Gak ada notif dan gak ada laporan (belum waktunya).
+   ↳ 3 giliran · 6 dtk · token baru 6 + cache 108.6k · keluar 737 · jatah 5 jam 11% · mingguan 32%
+== 2026-11-21 10:47:43 putaran 19 (sari)
+Putaran detak selesai: T-29 sekarang `beres`.
+
+- Titipan dari halaman Konten bilang rencana "4 trik desain game dari perbaiki rumah GTA VI" sudah disetujui. Aku cek lewat `repliz.mjs rencana`, dan statusnya memang Terjadwal untuk Jum 27/11 19.00.
+- Titipannya sudah dipindah ke `selesai/`.
+- Aku tambah satu baris di "Udah" di T-29 dan isi "Berikutnya" dengan catatan kredit "Klip: IGN (YouTube @IGN)" yang harus tampil. Tanggal `update:` juga sudah aku ganti ke hari ini.
+- Satu baris sudah masuk ke `catatan/sari.md`.
+
+Tidak ada jawaban owner baru. T-28 masih `antre`, jadi tidak aku sentuh. Tidak ada notif karena tidak ada yang perlu owner putuskan.
+   ↳ 11 giliran · 20 dtk · token baru 14 + cache 272.7k · keluar 2.4k · jatah 5 jam 2% · mingguan 32%
+== 2026-11-21 11:24:47 putaran 20 (sari)
+Putaran detak selesai: owner sudah menjawab T-28, dan task itu kututup sebagai `beres`.
+
+- **Jawaban owner:** reels "Naikin harga 30%, untungmu cuma 23%: markup vs margin" disetujui dan terjadwal tayang Kamis 26/11 pukul 19.00 WIB. Aku tidak mengecek `repliz.mjs rencana`, jadi status terjadwalnya kuambil dari jawaban dashboard.
+- **T-28:** jawabannya kucatat di "Udah", pertanyaan beserta baris `Jawaban owner:` kuhapus, dan status jadi `beres`. Rekaman tangan owner untuk adegan 1/5/7 masih opsional, dan performa setelah tayang dibaca lewat T-10.
+- **T-08:** baris "Produksi terakhir" sudah kuisi.
+- **Catatan:** aku menulis satu baris di `catatan/sari.md`.
+
+Tidak ada notif, karena tidak ada yang menunggu keputusan owner.
+   ↳ 9 giliran · 15 dtk · token baru 8 + cache 153.1k · keluar 2.3k · jatah 5 jam 43% · mingguan 37%
+== 2026-11-21 11:35:03 putaran 21 (sari)
+Putaran detak selesai. Ada satu hal yang perlu kamu urus: reels GTA VI v2 dan v3 sama-sama terjadwal Jum 27/11 jam 19.00 di Konten, jadi bisa tayang dobel.
+
+- **Titipan owner:** v3 sudah terjadwal, aku cek lewat `repliz.mjs rencana`. Titipannya aku pindah ke `selesai/`.
+- **Yang perlu kamu lakukan:** batalin jadwal v2 (`20261127-late30-gta6-fix-house-reels`) di halaman Konten. Pembatalan jadwal itu urusan kamu, jadi aku gak bisa ngelakuin sendiri. Notifnya sudah kukirim.
+- **Task lain:** gak ada yang nunggu jawaban kamu. T-32 masih antre.
+- **Catatan:** sudah kutulis di `catatan/sari.md`.
+   ↳ 8 giliran · 15 dtk · token baru 10 + cache 166.4k · keluar 1.6k · jatah 5 jam 48% · mingguan 38%

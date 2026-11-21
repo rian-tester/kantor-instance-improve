@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<style>
+/* autoaja.agency T-18 20261118 v2. Satu keluarga Liberation Sans lokal. Ukuran: 96 / 56 / 44 / 36. Aksen tunggal emas. Token warna = brand/sistem-desain-autoaja.md. */
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; }
+.wm { font-size:36px; font-weight:700; letter-spacing:-.2px; line-height:48px; margin:0; flex:none; }
+.wm i { font-style:normal; color:var(--emas); }
+.wm.besar { font-size:56px; line-height:64px; }
+.no { position:absolute; right:72px; bottom:72px; font-size:36px; line-height:48px; color:var(--redup); margin:0; }
+.src { position:absolute; left:72px; bottom:72px; font-size:36px; line-height:48px; color:var(--redup); margin:0; white-space:nowrap; }
+h1, h2 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; text-wrap:balance; }
+h1 b, h2 b { color:var(--emas); }
+.garis { width:140px; height:8px; background:var(--emas); margin:32px 0; flex:none; }
+.isi { font-size:56px; line-height:1.2; margin:0; color:var(--redup); text-wrap:pretty; }
+.sedang { font-size:44px; line-height:1.28; margin:0; color:var(--putih); text-wrap:pretty; }
+.abs { position:absolute; display:block; }
+.spasi { flex:1; }
+svg .s, svg .e, svg .ef, svg .sf { vector-effect:non-scaling-stroke; stroke-width:7px; stroke-linecap:round; stroke-linejoin:round; }
+.s { fill:none; stroke:var(--putih); }
+.e { fill:none; stroke:var(--emas); }
+.ef { fill:var(--navy); stroke:var(--emas); }
+.sf { fill:var(--navy); stroke:var(--putih); }
+.d { fill:var(--emas); }
+.baris { display:flex; align-items:center; gap:36px; height:176px; border-top:3px solid var(--navy2); flex:none; }
+.baris:first-of-type { border-top:0; }
+.baris p { margin:0; font-size:44px; line-height:1.25; font-weight:700; color:var(--putih); text-wrap:balance; }
+.baris svg { flex:none; }
+.kotak { background:var(--navy2); border-radius:20px; padding:36px 40px; flex:none; }
+.kotak.emas { background:var(--emas); }
+.kotak.emas p { color:var(--navy); font-weight:700; }
+.chip { display:inline-block; background:var(--emas); color:var(--navy); border-radius:14px; padding:0 22px; margin:0 4px; }
+</style>
+</head>
+<body>
+
+<!--
+KONSEP VISUAL: "kartu pengetahuan navy dengan satu pertanyaan besar". Cover memakai tanda tanya emas dalam cakram sebagai jangkar (tanpa maskot, sesuai uji T-16)
+lalu tiap slide membuka satu bagian jawaban: tumpukan koin (apa itu UMi), kotak centang kosong (syarat yang bisa dicek), bank dicoret menuju koperasi (penyalur),
+kaca pembesar di atas kotak catatan emas (cara cek), dan penutup dengan maskot milik owner + chip Follow. Satu aksen emas. Tanpa foto, angka, logo, atau UI karangan.
+Teks persis hasil/naskah-T-18-20261118-v2.json (SHA256 5a470c50f14811d6876ea270edac01b6e2f60bff48c00c9514b65d7412cc448d), tidak diubah.
+Revisi 2: warna disamakan dengan brand/sistem-desain-autoaja.md; cover cakram 340 + wordmark 56; koin jadi tumpukan; slide 2 (visual kiri bawah, tanpa cakram) beda dari slide 5 (kaca pembesar kanan di atas kotak emas penuh); tiga panel slide 6 satu gaya.
+Peta (tipe | jangkar | motif):
+1 cover    | judul 96 "Rp20 juta" emas, pertanyaan | tanda tanya emas dalam cakram navy2
+2 isi      | judul 96 "modal sampai Rp20 juta" | dua tumpukan koin garis
+3 daftar   | judul 96 "Syarat yang perlu kamu cocokkan" | empat kotak centang kosong, baris bergaris tipis
+4 isi      | judul 96 "bukan bank" | panel atas: bank dicoret, panah, koperasi/lembaga (judul di bawah)
+5 cara     | judul 96 "Cek dulu" | kaca pembesar + kotak emas penuh untuk catatan syarat terbaru
+6 penutup  | judul 96 pertanyaan + chip Follow | maskot di cakram navy2, wordmark besar
+Tipe: cover, isi, daftar, cara, penutup (5). Motif tiap satu slide, kecuali cakram navy2 (cover, penutup) yang jadi bahasa visual.
+Gerak: tidak ada (statis, cakupan diam; tidak mengaku lolos aspek gerak).
+-->
+
+<!-- Slide 1 cover -->
+<section class="slide">
+  <p class="wm besar">auto<i>aja</i>.agency</p>
+  <div class="abs" style="left:668px; top:176px; width:340px; height:340px; border-radius:50%; background:var(--navy2)"></div>
+  <svg class="abs" style="left:668px; top:176px" width="340" height="340" viewBox="0 0 460 460" aria-hidden="true">
+    <path d="M160 190 C160 110 250 90 295 130 C335 168 310 215 255 250 C230 268 228 285 228 310" fill="none" stroke="#E8A33D" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="228" cy="376" r="24" fill="#E8A33D"/>
+  </svg>
+  <div class="spasi"></div>
+  <h1>Modal sampai <b style="white-space:nowrap">Rp20 juta</b> tanpa agunan, bukan bank?</h1>
+  <div class="garis"></div>
+  <p class="isi" style="max-width:880px">Ada jalurnya, geser buat lihat syarat dan cara ceknya.</p>
+  <p class="no">1/6</p>
+</section>
+
+<!-- Slide 2 isi: apa itu UMi -->
+<section class="slide">
+  <p class="wm">auto<i>aja</i>.agency</p>
+  <h2 style="margin-top:56px">Pembiayaan UMi: modal sampai <b>Rp20 juta</b></h2>
+  <div class="garis"></div>
+  <p class="sedang" style="max-width:936px; color:var(--redup); font-size:56px; line-height:1.2; text-wrap:balance">UMi singkatan dari Ultra Mikro. Tanpa agunan, tapi tetap ada syarat administrasi dan survei kelayakan usaha.</p>
+  <div class="spasi"></div>
+  <svg width="420" height="330" viewBox="0 0 420 330" aria-hidden="true" style="flex:none; margin-bottom:112px">
+    <!-- tumpukan kiri: 5 koin -->
+    <g>
+      <path class="sf" d="M30 250 V282 A100 30 0 0 0 230 282 V250"/>
+      <ellipse class="sf" cx="130" cy="250" rx="100" ry="30"/>
+      <path class="sf" d="M30 218 V250 A100 30 0 0 0 230 250 V218"/>
+      <ellipse class="sf" cx="130" cy="218" rx="100" ry="30"/>
+      <path class="sf" d="M30 186 V218 A100 30 0 0 0 230 218 V186"/>
+      <ellipse class="sf" cx="130" cy="186" rx="100" ry="30"/>
+      <path class="sf" d="M30 154 V186 A100 30 0 0 0 230 186 V154"/>
+      <ellipse class="sf" cx="130" cy="154" rx="100" ry="30"/>
+      <path class="sf" d="M30 122 V154 A100 30 0 0 0 230 154 V122"/>
+      <ellipse class="ef" cx="130" cy="122" rx="100" ry="30"/>
+      <ellipse class="e" cx="130" cy="122" rx="56" ry="16" style="stroke-width:4px"/>
+    </g>
+    <!-- tumpukan kanan: 3 koin -->
+    <g>
+      <path class="sf" d="M250 282 V298 A80 24 0 0 0 410 298 V282"/>
+      <ellipse class="sf" cx="330" cy="282" rx="80" ry="24"/>
+      <path class="sf" d="M250 252 V282 A80 24 0 0 0 410 282 V252"/>
+      <ellipse class="sf" cx="330" cy="252" rx="80" ry="24"/>
+      <path class="sf" d="M250 222 V252 A80 24 0 0 0 410 252 V222"/>
+      <ellipse class="ef" cx="330" cy="222" rx="80" ry="24"/>
+      <ellipse class="e" cx="330" cy="222" rx="44" ry="12" style="stroke-width:4px"/>
+    </g>
+  </svg>
+  <p class="src" data-sumber data-kecil>DJPb Kemenkeu, 1 Mei 2025</p>
+  <p class="no">2/6</p>
+</section>
+
+<!-- Slide 3 daftar: empat syarat -->
+<section class="slide">
+  <p class="wm">auto<i>aja</i>.agency</p>
+  <h2 style="margin-top:44px">Syarat yang perlu kamu <b>cocokkan</b></h2>
+  <div class="garis" style="margin:32px 0 20px"></div>
+  <div class="baris">
+    <svg width="72" height="72" viewBox="0 0 72 72" aria-hidden="true"><rect class="e" x="5" y="5" width="62" height="62" rx="14"/></svg>
+    <p>Usahamu sudah jalan minimal 6 bulan</p>
+  </div>
+  <div class="baris">
+    <svg width="72" height="72" viewBox="0 0 72 72" aria-hidden="true"><rect class="e" x="5" y="5" width="62" height="62" rx="14"/></svg>
+    <p>Kamu belum punya akses pembiayaan bank</p>
+  </div>
+  <div class="baris">
+    <svg width="72" height="72" viewBox="0 0 72 72" aria-hidden="true"><rect class="e" x="5" y="5" width="62" height="62" rx="14"/></svg>
+    <p>Kamu punya KTP elektronik</p>
+  </div>
+  <div class="baris">
+    <svg width="72" height="72" viewBox="0 0 72 72" aria-hidden="true"><rect class="e" x="5" y="5" width="62" height="62" rx="14"/></svg>
+    <p>Gak sedang menerima kredit program pemerintah lain</p>
+  </div>
+  <p class="src" data-sumber data-kecil>DJPb Kemenkeu, 1 Mei 2025 dan 8 Jul 2026</p>
+  <p class="no">3/6</p>
+</section>
+
+<!-- Slide 4 isi: penyalur bukan bank (panel visual di atas, judul di bawah) -->
+<section class="slide">
+  <p class="wm">auto<i>aja</i>.agency</p>
+  <div class="abs" style="left:0; top:168px; width:1080px; height:440px; background:var(--navy2)">
+    <svg width="1080" height="440" viewBox="0 0 1080 440" aria-hidden="true">
+      <!-- bank dicoret (digeser 45 px ke kanan) -->
+      <g transform="translate(155 70)" style="opacity:.9">
+        <path class="s" d="M0 100 L110 30 L220 100 Z M20 100 V230 M80 100 V230 M140 100 V230 M200 100 V230 M-10 250 H230" style="stroke-width:7px"/>
+        <path class="e" d="M-6 6 L232 262" style="stroke-width:12px"/>
+      </g>
+      <!-- panah -->
+      <path class="e" d="M445 220 H645 M607 184 L645 220 L607 256" style="stroke-width:10px"/>
+      <!-- lembaga penyalur: rumah/koperasi dengan koin -->
+      <g transform="translate(725 70)">
+        <path class="sf" d="M0 100 L110 30 L220 100 V250 H0 Z" style="stroke-width:7px"/>
+        <circle class="d" cx="110" cy="170" r="48"/>
+        <circle cx="110" cy="170" r="30" fill="none" stroke="#14155E" stroke-width="7"/>
+      </g>
+    </svg>
+  </div>
+  <div class="spasi"></div>
+  <h2>Penyalurnya lembaga <b>bukan bank</b></h2>
+  <div class="garis"></div>
+  <p class="sedang" style="color:var(--redup); font-size:44px; max-width:936px; margin-bottom:112px">Lembaga yang menyalurkan UMi bukan bank. Misalnya koperasi atau perusahaan pembiayaan yang bekerja sama dengan pemerintah.</p>
+  <p class="src" data-sumber data-kecil>DJPb Kemenkeu, 1 Mei 2025</p>
+  <p class="no">4/6</p>
+</section>
+
+<!-- Slide 5 cara: cek dulu -->
+<section class="slide">
+  <p class="wm">auto<i>aja</i>.agency</p>
+  <h2 style="margin-top:56px">Cek dulu sebelum <b>mengajukan</b></h2>
+  <div class="garis"></div>
+  <p class="sedang" style="max-width:936px; color:var(--redup)">Kamu bisa buka pip.kemenkeu.go.id, tanya Dinas Koperasi dan UMKM setempat, atau datang ke lembaga penyalur UMi resmi.</p>
+  <div class="spasi"></div>
+  <svg width="260" height="260" viewBox="0 0 260 260" aria-hidden="true" style="flex:none; align-self:flex-end; margin:0 40px 16px 0">
+    <circle class="sf" cx="108" cy="108" r="78" style="stroke-width:12px"/>
+    <path class="e" d="M166 166 L236 236" style="stroke-width:22px"/>
+  </svg>
+  <div class="kotak emas" style="margin:0 0 112px"><p class="sedang">Syarat terbaru, coba cek langsung ke lembaga penyalurnya.</p></div>
+  <p class="src" data-sumber data-kecil>DJPb Kemenkeu, 1 Mei 2025</p>
+  <p class="no">5/6</p>
+</section>
+
+<!-- Slide 6 penutup -->
+<section class="slide">
+  <p class="wm besar">auto<i>aja</i>.agency</p>
+  <h2 style="margin-top:48px">Dari empat syarat tadi, mana yang <b>sudah kamu punya?</b></h2>
+  <div class="garis"></div>
+  <div style="flex:none; display:flex; align-items:stretch; gap:32px">
+    <div class="kotak" style="flex:1; display:flex; align-items:center"><p class="sedang">Tulis di komentar, simpan buat dicek ke lembaga penyalur.</p></div>
+    <div style="position:relative; width:380px; height:380px; flex:none">
+      <div style="position:absolute; left:0; top:0; width:380px; height:380px; border-radius:50%; background:var(--navy2)"></div>
+      <img src="../../../masuk/autoaja-aset/mascot_original_V2-removebg-preview.png" alt="" width="380" height="380" style="position:absolute; left:0; top:0; clip-path:inset(0 0 0 32px)">
+    </div>
+  </div>
+  <div class="spasi"></div>
+  <div class="kotak" style="margin-bottom:112px">
+    <p class="sedang" style="line-height:1.6">Suka info program pemerintah buat UMKM? <span class="chip" style="font-weight:700">Follow</span> biar update terus.</p>
+  </div>
+  <p class="no">6/6</p>
+</section>
+
+</body>
+</html>

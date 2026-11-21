@@ -1,0 +1,77 @@
+{
+  "brand": "late30_studio",
+  "caption": "Angin di Ghost of Tsushima awalnya bukan rencana jadi penunjuk arah, dan Ghost of Yōtei melanjutkannya. Sumber: PlayStation Blog (Matt Vainio, 12 Jan 2021), Game Informer (Jason Connell, 20 Mei 2021), dan COGconnected (Nate Fox, 24 Jul 2025). Batas bukti: Nate Fox membahas angin di Tsushima lalu bilang timnya melanjutkannya di Yōtei tanpa rincian, jadi kamu gak akan nemu detail angin Yōtei di sini. Kutipan dibaca dari halaman sumber lewat alat baca, bukan dari arsip lengkap. #gamedev #GhostOfTsushima #GhostOfYotei #leveldesign",
+  "slide": [
+    {
+      "teks": [
+        "late30_studio",
+        "Kenapa angin di Ghost of Tsushima nunjukin arah?",
+        "Angin awalnya bukan fitur navigasi. Pembuatnya bilang kamu boleh gak mengikutinya, dan timnya melanjutkannya di Ghost of Yōtei.",
+        "1/7"
+      ],
+      "sumber": ""
+    },
+    {
+      "teks": [
+        "late30_studio",
+        "Awalnya angin bukan buat menunjuk arah",
+        "Kata Matt Vainio, artis efek visual di Sucker Punch, awalnya tim gak berniat bikin sistem angin di dunia game ini jadi penunjuk arah.",
+        "PlayStation Blog, Matt Vainio, 12 Jan 2021",
+        "2/7"
+      ],
+      "sumber": "PlayStation Blog, Matt Vainio, 12 Jan 2021"
+    },
+    {
+      "teks": [
+        "late30_studio",
+        "Lalu Jason Connell bertanya",
+        "Lalu art director Jason Connell nanya ke Matt Vainio dan seorang engineer: bisa gak partikel (butiran kecil yang melayang di udara) jadi penunjuk arah buat quest, alias misi yang lagi kamu kejar?",
+        "PlayStation Blog, Matt Vainio, 12 Jan 2021",
+        "3/7"
+      ],
+      "sumber": "PlayStation Blog, Matt Vainio, 12 Jan 2021"
+    },
+    {
+      "teks": [
+        "late30_studio",
+        "Ke mana mata pemain melihat?",
+        "Ikon dan kompas: mata ke layar",
+        "Angin: mata ke dunia",
+        "Jason Connell bilang banyak orang cuma menatap kompas atau ikon. Angin dipakai supaya kamu tetap di dunia game.",
+        "Game Informer, Jason Connell, 20 Mei 2021",
+        "4/7"
+      ],
+      "sumber": "Game Informer, Jason Connell, 20 Mei 2021"
+    },
+    {
+      "teks": [
+        "late30_studio",
+        "Bentuk partikelnya ikut tempat",
+        "Di lapangan angin membawa bulu pampas (rumput berbulu halus) dan rumput, di hutan membawa daun, dan di area terbakar membawa abu.",
+        "PlayStation Blog, Matt Vainio, 12 Jan 2021",
+        "5/7"
+      ],
+      "sumber": "PlayStation Blog, Matt Vainio, 12 Jan 2021"
+    },
+    {
+      "teks": [
+        "late30_studio",
+        "Angin menunjuk, kamu yang cari jalan",
+        "Angin menunjuk lurus ke tujuan, dan jalannya kamu cari sendiri. Jadi angin memberi arah, bukan rute.",
+        "PlayStation Blog, Matt Vainio, 12 Jan 2021",
+        "6/7"
+      ],
+      "sumber": "PlayStation Blog, Matt Vainio, 12 Jan 2021"
+    },
+    {
+      "teks": [
+        "late30_studio",
+        "Angin cuma petunjuk, boleh kamu abaikan",
+        "Kata Nate Fox dari Sucker Punch, angin memang menunjukkan arah, tapi kamu bebas gak mengikutinya. Timnya melanjutkan itu di Yōtei. Game apa yang pernah menuntun kamu lewat petunjuk halus?",
+        "COGconnected, Nate Fox, 24 Jul 2025",
+        "7/7"
+      ],
+      "sumber": "COGconnected, Nate Fox, 24 Jul 2025"
+    }
+  ]
+}

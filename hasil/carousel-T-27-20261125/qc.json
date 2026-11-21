@@ -1,0 +1,195 @@
+{
+  "jumlah_slide": 6,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 20,
+      "teks_render": "late30_studio\n\nSatu perintah, lalu pilih template game-mu\n\nTemplate Phaser itu rangka game siap pakai. Ada juga jalur tanpa pasang.\n\n1/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 33,
+      "teks_render": "late30_studio\n\nPhaser: kerangka game 2D untuk browser\n\nKerangka kerja itu kumpulan kode siap pakai. Lisensi MIT artinya kodenya terbuka dan boleh dipakai gratis.\n\n40,7 ribu\n\nbintang di GitHub.\n\nGitHub, 20 Nov 2026\n\n2/6",
+      "sumber": [
+        {
+          "teks": "GitHub, 20 Nov 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 29,
+      "teks_render": "late30_studio\n\nBuka terminal, ketik satu baris\n\nTerminal itu tempat kamu mengetik perintah ke komputer. npm itu alat pengunduh kode JavaScript.\n\nnpm create\n@phaserjs/game@latest\n\nREADME Phaser, 20 Nov 2026\n\n3/6",
+      "sumber": [
+        {
+          "teks": "README Phaser, 20 Nov 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 28,
+      "teks_render": "late30_studio\n\nAlatnya bertanya, kamu menjawab\n\nKamu menjawab beberapa pertanyaan di terminal. Lalu alatnya mengunduh dan menyiapkan paket Phaser yang pas buat kamu.\n\nREADME Phaser, 20 Nov 2026\n\n4/6",
+      "sumber": [
+        {
+          "teks": "README Phaser, 20 Nov 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 5,
+      "kata": 33,
+      "teks_render": "late30_studio\n\nHasilnya: paket game pilihanmu sudah disiapkan\n\nKamu pilih template resmi atau game demo. Kebanyakan ada versi JavaScript dan TypeScript, yaitu JavaScript dengan aturan yang lebih ketat.\n\nREADME Phaser, 20 Nov 2026\n\n5/6",
+      "sumber": [
+        {
+          "teks": "README Phaser, 20 Nov 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 6,
+      "kata": 31,
+      "teks_render": "late30_studio\n\nBelum mau pasang apa-apa? Coba Phaser Sandbox.\n\nEditor online yang jalan di browser desktop.\n\nFollow atau repost postingan ini biar yang lain tau juga!\n\nREADME Phaser, 20 Nov 2026\n\n6/6",
+      "sumber": [
+        {
+          "teks": "README Phaser, 20 Nov 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": true,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": true,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": true,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": true,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 5,
+      "gerak": true,
+      "strip": "strip-05.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 6,
+      "gerak": true,
+      "strip": "strip-06.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "6c713715df0860abff46487cc134272d8a6000de273b66e7433459cee3fc9704",
+    "hp-01.png": "a2fd1d0142462793c5c6d5e44d11be448037b9859bba468090a68db3b0f4a2bf",
+    "hp-02.png": "159be555340643b15a25ff155470e7fda81b00f7dd89ef83addfc1356b16085c",
+    "hp-03.png": "0576a6a993df8584ed43ea1ca5d5a8b69d36e6c088c13fffbf5bc743b36e50e8",
+    "hp-04.png": "03de722cfae0839ecbdc0b36b0eafcf168cc62dbc1943a63997ad60252ba4ccc",
+    "hp-05.png": "57789ad251000dc4640e07f865dc2b20c25f1d9c94e204bdf6cc6768de84dae0",
+    "hp-06.png": "3f94406b975191351a31f83c7284c7355b2e04cb29ed5ffe9dffaee73e5af3a1",
+    "kontak.png": "8e91eb27883b2b2548d9e9b4bee0bff881cf0b3fe8e465f392e3419d1f8709d6",
+    "slide-01.png": "d064552c55b109bfa48004a0dc96a4be98d1f8a3fcc2bc2cb6799c4d5f2a1031",
+    "slide-02.png": "fe1aea5380122bf35b316ead0f7a44764114811666bd9dfeb3570077beee46f4",
+    "slide-03.png": "e49bb13203150f8ed8ac87e7e80c4bf603a13641aba0217ee994d8ff51e7eea2",
+    "slide-04.png": "c1c1a55858e2e9e35583bc8b066e68d90c1938112befcd3f1816915054819957",
+    "slide-05.png": "8b99b744be8ed8ca788dcc85d16b1819916e26de5a4d6f7a36beb7a194574184",
+    "slide-06.png": "d48d59fefc27386ae80e4edad59d8f9301ab309c5bf4560b93d0a20335ef7ae5",
+    "strip-01.png": "da8a948ed0450f6e89bd8e9bee69eb1d7177ffc20eaac87955f93a12465c3906",
+    "strip-02.png": "9e9bd22ab41d4e4e56c42fda82ead2e4e259e35860ed33854f903124c3d5a59b",
+    "strip-03.png": "c132a63cb067ce6a3b8f6fae75f68a6085827f26136161309bd59d0ea545be3f",
+    "strip-04.png": "0ca066bcc98a7d21685310f0ba701dd72ca0782d006286324519c2b8d9c90795",
+    "strip-05.png": "2d659212a4f7ebbd8b6a7db99b63ddd30f49d207d7fcdfca87eba339ef232b39",
+    "strip-06.png": "915a4a19b469029734d9794bb761c1b9ee2620d9a65cf6d2236edfabefe487cd"
+  },
+  "total_temuan": 0
+}

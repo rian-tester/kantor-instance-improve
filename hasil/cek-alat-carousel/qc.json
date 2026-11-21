@@ -1,0 +1,40 @@
+{
+  "jumlah_slide": 1,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 11,
+      "teks_render": "Uji alat render\n\nIni bahan cek pemasangan. Bukan desain untuk diterbitkan.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "1d7b5d65dfa8102fe975f56a36de39beaa0497bd199dc994545d667a67aac143",
+    "hp-01.png": "f83dd024440d67afbb28cb6efafdd8fc53d32d407a151da31ff8d9e0c026d938",
+    "kontak.png": "97d067ae72e72500b66d253a5612d3b8efa57824f5b64fe3cd485c6e559a8747",
+    "slide-01.png": "980f7e617cbe57c73f5fe75645cf9a1a2edc9efec11a6be8e2b361cafec8052a",
+    "strip-01.png": "434fea811461f33ae09ec8f8ea40606222a640bf17880c51796d7a938a89d0a7"
+  },
+  "total_temuan": 0
+}

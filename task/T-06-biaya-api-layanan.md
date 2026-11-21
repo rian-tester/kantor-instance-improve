@@ -3,8 +3,8 @@ kode: T-06
 judul: Hitung biaya API dan layanan kantor
 divisi: keuangan
 pegang: laras
-status: jalan
-update: 2026-11-08
+status: beres
+update: 2026-11-14
 ---
 ## Tujuan
 Biaya API AI dan langganan layanan kantor tercatat di buku kas dan ada rekap bulanan. Selesai kalau rekap bulan berjalan jadi di `hasil/biaya-2026-11.md`.
@@ -23,6 +23,7 @@ hasil/biaya-2026-11.md
 
 ## Keputusan kamu
 
+- 14/11 Builder cek: tidak ada tagihan di `masuk/keuangan/`, tidak ada panggilan fal baru sejak 08/11. Owner pilih tutup task ini (rekap fal 08/11 jadi hasil final). Catatan: `keuangan/kas.csv` belum ada filenya (rekap lama salah nulis "0 transaksi"), estimasi flux/dev belum dicocokin ke tagihan fal, biaya Claude belum tercatat.
+
 ## Berikutnya
-- Kalau ada tagihan masuk ke `masuk/keuangan/`: catat (kurs ikut tiap tagihan).
-- Akhir bulan: refresh rekap fal di `hasil/biaya-2026-11.md`, lalu `beres`.
+- Task ini beres. Rekap biaya berikutnya (akhir bulan, atau kalau ada tagihan masuk) = task baru bertanggal, mis. `T-XX-rekap-biaya-20261130`.

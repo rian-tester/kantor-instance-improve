@@ -1,0 +1,30 @@
+{
+  "brand": "late30_studio",
+  "caption": "Repo Phaser di GitHub berlisensi MIT dan punya 40,7 ribu bintang (per 20/11/2026). Menurut README-nya, cara termudah mulai adalah npm create @phaserjs/game@latest, lalu kamu menjawab pertanyaan dan memilih template atau game demo. Phaser Sandbox jalan di browser desktop, tapi butuh akun Phaser gratis untuk membuat dan menyimpan. #gamedev #indiegame #phaser #javascript #opensource",
+  "slide": [
+    {
+      "teks": ["late30_studio", "Satu perintah, pilih template game Phaser-mu", "Template itu rangka game siap pakai. Gak mau pasang apa-apa? Ada Sandbox-nya juga.", "1/6"],
+      "sumber": ""
+    },
+    {
+      "teks": ["late30_studio", "Phaser: kerangka game 2D untuk browser", "Kerangka kerja itu kumpulan kode siap pakai. Lisensi MIT artinya kodenya terbuka dan boleh dipakai gratis. 40,7 ribu bintang di GitHub.", "GitHub, 20 Nov 2026", "2/6"],
+      "sumber": "GitHub, 20 Nov 2026"
+    },
+    {
+      "teks": ["late30_studio", "Buka terminal, ketik satu baris", "Terminal itu tempat kamu mengetik perintah ke komputer. npm itu alat pengunduh kode JavaScript.", "npm create @phaserjs/game@latest", "README Phaser, 20 Nov 2026", "3/6"],
+      "sumber": "README Phaser, 20 Nov 2026"
+    },
+    {
+      "teks": ["late30_studio", "Alatnya bertanya, kamu menjawab", "Setelah itu alatnya mengunduh dan mengatur paket Phaser yang tepat.", "README Phaser, 20 Nov 2026", "4/6"],
+      "sumber": "README Phaser, 20 Nov 2026"
+    },
+    {
+      "teks": ["late30_studio", "Hasilnya: paket game pilihanmu sudah disiapkan", "Kamu pilih template resmi atau game demo. Kebanyakan tersedia dalam dua bahasa pemrograman: JavaScript dan TypeScript.", "README Phaser, 20 Nov 2026", "5/6"],
+      "sumber": "README Phaser, 20 Nov 2026"
+    },
+    {
+      "teks": ["late30_studio", "Belum mau pasang apa-apa? Coba Phaser Sandbox.", "Editor online yang jalan di browser desktop.", "Follow atau repost postingan ini biar yang lain tau juga!", "README Phaser, 20 Nov 2026", "6/6"],
+      "sumber": "README Phaser, 20 Nov 2026"
+    }
+  ]
+}

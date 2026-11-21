@@ -1,0 +1,38 @@
+{
+  "brand": "late30_studio",
+  "caption": "AI bisa bikin scene 3D di Blender lewat repo blender-mcp (MIT, 35,1 ribu bintang per 20/11/2026). Paket lamanya bernama blender-mcp, sekarang mcp-for-blender. Pasang untuk Claude Code: claude mcp add blender uvx mcp-for-blender, lalu uvx mcp-for-blender install-addon. Butuh Blender 3.0+, Python 3.10+, dan uv dari installer resmi. Inti tanpa API key, tapi Meshy butuh paket berbayar. Hati-hati, README bilang socket add-on tanpa autentikasi dan bisa menjalankan Python sembarang. Ini integrasi pihak ketiga, bukan buatan Blender (README). Cuplikan demo: Siddharth Ahuja, pembuat repo. Sumber: github.com/ahujasid/blender-mcp (MIT, (c) 2025 Siddharth Ahuja). Follow atau repost postingan ini biar yang lain tau juga! #blender #3d #gamedev #opensource #late30studio",
+  "slide": [
+    {
+      "teks": ["AI BIKIN SCENE 3D LEWAT KETIKAN"],
+      "sumber": ""
+    },
+    {
+      "teks": ["blender-mcp, repo GitHub berlisensi MIT", "35,1 ribu bintang", "GitHub, dibaca 20/11/2026"],
+      "sumber": "GitHub, dibaca 20/11/2026"
+    },
+    {
+      "teks": ["MCP = JALUR SAMBUNGAN AI KE APLIKASI", "Claude pegang Blender"],
+      "sumber": ""
+    },
+    {
+      "teks": ["2 PERINTAH DI TERMINAL", "untuk Claude Code", "untuk add-on Blender", "terminal = tempat ngetik perintah", "claude mcp add blender uvx mcp-for-blender", "uvx mcp-for-blender install-addon"],
+      "sumber": ""
+    },
+    {
+      "teks": ["NYALAKAN ADD-ON DI BLENDER", "add-on = program tambahan", "Interface: MCP for Blender", "klik Start MCP Server"],
+      "sumber": ""
+    },
+    {
+      "teks": ["Can you create a low poly cabin in the woods like this?", "prompt = perintah tertulis ke AI", "Demo: Siddharth Ahuja", "demo lama yang sudah dipotong"],
+      "sumber": "Demo: Siddharth Ahuja"
+    },
+    {
+      "teks": ["FITUR INTI TANPA API KEY", "API key = kunci akses layanan", "Meshy: butuh paket berbayar"],
+      "sumber": ""
+    },
+    {
+      "teks": ["late30_studio", "FOLLOW ATAU REPOST POSTINGAN INI BIAR YANG LAIN TAU JUGA!", "github.com/ahujasid/blender-mcp, MIT, (c) 2025 Siddharth Ahuja"],
+      "sumber": "github.com/ahujasid/blender-mcp, MIT, (c) 2025 Siddharth Ahuja"
+    }
+  ]
+}

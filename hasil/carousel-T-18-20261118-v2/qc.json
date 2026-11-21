@@ -1,0 +1,190 @@
+{
+  "jumlah_slide": 6,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 19,
+      "teks_render": "autoaja.agency\n\nModal sampai Rp20 juta tanpa agunan, bukan bank?\n\nAda jalurnya, geser buat lihat syarat dan cara ceknya.\n\n1/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 29,
+      "teks_render": "autoaja.agency\n\nPembiayaan UMi: modal sampai Rp20 juta\n\nUMi singkatan dari Ultra Mikro. Tanpa agunan, tapi tetap ada syarat administrasi dan survei kelayakan usaha.\n\nDJPb Kemenkeu, 1 Mei 2025\n\n2/6",
+      "sumber": [
+        {
+          "teks": "DJPb Kemenkeu, 1 Mei 2025",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 39,
+      "teks_render": "autoaja.agency\n\nSyarat yang perlu kamu cocokkan\n\nUsahamu sudah jalan minimal 6 bulan\n\nKamu belum punya akses pembiayaan bank\n\nKamu punya KTP elektronik\n\nGak sedang menerima kredit program pemerintah lain\n\nDJPb Kemenkeu, 1 Mei 2025 dan 8 Jul 2026\n\n3/6",
+      "sumber": [
+        {
+          "teks": "DJPb Kemenkeu, 1 Mei 2025 dan 8 Jul 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 27,
+      "teks_render": "autoaja.agency\n\nPenyalurnya lembaga bukan bank\n\nLembaga yang menyalurkan UMi bukan bank. Misalnya koperasi atau perusahaan pembiayaan yang bekerja sama dengan pemerintah.\n\nDJPb Kemenkeu, 1 Mei 2025\n\n4/6",
+      "sumber": [
+        {
+          "teks": "DJPb Kemenkeu, 1 Mei 2025",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 5,
+      "kata": 36,
+      "teks_render": "autoaja.agency\n\nCek dulu sebelum mengajukan\n\nKamu bisa buka pip.kemenkeu.go.id, tanya Dinas Koperasi dan UMKM setempat, atau datang ke lembaga penyalur UMi resmi.\n\nSyarat terbaru, coba cek langsung ke lembaga penyalurnya.\n\nDJPb Kemenkeu, 1 Mei 2025\n\n5/6",
+      "sumber": [
+        {
+          "teks": "DJPb Kemenkeu, 1 Mei 2025",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 6,
+      "kata": 30,
+      "teks_render": "autoaja.agency\n\nDari empat syarat tadi, mana yang sudah kamu punya?\n\nTulis di komentar, simpan buat dicek ke lembaga penyalur.\n\nSuka info program pemerintah buat UMKM? Follow biar update terus.\n\n6/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 5,
+      "gerak": false,
+      "strip": "strip-05.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 6,
+      "gerak": false,
+      "strip": "strip-06.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "85d263fcf900f82b7a0f85eace8c370b4d3a06f41e14b934773a47736e044f49",
+    "hp-01.png": "87a66f80e1ac8cd9ad752e9c424c49c0e9a96b3d564dfa1415bcd72d85fdbdc0",
+    "hp-02.png": "f6bca73d892b715020c7f21d5eff71414e7fedd84a1cdcf60269e84df4c408d9",
+    "hp-03.png": "1d414d63b8467eec27b1fd16e2d9a828ca0870d0303ce10e382ff2738292a64f",
+    "hp-04.png": "0772b2078d5afe6306bfdc1849ae2c99f35c5a1445271f5f7eca6036cda44c69",
+    "hp-05.png": "8a7f0acdf18672189249bbe7e3c762caae827988f6ff59eee0dce2a2bbedfd18",
+    "hp-06.png": "694da86089339e6aac08f306af25d58b34c8e30b7b35adabfb1d1f4032d66523",
+    "kontak.png": "854b95c8c4c4871c5d1f850716dba6a278ef2870da6a29516cea3615c26af13a",
+    "slide-01.png": "6fb5770594d29ffe7d7fd7d7ebfe3398c874116fe602d97963d3eecba468bb6a",
+    "slide-02.png": "267e81e852c1d925cfd89b2eb7e88f01b44d876627c66ddd092141b557d612d6",
+    "slide-03.png": "2a2aca62266dd89a4e0a238086cac4f319351612d954273beea5776aeb45d7c9",
+    "slide-04.png": "36a17fb440348a1adadb7629df69a5f577cdda843238344a1357fcfa8185b551",
+    "slide-05.png": "b90784bf83c6c9f0b551d9a00ce02b35b7f0bea250fa6600194cf35b61e5d78d",
+    "slide-06.png": "47bb6606054b6ebe3d55f225c0ceb8c3a1791266baf106cd61de95c4a12d135f",
+    "strip-01.png": "65fbb57dcb1b7d2b23b53352eb05986698fa2c57b310d1f81c3ddfb7ab89c49c",
+    "strip-02.png": "32f807aa3c084b5c9300c47f3c6a8b2bc525b739dd6c0c39af2b66c0611fe9c4",
+    "strip-03.png": "547b9877fe49cf611f4a02f7770edc44ece85d77ed5ead61ab9aa4dcc166b500",
+    "strip-04.png": "cbcf1ad585100b7cec82d8c039c19c6af2ae5e4f81e09c88cf28b66689241f98",
+    "strip-05.png": "a96c7604857fc10cef97ee459c2134fd0a8a4fdbf29c42cdc8a0475fa5dfa28c",
+    "strip-06.png": "66506208d3ba6067283ba69a7e13e6d1aadac608b031cfe8dd8d73e30e941a38"
+  },
+  "total_temuan": 0
+}

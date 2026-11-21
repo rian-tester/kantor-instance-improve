@@ -1,0 +1,69 @@
+{
+  "brand": "late30_studio",
+  "caption": "Game 3D bisa digambar dari segitiga, dan ada dua cara menggambarnya ke layar. Sumber: NVIDIA Developer, \"Ray Tracing\", dibaca 8 Nov 2026. Batas bukti: halaman itu tanpa tanggal terbit dan hanya satu halaman yang dibaca. #3D #gamedev #rendering #belajar3D",
+  "slide": [
+    {
+      "teks": [
+        "late30_studio",
+        "Game 3D bisa digambar dari segitiga",
+        "Lalu cahayanya? Kamu akan tahu dua cara menggambarnya dan kenapa keduanya dipakai bareng.",
+        "1/6"
+      ],
+      "sumber": ""
+    },
+    {
+      "teks": [
+        "late30_studio",
+        "Objek 3D dibentuk dari segitiga",
+        "Di grafik real-time seperti game, objek 3D dibentuk dari segitiga berbagai bentuk dan ukuran. Kumpulan segitiga ini namanya mesh.",
+        "NVIDIA Developer, Ray Tracing, dibaca 8 Nov 2026",
+        "2/6"
+      ],
+      "sumber": "NVIDIA Developer, Ray Tracing, dibaca 8 Nov 2026"
+    },
+    {
+      "teks": [
+        "late30_studio",
+        "Layarnya sendiri cuma 2D",
+        "Cara pertama, rasterization, mengubah objek 3D jadi gambar di layar 2D. Komputer mengubah segitiganya jadi piksel, yaitu titik-titik gambar di layar. Warnanya ikut menyesuaikan cahaya yang mengenainya.",
+        "NVIDIA Developer, Ray Tracing, dibaca 8 Nov 2026",
+        "3/6"
+      ],
+      "sumber": "NVIDIA Developer, Ray Tracing, dibaca 8 Nov 2026"
+    },
+    {
+      "teks": [
+        "late30_studio",
+        "Ray tracing menelusuri jalur cahaya",
+        "Cara kedua, ray tracing, menelusuri jalur cahaya dari kamera virtual di game sampai ke sumber cahaya. Pantulan dan bayangannya tampak realistis.",
+        "NVIDIA Developer, Ray Tracing, dibaca 8 Nov 2026",
+        "4/6"
+      ],
+      "sumber": "NVIDIA Developer, Ray Tracing, dibaca 8 Nov 2026"
+    },
+    {
+      "teks": [
+        "late30_studio",
+        "Rasterization vs ray tracing: mana yang lebih berat?",
+        "Rasterization",
+        "Segitiga diubah jadi piksel. Hitungannya tetap berat, tapi gak seberat ray tracing.",
+        "Ray tracing",
+        "Komputer menghitung jalur cahaya. Hitungannya lebih berat dari rasterization.",
+        "Ada juga cara hybrid yang memakai keduanya sekaligus.",
+        "NVIDIA Developer, Ray Tracing, dibaca 8 Nov 2026",
+        "5/6"
+      ],
+      "sumber": "NVIDIA Developer, Ray Tracing, dibaca 8 Nov 2026"
+    },
+    {
+      "teks": [
+        "late30_studio",
+        "Dipakai bareng: kualitas tinggi, frame rate bagus",
+        "Menurut NVIDIA, gabungan keduanya bisa menghasilkan kualitas tinggi dengan frame rate bagus, yaitu jumlah gambar per detik. Kalau game kamu punya opsi ray tracing, pernah coba menyalakannya?",
+        "NVIDIA Developer, Ray Tracing, dibaca 8 Nov 2026",
+        "6/6"
+      ],
+      "sumber": "NVIDIA Developer, Ray Tracing, dibaca 8 Nov 2026"
+    }
+  ]
+}

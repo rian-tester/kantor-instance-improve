@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<style>
+/* autoaja.agency T-24 20261124. Satu keluarga Liberation Sans lokal. Ukuran: 120 (judul cover) / 96 (judul) / 48 (isi) / 36 (wordmark, nomor) + label sumber 28 (data-kecil). Aksen tunggal emas. */
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; }
+.wm { font-size:36px; font-weight:700; letter-spacing:-.2px; line-height:48px; margin:0; flex:none; }
+.wm i { font-style:normal; color:var(--emas); }
+.wm.besar { font-size:48px; line-height:56px; }
+.no { position:absolute; right:72px; bottom:72px; font-size:36px; line-height:48px; color:var(--redup); margin:0; }
+.src { position:absolute; left:72px; bottom:72px; font-size:28px; line-height:36px; color:var(--redup); margin:0; white-space:nowrap; }
+h1, h2 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; text-wrap:balance; }
+h1 { font-size:120px; letter-spacing:-4px; }
+h1 b, h2 b { color:var(--emas); }
+.garis { width:140px; height:8px; background:var(--emas); margin:32px 0; flex:none; }
+.isi { font-size:48px; line-height:1.25; margin:0; color:var(--redup); text-wrap:pretty; }
+.abs { position:absolute; display:block; }
+.spasi { flex:1; }
+.s { fill:none; stroke:var(--putih); stroke-linecap:round; stroke-linejoin:round; }
+.e { fill:none; stroke:var(--emas); stroke-linecap:round; stroke-linejoin:round; }
+.r { fill:none; stroke:var(--redup); stroke-linecap:round; stroke-linejoin:round; }
+.d { fill:var(--emas); }
+.n2 { fill:var(--navy2); }
+.kotak { background:var(--navy2); border-radius:20px; padding:32px 40px; flex:none; }
+.kotak.emas { background:var(--emas); }
+.kotak.emas p { color:var(--navy); font-weight:700; }
+.kotak p { margin:0; font-size:48px; line-height:1.25; text-wrap:pretty; }
+
+/* gerak ringan: grafis masuk sekali, teks diam. Akhir animasi = keadaan akhir. */
+@keyframes naik { from { opacity:0; transform:translateY(28px); } to { opacity:1; transform:none; } }
+@keyframes gambar { from { stroke-dashoffset:1; } to { stroke-dashoffset:0; } }
+@keyframes tumbuh { from { transform:scaleY(0); } to { transform:scaleY(1); } }
+@keyframes geser { from { opacity:0; transform:translate(-60px,20px); } to { opacity:1; transform:none; } }
+.naik { animation:naik .7s ease-out .15s both; }
+.gambar { stroke-dasharray:1; stroke-dashoffset:0; animation:gambar .9s ease-in-out .7s both; }
+.gambar2 { stroke-dasharray:1; stroke-dashoffset:0; animation:gambar .8s ease-in-out .9s both; }
+.tumbuh { transform-origin:top; animation:tumbuh 1s ease-in-out .3s both; }
+.geser { animation:geser .6s ease-out 1.4s both; }
+
+.baris { display:flex; align-items:center; gap:40px; height:232px; flex:none; position:relative; z-index:1; }
+.baris p { margin:0; font-size:48px; line-height:1.2; font-weight:700; color:var(--putih); text-wrap:balance; }
+.baris svg { flex:none; }
+.baris.akhir { background:var(--emas); border-radius:24px; margin:0 -24px; padding:0 24px; }
+.baris.akhir p { color:var(--navy); }
+</style>
+</head>
+<body>
+
+<!--
+KONSEP VISUAL: "kartu NIB". Satu benda dipakai sebagai jangkar cerita: kartu identitas usaha (digambar sendiri, tanpa teks, tanpa logo/nomor palsu)
+dan koin dengan centang emas = gratis. Cover memakai pertanyaan raksasa 120 px, tanpa maskot (uji T-16); kartu miring + cincin koin emas jadi petunjuk "bayar atau gratis?".
+Slide berikutnya membuka jawabannya: koin dicentang (gratis), kartu NIB lebar (identitas usaha), jalur tiga penanda bergaris (syarat dasar),
+jendela peramban dengan bilah alamat (oss.go.id), penutup dengan maskot milik owner + ajakan. Satu aksen emas, tanpa foto/angka karangan.
+Teks persis hasil/naskah-T-24-20261124-v2.json (SHA256 2aa5e0963b3550680cb394ec8c8ea96bd67fe7ebf089ee3f9607fbdabe81ee75), tidak diubah.
+Peta (tipe | jangkar | motif):
+1 cover    | pertanyaan 120 "NIB itu bayar atau gratis?"        | kartu NIB miring + cincin koin
+2 isi      | judul 96 "gak ada biayanya"                         | koin besar dicentang emas
+3 isi      | judul 96 "identitas usahamu"                        | kartu NIB lebar dengan toko dan kode kotak
+4 daftar   | judul 96 "Syarat dasar..." + jalur tiga penanda     | denah+pin, daun, centang (jalur emas vertikal)
+5 cara     | judul 96 "Mulai dari oss.go.id"                     | jendela peramban + kursor
+6 penutup  | judul 96 "gratis. Tinggal syarat dasarnya."         | maskot di cakram + panel ajakan
+Tipe: cover, isi, daftar, cara, penutup (5). Motif kartu: slide 1 dan 3; centang: slide 2 dan 4 (maks 2 per motif).
+Gerak: CSS ringan sekali jalan (grafis naik/tergambar, teks diam, berhenti sebelum 3 detik). Bukan loop; tidak mengaku standar Ale penuh.
+-->
+
+<!-- Slide 1 cover -->
+<section class="slide">
+  <p class="wm besar">auto<i>aja</i>.agency</p>
+  <svg class="abs naik" style="left:420px; top:190px; transform:rotate(-6deg)" width="588" height="420" viewBox="0 0 588 420" aria-hidden="true">
+    <rect class="n2" x="8" y="8" width="520" height="340" rx="30" stroke="#FFFFFF" stroke-width="7"/>
+    <rect class="d" x="48" y="48" width="100" height="100" rx="20"/>
+    <path class="n2" d="M70 112 V92 L98 72 L126 92 V112 Z" stroke="#14155E" stroke-width="7" stroke-linejoin="round"/>
+    <path class="r" d="M184 70 H468 M184 120 H380" stroke-width="12"/>
+    <path class="r" d="M48 210 H480 M48 258 H400 M48 306 H300" stroke-width="10" style="opacity:.7"/>
+    <circle class="n2" cx="478" cy="318" r="82" stroke="#E8A33D" stroke-width="12"/>
+    <circle class="e" cx="478" cy="318" r="52" stroke-width="6" stroke-dasharray="6 14"/>
+  </svg>
+  <div class="spasi"></div>
+  <h1>NIB itu bayar atau <b>gratis?</b></h1>
+  <div class="garis"></div>
+  <p class="isi" style="max-width:860px; margin-bottom:96px">Plus syarat dasar yang perlu kamu cek sebelum NIB terbit.</p>
+  <p class="no">1/6</p>
+</section>
+
+<!-- Slide 2 isi: gak ada biayanya -->
+<section class="slide">
+  <p class="wm">auto<i>aja</i>.agency</p>
+  <h2 style="margin-top:44px">Penerbitan NIB gak ada <b>biayanya</b></h2>
+  <div class="garis"></div>
+  <p class="isi" style="max-width:936px">NIB singkatan dari Nomor Induk Berusaha. Menurut standar pelayanan resmi, penerbitan NIB di sistem OSS gak ada biayanya.</p>
+  <div class="spasi"></div>
+  <svg class="naik" width="440" height="440" viewBox="0 0 440 440" aria-hidden="true" style="flex:none; align-self:flex-end; margin:0 0 56px 0">
+    <circle class="n2" cx="220" cy="220" r="210" stroke="#FFFFFF" stroke-width="12"/>
+    <circle class="r" cx="220" cy="220" r="160" stroke-width="6" stroke-dasharray="4 16"/>
+    <path class="e gambar" pathLength="1" d="M128 228 L196 296 L318 150" stroke-width="30"/>
+  </svg>
+  <p class="src" data-sumber data-kecil>Kementerian Investasi dan Hilirisasi/BKPM, 22 Agu 2024</p>
+  <p class="no">2/6</p>
+</section>
+
+<!-- Slide 3 isi: identitas usaha -->
+<section class="slide">
+  <p class="wm">auto<i>aja</i>.agency</p>
+  <h2 style="margin-top:44px">NIB itu <br><b>identitas usahamu</b></h2>
+  <div class="garis"></div>
+  <p class="isi" style="max-width:936px">NIB adalah identitas resmi untuk memulai atau menjalankan usaha di Indonesia. Kamu bisa mulai dari situs oss.go.id.</p>
+  <div class="spasi"></div>
+  <svg class="naik" width="936" height="380" viewBox="0 0 936 380" aria-hidden="true" style="flex:none; margin-bottom:84px">
+    <rect class="n2" x="6" y="6" width="924" height="368" rx="34" stroke="#FFFFFF" stroke-width="7"/>
+    <rect x="48" y="48" width="220" height="220" rx="26" fill="#14155E"/>
+    <!-- toko -->
+    <path class="e" d="M80 130 L100 84 H216 L236 130 Z M80 130 Q96 156 112 130 Q128 156 144 130 Q160 156 176 130 Q192 156 208 130 Q224 156 236 130 M94 150 V236 H222 V150 M140 236 V186 H176 V236" stroke-width="9"/>
+    <path class="r" d="M310 76 H640 M310 126 H520" stroke-width="14"/>
+    <path class="r" d="M310 196 H620 M310 244 H540 M48 322 H640" stroke-width="10" style="opacity:.7"/>
+    <!-- kode kotak -->
+    <g fill="#FFFFFF">
+      <rect x="720" y="56" width="52" height="52"/><rect x="784" y="56" width="26" height="26"/><rect x="822" y="56" width="52" height="26"/>
+      <rect x="720" y="120" width="26" height="26"/><rect x="758" y="94" width="26" height="52"/><rect x="822" y="94" width="52" height="52"/>
+      <rect x="720" y="170" width="52" height="26"/><rect x="784" y="158" width="26" height="52"/><rect x="822" y="170" width="26" height="26"/><rect x="860" y="170" width="14" height="52"/>
+    </g>
+    <circle class="d" cx="790" cy="296" r="46"/>
+    <path class="n2" d="M768 296 L784 312 L816 276" stroke="#14155E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </svg>
+  <p class="src" data-sumber data-kecil>oss.go.id, diakses 17 Nov 2026</p>
+  <p class="no">3/6</p>
+</section>
+
+<!-- Slide 4 daftar: tiga penanda bergaris -->
+<section class="slide">
+  <p class="wm">auto<i>aja</i>.agency</p>
+  <h2 style="margin-top:44px">Syarat dasar yang perlu kamu <b>cek</b></h2>
+  <div class="garis"></div>
+  <div style="position:relative; flex:none; margin-top:12px">
+    <div class="abs tumbuh" style="left:71px; top:116px; width:8px; height:464px; background:var(--emas); z-index:0"></div>
+    <div class="baris">
+      <svg width="150" height="150" viewBox="0 0 128 128" aria-hidden="true">
+        <circle class="n2" cx="64" cy="64" r="60" stroke="#FFFFFF" stroke-width="6"/>
+        <path class="s" d="M34 44 H94 M34 64 H94 M34 84 H94 M54 34 V94 M74 34 V94" stroke-width="5" style="opacity:.55"/>
+        <path class="e" d="M64 100 C46 80 44 74 44 66 A20 20 0 0 1 84 66 C84 74 82 80 64 100 Z" stroke-width="7" style="fill:#2B2C8C"/>
+        <circle class="d" cx="64" cy="66" r="7"/>
+      </svg>
+      <p>Kegiatan usahamu sesuai dengan tata ruang</p>
+    </div>
+    <div class="baris">
+      <svg width="150" height="150" viewBox="0 0 128 128" aria-hidden="true">
+        <circle class="n2" cx="64" cy="64" r="60" stroke="#FFFFFF" stroke-width="6"/>
+        <path class="e" d="M38 92 C34 56 56 34 94 34 C98 70 78 94 38 92 Z M38 92 L72 58" stroke-width="7"/>
+      </svg>
+      <p>Persetujuan lingkungan sudah terpenuhi</p>
+    </div>
+    <div class="baris akhir">
+      <svg width="150" height="150" viewBox="0 0 128 128" aria-hidden="true">
+        <circle cx="64" cy="64" r="60" fill="#14155E"/>
+        <path d="M38 66 L56 84 L92 44" fill="none" stroke="#E8A33D" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <p>Kalau sudah terpenuhi, NIB terbit otomatis</p>
+    </div>
+  </div>
+  <p class="src" data-sumber data-kecil>Kementerian Investasi dan Hilirisasi/BKPM, 22 Agu 2024</p>
+  <p class="no">4/6</p>
+</section>
+
+<!-- Slide 5 cara: oss.go.id -->
+<section class="slide">
+  <p class="wm">auto<i>aja</i>.agency</p>
+  <svg class="naik" width="936" height="300" viewBox="0 0 936 300" aria-hidden="true" style="flex:none; margin-top:64px">
+    <rect class="n2" x="4" y="4" width="928" height="292" rx="28" stroke="#FFFFFF" stroke-width="7"/>
+    <path class="s" d="M4 84 H932" stroke-width="5" style="opacity:.6"/>
+    <circle class="r" cx="52" cy="44" r="9" stroke-width="4"/><circle class="r" cx="86" cy="44" r="9" stroke-width="4"/><circle class="r" cx="120" cy="44" r="9" stroke-width="4"/>
+    <rect class="s" x="170" y="22" width="660" height="44" rx="22" stroke-width="5"/>
+    <path class="e gambar2" pathLength="1" d="M196 44 H520" stroke-width="9"/>
+    <path class="r" d="M60 132 H400 M60 176 H320 M60 220 H360" stroke-width="12" style="opacity:.7"/>
+    <rect class="d" x="560" y="124" width="316" height="130" rx="22"/>
+    <path class="n2" d="M590 170 H760 M590 208 H700" stroke="#14155E" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <g class="geser"><path d="M820 170 L820 250 L842 230 L858 264 L876 256 L860 224 L890 222 Z" fill="#FFFFFF" stroke="#14155E" stroke-width="6" stroke-linejoin="round"/></g>
+  </svg>
+  <h2 style="margin-top:84px">Mulai dari <b>oss.go.id</b></h2>
+  <div class="garis"></div>
+  <p class="isi" style="max-width:936px">Buka oss.go.id dan lihat panduan di sana. Yang gratis itu penerbitan NIB. Biaya izin lain belum dibahas di sini, jadi cek dulu ke sumber resminya.</p>
+  <p class="src" data-sumber data-kecil>oss.go.id, diakses 17 Nov 2026</p>
+  <p class="no">5/6</p>
+</section>
+
+<!-- Slide 6 penutup -->
+<section class="slide">
+  <p class="wm besar">auto<i>aja</i>.agency</p>
+  <h2 style="margin-top:44px">Jadi penerbitan NIB <b>gratis.</b> Tinggal syarat dasarnya.</h2>
+  <div class="garis"></div>
+  <div class="kotak"><p style="color:var(--putih)">Usahamu sudah punya NIB, atau masih ragu di syarat dasarnya? Tulis di komentar.</p></div>
+  <div class="spasi"></div>
+  <div style="flex:none; display:flex; align-items:center; gap:32px; margin-bottom:84px">
+    <div class="naik" style="position:relative; width:240px; height:240px; flex:none">
+      <div style="position:absolute; left:0; top:0; width:240px; height:240px; border-radius:50%; background:var(--navy2)"></div>
+      <img src="../../../masuk/autoaja-aset/mascot_original_V2-removebg-preview.png" alt="" width="240" height="240" style="position:absolute; left:0; top:0; clip-path:inset(12px 0 0 12px)">
+    </div>
+    <div class="kotak emas" style="flex:1"><p>Follow atau repost postingan ini biar yang lain tau juga!</p></div>
+  </div>
+  <p class="no">6/6</p>
+</section>
+
+</body>
+</html>

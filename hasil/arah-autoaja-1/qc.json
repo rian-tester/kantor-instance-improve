@@ -1,0 +1,92 @@
+{
+  "jumlah_slide": 3,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 13,
+      "teks_render": "Chat pelanggan numpuk, kamu balas satu-satu?\nautoaja\nWhatsApp Broadcast + Reply Agent\nmaskot (menyusul)",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 15,
+      "teks_render": "Broadcast personal, balasan otomatis AI.\nFully managed\nSetup gratis, aktif 24/7\nTanpa biaya per-chat\nautoaja",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 21,
+      "teks_render": "Konsultasi gratis lewat chat WhatsApp.\n\nTanpa kewajiban. Kontrol lewat WhatsApp & Google Sheets.\n\nMulai 1,25jt/bln\n\nautoaja\nWhatsApp Broadcast + Reply Agent\nmaskot (menyusul)",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "3af663a2d144d4e313ba96e7161810388bb44abad23bd0dd9c680693661294bc",
+    "hp-01.png": "b049ebd96f696e1a61370c8ab6d3309e1aba49dcc19ce563caa77ffca44f067b",
+    "hp-02.png": "5caa821ad30ffcfaf780c3e9bcb6874bd06f5c0286f330e074f24afae42139be",
+    "hp-03.png": "b8e74682451a051a7ad39a4a4afd07d4e64e5bae316a211f7a35f51d3af8c8bf",
+    "kontak.png": "17f9d74018199403b33d56d8ebb251f4c4dd4e6cf2c1e1af7fed9bfe796aa1e7",
+    "slide-01.png": "f90d45a273cbbdc79b264da0527de831bedd83460b49bdce660067c9633d60fd",
+    "slide-02.png": "5426a926441fbe303bd06304fb95dc1ad39b1f819612d903ba2151ba7f0f773b",
+    "slide-03.png": "922f4398332ebba5b2407e5437b02fc7ea6b33b5082cf4149ffd9c158890688c",
+    "strip-01.png": "18248eccb08aff7dee9654ade8b2ce84270107c9ed7fd58bafa7fdafa9e3df32",
+    "strip-02.png": "8e9aa4f2732070ef945865c95fefb3b0a4be8811cb7162658df7067743b1d473",
+    "strip-03.png": "88d099da3423abe030ddce29e8e6cbaa80436397dbf8fdcd699e31bf2e155617"
+  },
+  "total_temuan": 0
+}

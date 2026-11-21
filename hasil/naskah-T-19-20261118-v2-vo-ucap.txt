@@ -1,0 +1,8 @@
+Satu video gameplay bisa jadi game yang kamu mainkan.
+Ini repo, tempat kodenya di GitHub, namanya video-to-game.
+Isinya skill, yaitu kemampuan tambahan buat agen coding.
+Pasangnya cuma dua perintah di terminal, tempat ngetik perintah.
+Siapkan API key Fall, kunci akses pembuat aset. Ada biayanya.
+Terus kasih prompt, perintah tertulis ke agen. Dia pelajari videonya, bikin gambar, model tiga D, suara, lalu game-nya.
+Galerinya punya 31 game contoh, tiap game ada kodenya.
+Follow atau repost postingan ini biar yang lain tau juga!

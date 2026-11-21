@@ -1,0 +1,28 @@
+{
+  "task": "T-26",
+  "pemeriksa": "pemeriksa-video",
+  "putaran": 2,
+  "maksimal_putaran": 3,
+  "diperiksa": {"berkas": ["hasil/video-T-26-20261123-v2.mp4 (tidak dibuka)", "hasil/video-T-26-20261123-v2-f470.png", "-v2-f930.png", "-v2-f1180.png", "-v2-f1320.png", "video/src/T26.tsx"], "revisi": "v2", "laporan": "hasil/pemeriksa-video-T-26-20261123-putaran2.md"},
+  "cakupan": "Frame diam dan kode. Tidak dinilai: audio, gerak/transisi di MP4, 5 cut di demo.",
+  "skor": {
+    "cerita_payoff": {"skor": 4, "alasan": "Revisi lewat chat terlihat saat VO."},
+    "hook": {"skor": 4, "alasan": "Tetap; label ilustrasi ditambah."},
+    "ritme": {"skor": 4, "alasan": "Dari kode: ketikan selesai t66 dan ditahan; adegan 7 ada gerak. Gerak asli belum dilihat."},
+    "transisi": {"skor": null, "alasan": "Belum dinilai: tak ada putar MP4."},
+    "kebaca_hp": {"skor": 4, "alasan": "Kredit 36 px krem, jendela 868; caption 215 keputusan owner."},
+    "fakta": {"skor": 4, "alasan": "Syarat README tampil, Meshy berbayar sinkron, label demo dipotong."},
+    "sinkron_vo_adegan": {"skor": 4, "alasan": "Meshy t130 = frame 1112 vs VO 1118; pan chat t232-254."},
+    "audio": {"skor": null, "alasan": "Belum dinilai: tidak bisa mendengar."}
+  },
+  "masalah": [
+    {"id": "M5", "berat": "keputusan owner", "lokasi": "Cap bottom 215", "perbaikan": "Tetap seperti T-19 atas keputusan owner."},
+    {"id": "M13", "berat": "keputusan owner", "lokasi": "Demo Ahuja", "perbaikan": "Catat izin lisan dan risiko klaim di Keputusan kamu."},
+    {"id": "M14", "berat": "ringan", "lokasi": "Adegan 1, T26.tsx baris 64", "kutipan": "fontSize={30} ilustrasi", "perbaikan": "Naikkan ke >=36 px."},
+    {"id": "M8/M12", "berat": "ringan", "lokasi": "Adegan 5 dan 8", "perbaikan": "Sediakan bukti frame adegan 5; samakan naskah loop."}
+  ],
+  "tidak_bisa_dinilai": ["audio", "gerak dan transisi MP4", "5 cut demo", "lembar kontak 360 px"],
+  "lolos": false,
+  "verdik": "LOLOS DENGAN CATATAN",
+  "catatan": "Aspek yang dinilai semua >=4, tanpa masalah berat. Lolos penuh menunggu tonton MP4 (transisi, audio) oleh manusia."
+}

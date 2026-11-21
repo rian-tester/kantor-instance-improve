@@ -1,0 +1,185 @@
+{
+  "jumlah_slide": 6,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 19,
+      "teks_render": "autoaja.agency\n\nCuci motor banyak yang buka, cuci helm jarang?\n\nGeser buat lihat alasan, perkiraan modal, dan cara mulainya.\n\n1/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 29,
+      "teks_render": "autoaja.agency\n\nDipakai hampir tiap hari, jarang dibersihkan rutin\n\nHelm dipakai hampir tiap hari, tapi menurut CNBC Indonesia jarang dibersihkan rutin karena prosesnya merepotkan.\n\nCNBC Indonesia, 6 Jan 2026\n\n2/6",
+      "sumber": [
+        {
+          "teks": "CNBC Indonesia, 6 Jan 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 29,
+      "teks_render": "autoaja.agency\n\nYang dilirik UMKM: cuci motor vs cuci helm\n\nCuci motor: banyak pelaku UMKM tertarik membuka\n\nUsaha cuci helm: masih sering dianggap remeh\n\nCNBC Indonesia, 6 Jan 2026\n\n3/6",
+      "sumber": [
+        {
+          "teks": "CNBC Indonesia, 6 Jan 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 23,
+      "teks_render": "autoaja.agency\n\nRp2–5 juta\n\nPerkiraan CNBC Indonesia untuk modal awal: mesin steam kecil, cairan pembersih, dan rak pengering.\n\nCNBC Indonesia, 6 Jan 2026\n\n4/6",
+      "sumber": [
+        {
+          "teks": "CNBC Indonesia, 6 Jan 2026",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 5,
+      "kata": 24,
+      "teks_render": "autoaja.agency\n\nMulai dari tiga helm dulu\n\nCoba cuci helm tetangga, ojek langganan, atau teman komunitas motor. Catat langkahnya biar hasilnya sama tiap kali.\n\n5/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 6,
+      "kata": 35,
+      "teks_render": "autoaja.agency\n\nCoba hitung jasa di sekitarmu\n\nJasa apa di sekitarmu yang orang malas mengerjakan? Tulis di komentar, lalu coba kira-kira modal awalnya seperti tadi.\n\nFollow atau repost postingan ini biar yang lain tau juga!\n\n6/6",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": true,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": true,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": true,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": true,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 5,
+      "gerak": true,
+      "strip": "strip-05.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 6,
+      "gerak": true,
+      "strip": "strip-06.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "d8d95789e671dd4836cc4f9a61e4e209f651e186ede2d67ac6cce45c13322f43",
+    "hp-01.png": "69f0b21c29c296b767cda8705820df93b67690368f9f8b57cca35030cee6871b",
+    "hp-02.png": "4438a48d570e42279b905108e11f765f001c8e7040bb02a8d6ae219889de1c9f",
+    "hp-03.png": "be5b272fbb89b7d028a2dd3bf2437eb4d6ad45f5fc2baf9ce0226ce4861b5909",
+    "hp-04.png": "21e4c0cb887baa1ed8b384b3a75bd332ce42f1e066509d868086029480766157",
+    "hp-05.png": "6fad4a7c402fcc209000b7a558ee8a4b7c0d8e4df6f26b546ad24e4cb33fdf13",
+    "hp-06.png": "8eace89d600e8ee75dd12d0c29077e20a276e7b3f3f0a536f5cfbd0178a2c2c1",
+    "kontak.png": "7edbb2287746cafe376b674954bb9d2fe18657811dbdd0f13f3b388ba17ef58c",
+    "slide-01.png": "ada61f6ce4ce72ae1156c920248abe276d14e6592f11b405082d13ffafb8ba12",
+    "slide-02.png": "46a3b3d683501af7dd5ae5c3706bd0eb3e605c2488b4c2edbb0c1b6617b861fe",
+    "slide-03.png": "12144fa43239e72c8fa188ac7b40a13fdc19f92560c6b73ff896efb99c62535d",
+    "slide-04.png": "6cbfab4ce7646ef8f4100bd6ae87e71e01e7d3d62b7f8d7c5344fc59996fddda",
+    "slide-05.png": "9486ada8f32710c8d345257b1b96550bfe32774772acb82275f8456a0bf1e46c",
+    "slide-06.png": "4efc772cb35479e41ca4d49e46276713070f2e728c19c4a41e69150130088ea6",
+    "strip-01.png": "a175a94cfab6137897451379dec5d4c961815a23b755fc6a0753c469ecc52615",
+    "strip-02.png": "0cc004449f3098e22a6087bea671d1e91bb0a72c9dbe4f0bd7dc067881a883b1",
+    "strip-03.png": "75b46a9b4cbe3bf110c2b6cb1d37f37d9d7121eddd435de65da5e4c9953db4fd",
+    "strip-04.png": "414b57083c12315b2fe14642ebe28d9982f4e8b6eb920ed867a36f62f62de932",
+    "strip-05.png": "3f82d682bc499c86b70296429b7576355d04a063aa3290d7ce72bfb534eccf5f",
+    "strip-06.png": "d350b5da2469f7988bfd6d21866a84b3bd44cbf29366817809cc1eb7562f9818"
+  },
+  "total_temuan": 0
+}

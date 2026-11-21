@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><title>late30_studio T-17 v3: 007 First Light, ketahuan belum kalah (arah Graph)</title>
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL v3 (sistem: brand/sistem-desain-late30.md "Graph"; logo: brand/late30-logo.md): "denah level stealth".
+Dunia game dilihat dari atas: penjaga pink dengan kerucut pandang, agen, dinding gelap, jalur. Tiap slide satu momen alur:
+ketahuan (cover) -> jalur buntu di pintu terkunci -> bersembunyi di balik dinding -> dua cara (topeng / ledakan) -> dua node gadget
+-> penutup: node tanda sembunyi + kabel ke tanda centang, lockup besar. Semua ilustrasi buatan sendiri (data-placeholder),
+tanpa logo/tangkapan layar 007 First Light atau IO Interactive, tanpa teks di dalam gambar.
+Teks persis hasil/naskah-T-17-20261116-v3.json, tidak diubah. Slide 4: kalimat naskah dipecah jadi dua label di bawah tiap kotak
+(urutan baca tetap sama), jadi tidak ada teks baru.
+Revisi v3 dari kritik putaran 2: lingkaran pink bertitik gelap (musuh) hanya di slide 1 dan 3 (slide 6 diganti tanda centang kuning);
+bar putih kosong + jalur titik cover dihapus; slide 2 celah ke diagram dirapatkan dan nama tanpa spasi lebar; slide 5 teks dua kartu seimbang.
+Peta (tipe | jangkar | motif):
+1 cover       | "Ketahuan musuh, kamu belum kalah" 96 | kerucut pandang besar + agen + lockup (motif: kerucut, musuh pink)
+2 fakta       | "Di HITMAN, masuk mode tempur sama saja gagal" 96 | jalur garis krem menuju pintu terkunci di zona pink (motif: pintu terkunci)
+3 definisi    | "Tim 007 First Light gak mau stealth terasa lambat" 96 | bidang kuning penuh; panel gelap: dinding memblokir pandang (motif: musuh pink, dinding, jalur titik kuning)
+4 poin visual | "Dua cara utama untuk lolos dari ketahuan" 96 | dua kartu ikon bergaya sama: topeng + ledakan, label di bawah (motif: kartu ikon, ledakan)
+5 banding     | "Gadget stealth vs gadget tempur" 96 + chip jawaban | dua node sama tinggi + kabel ke chip (motif: node+kabel, ledakan)
+6 penutup     | judul jawaban 96 + ajakan 40 | gelap penuh: node tanda sembunyi, kabel panah ke centang kuning, lockup terang besar (motif: node+kabel, centang)
+Tipe dipakai: 6 dari 6. Motif maksimal dua slide: kerucut 1; musuh pink 1,3; jalur titik kuning 3; dinding 3; ledakan 4,5; node+kabel 5,6; centang 6.
+Tingkat ukuran: 96 / 40 / 32 / 28. Gerak: tidak ada (statis, cakupan diam; tidak mengaku lolos aspek gerak).
+Font: Liberation Sans + DejaVu Sans Mono dari sistem lewat local().
+-->
+<style>
+@font-face{font-family:'Liberation Sans';font-weight:400;src:local('Liberation Sans'),local('LiberationSans')}
+@font-face{font-family:'Liberation Sans';font-weight:700;src:local('Liberation Sans Bold'),local('LiberationSans-Bold')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:400;src:local('DejaVu Sans Mono'),local('DejaVuSansMono')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:700;src:local('DejaVu Sans Mono Bold'),local('DejaVuSansMono-Bold')}
+:root{--g:#11131A;--k:#F5F2EA;--p:#FF3B5C;--y:#FFC93C;--n:#1A1D27;--l:#3A4054;--t:#B9B6AD}
+.slide{background-color:var(--g);color:var(--k);font-family:'Liberation Sans',sans-serif;font-weight:700}
+.dots{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:radial-gradient(circle,#2B2F3D 2.5px,transparent 3px);background-size:54px 54px;background-position:27px 27px}
+.abs{position:absolute}
+.wm{position:absolute;left:72px;top:68px;margin:0;font:700 28px/36px 'DejaVu Sans Mono',monospace;display:flex;align-items:center;gap:14px}
+.wm i{width:18px;height:18px;background:var(--y);display:block}
+.no{position:absolute;right:72px;top:68px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;color:var(--t)}
+.src{position:absolute;left:72px;bottom:72px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;color:var(--t);white-space:nowrap}
+h1,h2{margin:0;font-weight:700;letter-spacing:-.5px}
+.j{font-size:96px;line-height:104px;text-wrap:balance}
+.ns{margin:0;font:700 40px/52px 'Liberation Sans',sans-serif;text-wrap:balance}
+.ib{margin:0;font:400 32px/48px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.y{color:var(--y)}
+.pk{color:var(--p)}
+.nw{white-space:nowrap}
+.node{position:absolute;background:var(--n);border:3px solid var(--l);border-radius:22px;overflow:hidden}
+.kop{height:46px;background:var(--p);display:flex;align-items:center;padding:0 18px}
+.kop.y{background:var(--y)}
+.pn{width:24px;height:24px;display:block}
+.chip{background:var(--g);color:var(--y);border-radius:6px;padding:0 12px;margin:0 -2px}
+.lc{background:var(--y);color:var(--g);border-radius:14px;padding:0 18px}
+.kartu{position:absolute;top:640px;width:450px;height:360px;background:var(--n);border:4px solid var(--l);border-radius:22px;box-sizing:border-box;overflow:hidden}
+.lab{position:absolute;top:1030px;width:450px;margin:0;font:700 40px/52px 'Liberation Sans',sans-serif;text-wrap:balance}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="pin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="#FFC93C" stroke="#11131A" stroke-width="4"/></symbol>
+<g id="kubus"><polygon fill="#FF3B5C" points="-43.3,-25 0,0 0,50 -43.3,25"/><polygon fill="#FF3B5C" points="43.3,-25 43.3,25 0,50 0,0"/><path stroke="#11131A" stroke-width="2.4" fill="none" d="M-43.3 -25L0 0L43.3 -25M0 0V50"/><polygon points="0,-46 34.64,-26 0,-6 -34.64,-26" fill="none" stroke="#11131A" stroke-width="10.5" stroke-linejoin="bevel"/><polygon points="0,-46 34.64,-26 0,-6 -34.64,-26" fill="none" stroke="#FFC93C" stroke-width="6" stroke-linejoin="bevel"/><rect x="-5" y="-51" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/><rect x="29.64" y="-31" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/><rect x="-5" y="-11" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/><rect x="-39.64" y="-31" width="10" height="10" fill="#FFC93C" stroke="#11131A" stroke-width="2"/></g>
+<g id="lockup"><use href="#kubus" transform="translate(75 78) scale(1.2)"/><g transform="translate(168 25)"><g fill="none" stroke-width="18" stroke-linejoin="miter" stroke-linecap="butt"><path stroke="#F5F2EA" transform="translate(0 0)" d="M9 0V100"/><path stroke="#F5F2EA" transform="translate(32 0)" d="M9 39H45V91H9V65H45"/><path stroke="#F5F2EA" transform="translate(106 0)" d="M21 0V91H50M0 39H44"/><path stroke="#F5F2EA" transform="translate(170 0)" d="M9 65H51V39H9V91H51"/><path stroke="#FFC93C" transform="translate(250 0)" d="M6.00 9.00L33.00 9.00L45.00 21.00L45.00 38.00L33.00 50.00L45.00 62.00L45.00 79.00L33.00 91.00L6.00 91.00M20.00 50.00L33.00 50.00"/><path stroke="#FFC93C" transform="translate(318 0)" d="M21.00 9.00L33.00 9.00L45.00 21.00L45.00 79.00L33.00 91.00L21.00 91.00L9.00 79.00L9.00 21.00Z"/></g></g></g>
+<!-- ikon topeng (mengelabui) -->
+<g id="topeng" fill="none" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path stroke="currentColor" d="M-56 -36C-24 -48 24 -48 56 -36C60 14 36 52 0 56C-36 52 -60 14 -56 -36Z"/><path style="fill:var(--ac);stroke:none" d="M-38 -10Q-24 -24 -10 -10Q-24 2 -38 -10ZM10 -10Q24 -24 38 -10Q24 2 10 -10Z"/><path stroke="currentColor" d="M-20 24Q0 38 20 24"/></g>
+<!-- ikon ledakan (bertarung) -->
+<g id="ledak" fill="none" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><polygon stroke="currentColor" points="0,-56 14,-22 50,-31 29,-1 60,18 22,23 24,55 0,30 -24,55 -22,23 -60,18 -29,-1 -50,-31 -14,-22"/><circle r="9" fill="var(--ac)" stroke="none" cy="2"/></g>
+<!-- ikon sembunyi: dinding + titik di baliknya -->
+<g id="sembunyi" fill="none" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><rect x="-60" y="-12" width="120" height="30" rx="6" stroke="currentColor"/><circle cx="0" cy="-46" r="16" style="fill:var(--ac);stroke:none"/><path stroke="currentColor" d="M-60 52H60" stroke-dasharray="2 20"/></g>
+</defs></svg>
+
+<!-- ============ SLIDE 1: COVER ============ -->
+<section class="slide" id="s1">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <!-- PLACEHOLDER: denah level dari atas; penjaga pink, kerucut pandang besar, agen kuning, tanda seru; buatan sendiri -->
+ <svg class="abs" data-placeholder="denah-ketahuan" style="left:0;top:120px" width="1080" height="530" viewBox="0 0 1080 530" aria-hidden="true">
+  <defs>
+   <linearGradient id="kerucut" gradientUnits="userSpaceOnUse" x1="820" y1="170" x2="100" y2="280"><stop offset="0" stop-color="#FF3B5C" stop-opacity=".7"/><stop offset="1" stop-color="#FF3B5C" stop-opacity=".1"/></linearGradient>
+  </defs>
+  <polygon points="820,170 40,40 130,520" fill="url(#kerucut)"/>
+  <path d="M820 170L40 40L130 520Z" stroke="#FF3B5C" stroke-width="4" stroke-dasharray="14 10" stroke-linejoin="round" fill="none"/>
+  <circle cx="820" cy="170" r="50" fill="#FF3B5C" stroke="#11131A" stroke-width="6"/>
+  <circle cx="820" cy="170" r="17" fill="#11131A"/>
+  <rect x="372" y="222" width="56" height="56" rx="10" fill="#FFC93C" stroke="#11131A" stroke-width="6"/>
+  <polygon points="400,118 446,204 354,204" fill="#FFC93C" stroke="#11131A" stroke-width="8" stroke-linejoin="round"/>
+  <rect x="394" y="142" width="12" height="34" rx="5" fill="#11131A"/><circle cx="400" cy="190" r="6" fill="#11131A"/>
+ </svg>
+ <div class="abs" style="left:72px;top:670px;width:936px"><h1 class="j" style="margin:0">Ketahuan musuh, kamu <span class="y">belum kalah</span></h1>
+ <p class="ns" style="margin:24px 0 0">Kata developernya, begini 007 First Light bikin kamu bisa balik sembunyi.</p></div>
+ <svg class="abs" style="left:72px;top:1170px" width="373" height="100" viewBox="0 0 560 150" aria-hidden="true"><use href="#lockup"/></svg>
+ <p class="no" data-kecil>1/6</p>
+</section>
+
+<!-- ============ SLIDE 2: FAKTA (jalur buntu di pintu terkunci) ============ -->
+<section class="slide" id="s2">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Di HITMAN, masuk mode tempur sama saja <span class="pk">gagal</span></h1>
+ <p class="ib abs" style="left:72px;top:500px;width:936px;text-align:left;text-wrap:wrap">Itu kata <span class="chip" style="white-space:nowrap;padding:0 6px;margin:0 -2px">Laurine&nbsp;Deschamps</span> dari IO Interactive. Mode tempur: saat kamu harus bertarung langsung.</p>
+ <!-- PLACEHOLDER: garis jalur krem dari titik mulai menuju pintu terkunci di zona pink; buatan sendiri -->
+ <svg class="abs" data-placeholder="pintu-terkunci" style="left:0;top:560px" width="1080" height="520" viewBox="0 0 1080 520" aria-hidden="true">
+  <rect x="72" y="100" width="936" height="380" rx="22" fill="#1A1D27" stroke="#3A4054" stroke-width="4"/>
+  <rect x="610" y="100" width="398" height="380" rx="22" fill="#FF3B5C" opacity=".22"/>
+  <path d="M610 100V480" stroke="#FF3B5C" stroke-width="5" stroke-dasharray="14 10"/>
+  <circle cx="160" cy="290" r="30" fill="none" stroke="#F5F2EA" stroke-width="10"/>
+  <path d="M220 290H540M498 252L540 290L498 328" fill="none" stroke="#F5F2EA" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="720" y="150" width="170" height="280" rx="12" fill="#11131A" stroke="#F5F2EA" stroke-width="10"/>
+  <circle cx="860" cy="290" r="9" fill="#F5F2EA"/>
+  <path d="M770 300V276A35 35 0 0 1 840 276V300" fill="none" stroke="#FF3B5C" stroke-width="12" stroke-linecap="round"/>
+  <rect x="756" y="298" width="98" height="76" rx="12" fill="#FF3B5C" stroke="#11131A" stroke-width="6"/>
+  <circle cx="805" cy="330" r="9" fill="#11131A"/>
+ </svg>
+ <p class="src" data-sumber data-kecil>Wccftech, 30 Apr 2026</p>
+ <p class="no" data-kecil>2/6</p>
+</section>
+
+<!-- ============ SLIDE 3: DEFINISI ============ -->
+<section class="slide" id="s3" style="background-color:#FFC93C;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Tim 007 First Light gak mau stealth terasa <span class="chip nw" style="margin:0">lambat</span></h1>
+ <p class="ns abs" style="left:72px;top:500px;width:936px;text-wrap:pretty">Stealth itu main sembunyi-sembunyi. Makanya prinsip mereka: ketahuan seharusnya gak berarti game selesai.</p>
+ <!-- PLACEHOLDER: panel gelap; penjaga, pandangan terhenti di dinding, agen kuning di baliknya; buatan sendiri -->
+ <div class="abs" data-placeholder="dinding-sembunyi" style="left:72px;top:760px;width:936px;height:420px;background:#11131A;border-radius:22px;overflow:hidden">
+  <svg viewBox="0 0 936 420" width="936" height="420" style="display:block" aria-hidden="true">
+   <defs><linearGradient id="k3" gradientUnits="userSpaceOnUse" x1="120" y1="120" x2="520" y2="120"><stop offset="0" stop-color="#FF3B5C" stop-opacity=".5"/><stop offset="1" stop-color="#FF3B5C" stop-opacity=".05"/></linearGradient></defs>
+   <polygon points="140,160 520,50 520,270" fill="url(#k3)"/>
+   <rect x="520" y="40" width="40" height="240" rx="8" fill="#1A1D27" stroke="#F5F2EA" stroke-width="6"/>
+   <path d="M580 160H850" stroke="#FFC93C" stroke-width="8" stroke-linecap="round" stroke-dasharray="2 20"/>
+   <circle cx="140" cy="160" r="40" fill="#FF3B5C" stroke="#11131A" stroke-width="6"/><circle cx="140" cy="160" r="14" fill="#11131A"/>
+   <rect x="620" y="132" width="56" height="56" rx="10" fill="#FFC93C" stroke="#11131A" stroke-width="6"/>
+  </svg></div>
+ <p class="src" data-sumber data-kecil style="color:#11131A">Wccftech, 30 Apr 2026</p>
+ <p class="no" data-kecil style="color:#11131A">3/6</p>
+</section>
+
+<!-- ============ SLIDE 4: POIN VISUAL (dua kartu ikon bergaya sama; label = kalimat naskah dipecah) ============ -->
+<section class="slide" id="s4">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Dua cara utama untuk lolos dari <span class="y">ketahuan</span></h1>
+ <!-- PLACEHOLDER: dua kartu ikon gaya sama; kiri topeng (mengelabui), kanan ledakan (bertarung); buatan sendiri -->
+ <div class="kartu" data-placeholder="kartu-topeng" style="left:72px">
+  <svg viewBox="0 0 442 352" width="442" height="352" style="display:block" aria-hidden="true"><use href="#topeng" transform="translate(221 176) scale(2.3)" style="color:#F5F2EA;--ac:#FFC93C"/></svg></div>
+ <div class="kartu" data-placeholder="kartu-ledak" style="left:558px">
+  <svg viewBox="0 0 442 352" width="442" height="352" style="display:block" aria-hidden="true"><use href="#ledak" transform="translate(221 176) scale(2.3)" style="color:#F5F2EA;--ac:#FF3B5C"/></svg></div>
+ <p class="lab" style="left:72px">Kamu bisa mengelabui musuh <span class="y">(bluffing)</span></p>
+ <p class="lab" style="left:558px">atau langsung <span class="pk">bertarung.</span></p>
+ <p class="src" data-sumber data-kecil>Wccftech, 30 Apr 2026</p>
+ <p class="no" data-kecil>4/6</p>
+</section>
+
+<!-- ============ SLIDE 5: BANDING ============ -->
+<section class="slide" id="s5">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Gadget stealth <span class="pk">vs</span> gadget tempur</h1>
+ <div class="node" data-placeholder="node-stealth" style="left:72px;top:400px;width:450px;height:500px"><div class="kop y"><svg class="pn"><use href="#pin"/></svg></div>
+  <svg viewBox="0 0 444 230" width="444" height="230" style="display:block" aria-hidden="true">
+   <rect x="102" y="62" width="240" height="110" rx="20" fill="#11131A" stroke="#F5F2EA" stroke-width="8"/>
+   <circle cx="222" cy="117" r="30" fill="none" stroke="#FFC93C" stroke-width="8"/><circle cx="222" cy="117" r="10" fill="#FFC93C"/>
+   <path d="M90 190L354 44" stroke="#FF3B5C" stroke-width="12" stroke-linecap="round"/>
+  </svg>
+  <p class="ib" style="margin:0;padding:0 40px 0 28px;text-wrap:balance">Stealth: retas gadget untuk mematikan kamera atau melewati penjaga.</p></div>
+ <div class="node" data-placeholder="node-tempur" style="left:558px;top:400px;width:450px;height:500px"><div class="kop"><svg class="pn"><use href="#pin"/></svg></div>
+  <svg viewBox="0 0 444 230" width="444" height="230" style="display:block" aria-hidden="true">
+   <polygon points="222,28 246,86 306,70 270,120 322,152 258,160 262,214 222,172 182,214 186,160 122,152 174,120 138,70 198,86" fill="#FF3B5C" stroke="#11131A" stroke-width="6" stroke-linejoin="round"/>
+   <circle cx="222" cy="122" r="28" fill="#FFC93C" stroke="#11131A" stroke-width="6"/>
+  </svg>
+  <p class="ib" style="margin:0;padding:0 40px 0 28px;text-wrap:balance">Tempur: flash mine dan gadget tempur lain untuk langsung menjatuhkan musuh.</p></div>
+ <svg class="abs" style="left:0;top:900px" width="1080" height="100" viewBox="0 0 1080 100" aria-hidden="true">
+  <path d="M297 0V40Q297 60 317 60H540M783 0V40Q783 60 763 60H540M540 60V100" fill="none" stroke="#FFC93C" stroke-width="6" stroke-linecap="round"/>
+ </svg>
+ <p class="ns abs" style="left:245px;top:1000px;width:590px;text-align:center"><span class="lc" style="display:block;padding:6px 18px">Ada gadget untuk dua gaya</span></p>
+ <p class="src" data-sumber data-kecil>Wccftech, 30 Apr 2026</p>
+ <p class="no" data-kecil>5/6</p>
+</section>
+
+<!-- ============ SLIDE 6: PENUTUP (gelap penuh; node sembunyi + kabel panah ke centang; lockup besar) ============ -->
+<section class="slide" id="s6">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <div class="abs" style="left:72px;top:150px;width:936px"><h1 class="j" style="margin:0">Kata developernya, kalau musuh <span class="y">cepat dikalahkan</span>, kamu bisa balik ke stealth.</h1>
+ <p class="ns" style="margin:32px 0 0;color:#FFC93C;text-wrap:pretty">Waktu ketahuan di game stealth, kamu biasanya ulang dari checkpoint atau lanjut bertarung?</p></div>
+ <!-- PLACEHOLDER: node tanda sembunyi, kabel kuning berpanah ke centang kuning; buatan sendiri -->
+ <div class="node" data-placeholder="node-sembunyi" style="left:72px;top:800px;width:300px;height:170px"><div class="kop y"><svg class="pn"><use href="#pin"/></svg></div>
+  <svg viewBox="0 0 294 118" width="294" height="118" style="display:block" aria-hidden="true"><use href="#sembunyi" transform="translate(147 62) scale(.8)" style="color:#F5F2EA;--ac:#FFC93C"/></svg></div>
+ <svg class="abs" data-placeholder="kabel-centang" style="left:0;top:800px" width="1080" height="170" viewBox="0 0 1080 170" aria-hidden="true">
+  <path d="M900 108H420M456 78L416 108L456 138" fill="none" stroke="#FFC93C" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 0)"/>
+  <rect x="928" y="64" width="80" height="88" rx="14" fill="#1A1D27" stroke="#FFC93C" stroke-width="6"/>
+  <path d="M950 108L968 126L992 90" fill="none" stroke="#FFC93C" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+ </svg>
+ <svg class="abs" style="left:72px;top:1010px" width="640" height="171" viewBox="0 0 560 150" aria-hidden="true"><use href="#lockup"/></svg>
+ <p class="src" data-sumber data-kecil>Wccftech, 30 Apr 2026</p>
+ <p class="no" data-kecil>6/6</p>
+</section>
+</html>
