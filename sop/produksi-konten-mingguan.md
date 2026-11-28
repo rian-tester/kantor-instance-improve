@@ -15,6 +15,12 @@ baru bertanggal (CLAUDE.md: kerjaan berulang = 1 task per eksekusi).
 - **autoaja:** engagement, bukan jualan (tanpa harga/produk). Tips UMKM unik (sumber pembiayaan, ide usaha), program
   pemerintah (wajib bersumber), tips social media management, tips prompt. Jangan ulang topik 5 postingan terakhir.
   Ide usaha/niche ikut `brand/standar-ide-usaha.md`.
+- **Arah reels autoaja (owner 22/11):** reels kalkulator KUR (T-25) hari pertama: 83 view, 0 like, 0 komen, +1 follow. Tips
+  yang terbukti berguna tetap menghasilkan follower walau tanpa reaksi, jadi bikin lebih banyak yang sejenis. Dua jalur:
+  (1) kebiasaan, budaya, dan tips dagang dari budaya yang termasyhur sebagai pedagang, bukan cuma Tionghoa (owner 22/11: Tionghoa/Hokkien, Gujarati/Marwari India, Arab/Hadrami, Yahudi, Fenisia, Venesia/Genoa, Minang/Bugis/Jawa pesisir, Jepang Ōmi/Osaka, Armenia, Sogdia/jalur sutra, dst.; riset besar dulu, pilih yang paling kuat sumbernya); (2) tips populer tokoh bisnis
+  besar (mis. Warren Buffett, Jack Ma) yang dijahit khusus untuk UMKM Indonesia. Tetap bukan jualan, ada payoff yang bisa
+  dipakai hari itu. Wajib bersumber (kutipan tokoh dicek ke sumber asli; budaya dagang jangan generalisasi ke satu etnis,
+  tulis sebagai kebiasaan/pepatah yang tercatat). Jangan ngarang kutipan.
 - **late30:** rasio 1 konten mekanik game : 4+ konten "tips repo" (owner 17/11). Hook gaya kejutan, bukan proses teknis
   kering. Cadangan ide: `BANK-IDE.md`.
 - **Tips repo:** bahas repo GitHub populer untuk orang umum (baca README, buka terminal, `cd` + `npm install` sesuai README,

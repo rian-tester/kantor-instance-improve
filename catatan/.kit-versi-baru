@@ -1,2 +1,2 @@
-0.26.2
-Baru: jadwal posting Repliz sekarang jalan di PC. Di kantor yang dipasang di PC Windows, tombol Setujui & jadwalkan sekarang nyala, dan kamu bisa menjadwalkan posting sampai 6 hari ke depan. Gambar dan video yang kamu setujui dititip sementara ke penyimpanan Lembur, jadi Repliz tetap bisa mengambilnya pas jam tayang walaupun PC kamu udah dimatiin. Titipannya dihapus otomatis setelah tayang. Kantor di VPS tidak berubah, dan berkas dashboard yang pernah kamu ubah tidak ditimpa. Daftar lengkapnya ada di dashboard, Pengaturan, Akun & bantuan, Riwayat versi.
+0.26.4
+Diperbaiki: tim kantor otomatis (detak) gak lagi gagal nulis berkas di Claude Code versi baru (2.1.325 ke atas). Laporan pagi dan malam serta task otomatis jalan lagi, dan folder yang dikunci tetap terkunci. Gak ada yang perlu kamu ubah.

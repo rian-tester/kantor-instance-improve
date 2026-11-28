@@ -1,11 +1,12 @@
-# Performa sosmed (diambil Sab, 21 Nov, 06.06 WIB, dari Repliz)
+# Performa sosmed (diambil Sab, 28 Nov, 06.06 WIB, dari Repliz)
 
 Angka asli dari Repliz, bukan perkiraan. Jangan dikarang kalau kosong. "dari kantor" = rencana di sosmed/terbit/.
 
 ## Akun
 
-- Instagram @late30_studio: followersCount 94, followingCount 390, accountsEngaged 43, comments 0, likes 25, reach 1.021, saves 22, shares 7, totalInteractions 62, views 1.162
-- Instagram @autoaja.agency: followersCount 92, followingCount 440, accountsEngaged 2, comments 0, likes 7, reach 8, saves 0, shares 0, totalInteractions 7, views 79
+- Threads @fitransyahrusman: likes 136, followersCount 4, views 14.330, clicks 60
+- Instagram @late30_studio: followersCount 94, followingCount 392, accountsEngaged 49, comments 0, likes 29, reach 1.229, saves 26, shares 7, totalInteractions 70, views 1.413
+- Instagram @autoaja.agency: followersCount 95, followingCount 442, accountsEngaged 13, comments 0, likes 12, reach 360, saves 6, shares 0, totalInteractions 18, views 476
 
 ## Postingan (urut dari yang paling banyak ditonton)
 

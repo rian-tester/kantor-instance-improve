@@ -1,3 +1,26 @@
+- 28/11 detak sari (08.00): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; dua task T-34 nunggu-kamu (gak disentuh), T-32 antre. Tanpa notif.
+- 27/11 jadi sari: owner minta riset late30 (repo "tanpa mikir" + footage YouTube, mekanik GTA). T-34 dibuat, riset di hasil/riset-T-34-repo-youtube-dan-mekanik-gta-20261127.md (godogen, OpenGame, game-creator; mekanik GTA wanted berbasis saksi). Nunggu owner pilih konten + unduh footage manual (YouTube blok server). Belum: produksi, cek LICENSE.
+- 27/11 detak sari (08.40): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru (dua titipan builder soal T-26 cuma info); T-33 nunggu-kamu (belum dijawab, gak disentuh), T-32 antre (gak disentuh). Tanpa notif.
+- 23/11 detak sari (08.20): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru (dua titipan builder soal T-26 cuma info); T-33 nunggu-kamu (belum dijawab, gak disentuh), T-32 antre. Tanpa notif.
+- 23/11 detak sari (08.00): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru (dua titipan builder soal T-26 cuma info); T-33 nunggu-kamu (belum dijawab, gak disentuh), T-32 antre. Tanpa notif.
+- 23/11 detak sari (07.40): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru (dua titipan builder soal T-26 cuma info); T-33 nunggu-kamu (belum dijawab, gak disentuh), T-32 antre. Tanpa notif.
+- 23/11 detak sari (06.40): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru (dua titipan builder soal T-26 cuma info); T-33 nunggu-kamu (belum dijawab, gak disentuh), T-32 antre. Tanpa notif.
+- 23/11 detak sari (03.40): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; T-33 nunggu-kamu (belum dijawab, gak disentuh), T-32 antre. Tanpa notif.
+- 23/11 detak sari (03.00): baca riset T-33 (hasil/riset-T-33-budaya-dagang-tokoh-20261122.md), nilai, isi "Keputusan kamu" (pilih reels pertama + riset budaya lanjutan), status nunggu-kamu. Notif ditahan jam senyap, terkirim 07.00. Belum: produksi (nunggu owner).
+- 27/11 jadi sari: rapihin. Repliz: semua rencana s/d Jum 27/11 Tayang (v lama T-26/T-29 Dibatalin), Sab 28/11 cuci helm Terjadwal. Kalender hasil/rencana-konten-20261120-sampai-20261127.md diupdate (T-28, T-29 tayang). T-33 riset (hasil/riset-T-33-budaya-dagang-tokoh-20261122.md) nunggu-kamu 2 keputusan. Slot reels autoaja berikutnya: Sen 30/11 T-32 Martha Tilaar (antre); arah baru belum dipasang, nunggu jawaban owner slot (rekomendasi Jum 4/12).
+- 22/11 jadi sari: owner kasih feedback reels kalkulator KUR (hari 1: 83 view, 0 like/komen, +1 follow): tips berguna tetap narik follower. Arah autoaja reels: tips dagang Tionghoa tempo dulu + tips tokoh bisnis (Buffett, Jack Ma) versi UMKM. Dicatat di sop/produksi-konten-mingguan.md, BANK-IDE.md, memori. Belum ada task konten baru, nunggu owner minta.
+- 22/11 detak sari (08.00): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; T-32 antre (gak disentuh). Tanpa notif.
+- 22/11 detak sari (07.40): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; T-32 antre (gak disentuh). Tanpa notif.
+- 22/11 detak sari (07.20): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; T-32 antre (gak disentuh). Tanpa notif.
+- 22/11 detak sari (06.20): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru (dua titipan builder soal alat video cuma info, T-26 beres); T-32 antre. brand/rangkum-revisi.md belum ada, belum ada cek untuk dirangkum. Tanpa notif.
+- 22/11 detak sari (06.00): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; T-32 antre. Tanpa notif.
+- 22/11 detak sari (05.00): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; T-32 antre. Tanpa notif.
+- 22/11 detak sari (04.40): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; T-32 antre. Tanpa notif.
+- 22/11 detak sari (04.20): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; T-32 antre. Tanpa notif.
+- 22/11 detak sari (04.00): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; T-32 antre. Tanpa notif.
+- 22/11 detak sari (03.40): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; T-32 antre. Tanpa notif.
+- 22/11 detak sari (03.20): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; T-32 antre. brand/rangkum-revisi.md belum ada, cek rangkum-revisi dilewat. Tanpa notif.
+- 22/11 detak sari (03.00): gak ada kerjaan. Tidak ada jawaban owner; semua task beres kecuali T-32 antre (gak dikerjain). Dua titipan builder soal alat video (T-26, info saja) masih di kotak masuk, gak perlu aksi. Tanpa notif.
 - 21/11 detak sari (11.35): titipan owner T-29 v3 terjadwal 27/11 19.00 dicek di repliz rencana, dipindah ke selesai. v2 (20261127-late30-gta6-fix-house-reels) masih terjadwal di slot sama = dobel; owner dinotif buat batalin v2. T-32 antre.
 - 21/11 jadi sari: owner titip rencana autoaja reels "Mengenang Martha Tilaar" (quote "Semua harus mulai dari diri kita"). Dimasukin slot kosong Sen 30/11 sebagai T-32 (antre) + baris di hasil/rencana-konten-20261120-sampai-20261127.md. Belum dikerjain. Min 29/11 (late30) juga masih kosong.
 - 21/11 detak sari (07.20): gak ada kerjaan. Tidak ada jawaban owner/titipan baru; T-29 dipegang owner di chat terpisah, T-28 antre. Tanpa notif.
@@ -203,4 +226,47 @@
 - 21/11 detak sari (08.40): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; T-29 masih dipegang owner di chat terpisah, T-28 antre.
 - 21/11 detak sari (11.24): owner jawab T-28 disetujui & terjadwal 26/11 19.00 → T-28 beres, T-08 "Produksi terakhir" diisi.
 - 21/11 detak sari (10.47): titipan owner (T-29 disetujui & terjadwal 27/11 19.00) dicek di repliz rencana → T-29 beres, titipan dipindah ke selesai. T-28 masih antre.
+- 22/11 detak sari (05.20): gak ada kerjaan. Tidak ada jawaban owner; semua task beres, T-32 antre (gak disentuh). Dua titipan builder soal alat video (T-26) cuma info, task-nya sudah beres.
+- 22/11 detak sari (05.40): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; semua task beres, T-32 antre (gak disentuh).
+- 22/11 detak sari (06.40): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; semua task beres, T-32 antre (gak disentuh).
+- 22/11 detak sari (07.00): bikin hasil/laporan-2026-11-22-pagi.md + notif. Tidak ada jawaban owner; T-32 antre (gak disentuh).
+- 22/11 detak sari (08.20): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; semua task beres, T-32 antre (gak disentuh).
+- 22/11 detak sari (08.40): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; semua task beres, T-32 antre (gak disentuh).
+- 23/11 detak sari (03.20): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; T-33 nunggu-kamu (belum dijawab, gak disentuh), T-32 antre (gak disentuh).
+- 23/11 detak sari (04.00): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; T-33 nunggu-kamu (belum dijawab, gak disentuh), T-32 antre (gak disentuh).
 - 20/11 jadi sari (`produksi T-29`): reels late30 GTA VI fix-up-house diproduksi penuh (naskah beku Satpam putaran 3, VO ElevenLabs 46,9 dtk, Remotion ReelsT29, Pemeriksa video putaran 2 lolos dengan catatan). Hasil: hasil/video-T-29-20261127-v3.mp4 (terbaru), v2 yang disetujui owner dan terjadwal 27/11 19.00. Catatan: klip adegan 2 awalnya salah (3,0-7,5 = adegan bar), diganti 13,2-17,7. Belum: audio didengar owner, v3 belum dijadwalkan (butuh owner batalkan jadwal lama), isi Produksi terakhir T-08, notif. Aku sempat pakai `;` di satu perintah, jangan diulang.
+- 23/11 detak sari (04.20): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru (dua titipan builder soal T-26 cuma info); T-33 nunggu-kamu (belum dijawab, gak disentuh), T-32 antre (gak disentuh).
+- 23/11 detak sari (04.40): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; T-33 nunggu-kamu (belum dijawab, gak disentuh), T-32 antre (gak disentuh).
+- 23/11 detak sari (05.00): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru (dua titipan builder soal T-26 cuma info); T-33 nunggu-kamu (belum dijawab, gak disentuh), T-32 antre (gak disentuh).
+- 23/11 detak sari (05.20): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru (dua titipan builder soal T-26 cuma info); T-33 nunggu-kamu (belum dijawab, gak disentuh), T-32 antre (gak disentuh).
+- 23/11 detak sari (05.40): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; T-33 nunggu-kamu (belum dijawab, gak disentuh), T-32 antre (gak disentuh).
+- 23/11 detak sari (06.00): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru (dua titipan builder soal T-26 cuma info); T-33 nunggu-kamu (belum dijawab, gak disentuh), T-32 antre (gak disentuh).
+- 23/11 detak sari (06.20): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru (dua titipan builder soal T-26 cuma info); T-33 nunggu-kamu (belum dijawab, gak disentuh), T-32 antre (gak disentuh).
+- 23/11 detak sari (07.00): bikin hasil/laporan-2026-11-23-pagi.md + notif. Tidak ada jawaban owner; T-33 nunggu-kamu (gak disentuh), T-32 antre (gak disentuh).
+- 23/11 detak sari (07.20): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru (dua titipan builder soal T-26 cuma info); T-33 nunggu-kamu (belum dijawab, gak disentuh), T-32 antre (gak disentuh).
+- 27/11 detak sari (06.00): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru (dua titipan builder soal T-26 cuma info); T-33 nunggu-kamu (belum dijawab, gak disentuh), T-32 antre (gak disentuh). Tanpa notif.
+- 23/11 detak sari (08.40): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru (dua titipan builder soal T-26 cuma info); T-33 nunggu-kamu (belum dijawab, gak disentuh), T-32 antre (gak disentuh). Tanpa notif.
+- 27/11 detak sari (06.20): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; T-33 nunggu-kamu (belum dijawab), T-32 antre (gak disentuh). Jumat: brand/rangkum-revisi.md & skill rangkum-revisi belum ada, cek mingguan dilewati (minta Builder siapin kalau owner mau). Tanpa notif.
+- 27/11 detak sari (06.40): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; T-33 nunggu-kamu (belum dijawab), T-32 antre (gak disentuh). Tanpa notif.
+- 27/11 detak sari (07.00): bikin hasil/laporan-2026-11-27-pagi.md + notif. Tidak ada jawaban owner, tidak ada titipan baru; T-33 nunggu-kamu (gak disentuh), T-32 antre (gak disentuh).
+- 27/11 detak sari (07.40): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; T-33 nunggu-kamu (belum dijawab), T-32 antre (gak disentuh). Tanpa notif.
+- 27/11 detak sari (07.20): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru (dua titipan builder soal T-26 cuma info); T-33 nunggu-kamu (belum dijawab), T-32 antre (gak disentuh). Tanpa notif.
+- 27/11 detak sari (08.00): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru (dua titipan builder soal T-26 cuma info); T-33 nunggu-kamu (belum dijawab), T-32 antre (gak disentuh). Tanpa notif.
+- 27/11 detak sari (08.20): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru (dua titipan builder soal T-26 cuma info); T-33 nunggu-kamu (belum dijawab), T-32 antre (gak disentuh). Tanpa notif.
+- 28/11 detak sari (03.00): T-34 (CT) langkah berikut = VO fal (biaya) + foto CT belum ada, jadi status nunggu-kamu, 2 pertanyaan ditulis. Notif ditahan jam senyap, kirim 07.00.
+- 28/11 detak sari (03.20): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; dua task T-34 nunggu-kamu (belum dijawab, gak disentuh), T-32 antre. Tanpa notif.
+- 28/11 detak sari (03.40): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru (dua titipan builder soal T-26 cuma info); dua task T-34 nunggu-kamu (gak disentuh), T-32 antre. Tanpa notif.
+- 28/11 detak sari (04.00): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; dua task T-34 nunggu-kamu (belum dijawab, gak disentuh), T-32 antre. Tanpa notif.
+- 28/11 detak sari (04.20): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; dua task T-34 nunggu-kamu (belum dijawab, gak disentuh), T-32 antre. Tanpa notif.
+- 28/11 detak sari (04.40): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru (dua titipan builder soal T-26 cuma info); dua task T-34 nunggu-kamu (gak disentuh), T-32 antre. Tanpa notif.
+- 28/11 detak sari (05.00): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru (dua titipan builder soal T-26 cuma info); dua task T-34 nunggu-kamu (gak disentuh), T-32 antre. Tanpa notif.
+- 28/11 detak sari (05.40): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; dua task T-34 nunggu-kamu (gak disentuh), T-32 antre. Tanpa notif.
+- 28/11 detak sari (05.20): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru (dua titipan builder soal T-26 cuma info); dua task T-34 nunggu-kamu (belum dijawab, gak disentuh), T-32 antre. Tanpa notif.
+- 28/11 detak sari (06.00): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; dua task T-34 nunggu-kamu (gak disentuh), T-32 antre. Tanpa notif.
+- 28/11 detak sari (06.20): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; dua task T-34 nunggu-kamu (gak disentuh), T-32 antre. Tanpa notif.
+- 28/11 detak sari (06.40): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; dua task T-34 nunggu-kamu (gak disentuh), T-32 antre. Tanpa notif.
+- 28/11 detak sari (07.00): bikin hasil/laporan-2026-11-28-pagi.md (4 keputusan nunggu owner di dua task T-34), notif laporan pagi terkirim. Tidak ada jawaban owner baru.
+- 28/11 detak sari (07.20): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru (dua titipan builder soal T-26 cuma info); dua task T-34 nunggu-kamu (gak disentuh), T-32 antre. Tanpa notif.
+- 28/11 detak sari (07.40): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; dua task T-34 nunggu-kamu (gak disentuh), T-32 antre. Tanpa notif.
+- 28/11 detak sari (08.20): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru; dua task T-34 nunggu-kamu (gak disentuh), T-32 antre. Tanpa notif.
+- 28/11 detak sari (08.40): gak ada kerjaan. Tidak ada jawaban owner, tidak ada titipan baru (dua titipan builder soal T-26 cuma info); dua task T-34 nunggu-kamu (gak disentuh), T-32 antre. Tanpa notif.

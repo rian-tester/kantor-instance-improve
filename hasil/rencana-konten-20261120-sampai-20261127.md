@@ -11,8 +11,8 @@ Aturan: akun gantian tiap hari; tiap akun gantian carousel dan reels. Status dar
 | Sen 23/11 | late30 | **reels** | blender-mcp (AI bikin scene 3D) | T-26 | terjadwal 19.00 (render v3, kredit @ahujasid95; jadwal lama dibatalkan), beres ✅ |
 | Sel 24/11 | autoaja | carousel | NIB gratis atau bayar | T-24 | terjadwal 19.00, beres |
 | Rab 25/11 | late30 | carousel | Tips repo Phaser | T-27 | terjadwal 19.00, beres |
-| Kam 26/11 | autoaja | **reels** | harga jual UMKM, tips penting yang jarang diketahui (keputusan owner 20/11; sudut belum dipilih) | T-28 | `antre` |
-| Jum 27/11 | late30 | **reels** | mekanik game GTA VI (keputusan owner 20/11; mekanik belum dipilih, owner sediakan video) | T-29 | `antre` |
+| Kam 26/11 | autoaja | **reels** | harga jual UMKM, tips penting yang jarang diketahui (keputusan owner 20/11; sudut dipilih: markup vs margin) | T-28 | tayang 26/11 19.00, beres ✅ |
+| Jum 27/11 | late30 | **reels** | mekanik game GTA VI (keputusan owner 20/11; mekanik: perbaiki rumah, v3) | T-29 | tayang 27/11 19.00 (v2 dibatalin), beres ✅ |
 | Sab 28/11 | autoaja | carousel | Ide usaha cuci helm | T-23 | terjadwal 19.00, task parkir |
 | Min 29/11 | late30 | carousel | (belum ada, slot kosong) | - | kosong |
 | Sen 30/11 | autoaja | **reels** | **Mengenang Martha Tilaar**: penghormatan atas prestasinya dari UMKM, quote "Semua harus mulai dari diri kita" (owner 21/11) | T-32 | `antre` |
