@@ -63,6 +63,7 @@ file lain.**
 ## Alat & perintah (biar owner gak dikit-dikit diminta izin)
 - Pakai alat kantor yang udah ada dulu: `node alat/…`, `npm run …`, dan perintah yang ditulis di skill. Alat itu udah
   diizinin, jadi gak muncul tombol izin di HP owner.
+- Foto/gambar/klip berlisensi terbuka (Wikimedia, Openverse, Internet Archive, GitHub): `node alat/ambil-gambar.mjs cari <kata>` lalu `ambil <url>`. Video YouTube dst: skill **media-downloader** (`node alat/media.mjs`). Bukan curl.
 - Ambil halaman web pakai WebFetch. Link produk pakai `node alat/produk.mjs baca <link>`. Jangan pakai `curl` atau
   `wget`, dua-duanya selalu minta izin owner.
 - Kerja di folder kantor. Jangan `cd` ke luar folder kantor di depan perintah (mis. `cd /tmp && …`), itu juga minta

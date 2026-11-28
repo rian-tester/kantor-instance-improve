@@ -2,7 +2,11 @@
 //   node alat/media.mjs cek
 //   node alat/media.mjs info <url>
 //   node alat/media.mjs unduh <url> [--audio] [--teks] [--tanpa-video]
-// Hasil masuk ke masuk/media/ dan dicatat di masuk/media/SUMBER.md. Cookies GAK dipakai (kalau YouTube minta login, lapor owner).
+// Hasil masuk ke masuk/media/ dan dicatat di masuk/media/SUMBER.md.
+// YouTube sering nolak IP server (dianggap bot). Dua jalan keluar yang diputuskan owner lewat setelan/unduh.json:
+//   {"proxy": "socks5://127.0.0.1:1080"}   lewat terowongan dari PC rumah owner (lihat Panduan Unduh Video, IP rumah gak diblok)
+//   {"pakai_cookies": true}                 cookies akun owner sendiri di .rahasia/youtube-cookies.txt (owner yang menaruh; gak pernah dicetak)
+// Tanpa keduanya, perilaku lama: gak ada proxy, gak ada cookies.
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
@@ -11,7 +15,13 @@ import { fileURLToPath } from 'node:url';
 const akar = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const bin = path.join(akar, 'bin', 'yt-dlp');
 const tujuan = path.join(akar, 'masuk', 'media');
-const dasar = ['--no-playlist', '--js-runtimes', 'node', '--no-cookies'];
+const baca = () => { try { return JSON.parse(fs.readFileSync(path.join(akar, 'setelan', 'unduh.json'), 'utf8')); } catch { return {}; } };
+const cfg = baca();
+const proxy = process.env.MEDIA_PROXY || cfg.proxy || '';
+const berkasCookies = path.join(akar, '.rahasia', 'youtube-cookies.txt');
+const pakaiCookies = cfg.pakai_cookies === true && fs.existsSync(berkasCookies);
+const dasar = ['--no-playlist', '--js-runtimes', 'node', ...(pakaiCookies ? ['--cookies', berkasCookies] : ['--no-cookies']),
+  ...(/^(socks5h?|https?):\/\/[\w.:@-]+$/.test(proxy) ? ['--proxy', proxy] : [])];
 const [, , perintah, url, ...opsi] = process.argv;
 
 const jalan = (args, opts = {}) => spawnSync(bin, [...dasar, ...args], { encoding: 'utf8', maxBuffer: 1 << 26, ...opts });
@@ -32,7 +42,8 @@ if (!urlSah(url)) tolak('Pakai: node alat/media.mjs info|unduh <url http(s)>');
 
 function galat(r) {
   const t = `${r.stderr}`;
-  if (/Sign in to confirm|not a bot/i.test(t)) tolak('YouTube minta login (anggap bot, IP server diblok). Cookies gak dipakai tanpa izin owner. Lapor ke owner: unduh manual, atau izinkan cookies.');
+  if (/Sign in to confirm|not a bot/i.test(t)) tolak('YouTube nganggap server ini bot (IP server diblok). Jangan coba ulang. Pilihannya ada di skill media-downloader: terowongan PC rumah (proxy), cookies izin owner, cari sumber lain (node alat/ambil-gambar.mjs cari), atau owner unduh manual lalu kirim lewat Drive.');
+  if (/Connection refused|Unable to connect to proxy|proxy/i.test(t) && dasar.includes('--proxy')) tolak('Proxy ' + proxy + ' gak nyambung. Terowongan dari PC owner mungkin belum nyala. Lapor ke owner, jangan coba tanpa proxy.');
   tolak(t.split('\n').filter((l) => /ERROR/.test(l)).join('\n') || t.slice(-400));
 }
 
