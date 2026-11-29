@@ -1,0 +1,32 @@
+{
+  "task": "T-38",
+  "pemeriksa": "pemeriksa-video",
+  "putaran": 1,
+  "diperiksa": ["video/src/T38.tsx", "video/naskah-T-38.json", "hasil/naskah-T-38-20261202-v2.md", "hasil/satpam-T-38-20261202-putaran2.md", "hasil/video-T-38-catatan.md", "hasil/video-T-38-f75.png", "hasil/video-T-38-f1290.png", "konten/fal/2026-11-28/suara-1795851469089-aa0ae58b644c.mp3.kata.json"],
+  "video_metadata_dari_caller": "hasil/video-T-38-20261202.mp4, 50,8 dtk, 1080x1920, 30fps, -14,31 LUFS, tidak diputar",
+  "cakupan": "kode + 2 frame (f75, f1290); video tidak diputar; ritme/transisi/gerak/audio belum dinilai",
+  "skor": {
+    "cerita": {"skor": 4, "alasan": "Alur hook-arti-batas-simulasi-geser jelas; dikurangi karena kartu tren tanpa kata tidak dijelaskan"},
+    "hook": {"skor": 4, "alasan": "Frame 0 kuat, tanpa logo, terbaca (f75); janji masih abstrak, risiko sudah dicatat Satpam"},
+    "ritme": {"skor": null, "alasan": "Belum diputar. Hitungan: hasil akhir S5 ±2 dtk penuh, S6 selesai ±0,2 dtk sebelum pan"},
+    "transisi": {"skor": null, "alasan": "Pan tidak dilihat"},
+    "kebaca_hp": {"skor": 4, "alasan": "Sementara: f75 dan f1290 terbaca, S2/S3/S4/S6 dari kode"},
+    "payoff": {"skor": null, "alasan": "Rencana memenuhi pengecualian animasi Remotion, mutu gerak aktual belum dinilai"},
+    "fakta": {"skor": 4, "alasan": "Hitungan, sumber, kredit, label benar; VO tahu vs caption tau"}
+  },
+  "masalah": [
+    {"berat": "sedang", "lokasi": "S5 f1215-1300", "temuan": "Rp300 ribu muncul 0,5 dtk sebelum VO; kotak Paling parah Rp500 ribu penuh hanya ±2 dtk (<3 dtk), tidak diucapkan VO", "perbaikan": "Tahan pan ke ±f1320, mulai Rp300 ribu pas VO (f1231), redupkan blok atas ke 0,45 saat uji kecil tumbuh"},
+    {"berat": "sedang", "lokasi": "S6 f1320-1392", "temuan": "Payoff 2,4 dtk, catatan selesai f1386, pan ke penutup f1392, nyaris tanpa tahan", "perbaikan": "Majukan waktu S6 ±12 frame supaya selesai ±f1370 dan tertahan >=1 dtk"},
+    {"berat": "sedang", "lokasi": "S3/S4/S6 kartu tren", "temuan": "Ikon panah naik tanpa kata, tidak ada di VO/layar naskah", "perbaikan": "Label pakai kata yang sudah ada (mis. di luar lingkaran) atau tarik jelas ke garis batas saat VO kamu paham"},
+    {"berat": "ringan", "lokasi": "f1290", "temuan": "Judul S6 tampil f1284 saat isi masih S5 sampai f1300", "perbaikan": "Tahan judul S6 sejalan pan bila pan ditunda"},
+    {"berat": "ringan", "lokasi": "S1 kredit foto", "temuan": "24 px redup, terkecil di video", "perbaikan": "28 px dan putih"},
+    {"berat": "ringan", "lokasi": "S1 f142-176", "temuan": "r=130 menyentuh lensa kanan, cincin emas r155 menyentuh dagu", "perbaikan": "r minimum 140, emas r160, cek f176"},
+    {"berat": "ringan", "lokasi": "pan S5-S6 f1300-1320", "temuan": "Kabel opasitas 0,8 melintas di belakang judul", "perbaikan": "Batas atas opasitas 0,45 atau sembunyikan di bawah judul; cek f1310"},
+    {"berat": "ringan", "lokasi": "S5 koral #FF7A66", "temuan": "Di luar palet (emas aksen tunggal); bar laba emas berubah koral", "perbaikan": "Putusan Sari/owner: terima dan catat di brand, atau ganti redup + garis putus emas"},
+    {"berat": "ringan", "lokasi": "VO penutup", "temuan": "VO tahu vs caption tau", "perbaikan": "Terima atau buat ulang suara dan ukur ulang durasi"},
+    {"berat": "info", "lokasi": "hook", "temuan": "Janji abstrak, standar-reels poin 1 minta angka konkret; putusan Sari", "perbaikan": "Catat risiko ke owner"}
+  ],
+  "frame_diminta": [115, 176, 310, 640, 1010, 1250, 1310, 1390],
+  "lolos": false,
+  "catatan": "Belum lolos: ritme, transisi, payoff belum dinilai dan ada 3 temuan sedang. Detail di hasil/pemeriksa-video-T-38-20261202.md. Putaran 1 dari 3."
+}

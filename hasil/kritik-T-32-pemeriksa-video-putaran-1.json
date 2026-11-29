@@ -1,0 +1,26 @@
+{
+  "task": "T-32",
+  "pemeriksa": "pemeriksa-video",
+  "putaran": 1,
+  "cakupan": "Kode video/src/T32.tsx, video/naskah-T-32.json, naskah beku, catatan Sutradara, Satpam putaran 1, dua frame (hasil/video-T-32-f45.png, hasil/video-T-32-f1380.png). hasil/video-T-32-20261130.mp4 tidak diputar (tanpa Bash), audio tidak didengar.",
+  "diperiksa": ["video/src/T32.tsx", "video/naskah-T-32.json", "hasil/naskah-T-32-20261130.md", "hasil/video-T-32-catatan.md", "hasil/satpam-T-32-20261130-putaran1.md", "hasil/video-T-32-f45.png", "hasil/video-T-32-f1380.png", "hasil/video-T-32-20261130.mp4 (hanya ada, metadata dari caller)"],
+  "skor": {
+    "cerita": {"skor": 4, "alasan": "Satu tokoh, garis waktu, pesan; hook dibayar zoom out denah ke pabrik; label bukan ucapan beliau."},
+    "hook": {"skor": 4, "alasan": "Hook 6 kata dari f0 tanpa logo, angka 4x6; f45 membuktikan."},
+    "ritme": {"skor": null, "alasan": "Belum dinilai: video tidak diputar. Dari kode S1 f90-125 dan S5 f1006-1063 mendekati diam."},
+    "transisi": {"skor": null, "alasan": "Belum dinilai: tidak ada frame transisi dilihat."},
+    "kebaca_hp": {"skor": 4, "alasan": "Sementara, baru f45 dan f1380; bersih, zona aman terjaga di kode."},
+    "payoff": {"skor": 4, "alasan": "Animasi buatan sendiri; pengecualian owner 28/11."},
+    "fakta": {"skor": 4, "alasan": "Teks cocok naskah beku, ilustrasi berlabel, kredit dan sumber tampil."}
+  },
+  "masalah": [
+    {"berat": "ringan", "lokasi": "S4 T32.tsx baris 240/248, f728-776", "temuan": "Botol berlabel 'Sariayu' tampil sebelum tag 'Ilustrasi, bukan fakta' (tag mulai t150).", "perbaikan": "Majukan tag S4 ke t100."},
+    {"berat": "ringan", "lokasi": "S7 ke S8, f1362-1390", "temuan": "Layar tenang kurang dari catatan: pena meluncur f1366-1386, kamera dan fade label mulai f1374, wordmark masuk f1383 menimpa label yang memudar.", "perbaikan": "Tahan pena, label, kamera sampai ~f1380, wordmark masuk >=f1390."},
+    {"berat": "ringan", "lokasi": "S7 f1380 (Pena)", "temuan": "Pena tersisa opasitas 0,2 setelah selesai menulis.", "perbaikan": "Opasitas pena 0 saat out=1."},
+    {"berat": "ringan", "lokasi": "S1 overlay y522", "temuan": "Blok nama/pendiri berakhir tepat di y522 tempat 'Sumber' mulai; belum dilihat di gambar.", "perbaikan": "Cek f230; turunkan sumber ke y540 bila rapat."},
+    {"berat": "ringan", "lokasi": "S1 f300-342", "temuan": "Puncak rambut diperkirakan ~3 px dari tepi crop pada zoom 1,38.", "perbaikan": "Cek f300; poros 20% atau zoom maks 1,34."}
+  ],
+  "frame_diminta_render": [130, 230, 300, 340, 400, 560, 740, 780, 838, 1000, 1100, 1245, 1330, 1355, 1480, 1520, "324-348", "461-485", "610-634", "858-882", "1045-1069", "1362-1398 tiap 6"],
+  "lolos": false,
+  "catatan": "Tertahan bukti (ritme, transisi, audio belum dinilai), tidak ada masalah berat. Tag @martha_tilaar dan @sariayu_mt belum ada di caption naskah.md. Satpam putaran 2 belum ada berkasnya."
+}

@@ -1,0 +1,811 @@
+{
+  "text": "Satu prompt lalu AI membangun game ini. Open Game itu repo, folder kode terbuka di GitHub, bintangnya tiga koma dua ribu. Pasang lewat terminal, jendela untuk mengetik perintah. Lima baris lalu Open Game siap. Versi kamu, prompt, deskripsi game yang kamu tulis. Agen, AI yang mengerjakan tugas sendiri, membangunnya. Syaratnya, node JS20 ke atas dan kunci API untuk model AI dari Open AI atau penyedia yang kompatibel. Tanda YOLO mengizinkan agen menjalankan perintah di komputermu. Jadi awasi dan coba di folder baru. Hajime Defense, game menara pertahanan bertema kucing. Satu dari enam demo dari satu prompt. Follow atau repost postingan ini biar yang lain tahu juga",
+  "language_code": "ind",
+  "language_probability": 1,
+  "words": [
+    {
+      "text": "Satu",
+      "start": 0.08,
+      "end": 0.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "prompt",
+      "start": 0.42,
+      "end": 0.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lalu",
+      "start": 0.98,
+      "end": 1.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "AI",
+      "start": 1.34,
+      "end": 1.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "membangun",
+      "start": 1.62,
+      "end": 2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "game",
+      "start": 2.06,
+      "end": 2.22,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini.",
+      "start": 2.28,
+      "end": 2.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Open",
+      "start": 2.9,
+      "end": 3.1,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Game",
+      "start": 3.16,
+      "end": 3.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "itu",
+      "start": 3.36,
+      "end": 3.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "repo,",
+      "start": 3.6,
+      "end": 3.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "folder",
+      "start": 4.22,
+      "end": 4.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kode",
+      "start": 4.56,
+      "end": 4.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "terbuka",
+      "start": 4.8,
+      "end": 5.18,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 5.22,
+      "end": 5.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "GitHub,",
+      "start": 5.32,
+      "end": 5.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bintangnya",
+      "start": 5.94,
+      "end": 6.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tiga",
+      "start": 6.4,
+      "end": 6.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "koma",
+      "start": 6.68,
+      "end": 6.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dua",
+      "start": 6.92,
+      "end": 7.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ribu.",
+      "start": 7.1,
+      "end": 7.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Pasang",
+      "start": 7.76,
+      "end": 8.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lewat",
+      "start": 8.06,
+      "end": 8.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "terminal,",
+      "start": 8.28,
+      "end": 8.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "jendela",
+      "start": 8.96,
+      "end": 9.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "untuk",
+      "start": 9.38,
+      "end": 9.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "mengetik",
+      "start": 9.58,
+      "end": 9.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "perintah.",
+      "start": 9.92,
+      "end": 10.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Lima",
+      "start": 10.7,
+      "end": 10.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "baris",
+      "start": 10.94,
+      "end": 11.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lalu",
+      "start": 11.54,
+      "end": 11.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Open",
+      "start": 11.82,
+      "end": 12.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Game",
+      "start": 12.08,
+      "end": 12.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "siap.",
+      "start": 12.32,
+      "end": 12.66,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Versi",
+      "start": 13,
+      "end": 13.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kamu,",
+      "start": 13.28,
+      "end": 13.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "prompt,",
+      "start": 13.76,
+      "end": 14.12,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "deskripsi",
+      "start": 14.36,
+      "end": 14.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "game",
+      "start": 14.86,
+      "end": 15.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 15.08,
+      "end": 15.18,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kamu",
+      "start": 15.22,
+      "end": 15.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tulis.",
+      "start": 15.42,
+      "end": 15.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Agen,",
+      "start": 16.2,
+      "end": 16.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "AI",
+      "start": 16.78,
+      "end": 17.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 17.14,
+      "end": 17.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "mengerjakan",
+      "start": 17.26,
+      "end": 17.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tugas",
+      "start": 17.78,
+      "end": 18.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sendiri,",
+      "start": 18.06,
+      "end": 18.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "membangunnya.",
+      "start": 18.66,
+      "end": 19.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Syaratnya,",
+      "start": 19.58,
+      "end": 20.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "node",
+      "start": 20.26,
+      "end": 20.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "JS20",
+      "start": 20.68,
+      "end": 21.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ke",
+      "start": 21.62,
+      "end": 21.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "atas",
+      "start": 21.78,
+      "end": 22.18,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dan",
+      "start": 22.38,
+      "end": 22.52,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kunci",
+      "start": 22.58,
+      "end": 22.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "API",
+      "start": 23.12,
+      "end": 23.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "untuk",
+      "start": 23.9,
+      "end": 24.1,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "model",
+      "start": 24.14,
+      "end": 24.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "AI",
+      "start": 24.48,
+      "end": 24.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dari",
+      "start": 24.82,
+      "end": 24.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Open",
+      "start": 25.06,
+      "end": 25.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "AI",
+      "start": 25.34,
+      "end": 25.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "atau",
+      "start": 25.9,
+      "end": 26.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "penyedia",
+      "start": 26.1,
+      "end": 26.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 26.58,
+      "end": 26.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kompatibel.",
+      "start": 26.74,
+      "end": 27.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Tanda",
+      "start": 27.66,
+      "end": 27.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "YOLO",
+      "start": 27.96,
+      "end": 28.22,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "mengizinkan",
+      "start": 28.28,
+      "end": 28.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "agen",
+      "start": 28.88,
+      "end": 29.14,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "menjalankan",
+      "start": 29.16,
+      "end": 29.66,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "perintah",
+      "start": 29.7,
+      "end": 30.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 30.12,
+      "end": 30.18,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "komputermu.",
+      "start": 30.22,
+      "end": 30.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Jadi",
+      "start": 31.12,
+      "end": 31.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "awasi",
+      "start": 31.36,
+      "end": 31.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dan",
+      "start": 31.96,
+      "end": 32.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "coba",
+      "start": 32.119,
+      "end": 32.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 32.36,
+      "end": 32.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "folder",
+      "start": 32.46,
+      "end": 32.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "baru.",
+      "start": 32.74,
+      "end": 33.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Hajime",
+      "start": 33.38,
+      "end": 33.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Defense,",
+      "start": 33.72,
+      "end": 34.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "game",
+      "start": 34.4,
+      "end": 34.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "menara",
+      "start": 34.6,
+      "end": 34.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pertahanan",
+      "start": 34.88,
+      "end": 35.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bertema",
+      "start": 35.4,
+      "end": 35.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kucing.",
+      "start": 35.76,
+      "end": 36.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Satu",
+      "start": 36.38,
+      "end": 36.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dari",
+      "start": 36.6,
+      "end": 36.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "enam",
+      "start": 36.8,
+      "end": 37,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "demo",
+      "start": 37.04,
+      "end": 37.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dari",
+      "start": 37.4,
+      "end": 37.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "satu",
+      "start": 37.58,
+      "end": 37.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "prompt.",
+      "start": 37.84,
+      "end": 38.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Follow",
+      "start": 38.52,
+      "end": 38.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "atau",
+      "start": 38.92,
+      "end": 39.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "repost",
+      "start": 39.12,
+      "end": 39.46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "postingan",
+      "start": 39.52,
+      "end": 39.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini",
+      "start": 39.96,
+      "end": 40.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "biar",
+      "start": 40.26,
+      "end": 40.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 40.48,
+      "end": 40.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lain",
+      "start": 40.6,
+      "end": 40.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tahu",
+      "start": 40.82,
+      "end": 40.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "juga",
+      "start": 41,
+      "end": 41.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    }
+  ],
+  "kalimat": [
+    {
+      "kalimat": "Satu prompt lalu AI membangun game ini.",
+      "mulai": 0.08,
+      "akhir": 2.54
+    },
+    {
+      "kalimat": "Open Game itu repo, folder kode terbuka di GitHub, bintangnya tiga koma dua ribu.",
+      "mulai": 2.9,
+      "akhir": 7.42
+    },
+    {
+      "kalimat": "Pasang lewat terminal, jendela untuk mengetik perintah.",
+      "mulai": 7.76,
+      "akhir": 10.34
+    },
+    {
+      "kalimat": "Lima baris lalu Open Game siap.",
+      "mulai": 10.7,
+      "akhir": 12.66
+    },
+    {
+      "kalimat": "Versi kamu, prompt, deskripsi game yang kamu tulis.",
+      "mulai": 13,
+      "akhir": 15.86
+    },
+    {
+      "kalimat": "Agen, AI yang mengerjakan tugas sendiri, membangunnya.",
+      "mulai": 16.2,
+      "akhir": 19.24
+    },
+    {
+      "kalimat": "Syaratnya, node JS20 ke atas dan kunci API untuk model AI dari Open AI atau penyedia yang kompatibel.",
+      "mulai": 19.58,
+      "akhir": 27.32
+    },
+    {
+      "kalimat": "Tanda YOLO mengizinkan agen menjalankan perintah di komputermu.",
+      "mulai": 27.66,
+      "akhir": 30.78
+    },
+    {
+      "kalimat": "Jadi awasi dan coba di folder baru.",
+      "mulai": 31.12,
+      "akhir": 33.02
+    },
+    {
+      "kalimat": "Hajime Defense, game menara pertahanan bertema kucing.",
+      "mulai": 33.38,
+      "akhir": 36.16
+    },
+    {
+      "kalimat": "Satu dari enam demo dari satu prompt.",
+      "mulai": 36.38,
+      "akhir": 38.16
+    },
+    {
+      "kalimat": "Follow atau repost postingan ini biar yang lain tahu juga",
+      "mulai": 38.52,
+      "akhir": 41.28
+    }
+  ]
+}

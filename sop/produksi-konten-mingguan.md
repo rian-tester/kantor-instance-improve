@@ -6,8 +6,41 @@ baru bertanggal (CLAUDE.md: kerjaan berulang = 1 task per eksekusi).
 
 ## Jadwal & format
 - Jumlah konten per minggu, akun, dan hari tayang: **ikut permintaan owner** tiap minggu. Jangan mengarang jadwal sendiri.
-- Skema format (owner 20/11): akun gantian, format gantian per akun (carousel / reels). Kalender terakhir:
-  `hasil/rencana-konten-20261120-sampai-20261127.md`.
+- Skema format (owner 20/11): akun gantian, format gantian per akun (carousel / reels). **Berubah 28/11: konten autoaja
+  SELALU reels** (eksperimen baru). **late30 juga fokus REELS ke depan (owner 28/11, carousel ditinggal dulu)**, lihat
+  butir "late30 fokus REELS" di bawah. Kalender terakhir:
+  `hasil/rencana-konten-20261128-sampai-20261206.md`. Jadwal diisi minimal sampai Minggu depan (owner 28/11): jangan biarkan
+  slot kosong dalam 7 hari ke depan; kalau ada kosong, bikin task `antre` dan tambah baris di kalender.
+- **Format standar reels autoaja (owner 28/11, benchmark T-34 CT):** tokoh/budaya dagang + payoff bergerak yang dikerjakan di
+  layar (kalkulator diketik per tombol, buku catatan terisi, checklist dicentang, kartu kutipan diketik per kata) + foto tokoh
+  berlisensi bebas dengan art duotone/halftone di adegan hook (satu adegan saja, kredit tampil, tanpa distorsi/dimiringkan,
+  tidak sebingkai dengan wordmark). Foto lewat `node alat/ambil-gambar.mjs cari|ambil` (URL gambar asli, lisensi dicek;
+  CC BY-SA berarti turunan ikut SA), disalin ke `video/public/<task>/`. Rekaman layar media pihak ketiga tidak dipakai tanpa izin
+  owner (ganti kartu kutipan buatan sendiri). Label SIMULASI di semua angka rekaan.
+- **late30 fokus REELS (owner 28/11):** semua slot late30 = reels, dua jenis saja: (1) **repo** (skill/agen yang "kerjain game
+  tanpa banyak mikir", footage demo asli) dan (2) **mekanik** game apa pun (bukan cuma GTA): footage asli + "kenapa begitu" +
+  ide yang bisa ditiru user. Kerangka: hook konkret → footage asli → hal yang dikerjakan di layar → "versi kamu" → syarat jujur
+  → ajakan follow/repost (benchmark T-19, T-29, T-36). Sari menyebut video apa yang dibutuhkan; owner mencari/mengunduh
+  (YouTube diblok di server, unduh lewat vidssave, kirim dengan nama kanal untuk kredit) atau Sari unduh sendiri dari sumber
+  non-YouTube. Slot late30 digarap sesi `jadi sari` late30; sesi autoaja tidak menyentuhnya.
+- **Voice over native Indonesia (owner 28/11, berlaku untuk produksi BERIKUTNYA, bukan mengulang T-36/T-37):** usahakan
+  pembicara yang terdengar native Indonesia. Jangan lagi ElevenLabs v3 "Rachel" (suara bawaan berbahasa Inggris, aksen
+  asing). Pilihan di fal: `fal-ai/gemini-3.1-flash-tts` (language_code Indonesian (Indonesia), suara multibahasa, wajib
+  `--gaya "Ucapkan dengan gaya …"`) atau `fal-ai/minimax/speech-2.8-hd` (language_boost Indonesian; cek voice_id yang
+  mendukung Indonesia lewat `node alat/fal.mjs model`). Bandingkan sampel pendek dengan teks naskah yang sama, cek lewat
+  transkrip dan `cek-suara`; aksen tidak bisa kudengar sendiri, jadi owner yang menilai dan pilihan suaranya dicatat di task.
+  **Keputusan owner 28/11: Gemini 3.1 Flash TTS dipilih ("looking good")** sebagai suara VO standar berikutnya
+  (`node alat/fal.mjs suara --model fal-ai/gemini-3.1-flash-tts --berkas <ucap.txt> --suara Kore --gaya "Ucapkan dengan gaya …"`,
+  harga US$0,05 per 1.000 karakter, cek harga dan batas harian dulu). Suara bawaan Kore; suara lain di `alat/fal-model.json`.
+  Alur olah tetap: transkrip → `suara-olah.mjs` → transkrip ulang → `cek-suara`.
+- **Tag akun resmi tokoh (owner 28/11):** tiap konten autoaja yang membahas orang terkenal (mis. Chairul Tanjung, Martha Tilaar)
+  men-tag akun resminya. Riset dulu apakah akun itu ada dan resmi (handle persis, bukti, aktif, bukan akun fans/parodi), simpan
+  di `hasil/riset-akun-resmi-<tokoh>-*.md`. Tulis `@handle` di caption rencana posting. Tidak ketemu atau ragu = jangan tag, tulis
+  catatan di rencana dan tanyakan owner. Tokoh yang sudah wafat: pertimbangkan akun yayasan/perusahaan, dan konfirmasi ke owner.
+  Jangan ngarang handle.
+- **Alur teknis reels (terbukti T-34):** Penulis (naskah + tabel aset) → cek-bahasa → Satpam (loop maks 3) → VO fal (cek harga dan
+  batas, transkrip) → Sutradara tulis komposisi (tanpa Bash) → Sari daftarkan di `video/src/index.tsx`, render `--latar`, buka
+  frame hero → `cek-hasil.mjs` → Pemeriksa video → rencana posting ke Konten. VO dulu ukur durasi (target ≤45 dtk; 110 kata ≈ 47-49 dtk).
 - Usulan jam tayang 19.00–21.45 WIB. Tanpa data performa per jam, jangan mengarang alasan dari angka.
 - Cadangan yang sudah jadi: T-23 (carousel cuci helm, autoaja) dipakai untuk slot carousel autoaja berikutnya.
 

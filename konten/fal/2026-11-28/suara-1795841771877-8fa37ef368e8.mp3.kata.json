@@ -1,0 +1,844 @@
+{
+  "text": "Game 3D ini dibuat dari deskripsi teks. Codogen itu skill tambahan untuk agen AI. Pasang di terminal jendela untuk mengetik perintah dengan satu baris ini. Ini game jalur sepeda ala Amsterdam. Di demonya tertulis tanpa manusia di tengah proses. Terakhir simulator snowboard 3D dari demo 14 Maret 2026. Kata penulisnya, sekarang demo terasa biasa karena repo sudah banyak berubah. Versi kamu, buka agen AI, jelaskan game, sebut batas biaya untuk gambar 3D dan suaranya. Syaratnya Node.js. 3D lokal gratis butuh GPU NVIDIA. Kunci layanan berbayar itu opsional. Kalau tidak kamu sebut, agen bertanya dulu sebelum memakai layanan berbayar yang pertama. Follow atau repost postingan ini biar yang lain tahu juga.",
+  "language_code": "ind",
+  "language_probability": 1,
+  "words": [
+    {
+      "text": "Game",
+      "start": 0.08,
+      "end": 0.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "3D",
+      "start": 0.36,
+      "end": 0.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini",
+      "start": 0.94,
+      "end": 1.22,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dibuat",
+      "start": 1.34,
+      "end": 1.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dari",
+      "start": 1.8,
+      "end": 1.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "deskripsi",
+      "start": 2.04,
+      "end": 2.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "teks.",
+      "start": 2.66,
+      "end": 3.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Codogen",
+      "start": 3.7,
+      "end": 4.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "itu",
+      "start": 4.14,
+      "end": 4.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "skill",
+      "start": 4.52,
+      "end": 4.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tambahan",
+      "start": 4.8,
+      "end": 5.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "untuk",
+      "start": 5.32,
+      "end": 5.52,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "agen",
+      "start": 5.58,
+      "end": 5.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "AI.",
+      "start": 5.88,
+      "end": 6.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Pasang",
+      "start": 6.98,
+      "end": 7.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 7.28,
+      "end": 7.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "terminal",
+      "start": 7.4,
+      "end": 7.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "jendela",
+      "start": 8.36,
+      "end": 8.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "untuk",
+      "start": 8.8,
+      "end": 9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "mengetik",
+      "start": 9.04,
+      "end": 9.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "perintah",
+      "start": 9.42,
+      "end": 9.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dengan",
+      "start": 10.38,
+      "end": 10.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "satu",
+      "start": 10.68,
+      "end": 10.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "baris",
+      "start": 10.98,
+      "end": 11.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini.",
+      "start": 11.32,
+      "end": 11.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Ini",
+      "start": 12.34,
+      "end": 12.52,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "game",
+      "start": 12.58,
+      "end": 12.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "jalur",
+      "start": 12.84,
+      "end": 13.1,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sepeda",
+      "start": 13.14,
+      "end": 13.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ala",
+      "start": 13.56,
+      "end": 13.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Amsterdam.",
+      "start": 13.74,
+      "end": 14.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Di",
+      "start": 14.78,
+      "end": 14.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "demonya",
+      "start": 14.9,
+      "end": 15.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tertulis",
+      "start": 15.3,
+      "end": 15.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tanpa",
+      "start": 16.52,
+      "end": 16.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "manusia",
+      "start": 16.84,
+      "end": 17.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 17.3,
+      "end": 17.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tengah",
+      "start": 17.42,
+      "end": 17.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "proses.",
+      "start": 17.68,
+      "end": 18.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Terakhir",
+      "start": 18.94,
+      "end": 19.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "simulator",
+      "start": 19.4,
+      "end": 19.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "snowboard",
+      "start": 20.02,
+      "end": 20.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "3D",
+      "start": 20.5,
+      "end": 21.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dari",
+      "start": 21.64,
+      "end": 21.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "demo",
+      "start": 21.86,
+      "end": 22.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "14",
+      "start": 22.2,
+      "end": 22.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Maret",
+      "start": 22.78,
+      "end": 23.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "2026.",
+      "start": 23.28,
+      "end": 24.46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Kata",
+      "start": 25.12,
+      "end": 25.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "penulisnya,",
+      "start": 25.36,
+      "end": 25.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sekarang",
+      "start": 26.4,
+      "end": 26.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "demo",
+      "start": 26.78,
+      "end": 27.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "terasa",
+      "start": 27.06,
+      "end": 27.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "biasa",
+      "start": 27.4,
+      "end": 27.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "karena",
+      "start": 28.02,
+      "end": 28.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "repo",
+      "start": 28.3,
+      "end": 28.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sudah",
+      "start": 28.66,
+      "end": 28.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "banyak",
+      "start": 28.9,
+      "end": 29.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "berubah.",
+      "start": 29.18,
+      "end": 29.64,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Versi",
+      "start": 30.32,
+      "end": 30.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kamu,",
+      "start": 30.6,
+      "end": 30.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "buka",
+      "start": 31.52,
+      "end": 31.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "agen",
+      "start": 31.82,
+      "end": 32.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "AI,",
+      "start": 32.119,
+      "end": 32.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "jelaskan",
+      "start": 32.92,
+      "end": 33.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "game,",
+      "start": 33.44,
+      "end": 33.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sebut",
+      "start": 34.24,
+      "end": 34.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "batas",
+      "start": 34.54,
+      "end": 34.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "biaya",
+      "start": 34.88,
+      "end": 35.18,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "untuk",
+      "start": 35.24,
+      "end": 35.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "gambar",
+      "start": 35.48,
+      "end": 35.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "3D",
+      "start": 36.34,
+      "end": 36.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dan",
+      "start": 37.14,
+      "end": 37.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "suaranya.",
+      "start": 37.34,
+      "end": 37.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Syaratnya",
+      "start": 38.62,
+      "end": 39.1,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Node.js.",
+      "start": 39.56,
+      "end": 40.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "3D",
+      "start": 41.08,
+      "end": 41.46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lokal",
+      "start": 41.5,
+      "end": 41.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "gratis",
+      "start": 41.84,
+      "end": 42.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "butuh",
+      "start": 42.38,
+      "end": 42.64,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "GPU",
+      "start": 42.72,
+      "end": 43.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "NVIDIA.",
+      "start": 43.46,
+      "end": 44.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Kunci",
+      "start": 44.82,
+      "end": 45.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "layanan",
+      "start": 45.1,
+      "end": 45.46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "berbayar",
+      "start": 45.5,
+      "end": 45.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "itu",
+      "start": 45.9,
+      "end": 46.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "opsional.",
+      "start": 46.12,
+      "end": 46.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Kalau",
+      "start": 47.3,
+      "end": 47.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tidak",
+      "start": 47.54,
+      "end": 47.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kamu",
+      "start": 47.8,
+      "end": 47.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sebut,",
+      "start": 48.04,
+      "end": 48.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "agen",
+      "start": 48.78,
+      "end": 49,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bertanya",
+      "start": 49.02,
+      "end": 49.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dulu",
+      "start": 49.42,
+      "end": 49.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sebelum",
+      "start": 49.84,
+      "end": 50.12,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "memakai",
+      "start": 50.16,
+      "end": 50.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "layanan",
+      "start": 50.6,
+      "end": 50.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "berbayar",
+      "start": 51,
+      "end": 51.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 51.46,
+      "end": 51.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pertama.",
+      "start": 51.62,
+      "end": 52.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Follow",
+      "start": 52.78,
+      "end": 53.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "atau",
+      "start": 53.38,
+      "end": 53.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "repost",
+      "start": 53.64,
+      "end": 54.12,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "postingan",
+      "start": 54.2,
+      "end": 54.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini",
+      "start": 54.68,
+      "end": 54.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "biar",
+      "start": 55.04,
+      "end": 55.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 55.3,
+      "end": 55.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lain",
+      "start": 55.46,
+      "end": 55.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tahu",
+      "start": 55.74,
+      "end": 55.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "juga.",
+      "start": 55.96,
+      "end": 56.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    }
+  ],
+  "kalimat": [
+    {
+      "kalimat": "Game 3D ini dibuat dari deskripsi teks.",
+      "mulai": 0.08,
+      "akhir": 3.02
+    },
+    {
+      "kalimat": "Codogen itu skill tambahan untuk agen AI.",
+      "mulai": 3.7,
+      "akhir": 6.26
+    },
+    {
+      "kalimat": "Pasang di terminal jendela untuk mengetik perintah dengan satu baris ini.",
+      "mulai": 6.98,
+      "akhir": 11.56
+    },
+    {
+      "kalimat": "Ini game jalur sepeda ala Amsterdam.",
+      "mulai": 12.34,
+      "akhir": 14.32
+    },
+    {
+      "kalimat": "Di demonya tertulis tanpa manusia di tengah proses.",
+      "mulai": 14.78,
+      "akhir": 18.2
+    },
+    {
+      "kalimat": "Terakhir simulator snowboard 3D dari demo 14 Maret 2026.",
+      "mulai": 18.94,
+      "akhir": 24.46
+    },
+    {
+      "kalimat": "Kata penulisnya, sekarang demo terasa biasa karena repo sudah banyak berubah.",
+      "mulai": 25.12,
+      "akhir": 29.64
+    },
+    {
+      "kalimat": "Versi kamu, buka agen AI, jelaskan game, sebut batas biaya untuk gambar 3D dan suaranya.",
+      "mulai": 30.32,
+      "akhir": 37.88
+    },
+    {
+      "kalimat": "Syaratnya Node.js.",
+      "mulai": 38.62,
+      "akhir": 40.6
+    },
+    {
+      "kalimat": "3D lokal gratis butuh GPU NVIDIA.",
+      "mulai": 41.08,
+      "akhir": 44.04
+    },
+    {
+      "kalimat": "Kunci layanan berbayar itu opsional.",
+      "mulai": 44.82,
+      "akhir": 46.68
+    },
+    {
+      "kalimat": "Kalau tidak kamu sebut, agen bertanya dulu sebelum memakai layanan berbayar yang pertama.",
+      "mulai": 47.3,
+      "akhir": 52.04
+    },
+    {
+      "kalimat": "Follow atau repost postingan ini biar yang lain tahu juga.",
+      "mulai": 52.78,
+      "akhir": 56.28
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "vo": "konten/fal/2026-11-28/suara-1795836355208-048342ed506b.mp3",
+  "voVolume": 1,
+  "voDurasi": 47.57,
+  "layar": [
+    ["Cerita CT: Rp2,5 per fotokopi Rp25, tanpa mesin", "Chairul Tanjung (CT), pendiri CT Corp", "Foto: Wantimpres RI, 2026, Wikimedia Commons"],
+    ["Cerita CT waktu kuliah, katanya sendiri", "\"Dulu fotokopi Rp 25. Jadi saya cas dia Rp2,5.\"", "Sumber: detikFinance, 7/8/2025"],
+    ["Bagi hasil = tiap penjualan dibagi, sebagian jadi jatahmu", "Rp25 per fotokopi", "Rp2,5 jatah CT", "Rp2,5 dari Rp25 = 10%", "Hitungan sendiri"],
+    ["SIMULASI", "100 lembar × Rp25 = Rp2.500", "Bagian 10% = Rp250", "Hitungan dari angka cerita CT, bukan harga sekarang"],
+    ["Catat tiap hari", "Cerita CT: catat counter tiap sore-malam", "Counter = angka penghitung lembar di mesin", "Sumber: detikFinance, 7/8/2025", "SIMULASI buku catatan", "Hari 1 · 100 lembar · Rp250", "Hari 2 · 80 lembar · Rp200", "Hari 3 · 120 lembar · Rp300"],
+    ["Cari satu yang nganggur", "Mesin", "Lapak", "Jam kosong", "Tawarkan tenagamu jualan", "Bagi hasil", "Catat tiap hari", "Tulis kesepakatannya"],
+    ["autoaja.agency", "Follow atau repost postingan ini biar yang lain tau juga!"]
+  ],
+  "caption": [
+    {"kalimat": "Cerita Chairul Tanjung: dua koma lima rupiah dari tiap fotokopi dua puluh lima rupiah, tanpa mesin.", "mulai": 0.12, "akhir": 5},
+    {"kalimat": "Waktu kuliah, CT cari pemilik mesin dan suruh dia jualan di bawah tangga kampus.", "mulai": 5.9, "akhir": 10.66},
+    {"kalimat": "Itu bagi hasil: tiap ada penjualan, sebagian jadi jatahmu.", "mulai": 11.4, "akhir": 15.48},
+    {"kalimat": "Dua koma lima dari dua puluh lima itu sepuluh persen.", "mulai": 16.32, "akhir": 19.38},
+    {"kalimat": "Simulasi: seratus lembar jadi dua ribu lima ratus rupiah. Sepuluh persennya, dua ratus lima puluh.", "mulai": 20.12, "akhir": 26.8},
+    {"kalimat": "Tiap sore sampai malam, dia catat counter mesin, angka penghitung lembarnya.", "mulai": 27.62, "akhir": 32.38},
+    {"kalimat": "Coba cari mesin, lapak, atau jam orang lain yang nganggur, lalu tawarkan tenagamu jualan dan bagi hasil.", "mulai": 33.28, "akhir": 39.76},
+    {"kalimat": "Catat tiap hari, dan tulis kesepakatannya biar jelas.", "mulai": 40.52, "akhir": 43.72},
+    {"kalimat": "Follow atau repost postingan ini biar yang lain tau juga!", "mulai": 44.5, "akhir": 47.46}
+  ]
+}

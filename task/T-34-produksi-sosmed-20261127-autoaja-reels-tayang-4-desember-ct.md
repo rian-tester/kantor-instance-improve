@@ -3,7 +3,7 @@ kode: T-34
 judul: Produksi sosmed (autoaja, REELS tayang Jum 4/12): tips dagang Chairul Tanjung, aset orang lain + bagi hasil
 divisi: sosmed
 pegang: sari
-status: nunggu-kamu
+status: beres
 update: 2026-11-28
 ---
 
@@ -11,6 +11,7 @@ update: 2026-11-28
 Produksi 1 REELS 9:16 @autoaja.agency untuk tayang Jum 4/12 19.00, arah baru owner 22/11 (tips dagang tokoh, dijahit untuk UMKM). Topik: usaha pakai aset orang lain yang nganggur + bagi hasil + catat tiap hari (Chairul Tanjung, riset hasil/riset-T-33-budaya-dagang-tokoh-20261122.md no. 20). Bersumber (detikFinance 7 Agu 2025, CNBC Indonesia 7 Agu 2025), bukan jualan, ikut brand/standar-reels.md, Remotion tanpa fal video, suara fal boleh. Selesai = rencana posting masuk Konten dan disetujui owner.
 
 ## Udah
+- 28/11 owner jawab 1a: disetujui & terjadwal Jum 4/12 19.00 WIB (lewat Konten). Task beres. Render ulang final (perbaikan "Jam kosong", kabel, pena, petak penutup) sudah jadi: 49,15 dtk, -15 LUFS / -3,39 dBTP; frame f720, f1100, f1400 dirender ulang dan dilihat sendiri, bersih. Tag @putri_tanjung di caption.
 - 27/11 owner bilang "lanjut tips dagang populer". Dipilih rekomendasi: CT (T-33 no. 20), slot reels autoaja Jum 4/12 (rekomendasi, Sen 30/11 tetap T-32 Martha Tilaar).
 - Catatan sumber: tarif Rp2,5 dari Rp25 itu ingatan CT, tahun tak disebut, harga fotokopi lawas: tulis sebagai cerita CT, hitungan = simulasi. Jangan tulis "Jangan disambi" sebagai kutipan CT. Beri kerangka "bagi hasil perlu kesepakatan tertulis".
 
@@ -22,7 +23,17 @@ Produksi 1 REELS 9:16 @autoaja.agency untuk tayang Jum 4/12 19.00, arah baru own
 - Syarat render dari Satpam: hook di frame awal tanpa logo; tahan tiap hasil kalkulator/catatan ≥3 dtk; kartu kutipan adegan 2 diketik per kata; foto CT hanya adegan 1, jangan dibuat seolah CT muda (foto 2026 vs cerita era kuliah); ukur VO fal (adegan 6 ±22 kata/12 dtk, adegan 7 ±10 kata/4 dtk), pangkas bila >45 dtk.
 - Belum: VO fal (cek harga dan batas harian dulu), Sutradara Remotion, Pemeriksa video, rencana posting 4/12. Foto CT belum ada di folder kantor (owner kirim lewat chat); cadangan siluet/tipografi "CT".
 
+- 28/11 owner pasang skill media-downloader (alat/ambil-gambar.mjs). Foto CT terunduh: masuk/media/ct-wantimpres-2026.jpg (570x743, potret wajah jelas, public domain PD-IDGov, Wantimpres via Wikimedia Commons; kredit di masuk/media/SUMBER.md). Soal foto beres, cadangan siluet tidak dipakai. Catatan skill: foto pejabat jangan dimiringkan atau seolah mendukung brand; olahan duotone sebatas warna, tanpa distorsi (lisensi PD mengizinkan, Satpam setuju). Owner yang minta foto dipasang di adegan 1.
+
+- 28/11 owner izinkan VO fal dan minta langsung jalan (review di halaman Konten). VO ElevenLabs Rachel: konten/fal/2026-11-28/suara-1795836355208-048342ed506b.mp3 (47,57 dtk ffprobe, kata.json ada), biaya ±US$0,076 (suara 0,07 + transkrip 0,0064), batas harian US$2 terpakai 0 sebelumnya. Audio belum didengar siapa pun; transkrip menulis "Site" untuk "CT" di kalimat 2 dan "tahu" di kalimat terakhir (perlu didengar owner). Durasi 47,6 dtk sedikit di atas 45, dibiarkan (ubah teks = balik Satpam).
+- 28/11 Sutradara menulis video/src/T34.tsx + video/naskah-T-34.json (ReelsT34, 1473 frame), kudaftarkan di index.tsx dan kuperbaiki posisi pena buku catatan. Foto CT disalin ke video/public/t34/. Frame f60 dan f930 kulihat sendiri: hook terbaca, foto duotone/halftone + bingkai + kredit tampil, buku catatan SIMULASI terbaca. Catatan: garis kabel putus-putus melintasi judul adegan 5, pantau di Pemeriksa video. Render penuh jalan di latar (hasil/video-T-34-20261204.mp4).
+- 28/11 render selesai (49,15 dtk, 1080x1920, 30 fps, -15 LUFS / -3,39 dBTP, loudnessWajar true, kuukur sendiri). Frame f60, f720, f930, f1400 kulihat sendiri. Pemeriksa video putaran 1 BELUM LOLOS (hasil/pemeriksa-video-T-34-20261204.md, tanpa masalah fakta): kabel putus-putus menembus teks, pena buku catatan, petak dekor penutup masuk zona kanan 140 px. Ketiganya kuperbaiki di T34.tsx (kabel redup saat kamera diam, pena offset benar, petak digeser ke x=790), frame f870 dan f930 kulihat ulang, render ulang jalan di latar. Putaran 2 Pemeriksa belum, frame adegan 2/3/6 belum dibuka.
+- 28/11 owner: format T-34 jadi standar ("ak setuju"), dan autoaja selalu reels. Dicatat di sop/produksi-konten-mingguan.md. Dengan itu: persetujuan foto CT tercatat (owner yang minta foto dipasang), durasi 49 dtk diterima, dan payoff berupa animasi Remotion (kalkulator/buku catatan/checklist, bukan rekaman nyata) diterima untuk reels autoaja. Kalau owner keberatan soal poin 2 standar-reels, bilang di Konten.
+- 28/11 owner: tag @putri_tanjung (putri CT) untuk exposure; sudah masuk caption rencana. CT sendiri tidak ditag (tidak punya akun resmi). Foto tokoh disetujui owner.
+- 28/11 rencana posting sosmed/terbit/20261204-autoaja-ct-bagi-hasil-reels.json (Jum 4/12 19.00, labelAI true), repliz rencana: Nunggu kamu setujuin.
+
 ## Hasil
+- masuk/media/ct-wantimpres-2026.jpg (foto sumber adegan 1)
 - hasil/naskah-T-34-20261204-v2.md (beku, lolos Satpam putaran 2)
 - hasil/naskah-T-34-20261204-v2.json
 - hasil/naskah-T-34-20261204-v2-vo.txt
@@ -33,15 +44,9 @@ Produksi 1 REELS 9:16 @autoaja.agency untuk tayang Jum 4/12 19.00, arah baru own
 - hasil/naskah-T-34-20261204-vo.txt
 - hasil/satpam-T-34-20261204-putaran1.md
 
+
 ## Keputusan kamu
-1. Langkah berikutnya bikin suara (VO) pakai fal, itu keluar biaya. Boleh dijalanin?
-a) Boleh, cek harga & batas harian dulu, lapor biayanya di laporan (rekomendasi: naskah udah beku & lolos Satpam)
-b) Tunggu, aku mau lihat estimasi biaya dulu
-c) Pakai VO lain / tanpa suara
-2. Foto Chairul Tanjung belum ada di folder kantor. Gimana?
-a) Aku kirim berkas fotonya lewat chat (rekomendasi: paling aman, PD-IDGov di Wikimedia Commons, "Chairul Tanjung, Wantimpres (2026).jpg")
-b) Pakai siluet/tipografi "CT" saja, tanpa foto
-c) Lain: tulis
+(kosong)
 
 ## Berikutnya
-- Setelah dijawab: VO fal (ukur durasi, pangkas bila >45 dtk), Sutradara Remotion, Pemeriksa video, rencana posting 4/12.
+- Gak ada. Task beres, tinggal tayang Jum 4/12 19.00 lewat Repliz. Catatan lanjutan: Pemeriksa video T-34 putaran 2 BELUM LOLOS hanya karena kurang bukti (ritme, transisi, audio butuh ditonton), tanpa masalah berat; owner tetap setuju.

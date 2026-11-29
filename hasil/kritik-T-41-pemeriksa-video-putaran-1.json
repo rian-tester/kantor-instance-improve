@@ -1,0 +1,33 @@
+{
+  "task": "T-41",
+  "pemeriksa": "pemeriksa-video",
+  "putaran": 1,
+  "diperiksa": ["video/src/T41.tsx", "video/naskah-T-41.json", "hasil/naskah-T-41-20261206-v2.md", "hasil/satpam-T-41-20261206-putaran2.md", "hasil/video-T-41-catatan.md", "hasil/video-T-41-f60.png", "hasil/video-T-41-f1242.png", "konten/fal/2026-11-28/suara-1795851432765-d0050cb0e324.mp3.kata.json", "brand/standar-reels.md", "brand/sistem-desain-autoaja.md"],
+  "video_metadata_dari_caller": "hasil/video-T-41-20261206.mp4, 50,6 dtk, 1080x1920, 30fps, -13,54 LUFS, -2,55 dBTP, tidak diputar",
+  "cakupan": "kode + 2 frame (f60, f1242); video tidak diputar; ritme/transisi/gerak/audio belum dinilai",
+  "skor": {
+    "cerita": {"skor": 4, "alasan": "Satu tokoh, satu istilah, lima aturan dibalik; atribusi Munger terpisah rapi"},
+    "hook": {"skor": 4, "alasan": "Frame 0 6 kata tanpa logo, terbaca (f60); janji abstrak dicatat info"},
+    "ritme": {"skor": null, "alasan": "Belum diputar. Hitungan: S5 akhir 0,8 dtk, S6 hasil 1,8 dtk, pan 1500 px dalam 18 frame belum dilihat"},
+    "transisi": {"skor": null, "alasan": "Pan tidak dilihat; dugaan tabrakan kartu Munger S7 dengan judul S8"},
+    "kebaca_hp": {"skor": 3, "alasan": "Sementara: f60 dan f1242 terbaca; dikurangi dugaan judul S8 menimpa kartu S7 f1334-1374 dan sumber 26 px"},
+    "payoff": {"skor": null, "alasan": "Rencana memenuhi pengecualian animasi Remotion; mutu gerak aktual belum dinilai"},
+    "fakta": {"skor": 4, "alasan": "Angka, sumber, kredit, label SIMULASI, atribusi benar; transkrip pihak ketiga berlabel"}
+  },
+  "masalah": [
+    {"berat": "sedang", "lokasi": "S7 ke S8 f1322-1374", "temuan": "ada(6) merender stasiun S7 sampai f1374; kartu Munger tampil di layar y 20-333 di bawah judul S8 putih (165-237) selama ±1 dtk; chip header hilang mendadak f1334 saat pan separuh", "perbaikan": "ada: stasiun 6 berakhir B[7]+8; fade kartu, garis, chip dengan opacity*(1-pr(t,276,288)); cek f1350 dan f1330"},
+    {"berat": "sedang", "lokasi": "S7 f1242", "temuan": "Header Munger di y 200-273 sementara kartu di y 820-1133, kosong ±490 px, terbaca sebagai judul adegan lain", "perbaikan": "Judul i=6: top 200 jadi 640, atau pindah ke stasiun dunia di atas garis; render ulang f1242"},
+    {"berat": "sedang", "lokasi": "S5 f825-914, S6 f976-1030", "temuan": "Klaim hasil tampil 3,5-4,5 dtk tidak benar: S5 Rp1.200.000 1,33 dtk, Rp2.000.000 akhir 0,8 dtk, S6 Rp900.000 1,8 dtk. 3 dtk tak mungkin tanpa geser VO", "perbaikan": "S5: coretan Rp1.200.000 tetap tampil sampai t129; S6: ST = round(4 + k*3); catat pelonggaran batas 3 dtk (Satpam/Sari putuskan)"},
+    {"berat": "ringan", "lokasi": "hijau #3DDC97", "temuan": "Di luar palet (emas aksen tunggal); gaji S4 emas vs S5 hijau tidak konsisten", "perbaikan": "Putusan Sari/owner: catat di brand atau ganti putih+emas; samakan warna gaji S4 dan S5"},
+    {"berat": "ringan", "lokasi": "S1 panah", "temuan": "Berputar sekali f60-92 padahal terbalik diucap 6,16 dtk (f185); kode balik mati", "perbaikan": "flip = pr(t,176,206,inout), hapus balik"},
+    {"berat": "ringan", "lokasi": "S1 subjudul", "temuan": "2007 sebatang kara di baris kedua (f60)", "perbaikan": "Turun ke 34 px atau lebar 940"},
+    {"berat": "ringan", "lokasi": "teks kecil", "temuan": "Sumber S7 26 px, S2 28 px, coret S8 26 px opasitas 0,85", "perbaikan": "Sumber 30 px, coret S8 28 px opasitas 1"},
+    {"berat": "info", "lokasi": "S6", "temuan": "900.000 muncul sebagai biaya dan untung, sekilas tak berubah; naskah beku", "perbaikan": "Sorot emas hanya pada hasil untung"},
+    {"berat": "info", "lokasi": "S8", "temuan": "Ajakan layar dan caption mengulang kalimat sama", "perbaikan": "Terima"},
+    {"berat": "info", "lokasi": "hook", "temuan": "Janji abstrak, standar-reels poin 1 minta angka; sudah diputus Sari dan Satpam", "perbaikan": "Catat risiko ke owner"},
+    {"berat": "info", "lokasi": "catatan Sutradara", "temuan": "voVolume JSON 1,1, catatan menulis 1", "perbaikan": "Samakan catatan"}
+  ],
+  "frame_diminta": [1350, 1330, 1160, 1242, 1454, 390, 900, 1021],
+  "lolos": false,
+  "catatan": "Belum lolos: ritme, transisi, payoff belum dinilai dan ada 3 temuan sedang. Detail di hasil/pemeriksa-video-T-41-20261206.md. Putaran 1 dari 3."
+}

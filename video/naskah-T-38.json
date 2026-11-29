@@ -1,0 +1,25 @@
+{
+  "vo": "konten/fal/2026-11-28/suara-1795851469089-aa0ae58b644c.mp3",
+  "voVolume": 1.1,
+  "voDurasi": 49.24,
+  "layar": [
+    ["Lingkaran gak harus besar, yang penting kenal batasnya.", "Warren Buffett, Berkshire Hathaway", "Tafsiran untuk UMKM, surat ini tentang saham", "Foto: U.S. International Trade Administration, Wikimedia Commons"],
+    ["Surat pemegang saham Berkshire, 1996", "\"The size of that circle is not very important;\"", "\"knowing its boundaries, however, is vital.\"", "Terjemahan sendiri: Besar lingkaran itu gak terlalu penting. Yang vital, mengenali batasnya.", "Surat ini tentang saham. Ini tafsiran untuk UMKM.", "Sumber: Surat Berkshire Hathaway 1996"],
+    ["Lingkaranmu = yang benar-benar kamu paham", "Bahan", "Pelanggan tetap", "Hitungan modal tiap barang", "Tafsiran untuk UMKM"],
+    ["Tulis tiga yang kamu paham, tiga yang belum", "PAHAM", "BELUM", "Paham = bisa dijelaskan tanpa catatan", "Tafsiran untuk UMKM"],
+    ["SIMULASI warung sembako", "Laba inti = untung jualan utama: Rp3 juta per bulan", "Pakai Rp5 juta di luar lingkaran", "Kalau rugi 60% = hilang Rp3 juta", "Uji kecil = coba modal kecil dulu: Rp500 ribu", "Kalau rugi 60% = hilang Rp300 ribu", "Paling parah rugi semua modal uji = Rp500 ribu", "Angka rekaan, bukan data nyata"],
+    ["Lulus uji, baru geser batasnya", "Catat hasil uji kecil, kalau lulus pindah ke daftar PAHAM", "Tafsiran untuk UMKM"],
+    ["autoaja.agency", "Follow atau repost postingan ini biar yang lain tau juga!"]
+  ],
+  "caption": [
+    {"kalimat": "Warren Buffett nulis soal lingkaran. Gak harus besar, yang penting kenal batasnya.", "mulai": 0.14, "akhir": 5.88},
+    {"kalimat": "Ini dari surat Buffett soal saham. Jadi ini tafsiran untuk usahamu.", "mulai": 6.76, "akhir": 10.98},
+    {"kalimat": "Lingkaranmu itu yang kamu paham, seperti bahan dan pelanggan tetap.", "mulai": 11.74, "akhir": 15.74},
+    {"kalimat": "Tulis tiga yang kamu paham, tiga yang belum. Paham artinya bisa dijelaskan tanpa catatan.", "mulai": 16.5, "akhir": 22.56},
+    {"kalimat": "Simulasi warung sembako, laba inti atau untung jualan utama tiga juta sebulan.", "mulai": 23.3, "akhir": 28.74},
+    {"kalimat": "Pakai lima juta di luar lingkaran, rugi enam puluh persen, hilang tiga juta.", "mulai": 29.3, "akhir": 34.12},
+    {"kalimat": "Uji kecil artinya coba modal kecil, lima ratus ribu. Rugi enam puluh persen, hilang tiga ratus ribu.", "mulai": 35.04, "akhir": 42.28},
+    {"kalimat": "Lulus uji, baru geser batasnya.", "mulai": 43.0, "akhir": 45.1},
+    {"kalimat": "Follow atau repost postingan ini biar yang lain tau juga!", "mulai": 45.98, "akhir": 49.06}
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "task": "T-34",
+  "pemeriksa": "pemeriksa-video",
+  "putaran": 2,
+  "tanggal": "2026-11-28",
+  "diperiksa": [
+    "video/src/T34.tsx (versi terbaru, dibaca penuh)",
+    "hasil/video-T-34-20261204.mp4 (tidak diputar; metadata dari caller)",
+    "hasil/video-T-34-f930-v2.png",
+    "hasil/video-T-34-f870.png",
+    "hasil/video-T-34-f1150.png",
+    "hasil/video-T-34-f720.png (render lama, bukan bukti perbaikan)",
+    "hasil/video-T-34-f1400.png (render lama, bukan bukti perbaikan)",
+    "hasil/naskah-T-34-20261204-v2.md",
+    "brand/standar-reels.md",
+    "hasil/pemeriksa-video-T-34-20261204.md",
+    "hasil/kritik-T-34-pemeriksa-video-putaran-1.json"
+  ],
+  "cakupan": "Tanpa Bash: f130, f250, f560, f1100, f1250, f1329 tidak dirender. Video tidak diputar, audio tidak didengar. Ritme dan transisi belum dinilai.",
+  "skor": {
+    "cerita": {"skor": 4, "alasan": "Urutan jelas dan sesuai naskah beku."},
+    "hook": {"skor": 4, "alasan": "Kode: hook 8 kata p=1 di f0, tanpa logo; foto dan Rp2,5."},
+    "ritme": {"skor": null, "alasan": "Belum dinilai: gerak tidak kulihat."},
+    "transisi": {"skor": null, "alasan": "Belum dinilai: pan hanya dari kode, f1329 belum dilihat."},
+    "kebaca_hp": {"skor": 4, "alasan": "f870, f930-v2, f1150 bersih; kabel redup, Jam kosong satu baris di dalam kotak. Sementara: f720 dan f1400 belum dirender ulang."},
+    "payoff": {"skor": 4, "alasan": "Gerak buatan Remotion jelas (uang terbelah, kalkulator, buku, centang); pengecualian standar poin 2 diputuskan Sari/owner 28/11."},
+    "fakta": {"skor": 4, "alasan": "Teks dan hitungan cocok naskah beku; SIMULASI berlabel; sumber dan kredit tampil."}
+  },
+  "masalah": [
+    {"berat": "belum-terbukti", "lokasi": "ritme dan transisi seluruh video", "kutipan": "video tidak diputar", "perbaikan": "putar mp4 atau lembar kontak 360 px, nilai jeda 3 dtk dan pan antar stasiun"},
+    {"berat": "belum-terbukti", "lokasi": "audio VO", "kutipan": "transkrip menulis 'Site' untuk 'CT'", "perbaikan": "dengarkan, pastikan terdengar 'Ce Te', sinkron caption, tes mute"},
+    {"berat": "belum-terbukti", "lokasi": "f130, f250, f560, f1100, f1250, f1329; f720 dan f1400 render lama", "kutipan": "tidak dirender", "perbaikan": "npm run still -- ReelsT34 <frame> ../hasil/<nama>.png --props=naskah-T-34.json, cek kabel tidak menembus teks dan tepi petak penutup"},
+    {"berat": "ringan", "lokasi": "T34.tsx baris 302-305 dan zoom S7 1,12 di awal; f1400", "kutipan": "Meja x=790 lebar 150, tepi kanan 540+400*zoom (±988 di f1335, ±948 di f1400)", "perbaikan": "opsional: geser x ke 770 atau turunkan zoom awal S7; cek glyph petak '÷ ×' di render baru"},
+    {"berat": "ringan", "lokasi": "f930-v2, f1150, f1400", "kutipan": "kabel redup masih lewat di belakang teks, menyentuh descender 'y' wordmark", "perbaikan": "opsional: opacity minimum 0,05 atau potong kabel di zona judul"},
+    {"berat": "ringan", "lokasi": "task T-34", "kutipan": "pengecualian payoff, durasi 49 dtk, persetujuan foto CT", "perbaikan": "pastikan tercatat tertulis di task (keputusan Sari/owner)"}
+  ],
+  "lolos": false
+}

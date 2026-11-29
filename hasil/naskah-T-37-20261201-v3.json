@@ -1,0 +1,26 @@
+{
+  "vo": "",
+  "voVolume": 1.1,
+  "voDurasi": 43,
+  "naskah": "Satu prompt, lalu AI membangun game ini. OpenGame itu repo, folder kode terbuka di GitHub, bintangnya tiga koma dua ribu. Pasang lewat terminal, jendela untuk mengetik perintah. Lima baris, lalu opengame siap. Versi kamu: prompt, deskripsi game yang kamu tulis. Agen, AI yang mengerjakan tugas sendiri, membangunnya. Syaratnya: Node.js 20 ke atas dan kunci API untuk model AI dari OpenAI atau penyedia yang kompatibel. Tanda yolo mengizinkan agen menjalankan perintah di komputermu. Jadi awasi, dan coba di folder baru. Tiga dari enam demo, dari satu prompt: platformer sisi, duel kartu menjawab soal, kuis tarung. Follow atau repost postingan ini biar yang lain tau juga!",
+  "caption": [
+    {"kalimat": "Satu prompt, lalu AI membangun game ini.", "mulai": 0.06, "akhir": 3.0},
+    {"kalimat": "OpenGame itu repo, folder kode terbuka di GitHub, bintangnya tiga koma dua ribu.", "mulai": 3.3, "akhir": 8.6},
+    {"kalimat": "Pasang lewat terminal, jendela untuk mengetik perintah. Lima baris, lalu opengame siap.", "mulai": 8.9, "akhir": 13.9},
+    {"kalimat": "Versi kamu: prompt, deskripsi game yang kamu tulis. Agen, AI yang mengerjakan tugas sendiri, membangunnya.", "mulai": 14.2, "akhir": 20.4},
+    {"kalimat": "Syaratnya: Node.js 20 ke atas dan kunci API untuk model AI dari OpenAI atau penyedia yang kompatibel.", "mulai": 20.7, "akhir": 26.8},
+    {"kalimat": "Tanda yolo mengizinkan agen menjalankan perintah di komputermu. Jadi awasi, dan coba di folder baru.", "mulai": 27.1, "akhir": 32.6},
+    {"kalimat": "Tiga dari enam demo, dari satu prompt: platformer sisi, duel kartu menjawab soal, kuis tarung.", "mulai": 32.9, "akhir": 38.7},
+    {"kalimat": "Follow atau repost postingan ini biar yang lain tau juga!", "mulai": 39.0, "akhir": 43.0}
+  ],
+  "layar": [
+    ["SATU PROMPT, LALU AI MEMBANGUN GAME INI", "Contoh dari demo OpenGame", "Nama dan karakter milik pemiliknya masing-masing; late30 tidak berafiliasi.", "Demo: repo leigest519/OpenGame (Apache-2.0)"],
+    ["OpenGame", "3,2 ribu bintang di GitHub per 28 Nov 2026", "Lisensi Apache-2.0", "repo = folder kode yang terbuka di GitHub"],
+    ["git clone https://github.com/leigest519/OpenGame.git", "cd OpenGame", "npm install", "npm run build", "npm link", "terminal = jendela untuk mengetik perintah"],
+    ["VERSI KAMU", "opengame -p \"(deskripsi game kamu)\" --yolo", "prompt = deskripsi game yang kamu tulis", "agen = AI yang mengerjakan tugas sendiri", "Contoh README: Build a Snake clone with WASD controls and a dark theme."],
+    ["SYARATNYA", "Node.js 20 ke atas", "OPENAI_API_KEY wajib (kunci API untuk model AI dari OpenAI atau penyedia yang kompatibel)", "Biaya ikut penyedia. Kunci gambar, video, audio: opsional"],
+    ["--yolo", "Perintah shell mati secara default. --yolo menyalakannya", "Coba di folder baru, awasi prosesnya"],
+    ["Marvel Avengers: Infinity Strike (platformer sisi)", "Harry Potter: Arithmancy Academy (duel kartu, menjawab soal)", "K.O.F: Celestial Showdown (game kuis tarung)", "Nama demo di README. Tiga dari 6 demo satu prompt (menurut README)", "Nama dan karakter milik pemiliknya masing-masing; late30 tidak berafiliasi.", "Demo: repo leigest519/OpenGame (Apache-2.0)"],
+    ["late30_studio", "FOLLOW ATAU REPOST POSTINGAN INI BIAR YANG LAIN TAU JUGA!", "Nama dan karakter milik pemiliknya masing-masing; late30 tidak berafiliasi.", "Demo: repo leigest519/OpenGame (Apache-2.0)"]
+  ]
+}

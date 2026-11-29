@@ -1,0 +1,745 @@
+{
+  "text": "Salonya cuma empat kali enam meter di garasi. Itu salon Martha Tilar, pendiri Sari Ayu di Menteng tahun 1970. Sepulang belajar kecantikan di Amerika, modal beliau seadanya. Dua tahun kemudian, beliau membuka salon kedua, Martha Griya. Lima tahun setelahnya berdiri PT Martina Berto dan lahir Sari Ayu. Lalu empat tahun berikutnya pabrik sendiri. Rabu, 14 Oktober lalu beliau berpulang di usia delapan puluh sembilan tahun. Dari kisahnya kita belajar mulai dari ruang yang ada, naik bertahap, dan menggandeng mitra. Pesan auto aja semua harus mulai dari diri kita. Follow atau repost postingan ini biar yang lain tahu juga.",
+  "language_code": "ind",
+  "language_probability": 1,
+  "words": [
+    {
+      "text": "Salonya",
+      "start": 0.08,
+      "end": 0.52,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "cuma",
+      "start": 0.58,
+      "end": 0.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "empat",
+      "start": 0.92,
+      "end": 1.22,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kali",
+      "start": 1.28,
+      "end": 1.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "enam",
+      "start": 1.56,
+      "end": 1.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "meter",
+      "start": 1.8,
+      "end": 2.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 2.5,
+      "end": 2.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "garasi.",
+      "start": 2.62,
+      "end": 3.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Itu",
+      "start": 4.16,
+      "end": 4.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "salon",
+      "start": 4.38,
+      "end": 4.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Martha",
+      "start": 4.72,
+      "end": 5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Tilar,",
+      "start": 5.06,
+      "end": 5.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pendiri",
+      "start": 5.8,
+      "end": 6.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Sari",
+      "start": 6.26,
+      "end": 6.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Ayu",
+      "start": 6.58,
+      "end": 6.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 7.28,
+      "end": 7.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Menteng",
+      "start": 7.44,
+      "end": 7.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tahun",
+      "start": 8.36,
+      "end": 8.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "1970.",
+      "start": 8.8,
+      "end": 10.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Sepulang",
+      "start": 11.6,
+      "end": 11.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "belajar",
+      "start": 12,
+      "end": 12.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kecantikan",
+      "start": 12.38,
+      "end": 12.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 12.94,
+      "end": 13.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Amerika,",
+      "start": 13.08,
+      "end": 13.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "modal",
+      "start": 14.04,
+      "end": 14.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "beliau",
+      "start": 14.38,
+      "end": 14.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "seadanya.",
+      "start": 14.74,
+      "end": 15.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Dua",
+      "start": 16.18,
+      "end": 16.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tahun",
+      "start": 16.379,
+      "end": 16.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kemudian,",
+      "start": 16.64,
+      "end": 17.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "beliau",
+      "start": 17.54,
+      "end": 17.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "membuka",
+      "start": 17.86,
+      "end": 18.22,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "salon",
+      "start": 18.26,
+      "end": 18.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kedua,",
+      "start": 18.58,
+      "end": 18.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Martha",
+      "start": 19.46,
+      "end": 19.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Griya.",
+      "start": 19.84,
+      "end": 20.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Lima",
+      "start": 21.12,
+      "end": 21.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tahun",
+      "start": 21.38,
+      "end": 21.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "setelahnya",
+      "start": 21.66,
+      "end": 22.18,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "berdiri",
+      "start": 22.22,
+      "end": 22.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "PT",
+      "start": 22.64,
+      "end": 22.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Martina",
+      "start": 22.94,
+      "end": 23.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Berto",
+      "start": 23.36,
+      "end": 23.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dan",
+      "start": 24.24,
+      "end": 24.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lahir",
+      "start": 24.42,
+      "end": 24.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Sari",
+      "start": 24.78,
+      "end": 24.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Ayu.",
+      "start": 25.08,
+      "end": 25.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Lalu",
+      "start": 25.98,
+      "end": 26.18,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "empat",
+      "start": 26.22,
+      "end": 26.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tahun",
+      "start": 26.48,
+      "end": 26.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "berikutnya",
+      "start": 26.76,
+      "end": 27.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pabrik",
+      "start": 27.64,
+      "end": 27.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sendiri.",
+      "start": 28.04,
+      "end": 28.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Rabu,",
+      "start": 29.4,
+      "end": 29.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "14",
+      "start": 29.8,
+      "end": 30.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Oktober",
+      "start": 30.38,
+      "end": 30.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lalu",
+      "start": 30.82,
+      "end": 31.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "beliau",
+      "start": 31.58,
+      "end": 31.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "berpulang",
+      "start": 31.94,
+      "end": 32.439,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 32.479,
+      "end": 32.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "usia",
+      "start": 32.64,
+      "end": 32.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "delapan",
+      "start": 32.96,
+      "end": 33.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "puluh",
+      "start": 33.4,
+      "end": 33.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sembilan",
+      "start": 33.64,
+      "end": 34.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tahun.",
+      "start": 34.08,
+      "end": 34.52,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Dari",
+      "start": 35.64,
+      "end": 35.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kisahnya",
+      "start": 35.86,
+      "end": 36.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kita",
+      "start": 36.84,
+      "end": 37.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "belajar",
+      "start": 37.08,
+      "end": 37.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "mulai",
+      "start": 37.58,
+      "end": 37.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dari",
+      "start": 37.86,
+      "end": 38.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ruang",
+      "start": 38.12,
+      "end": 38.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 38.4,
+      "end": 38.52,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ada,",
+      "start": 38.64,
+      "end": 38.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "naik",
+      "start": 39.34,
+      "end": 39.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bertahap,",
+      "start": 39.58,
+      "end": 40.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dan",
+      "start": 40.48,
+      "end": 40.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "menggandeng",
+      "start": 40.62,
+      "end": 41.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "mitra.",
+      "start": 41.12,
+      "end": 41.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Pesan",
+      "start": 42.26,
+      "end": 42.52,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "auto",
+      "start": 42.58,
+      "end": 42.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "aja",
+      "start": 42.92,
+      "end": 43.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "semua",
+      "start": 43.64,
+      "end": 43.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "harus",
+      "start": 44,
+      "end": 44.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "mulai",
+      "start": 44.3,
+      "end": 44.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dari",
+      "start": 44.58,
+      "end": 44.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "diri",
+      "start": 44.8,
+      "end": 45,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kita.",
+      "start": 45.06,
+      "end": 45.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Follow",
+      "start": 46.22,
+      "end": 46.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "atau",
+      "start": 46.68,
+      "end": 46.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "repost",
+      "start": 46.92,
+      "end": 47.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "postingan",
+      "start": 47.28,
+      "end": 47.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini",
+      "start": 47.8,
+      "end": 48.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "biar",
+      "start": 48.38,
+      "end": 48.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 48.58,
+      "end": 48.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lain",
+      "start": 48.74,
+      "end": 48.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tahu",
+      "start": 48.98,
+      "end": 49.14,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "juga.",
+      "start": 49.18,
+      "end": 49.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    }
+  ],
+  "kalimat": [
+    {
+      "kalimat": "Salonya cuma empat kali enam meter di garasi.",
+      "mulai": 0.08,
+      "akhir": 3.16
+    },
+    {
+      "kalimat": "Itu salon Martha Tilar, pendiri Sari Ayu di Menteng tahun 1970.",
+      "mulai": 4.16,
+      "akhir": 10.62
+    },
+    {
+      "kalimat": "Sepulang belajar kecantikan di Amerika, modal beliau seadanya.",
+      "mulai": 11.6,
+      "akhir": 15.32
+    },
+    {
+      "kalimat": "Dua tahun kemudian, beliau membuka salon kedua, Martha Griya.",
+      "mulai": 16.18,
+      "akhir": 20.24
+    },
+    {
+      "kalimat": "Lima tahun setelahnya berdiri PT Martina Berto dan lahir Sari Ayu.",
+      "mulai": 21.12,
+      "akhir": 25.36
+    },
+    {
+      "kalimat": "Lalu empat tahun berikutnya pabrik sendiri.",
+      "mulai": 25.98,
+      "akhir": 28.48
+    },
+    {
+      "kalimat": "Rabu, 14 Oktober lalu beliau berpulang di usia delapan puluh sembilan tahun.",
+      "mulai": 29.4,
+      "akhir": 34.52
+    },
+    {
+      "kalimat": "Dari kisahnya kita belajar mulai dari ruang yang ada, naik bertahap, dan menggandeng mitra.",
+      "mulai": 35.64,
+      "akhir": 41.5
+    },
+    {
+      "kalimat": "Pesan auto aja semua harus mulai dari diri kita.",
+      "mulai": 42.26,
+      "akhir": 45.4
+    },
+    {
+      "kalimat": "Follow atau repost postingan ini biar yang lain tahu juga.",
+      "mulai": 46.22,
+      "akhir": 49.48
+    }
+  ]
+}

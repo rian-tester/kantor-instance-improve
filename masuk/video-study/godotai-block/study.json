@@ -1,0 +1,48 @@
+{
+ "width": 640,
+ "height": 356,
+ "fps": 30.0,
+ "duration": 4.83,
+ "palette": [
+  {
+   "hex": "#0c112c",
+   "share": 0.491
+  },
+  {
+   "hex": "#020512",
+   "share": 0.125
+  },
+  {
+   "hex": "#0d1931",
+   "share": 0.046
+  },
+  {
+   "hex": "#0a3646",
+   "share": 0.041
+  }
+ ],
+ "cuts": [],
+ "frames": [
+  {
+   "t": 0.0,
+   "file": "f_001.jpg"
+  },
+  {
+   "t": 1.0,
+   "file": "f_002.jpg"
+  },
+  {
+   "t": 2.0,
+   "file": "f_003.jpg"
+  },
+  {
+   "t": 3.0,
+   "file": "f_004.jpg"
+  },
+  {
+   "t": 4.0,
+   "file": "f_005.jpg"
+  }
+ ],
+ "sheet": "sheet.jpg"
+}

@@ -1,0 +1,38 @@
+{
+  "task": "T-34",
+  "pemeriksa": "pemeriksa-video",
+  "putaran": 1,
+  "tanggal": "2026-11-28",
+  "diperiksa": [
+    "hasil/video-T-34-20261204.mp4 (tidak diputar)",
+    "hasil/video-T-34-f60.png",
+    "hasil/video-T-34-f720.png",
+    "hasil/video-T-34-f930.png",
+    "hasil/video-T-34-f1400.png",
+    "video/src/T-34.tsx (video/src/T34.tsx)",
+    "video/naskah-T-34.json",
+    "hasil/naskah-T-34-20261204-v2.md",
+    "hasil/satpam-T-34-20261204-putaran2.md",
+    "brand/standar-reels.md"
+  ],
+  "cakupan": "Hanya 4 frame, kode, dan caption berwaktu. Video tidak diputar, audio belum didengar. Adegan 2, 3, 6 belum terlihat.",
+  "skor": {
+    "cerita": {"skor": 4, "alasan": "Urutan jelas dan sesuai naskah beku."},
+    "hook": {"skor": 4, "alasan": "f60: hook 8 kata, foto, Rp2,5, tanpa logo."},
+    "ritme": {"skor": null, "alasan": "Belum dinilai: gerak tidak dilihat."},
+    "transisi": {"skor": null, "alasan": "Belum dinilai: pan hanya dibaca dari kode."},
+    "kebaca_hp": {"skor": 3, "alasan": "Kabel menembus teks (f720, f930, f1400), petak penutup lewat zona kanan 140 px, teks S5 34 px."},
+    "payoff": {"skor": 3, "alasan": "Tanpa gerak/hasil asli; semua buatan sendiri, melawan standar-reels poin 2 (pengecualian Sari/Satpam belum dicatat owner)."},
+    "fakta": {"skor": 4, "alasan": "Teks dan hitungan cocok naskah beku; SIMULASI berlabel."}
+  },
+  "masalah": [
+    {"berat": "sedang", "lokasi": "T34.tsx baris 375; f930, f720, f1400", "kutipan": "garis emas menembus 'tiap', 'penghitung', '7/8/2025', 'Rp25', huruf y 'agency'", "perbaikan": "opacity kabel tergantung jarak kamera ke stasiun: interpolate(jauh,[20,200],[0.10,0.8])"},
+    {"berat": "sedang", "lokasi": "T34.tsx baris 223-224, 237 (pena buku)", "kutipan": "py = 120 + ... + 62; rotate(38deg) badan 300 px", "perbaikan": "terapkan fix catatan Sutradara, render f845/f870/f895 untuk bukti, atau hapus pena"},
+    {"berat": "ringan", "lokasi": "T34.tsx baris 303-305, f1400", "kutipan": "Meja x={820} lebar 150, tepi kanan 970", "perbaikan": "x={790}"},
+    {"berat": "sedang", "lokasi": "standar-reels poin 2", "kutipan": "tanpa gerak/hasil asli", "perbaikan": "Sari catat pengecualian tertulis; keputusan owner"},
+    {"berat": "ringan", "lokasi": "durasi 49,15 dtk vs naskah 45", "kutipan": "VO 47,57 + ekor 1,5", "perbaikan": "terima tertulis atau pangkas dan Satpam ulang"},
+    {"berat": "belum-terbukti", "lokasi": "audio", "kutipan": "pelafalan CT vs Site; kenyaringan", "perbaikan": "dengarkan, tes mute"},
+    {"berat": "belum-terbukti", "lokasi": "syarat Satpam 1", "kutipan": "persetujuan owner foto CT belum tercatat", "perbaikan": "catat di Keputusan kamu task"}
+  ],
+  "lolos": false
+}

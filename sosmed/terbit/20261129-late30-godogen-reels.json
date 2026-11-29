@@ -1,0 +1,10 @@
+{
+  "judul": "Godogen: repo yang bikin game dari deskripsi teks (reels)",
+  "caption": "Trek balap 3D, game 2D jalur sepeda ala Amsterdam, dan simulator snowboard 3D di klip ini adalah contoh dari demo godogen (14 Maret 2026; kata penulis repo, sekarang terasa biasa karena repo sudah banyak berubah), jadi hasilmu bisa berbeda. Pasang dengan npx skills add htdt/godogen, lalu jelaskan game yang kamu mau dan sebut batas biaya untuk gambar, 3D, dan suaranya. Klip: Alex Ermolov (YouTube @alex.ermolov), htdt/godogen. Follow atau repost postingan ini biar yang lain tau juga! #godot #gamedev #claudecode #indiegame #late30studio",
+  "media": ["hasil/video-T-36-20261129-v2.mp4"],
+  "akun": ["instagram:@late30_studio"],
+  "waktu": "2026-11-29 19:00",
+  "task": "T-36",
+  "labelAI": true,
+  "catatan": "Reels 45,4 dtk, 1080x1920, 30 fps, -13,99 LUFS, peak -3,9 dBTP (video/cek-hasil.mjs). Klip demo Godogen dari Alex Ermolov (YouTube @alex.ermolov) dipakai atas izin owner 28/11; lisensi klip tidak tertulis, risiko hak cipta tetap, kredit tampil di tiap adegan berklip dan penutup. Fakta dari README htdt/godogen (install npx skills add htdt/godogen, Node.js, API key berbayar opsional, 3D lokal gratis butuh GPU NVIDIA); demo 14 Maret 2026, kata penulis repo sekarang terasa biasa. Naskah Satpam putaran 2 LOLOS (hasil/satpam-T-36-20261129-putaran2.md). Pemeriksa video putaran 1 LOLOS DENGAN CATATAN (hasil/pemeriksa-video-T-36-20261129-putaran1.md); v2 memperbaiki perintah terminal terbelah, klip diperbesar, kartu kutipan dimajukan; v2 belum diperiksa ulang Pemeriksa video. Suara digenerate AI (ElevenLabs lewat fal), jadi labelAI true. BELUM DINILAI manusia: audio/lafal ('Godogen' terdengar 'codogen' di transkrip, 'Node.js', 'GPU NVIDIA'). Dengarkan dulu sebelum setuju. Usulan 19.00 WIB hari tayang."
+}

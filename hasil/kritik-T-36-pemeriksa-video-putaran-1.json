@@ -1,0 +1,32 @@
+{
+  "task": "T-36",
+  "pemeriksa": "pemeriksa-video",
+  "putaran": 1,
+  "diperiksa": ["hasil/video-T-36-20261129.mp4 (tidak diputar)", "masuk/video-study/t36-hasil/sheet.jpg", "masuk/video-study/t36-hasil/f_001.jpg", "video/src/T36.tsx", "video/naskah-T-36.json", "hasil/naskah-T-36-20261129-v2.md"],
+  "cakupan": "still + kode; audio dan gerak antar-frame tidak dinilai",
+  "skor": {
+    "hook": {"skor": 4, "alasan": "Judul ada di frame pertama, klip trek balap, label contoh dari demo; kesan 3D lemah."},
+    "payoff_gerak_nyata": {"skor": 4, "alasan": "Klip asli adegan 1, 3, 4; klip kecil, HUD tak terbaca."},
+    "dikerjakan_di_layar": {"skor": 4, "alasan": "Ketikan terminal, centang, gembok; perintah terbelah di tengah kata."},
+    "satu_dunia_transisi": {"skor": 4, "alasan": "Kamera geser sepanjang kabel, latar klip buram menyatukan."},
+    "ritme": {"skor": 4, "alasan": "Tanpa beku dari kode; ekor adegan 6 dan 7 sepi."},
+    "keterbacaan_hp": {"skor": 4, "alasan": "Kredit 28 px, caption 34 px; beberapa label redup."},
+    "zona_aman": {"skor": 4, "alasan": "Kanan pas 940, caption berakhir y1705 (batas 1720)."},
+    "ruang_kosong_adegan_1_4": {"skor": 3, "alasan": "Adegan 4 sekitar 650 px gelap tanpa isi."},
+    "kredit_klip": {"skor": 4, "alasan": "Tampil di adegan 1-4 dan 8."},
+    "fakta_teks": {"skor": 5, "alasan": "Cocok naskah beku, tanpa kata usang, label tanggal ada."},
+    "sinkron_adegan_caption": {"skor": 4, "alasan": "Cocok dengan caption; suara belum terdengar."},
+    "audio_loudness": {"skor": null, "alasan": "belum dinilai (tidak bisa mendengar; -13,99 LUFS klaim Sutradara)"}
+  },
+  "masalah": [
+    {"no": 1, "berat": "sedang", "lokasi": "adegan 2, t=100-172", "kutipan": "npx skills add h / tdt/godogen", "perbaikan": "Font terminal ke ±44 px atau pecah setelah 'add ' agar htdt/godogen utuh."},
+    {"no": 2, "berat": "sedang", "lokasi": "adegan 4 (dan sedikit adegan 1)", "kutipan": "klip 862x485, ±650 px gelap kosong", "perbaikan": "Perbesar klip (lebar 940, tinggi ±700), kartu penulis lebih awal atau tepat di bawah klip."},
+    {"no": 3, "berat": "ringan", "lokasi": "adegan 3 dan 4", "kutipan": "HUD tidak terbaca", "perbaikan": "Teratasi dengan memperbesar klip."},
+    {"no": 4, "berat": "ringan", "lokasi": "ekor adegan 6 dan 7", "kutipan": "chip t=172, elemen akhir adegan 7 t=96", "perbaikan": "Majukan kemunculan atau tambah satu gerak di ekor."},
+    {"no": 5, "berat": "ringan", "lokasi": "adegan 3, t<78", "kutipan": "kartu kutipan kosong ±2,6 dtk", "perbaikan": "Mulai kata ≈ t=45."},
+    {"no": 6, "berat": "ringan", "lokasi": "adegan 8", "kutipan": "Powered by Claude Code redup", "perbaikan": "Kredit tambahan krem, bukan redup."},
+    {"no": 7, "berat": "catatan", "lokasi": "audio", "kutipan": "Godojen bisa terdengar codogen", "perbaikan": "Owner dengar sebelum tayang."}
+  ],
+  "lolos": false,
+  "verdik": "LOLOS DENGAN CATATAN (bersyarat): tidak ada masalah berat, tapi satu aspek = 3 dan audio belum dinilai, jadi belum lolos formal. Putaran 2 setelah perbaikan temuan 1 dan 2."
+}

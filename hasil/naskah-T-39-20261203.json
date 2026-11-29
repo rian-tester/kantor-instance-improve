@@ -1,0 +1,26 @@
+{
+  "vo": "",
+  "voVolume": 1.1,
+  "voDurasi": 43,
+  "naskah": "Menurut README, HUD ini dibuat tanpa menulis kode. Godot AI itu server MCP, jembatan yang menghubungkan agen AI ke editor Godot. Menurut README, ada seratus dua puluh lebih operasi, dari membuat scene sampai mengatur animasi. Pasang add-on dari tab AssetLib, aktifkan di Plugins, lalu tekan Configure di samping agenmu. Lalu ketik prompt, perintah untuk agenmu, misalnya buat kamera bernama MainCamera. Menurut README, game dunia balok ini, lengkap dengan sistem save, dibuat dari beberapa prompt. Syaratnya: Godot empat koma tujuh ke atas, uv untuk menjalankan server Python-nya, dan agen AI pendukung MCP. Follow atau repost postingan ini biar yang lain tau juga!",
+  "caption": [
+    {"kalimat": "Menurut README, HUD ini dibuat tanpa menulis kode.", "mulai": 0.06, "akhir": 3.3},
+    {"kalimat": "Godot AI itu server MCP, jembatan yang menghubungkan agen AI ke editor Godot.", "mulai": 3.6, "akhir": 8.9},
+    {"kalimat": "Menurut README, ada seratus dua puluh lebih operasi, dari membuat scene sampai mengatur animasi.", "mulai": 9.2, "akhir": 14.8},
+    {"kalimat": "Pasang add-on dari tab AssetLib, aktifkan di Plugins, lalu tekan Configure di samping agenmu.", "mulai": 15.1, "akhir": 20.8},
+    {"kalimat": "Lalu ketik prompt, perintah untuk agenmu, misalnya buat kamera bernama MainCamera.", "mulai": 21.1, "akhir": 25.6},
+    {"kalimat": "Menurut README, game dunia balok ini, lengkap dengan sistem save, dibuat dari beberapa prompt.", "mulai": 25.9, "akhir": 31.5},
+    {"kalimat": "Syaratnya: Godot empat koma tujuh ke atas, uv untuk menjalankan server Python-nya, dan agen AI pendukung MCP.", "mulai": 31.8, "akhir": 38.7},
+    {"kalimat": "Follow atau repost postingan ini biar yang lain tau juga!", "mulai": 39.0, "akhir": 43.0}
+  ],
+  "layar": [
+    ["MENURUT README, HUD INI DIBUAT TANPA MENULIS KODE", "README: dibuat sekitar 2 jam dengan Godot AI, tanpa kode tulisan tangan dan tanpa image generation", "HUD = info di layar game: nyawa, peta mini, tombol skill", "Demo: hi-godot/cyberpunk-hud-demo, lewat README hi-godot/godot-ai (MIT)"],
+    ["Godot AI", "MCP server = jembatan agen AI ke editor Godot", "agen = AI yang mengerjakan tugas sendiri", "3,7 ribu bintang di GitHub per 28 Nov 2026", "Lisensi MIT", "Demo: hi-godot/godot-ai (MIT)"],
+    ["46 tools", "120+ operasi (menurut README)", "buat scene", "edit node dan script", "hubungkan signal", "atur UI", "material", "animasi", "partikel", "kamera", "environment", "scene = satu bagian atau level game di Godot"],
+    ["PASANG", "1 Pasang add-on dari tab AssetLib di Godot", "2 Aktifkan: Project, Project Settings, Plugins, Godot AI", "3 Tekan Configure di samping agenmu (atau Configure all)", "add-on = tambahan untuk Godot", "klien = agen AI yang kamu pakai, mis. Claude Code, Codex, Cursor", "Lewat klik di Godot, bukan satu perintah instal"],
+    ["COBA KETIK", "Create a Camera3D named MainCamera under /Main.", "Show me the current scene hierarchy.", "Run the scene test suite.", "Contoh prompt dari README, bagian Try it", "prompt = perintah yang kamu tulis untuk agen"],
+    ["Game dunia balok dengan sistem save", "Menurut README: dibuat dari beberapa prompt", "Demo: save-system-godot-claude (github.com/dsarno), lewat README hi-godot/godot-ai (MIT)"],
+    ["SYARATNYA", "Godot 4.7 ke atas", "uv (menjalankan server Python-nya)", "Klien MCP: agen AI pendukung MCP", "GDScript didukung penuh, C# hanya teks (menurut README)", "Add-on gratis menurut README. Biaya agen AI ikut layananmu"],
+    ["late30_studio", "FOLLOW ATAU REPOST POSTINGAN INI BIAR YANG LAIN TAU JUGA!", "Demo: hi-godot/godot-ai (MIT)"]
+  ]
+}

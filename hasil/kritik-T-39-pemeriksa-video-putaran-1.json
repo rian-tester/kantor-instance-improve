@@ -1,0 +1,34 @@
+{
+  "task": "T-39",
+  "pemeriksa": "pemeriksa-video",
+  "putaran": 1,
+  "diperiksa": ["hasil/video-T-39-20261203.mp4 (tidak diputar; angka 43,5 dtk, -14,06 LUFS dari catatan Sutradara)", "masuk/video-study/t39-hasil/sheet.jpg", "masuk/video-study/t39-hasil/f_017.jpg", "masuk/video-study/t39-hasil/study.json", "hasil/video-T-39-still-1.png (pra-perbaikan)", "hasil/video-T-39-still-5b.png", "video/src/T39.tsx", "hasil/naskah-T-39-20261203-v2.md", "hasil/naskah-T-39-20261203-v2.json", "hasil/video-T-39-20261203-catatan.md", "hasil/satpam-T-39-20261203-putaran2.md"],
+  "cakupan": "lembar kontak + still + kode; audio dan gerak antar-frame tidak dinilai; video/naskah-T-39.json tidak dibuka",
+  "skor": {
+    "hook": {"skor": 4, "alasan": "Judul 76 px dan kartu GIF HUD ada di frame 0; HUD terbaca. Janji tanpa angka konkret, README 2 jam menyusul di bawah."},
+    "payoff_gerak_nyata": {"skor": 4, "alasan": "Dua GIF asli (HUD 3,3 dtk, blockarena ±5,4 dtk), ±20% durasi; sisanya animasi, jujur terhadap standar. GIF resolusi rendah diperbesar; dialog Save Slots ±0,8 dtk tidak tertangkap sheet."},
+    "dikerjakan_di_layar": {"skor": 4, "alasan": "Bintang 0,5 ke 3,7 ribu, 46 dan 120+ naik, chip, empat centang, prompt diketik, tiga syarat tercentang; centang ke-3 adegan 7 janggal."},
+    "satu_dunia_transisi": {"skor": 4, "alasan": "Kamera geser SceneWrap T19, titik kemajuan, latar GIF buram; adegan 8 panel krem kontras tapi bermakna."},
+    "ritme": {"skor": 4, "alasan": "Elemen baru <=2,5 dtk dari kode; kotak chip kosong ±1,3 dtk, jendela adegan 5 kosong 3,6 dtk, 9 chip dalam 1,9 dtk terlalu cepat. Gerak aktual belum diputar."},
+    "keterbacaan_hp": {"skor": 4, "alasan": "Kredit 28 px, caption 34 px, isi 32-50 px; teks redup 28-30 px; catatan adegan 7 tampil terlalu singkat; HUD kecil dekorasi."},
+    "zona_aman": {"skor": 4, "alasan": "Kanan 940, caption berakhir y1705 (batas 1720); jendela adegan 5 skala 1,03 melewati 940 ±13 px."},
+    "ruang_kosong_gelap": {"skor": 3, "alasan": "Adegan 5 ±325 px, adegan 7 ±350 px (±3,8 dtk), adegan 6 ±225-250 px, adegan 3 kotak kosong ±390 px ±1,3 dtk dan ±210 px di bawah kredit."},
+    "kredit_disclaimer": {"skor": 4, "alasan": "Tampil di adegan 1, 2, 3, 4, 6, 7, 8 (semua berklip); baris 'GIF latar' disusun dari bagian Kredit naskah beku, sesuai. Nama repo terbelah di tanda hubung."},
+    "fakta_teks": {"skor": 5, "alasan": "Cocok naskah v2; bintang berakhir 3,7 ribu per 28 Nov 2026; tanpa klaim baru. Banding byte-per-byte tidak dilakukan."},
+    "sinkron_kartu_vo": {"skor": 4, "alasan": "Urutan cocok dengan VO dan waktu kata dari kode; sinkron ke suara sebenarnya belum dinilai."},
+    "audio_loudness": {"skor": null, "alasan": "belum dinilai (tidak bisa mendengar; -14,06 LUFS klaim Sutradara tidak kuukur ulang)"}
+  },
+  "masalah": [
+    {"no": 1, "berat": "sedang", "lokasi": "adegan 7, ±37,5-38,9 dtk, y975-1180", "kutipan": "catatan GDScript/C# muncul t=150, 'Godot AI gratis ... cek ketentuan layanannya sendiri' t=168; adegan keluar t≈190; y940-1290 kosong ±3,8 dtk sebelumnya", "perbaikan": "Majukan kedua catatan ke t≈70 dan t≈100 agar terbaca >=2 dtk dan mengisi ruang kosong."},
+    {"no": 2, "berat": "sedang", "lokasi": "adegan 5 (±325 px), 6 (±225-250 px), 3 (±210 px di bawah kredit), 7 (±350 px)", "kutipan": "sisa gelap antara elemen terakhir dan caption (adegan 5 y1265-1590; adegan 6 y1316-1540)", "perbaikan": "Adegan 5: jendela 400 ke ±500 px, kartu dan contoh turun. Adegan 6: GIF crop 868x600, label, kalimat, kredit turun ±100 px. Adegan 3: minHeight kotak chip 400 ke ±260."},
+    {"no": 3, "berat": "sedang", "lokasi": "adegan 3, t=60-100 (±12,1-12,9 dtk)", "kutipan": "kotak chip kosong ±1,3 dtk; CHIP_T=[100,108,...,158] tiap 6-8 frame", "perbaikan": "Kotak fade-in bersama chip pertama (t≈96); jarak chip 10-12 frame mengikuti kata VO."},
+    {"no": 4, "berat": "ringan", "lokasi": "adegan 5, t=0-108", "kutipan": "ketik(t,108,166); 'Contoh lain dari README:' 28 px C.redup", "perbaikan": "Mulai ketik lebih awal bila kata.json mengizinkan; 'Contoh lain' krem 32 px."},
+    {"no": 5, "berat": "ringan", "lokasi": "adegan 7, t≈190-205", "kutipan": "W[2]=[145,193]: centang Klien MCP selesai saat adegan keluar; sheet sel 22 tampak tiga centang penuh (tidak cocok kode)", "perbaikan": "Cek di mp4; majukan W[2] ke ≈[150,165]."},
+    {"no": 6, "berat": "ringan", "lokasi": "baris kredit adegan 1, 2, 3, 4, 8", "kutipan": "'GIF latar: hi-' / 'godot/cyberpunk-hud-demo' (f_017)", "perbaikan": "Pakai tanda hubung tak terputus atau pecah baris sebelum 'GIF latar:'. Konfirmasi baris 'GIF latar' cocok bagian Kredit naskah beku."},
+    {"no": 7, "berat": "ringan", "lokasi": "adegan 6 akhir dan adegan 1 (ping-pong)", "kutipan": "Sequence 175 frame vs klip blockarena 144 frame, mundur ±1 dtk di akhir", "perbaikan": "Diterima; boleh dibiarkan. Adegan 1 dan latar buram tidak terasa."},
+    {"no": 8, "berat": "ringan", "lokasi": "adegan 1, t≥38", "kutipan": "'HUD = info di layar game: nyawa, peta mini, tombol skill' 32 px hampir selebar penuh", "perbaikan": "whiteSpace nowrap atau 30 px agar tidak menabrak kredit."},
+    {"no": 9, "berat": "catatan", "lokasi": "sel terakhir sheet dan audio", "kutipan": "sel 24 tanpa kotak caption adegan 8; audio belum didengar", "perbaikan": "Cek 1-2 dtk terakhir mp4. Owner dengar audio sebelum tayang ('UV', 'Asset Lib', 'Main Camera'). Risiko lisensi demo tetap di owner."}
+  ],
+  "lolos": false,
+  "verdik": "LOLOS DENGAN CATATAN (bersyarat): tidak ada masalah berat, tapi ruang kosong gelap = 3 dan audio belum dinilai, jadi belum lolos formal. Putaran 2 setelah temuan 1-3 diperbaiki."
+}

@@ -1,0 +1,26 @@
+{
+  "vo": "",
+  "voVolume": 1.1,
+  "voDurasi": 44,
+  "naskah": "Satu kalimat, lalu AI membangun game ini sendiri. OpenGame itu repo, folder kode terbuka di GitHub, dengan tiga koma dua ribu bintang. Pasang lewat terminal, jendela untuk mengetik perintah. Lima baris, lalu perintah opengame siap. Versi kamu: tulis prompt, deskripsi game dalam satu kalimat. Agen, AI yang mengerjakan tugas sendiri, membangunnya. Syaratnya: Node.js 20 ke atas dan kunci akses model yang kompatibel OpenAI. Biayanya ikut penyedia. Tanda yolo mengizinkan agen menjalankan perintah di komputermu. Jadi pakai di folder kosong. Hajimi Defense: game bertahan dengan menara, bertema kucing. Satu dari enam demo, masing-masing dari satu prompt. Follow atau repost postingan ini biar yang lain tau juga!",
+  "caption": [
+    {"kalimat": "Satu kalimat, lalu AI membangun game ini sendiri.", "mulai": 0.06, "akhir": 3.2},
+    {"kalimat": "OpenGame itu repo, folder kode terbuka di GitHub, dengan tiga koma dua ribu bintang.", "mulai": 3.5, "akhir": 9.1},
+    {"kalimat": "Pasang lewat terminal, jendela untuk mengetik perintah. Lima baris, lalu perintah opengame siap.", "mulai": 9.4, "akhir": 14.6},
+    {"kalimat": "Versi kamu: tulis prompt, deskripsi game dalam satu kalimat. Agen, AI yang mengerjakan tugas sendiri, membangunnya.", "mulai": 14.9, "akhir": 21.3},
+    {"kalimat": "Syaratnya: Node.js 20 ke atas dan kunci akses model yang kompatibel OpenAI. Biayanya ikut penyedia.", "mulai": 21.6, "akhir": 27.6},
+    {"kalimat": "Tanda yolo mengizinkan agen menjalankan perintah di komputermu. Jadi pakai di folder kosong.", "mulai": 27.9, "akhir": 32.7},
+    {"kalimat": "Hajimi Defense: game bertahan dengan menara, bertema kucing. Satu dari enam demo, masing-masing dari satu prompt.", "mulai": 33.0, "akhir": 39.4},
+    {"kalimat": "Follow atau repost postingan ini biar yang lain tau juga!", "mulai": 39.7, "akhir": 43.7}
+  ],
+  "layar": [
+    ["SATU KALIMAT, LALU AI MEMBANGUN GAME INI", "Contoh dari demo OpenGame", "Demo: repo leigest519/OpenGame (Apache-2.0), game Hajimi Defense"],
+    ["OpenGame", "3,2 ribu bintang di GitHub per 28 Nov 2026", "Lisensi Apache-2.0", "repo = folder kode yang terbuka di GitHub"],
+    ["git clone https://github.com/leigest519/OpenGame.git", "cd OpenGame", "npm install", "npm run build", "npm link", "terminal = jendela untuk mengetik perintah"],
+    ["VERSI KAMU", "opengame -p \"(deskripsi game kamu)\" --yolo", "prompt = deskripsi game dalam satu kalimat", "agen = AI yang mengerjakan tugas sendiri", "Contoh README: Build a Snake clone with WASD controls and a dark theme."],
+    ["SYARATNYA", "Node.js 20 ke atas", "OPENAI_API_KEY wajib (kunci akses model yang kompatibel OpenAI)", "Biaya ikut penyedia. Kunci gambar, video, audio: opsional"],
+    ["--yolo", "Perintah shell mati secara default. --yolo menyalakannya", "Pakai di folder kosong"],
+    ["HAJIMI DEFENSE: THE TUNA CRISIS", "Game tower defense bertema kucing", "Satu dari 6 demo satu prompt (menurut README)", "Demo: repo leigest519/OpenGame (Apache-2.0), game Hajimi Defense"],
+    ["late30_studio", "FOLLOW ATAU REPOST POSTINGAN INI BIAR YANG LAIN TAU JUGA!", "Demo: repo leigest519/OpenGame (Apache-2.0), game Hajimi Defense"]
+  ]
+}

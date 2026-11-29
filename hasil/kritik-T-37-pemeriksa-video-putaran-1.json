@@ -1,0 +1,32 @@
+{
+  "task": "T-37",
+  "pemeriksa": "pemeriksa-video",
+  "putaran": 1,
+  "diperiksa": ["hasil/video-T-37-20261201.mp4 (tidak diputar; angka 43,8 dtk, -13,93 LUFS dari catatan Sutradara dan study.json)", "masuk/video-study/t37-hasil/sheet.jpg", "masuk/video-study/t37-hasil/study.json", "hasil/video-T-37-still-1.png", "hasil/video-T-37-still-215.png", "hasil/video-T-37-still-285.png", "video/src/T37.tsx", "video/naskah-T-37.json", "hasil/naskah-T-37-20261201-v3.md", "hasil/video-T-37-20261201-catatan.md"],
+  "cakupan": "still + lembar kontak + kode; audio dan gerak antar-frame tidak dinilai",
+  "skor": {
+    "hook": {"skor": 4, "alasan": "Judul 70 px ada di frame pertama, klip Marvel (Thor) langsung jalan, label contoh dari demo. HUD klip kecil dan panel kontrol kanan terpotong pan."},
+    "payoff_gerak_nyata": {"skor": 4, "alasan": "Tiga klip asli, urutan Marvel, Harry Potter, K.O.F cocok urutan VO. Porsi timpang: Marvel ±3,3 dtk, HP ±1,7 dtk, K.O.F ±0,7-1 dtk sebelum adegan 8."},
+    "dikerjakan_di_layar": {"skor": 4, "alasan": "Terminal diketik per karakter, lima centang, penghitung 0 ke 5, kolom isian menyala, toggle --yolo bergeser, bintang naik ke 3,2."},
+    "satu_dunia_transisi": {"skor": 4, "alasan": "Kamera geser sepanjang kabel (SceneWrap T19), latar klip buram di adegan 2, 5, 6, 8. Latar buram K.O.F di adegan 5 berisik di belakang kartu."},
+    "ritme": {"skor": 4, "alasan": "Dari kode tidak ada frame beku; celah >2,5 dtk di adegan 5 (kartu 2 ke 3: 2,7 dtk) dan ekor adegan 4 (±1,7 dtk). Gerak aktual belum diputar."},
+    "keterbacaan_hp": {"skor": 4, "alasan": "Kredit/disclaimer 28 px mono, caption 34 px, judul 70-118 px. URL clone 30 px, nama demo tidak aktif redup, HUD klip tak terbaca."},
+    "zona_aman": {"skor": 4, "alasan": "Kartu berhenti x=940 (pas batas 140 px), caption berakhir y1705 (batas 1720). Disclaimer adegan 7 y1396-1472 aman."},
+    "ruang_kosong_adegan_1_dan_versi_kamu": {"skor": 3, "alasan": "Adegan 1 hanya ±160 px (ringan). Adegan 'versi kamu' kosong ±430 px di bawah kartu sampai contoh README (t=150); adegan 6 ±800 px kosong sampai kartu awasi (t=108); adegan 5 ±700 px kosong sampai kartu biaya (t=150)."},
+    "kredit_disclaimer": {"skor": 3, "alasan": "Tampil di adegan 1, 7, 8. Adegan 2, 5, 6 memakai klip (Thor, K.O.F, HP) buram sebagai latar tanpa kredit/disclaimer; naskah beku mensyaratkan 'adegan lain yang memakai klip sebagai latar'."},
+    "fakta_teks": {"skor": 5, "alasan": "Teks layar di T37.tsx dan naskah-T-37.json sesuai tabel naskah beku v3; bintang berakhir 3,2 ribu per 28 Nov 2026; 'Hajimi', harga, klaim terbaik tidak ada. Perbandingan byte-per-byte dengan naskah-T-37-20261201-v3.json tidak dilakukan."},
+    "sinkron_adegan_caption": {"skor": 4, "alasan": "Caption di sheet cocok dengan kartu (3 dari 5 saat 'Lima baris', toggle saat kalimat yolo). Sinkron dengan suara belum terdengar."},
+    "audio_loudness": {"skor": null, "alasan": "belum dinilai (tidak bisa mendengar; -13,93 LUFS klaim Sutradara tidak kuukur ulang)"}
+  },
+  "masalah": [
+    {"no": 1, "berat": "sedang", "lokasi": "adegan 6 (--yolo), ±28-31,4 dtk, y780-1590", "kutipan": "kartu 'awasi prosesnya' muncul t=108, 'folder baru' t=134; sebelumnya hanya kartu toggle (berakhir y700)", "perbaikan": "Majukan kartu awasi ke t≈60 dan folder baru ke t≈84 (sesuaikan kata VO 'awasi' dan 'folder baru'), atau tambah kartu/gerak di y780+. Ikon folder muncul hanya ±1,3 dtk sebelum adegan 7 menutup."},
+    {"no": 2, "berat": "sedang", "lokasi": "adegan 4 'VERSI KAMU' (±14-17,5 dtk) dan adegan 5 (±21-24,5 dtk)", "kutipan": "kartu 'Contoh README' t=150 dan kartu 'Biaya ikut penyedia' t=150; bawah kartu terakhir sampai caption ±430-700 px gelap/buram. Contoh README terlihat sebagai hantu redup sebelum muncul (sel 8-9 sheet)", "perbaikan": "Majukan kedua kartu ke t≈95-100; pastikan o0 Rise tidak menampilkan hantu redup sebelum waktunya; atau isi ruang itu dengan elemen yang berarti."},
+    {"no": 3, "berat": "sedang", "lokasi": "adegan 2, 5, 6 (latar klip buram)", "kutipan": "S2, S5, S6 tidak punya komponen Disc; BgKlip memakai marvel-b, kof, hp", "perbaikan": "Taruh Disc (disclaimer + kredit 28 px) di y≈1300-1400 pada adegan 2, 5, 6 (sekaligus mengisi ruang kosong temuan 1-2), atau satu lapis global dari t=0 sampai akhir. Adegan 3 dan 4 tanpa klip, boleh dilewati."},
+    {"no": 4, "berat": "ringan", "lokasi": "adegan 7, ±37,1-39,5 dtk", "kutipan": "aktif: t<100 Marvel, <152 HP, lalu K.O.F; adegan 8 mulai di B[7]", "perbaikan": "Geser pergantian ke t≈75 dan t≈125, atau perpanjang adegan 7 beberapa frame, supaya K.O.F tampil ≥1,5 dtk. Cek waktu kata 'kuis tarung' di .kata.json."},
+    {"no": 5, "berat": "ringan", "lokasi": "adegan 1 (frame pertama) dan adegan 7", "kutipan": "HUD '110/110 READY' ±12 px, panel kontrol kanan terpotong 'A/D: Mo', 'K: A' (pan -60 sampai -251 px, crop 862 dari 1113)", "perbaikan": "Naikkan klip ke lebar 940 atau kurangi pan agar panel kontrol utuh; HUD bukan inti pesan, boleh dibiarkan bila ruang tidak ada."},
+    {"no": 6, "berat": "ringan", "lokasi": "adegan 3 (still 285), adegan 7", "kutipan": "URL clone 30 px di baris kedua; nama demo tidak aktif C.redup 30 px", "perbaikan": "URL utuh satu baris (tidak terbelah di tengah nama repo), diterima; bila ada ruang, 32-34 px. Nama demo tidak aktif jangan lebih redup dari krem 70%."},
+    {"no": 7, "berat": "catatan", "lokasi": "audio dan lembar kontak", "kutipan": "sheet 24 sel (catatan Sutradara bilang tiap 2,5 dtk; menurut study.json 18 frame)", "perbaikan": "Waktu sel kuperkirakan ±1,83 dtk (sel+0,5). Audio belum didengar siapa pun: 'open game', 'API' diucap dari ejaan ucap, rasio cek-suara 0,90. Owner dengar sebelum tayang. Risiko IP pihak ketiga tetap di owner."}
+  ],
+  "lolos": false,
+  "verdik": "LOLOS DENGAN CATATAN (bersyarat): tidak ada masalah berat, tapi dua aspek = 3 (ruang kosong, kredit/disclaimer di adegan berlatar klip) dan audio belum dinilai, jadi belum lolos formal. Putaran 2 setelah temuan 1-3 diperbaiki (perubahan kecil di T37.tsx)."
+}

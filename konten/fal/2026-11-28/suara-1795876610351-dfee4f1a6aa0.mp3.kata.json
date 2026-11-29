@@ -1,0 +1,774 @@
+{
+  "text": "Kamu lompat sesudah lewat tepi dan game membiarkannya. Namanya Coyote Time. Tombol lompat masih bekerja sebentar setelah karakter lewat tepi pijakan. Konon dinamai dari Wile E. Coyote, tokoh kartun yang sempat berlari di udara sebelum jatuh. Maddy Thorson, pengembang Celeste menjelaskannya di tweet, masih bisa lompat sebentar setelah meninggalkan tepi. Gunanya memberi ruang salah. Tombol telat sedikit, lompatan tetap jadi. Versi kamu pasang timer. Di tanah, timer diisi ulang. Lepas dari tanah, timer jalan. Lompat diterima selama timer belum habis atau minta asisten AI tambahkan Coyote Time ke lompat pemain. Follow atau repost postingan ini biar yang lain tahu juga.",
+  "language_code": "ind",
+  "language_probability": 1,
+  "words": [
+    {
+      "text": "Kamu",
+      "start": 0.5,
+      "end": 0.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lompat",
+      "start": 0.86,
+      "end": 1.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sesudah",
+      "start": 1.46,
+      "end": 1.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lewat",
+      "start": 1.9,
+      "end": 2.1,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tepi",
+      "start": 2.14,
+      "end": 2.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dan",
+      "start": 2.84,
+      "end": 3.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "game",
+      "start": 3.14,
+      "end": 3.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "membiarkannya.",
+      "start": 3.38,
+      "end": 4.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Namanya",
+      "start": 4.86,
+      "end": 5.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Coyote",
+      "start": 5.54,
+      "end": 6.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Time.",
+      "start": 6.12,
+      "end": 6.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Tombol",
+      "start": 6.92,
+      "end": 7.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lompat",
+      "start": 7.2,
+      "end": 7.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "masih",
+      "start": 7.64,
+      "end": 7.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bekerja",
+      "start": 7.9,
+      "end": 8.22,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sebentar",
+      "start": 8.26,
+      "end": 8.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "setelah",
+      "start": 8.9,
+      "end": 9.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "karakter",
+      "start": 9.34,
+      "end": 9.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lewat",
+      "start": 9.82,
+      "end": 10.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tepi",
+      "start": 10.12,
+      "end": 10.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pijakan.",
+      "start": 10.36,
+      "end": 10.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Konon",
+      "start": 11.54,
+      "end": 12.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dinamai",
+      "start": 12.08,
+      "end": 12.52,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dari",
+      "start": 12.58,
+      "end": 12.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Wile",
+      "start": 12.9,
+      "end": 13.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "E.",
+      "start": 13.26,
+      "end": 13.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Coyote,",
+      "start": 13.42,
+      "end": 13.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tokoh",
+      "start": 14.24,
+      "end": 14.46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kartun",
+      "start": 14.52,
+      "end": 14.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 14.96,
+      "end": 15.14,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sempat",
+      "start": 15.2,
+      "end": 15.52,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "berlari",
+      "start": 15.56,
+      "end": 15.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 15.92,
+      "end": 16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "udara",
+      "start": 16.059,
+      "end": 16.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sebelum",
+      "start": 16.42,
+      "end": 16.64,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "jatuh.",
+      "start": 16.7,
+      "end": 17.18,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Maddy",
+      "start": 17.94,
+      "end": 18.18,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Thorson,",
+      "start": 18.22,
+      "end": 18.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pengembang",
+      "start": 18.92,
+      "end": 19.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Celeste",
+      "start": 19.38,
+      "end": 20.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "menjelaskannya",
+      "start": 20.12,
+      "end": 20.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 20.76,
+      "end": 20.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tweet,",
+      "start": 20.9,
+      "end": 21.18,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "masih",
+      "start": 21.68,
+      "end": 21.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bisa",
+      "start": 22,
+      "end": 22.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lompat",
+      "start": 22.24,
+      "end": 22.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sebentar",
+      "start": 22.6,
+      "end": 23.18,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "setelah",
+      "start": 23.24,
+      "end": 23.66,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "meninggalkan",
+      "start": 23.7,
+      "end": 24.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tepi.",
+      "start": 24.2,
+      "end": 24.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Gunanya",
+      "start": 25.16,
+      "end": 25.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "memberi",
+      "start": 25.74,
+      "end": 26.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ruang",
+      "start": 26.08,
+      "end": 26.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "salah.",
+      "start": 26.34,
+      "end": 26.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Tombol",
+      "start": 27.22,
+      "end": 27.52,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "telat",
+      "start": 27.56,
+      "end": 27.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sedikit,",
+      "start": 27.8,
+      "end": 28.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lompatan",
+      "start": 28.58,
+      "end": 29.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tetap",
+      "start": 29.06,
+      "end": 29.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "jadi.",
+      "start": 29.32,
+      "end": 29.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Versi",
+      "start": 30.46,
+      "end": 30.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kamu",
+      "start": 30.78,
+      "end": 31.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pasang",
+      "start": 31.5,
+      "end": 31.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "timer.",
+      "start": 31.94,
+      "end": 32.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Di",
+      "start": 32.9,
+      "end": 32.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tanah,",
+      "start": 33.04,
+      "end": 33.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "timer",
+      "start": 33.68,
+      "end": 33.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "diisi",
+      "start": 34,
+      "end": 34.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ulang.",
+      "start": 34.32,
+      "end": 34.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Lepas",
+      "start": 35.14,
+      "end": 35.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dari",
+      "start": 35.48,
+      "end": 35.64,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tanah,",
+      "start": 35.7,
+      "end": 36.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "timer",
+      "start": 36.32,
+      "end": 36.64,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "jalan.",
+      "start": 36.72,
+      "end": 37.18,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Lompat",
+      "start": 37.76,
+      "end": 38.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "diterima",
+      "start": 38.2,
+      "end": 38.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "selama",
+      "start": 38.8,
+      "end": 39.12,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "timer",
+      "start": 39.18,
+      "end": 39.46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "belum",
+      "start": 39.48,
+      "end": 39.66,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "habis",
+      "start": 39.7,
+      "end": 40.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "atau",
+      "start": 40.88,
+      "end": 41.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "minta",
+      "start": 41.34,
+      "end": 41.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "asisten",
+      "start": 41.64,
+      "end": 41.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "AI",
+      "start": 42.04,
+      "end": 42.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tambahkan",
+      "start": 42.92,
+      "end": 43.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Coyote",
+      "start": 43.5,
+      "end": 43.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Time",
+      "start": 44,
+      "end": 44.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ke",
+      "start": 44.32,
+      "end": 44.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lompat",
+      "start": 44.52,
+      "end": 44.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pemain.",
+      "start": 44.9,
+      "end": 45.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Follow",
+      "start": 46.02,
+      "end": 46.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "atau",
+      "start": 46.5,
+      "end": 46.64,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "repost",
+      "start": 46.7,
+      "end": 46.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "postingan",
+      "start": 47.02,
+      "end": 47.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini",
+      "start": 47.44,
+      "end": 47.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "biar",
+      "start": 47.92,
+      "end": 48.1,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 48.14,
+      "end": 48.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lain",
+      "start": 48.28,
+      "end": 48.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tahu",
+      "start": 48.54,
+      "end": 48.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "juga.",
+      "start": 48.76,
+      "end": 49.14,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    }
+  ],
+  "kalimat": [
+    {
+      "kalimat": "Kamu lompat sesudah lewat tepi dan game membiarkannya.",
+      "mulai": 0.5,
+      "akhir": 4.28
+    },
+    {
+      "kalimat": "Namanya Coyote Time.",
+      "mulai": 4.86,
+      "akhir": 6.44
+    },
+    {
+      "kalimat": "Tombol lompat masih bekerja sebentar setelah karakter lewat tepi pijakan.",
+      "mulai": 6.92,
+      "akhir": 10.94
+    },
+    {
+      "kalimat": "Konon dinamai dari Wile E.",
+      "mulai": 11.54,
+      "akhir": 13.32
+    },
+    {
+      "kalimat": "Coyote, tokoh kartun yang sempat berlari di udara sebelum jatuh.",
+      "mulai": 13.42,
+      "akhir": 17.18
+    },
+    {
+      "kalimat": "Maddy Thorson, pengembang Celeste menjelaskannya di tweet, masih bisa lompat sebentar setelah meninggalkan tepi.",
+      "mulai": 17.94,
+      "akhir": 24.56
+    },
+    {
+      "kalimat": "Gunanya memberi ruang salah.",
+      "mulai": 25.16,
+      "akhir": 26.82
+    },
+    {
+      "kalimat": "Tombol telat sedikit, lompatan tetap jadi.",
+      "mulai": 27.22,
+      "akhir": 29.72
+    },
+    {
+      "kalimat": "Versi kamu pasang timer.",
+      "mulai": 30.46,
+      "akhir": 32.34
+    },
+    {
+      "kalimat": "Di tanah, timer diisi ulang.",
+      "mulai": 32.9,
+      "akhir": 34.68
+    },
+    {
+      "kalimat": "Lepas dari tanah, timer jalan.",
+      "mulai": 35.14,
+      "akhir": 37.18
+    },
+    {
+      "kalimat": "Lompat diterima selama timer belum habis atau minta asisten AI tambahkan Coyote Time ke lompat pemain.",
+      "mulai": 37.76,
+      "akhir": 45.4
+    },
+    {
+      "kalimat": "Follow atau repost postingan ini biar yang lain tahu juga.",
+      "mulai": 46.02,
+      "akhir": 49.14
+    }
+  ]
+}

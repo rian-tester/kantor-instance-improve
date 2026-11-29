@@ -1,0 +1,782 @@
+{
+  "text": "Sebelum bikin untung, tulis dulu cara bikin usahamu rugi. Charlie Munger menyebut berpikir terbalik itu inversi. Munger bilang, inversi sering menyelesaikan masalah yang gak bisa diselesaikan cara lain. Gak nyatat apa-apa? Catat tiap hari. Disimulasi ini, sisa delapan puluh ribu jadi kelihatan. Uang campur? Gaji dirimu sendiri, sisanya tinggal di usaha. Utang gaya hidup? Bayar cicilan dari gajimu bukan dari kas. Omzet dikira untung? Kurangi bahan dan biaya dulu. Janji telat? Janji cuma yang bisa kamu tepati. Munger menyebut dua penyebab gagal dalam hidup: malas dan gak bisa diandalkan. Follow atau repost postingan ini biar yang lain tahu juga",
+  "language_code": "ind",
+  "language_probability": 1,
+  "words": [
+    {
+      "text": "Sebelum",
+      "start": 0.14,
+      "end": 0.46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bikin",
+      "start": 0.5,
+      "end": 0.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "untung,",
+      "start": 0.82,
+      "end": 1.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tulis",
+      "start": 1.62,
+      "end": 1.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dulu",
+      "start": 1.92,
+      "end": 2.14,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "cara",
+      "start": 2.22,
+      "end": 2.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bikin",
+      "start": 2.46,
+      "end": 2.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "usahamu",
+      "start": 2.78,
+      "end": 3.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "rugi.",
+      "start": 3.24,
+      "end": 3.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Charlie",
+      "start": 4.56,
+      "end": 4.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Munger",
+      "start": 4.88,
+      "end": 5.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "menyebut",
+      "start": 5.26,
+      "end": 5.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "berpikir",
+      "start": 5.66,
+      "end": 6.1,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "terbalik",
+      "start": 6.16,
+      "end": 6.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "itu",
+      "start": 6.62,
+      "end": 6.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "inversi.",
+      "start": 6.92,
+      "end": 7.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Munger",
+      "start": 8.28,
+      "end": 8.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bilang,",
+      "start": 8.62,
+      "end": 8.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "inversi",
+      "start": 9.46,
+      "end": 9.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sering",
+      "start": 9.92,
+      "end": 10.14,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "menyelesaikan",
+      "start": 10.16,
+      "end": 10.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "masalah",
+      "start": 10.78,
+      "end": 11.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 11.26,
+      "end": 11.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "gak",
+      "start": 11.46,
+      "end": 11.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bisa",
+      "start": 11.64,
+      "end": 11.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "diselesaikan",
+      "start": 11.9,
+      "end": 12.52,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "cara",
+      "start": 12.58,
+      "end": 12.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lain.",
+      "start": 12.82,
+      "end": 13.22,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Gak",
+      "start": 13.98,
+      "end": 14.1,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "nyatat",
+      "start": 14.14,
+      "end": 14.46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "apa-apa?",
+      "start": 14.52,
+      "end": 15.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Catat",
+      "start": 15.62,
+      "end": 15.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tiap",
+      "start": 15.94,
+      "end": 16.14,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "hari.",
+      "start": 16.2,
+      "end": 16.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Disimulasi",
+      "start": 17.4,
+      "end": 17.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini,",
+      "start": 18.04,
+      "end": 18.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sisa",
+      "start": 18.64,
+      "end": 18.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "delapan",
+      "start": 18.92,
+      "end": 19.22,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "puluh",
+      "start": 19.28,
+      "end": 19.46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ribu",
+      "start": 19.52,
+      "end": 19.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "jadi",
+      "start": 19.86,
+      "end": 20.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kelihatan.",
+      "start": 20.04,
+      "end": 20.66,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Uang",
+      "start": 21.34,
+      "end": 21.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "campur?",
+      "start": 21.58,
+      "end": 22.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Gaji",
+      "start": 22.76,
+      "end": 23.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dirimu",
+      "start": 23.04,
+      "end": 23.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sendiri,",
+      "start": 23.4,
+      "end": 23.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sisanya",
+      "start": 24.24,
+      "end": 24.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tinggal",
+      "start": 24.68,
+      "end": 24.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 24.96,
+      "end": 25.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "usaha.",
+      "start": 25.08,
+      "end": 25.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Utang",
+      "start": 26.36,
+      "end": 26.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "gaya",
+      "start": 26.64,
+      "end": 26.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "hidup?",
+      "start": 26.9,
+      "end": 27.22,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Bayar",
+      "start": 27.92,
+      "end": 28.14,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "cicilan",
+      "start": 28.2,
+      "end": 28.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dari",
+      "start": 28.58,
+      "end": 28.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "gajimu",
+      "start": 28.78,
+      "end": 29.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bukan",
+      "start": 29.52,
+      "end": 29.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dari",
+      "start": 29.8,
+      "end": 29.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kas.",
+      "start": 30.02,
+      "end": 30.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Omzet",
+      "start": 31.06,
+      "end": 31.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dikira",
+      "start": 31.42,
+      "end": 31.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "untung?",
+      "start": 31.78,
+      "end": 32.119,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Kurangi",
+      "start": 32.759,
+      "end": 33.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bahan",
+      "start": 33.14,
+      "end": 33.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dan",
+      "start": 33.46,
+      "end": 33.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "biaya",
+      "start": 33.64,
+      "end": 33.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dulu.",
+      "start": 33.94,
+      "end": 34.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Janji",
+      "start": 34.94,
+      "end": 35.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "telat?",
+      "start": 35.22,
+      "end": 35.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Janji",
+      "start": 36.2,
+      "end": 36.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "cuma",
+      "start": 36.52,
+      "end": 36.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 36.78,
+      "end": 36.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bisa",
+      "start": 36.92,
+      "end": 37.14,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kamu",
+      "start": 37.2,
+      "end": 37.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tepati.",
+      "start": 37.44,
+      "end": 37.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Munger",
+      "start": 38.76,
+      "end": 39.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "menyebut",
+      "start": 39.1,
+      "end": 39.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dua",
+      "start": 39.54,
+      "end": 39.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "penyebab",
+      "start": 39.74,
+      "end": 40.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "gagal",
+      "start": 40.14,
+      "end": 40.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dalam",
+      "start": 40.54,
+      "end": 40.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "hidup:",
+      "start": 40.82,
+      "end": 41.12,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "malas",
+      "start": 41.76,
+      "end": 42.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dan",
+      "start": 42.64,
+      "end": 42.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "gak",
+      "start": 42.84,
+      "end": 42.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bisa",
+      "start": 43.02,
+      "end": 43.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "diandalkan.",
+      "start": 43.28,
+      "end": 43.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Follow",
+      "start": 44.68,
+      "end": 45.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "atau",
+      "start": 45.18,
+      "end": 45.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "repost",
+      "start": 45.44,
+      "end": 45.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "postingan",
+      "start": 45.92,
+      "end": 46.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini",
+      "start": 46.38,
+      "end": 46.64,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "biar",
+      "start": 46.76,
+      "end": 46.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 47,
+      "end": 47.14,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lain",
+      "start": 47.18,
+      "end": 47.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tahu",
+      "start": 47.46,
+      "end": 47.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "juga",
+      "start": 47.7,
+      "end": 48.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    }
+  ],
+  "kalimat": [
+    {
+      "kalimat": "Sebelum bikin untung, tulis dulu cara bikin usahamu rugi.",
+      "mulai": 0.14,
+      "akhir": 3.6
+    },
+    {
+      "kalimat": "Charlie Munger menyebut berpikir terbalik itu inversi.",
+      "mulai": 4.56,
+      "akhir": 7.56
+    },
+    {
+      "kalimat": "Munger bilang, inversi sering menyelesaikan masalah yang gak bisa diselesaikan cara lain.",
+      "mulai": 8.28,
+      "akhir": 13.22
+    },
+    {
+      "kalimat": "Gak nyatat apa-apa?",
+      "mulai": 13.98,
+      "akhir": 15.08
+    },
+    {
+      "kalimat": "Catat tiap hari.",
+      "mulai": 15.62,
+      "akhir": 16.54
+    },
+    {
+      "kalimat": "Disimulasi ini, sisa delapan puluh ribu jadi kelihatan.",
+      "mulai": 17.4,
+      "akhir": 20.66
+    },
+    {
+      "kalimat": "Uang campur?",
+      "mulai": 21.34,
+      "akhir": 22.04
+    },
+    {
+      "kalimat": "Gaji dirimu sendiri, sisanya tinggal di usaha.",
+      "mulai": 22.76,
+      "akhir": 25.56
+    },
+    {
+      "kalimat": "Utang gaya hidup?",
+      "mulai": 26.36,
+      "akhir": 27.22
+    },
+    {
+      "kalimat": "Bayar cicilan dari gajimu bukan dari kas.",
+      "mulai": 27.92,
+      "akhir": 30.42
+    },
+    {
+      "kalimat": "Omzet dikira untung?",
+      "mulai": 31.06,
+      "akhir": 32.119
+    },
+    {
+      "kalimat": "Kurangi bahan dan biaya dulu.",
+      "mulai": 32.759,
+      "akhir": 34.28
+    },
+    {
+      "kalimat": "Janji telat?",
+      "mulai": 34.94,
+      "akhir": 35.62
+    },
+    {
+      "kalimat": "Janji cuma yang bisa kamu tepati.",
+      "mulai": 36.2,
+      "akhir": 37.94
+    },
+    {
+      "kalimat": "Munger menyebut dua penyebab gagal dalam hidup: malas dan gak bisa diandalkan.",
+      "mulai": 38.76,
+      "akhir": 43.98
+    },
+    {
+      "kalimat": "Follow atau repost postingan ini biar yang lain tahu juga",
+      "mulai": 44.68,
+      "akhir": 48.02
+    }
+  ]
+}

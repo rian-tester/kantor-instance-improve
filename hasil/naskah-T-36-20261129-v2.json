@@ -1,0 +1,26 @@
+{
+  "vo": "",
+  "voVolume": 1.1,
+  "voDurasi": 44,
+  "naskah": "Game 3D ini dibuat dari deskripsi teks. Godogen itu skill tambahan untuk agen AI. Pasang di terminal, jendela untuk mengetik perintah, dengan satu baris ini. Ini game jalur sepeda ala Amsterdam. Di demonya tertulis: tanpa manusia di tengah proses. Terakhir simulator snowboard 3D, dari demo 14 Maret 2026. Kata penulisnya, sekarang demo terasa biasa karena repo sudah banyak berubah. Versi kamu: buka agen AI, jelaskan game, sebut batas biaya untuk gambar, 3D, dan suaranya. Syaratnya: Node.js. 3D lokal gratis butuh GPU NVIDIA. Kunci layanan berbayar itu opsional. Kalau tidak kamu sebut, agen bertanya dulu sebelum memakai layanan berbayar yang pertama. Follow atau repost postingan ini biar yang lain tau juga!",
+  "caption": [
+    {"kalimat": "Game 3D ini dibuat dari deskripsi teks.", "mulai": 0.06, "akhir": 2.6},
+    {"kalimat": "Godogen itu skill tambahan untuk agen AI. Pasang di terminal, jendela untuk mengetik perintah, dengan satu baris ini.", "mulai": 2.9, "akhir": 9.8},
+    {"kalimat": "Ini game jalur sepeda ala Amsterdam. Di demonya tertulis: tanpa manusia di tengah proses.", "mulai": 10.1, "akhir": 15.5},
+    {"kalimat": "Terakhir simulator snowboard 3D, dari demo 14 Maret 2026. Kata penulisnya, sekarang demo terasa biasa karena repo sudah banyak berubah.", "mulai": 15.8, "akhir": 23.3},
+    {"kalimat": "Versi kamu: buka agen AI, jelaskan game, sebut batas biaya untuk gambar, 3D, dan suaranya.", "mulai": 23.6, "akhir": 29.2},
+    {"kalimat": "Syaratnya: Node.js. 3D lokal gratis butuh GPU NVIDIA. Kunci layanan berbayar itu opsional.", "mulai": 29.5, "akhir": 34.3},
+    {"kalimat": "Kalau tidak kamu sebut, agen bertanya dulu sebelum memakai layanan berbayar yang pertama.", "mulai": 34.6, "akhir": 39.5},
+    {"kalimat": "Follow atau repost postingan ini biar yang lain tau juga!", "mulai": 39.8, "akhir": 43.6}
+  ],
+  "layar": [
+    ["GAME 3D INI DIBUAT DARI DESKRIPSI TEKS", "Contoh dari demo godogen", "Klip: Alex Ermolov (YouTube @alex.ermolov), htdt/godogen"],
+    ["npx skills add htdt/godogen", "terminal = jendela untuk mengetik perintah", "skill = paket tambahan untuk agen AI", "Klip: Alex Ermolov (YouTube @alex.ermolov), htdt/godogen"],
+    ["Prompt in, Godot game out. No human in the loop.", "Tulisan di klip demo", "Klip: Alex Ermolov (YouTube @alex.ermolov), htdt/godogen"],
+    ["SIMULATOR SNOWBOARD 3D", "Contoh dari demo 14 Maret 2026", "Menurut penulis repo, demo ini sekarang terasa biasa dan repo sudah banyak berubah", "Klip: Alex Ermolov (YouTube @alex.ermolov), htdt/godogen"],
+    ["VERSI KAMU", "1. Buka agen AI, mis. Claude Code", "2. Jelaskan game yang kamu mau", "3. Sebut batas biaya untuk gambar, 3D, suara: gratis, lokal saja, atau anggaran"],
+    ["SYARATNYA", "Perlu Node.js", "3D lokal gratis: butuh GPU NVIDIA", "Kunci layanan berbayar (API key): opsional. OpenAI, xAI, Gemini, Tripo"],
+    ["BATAS BIAYA TIDAK DISEBUT?", "Agen bertanya dulu sebelum memakai layanan berbayar yang pertama"],
+    ["late30_studio", "FOLLOW ATAU REPOST POSTINGAN INI BIAR YANG LAIN TAU JUGA!", "Klip: Alex Ermolov (YouTube @alex.ermolov), htdt/godogen. Powered by Claude Code (tulisan di klip)"]
+  ]
+}

@@ -26,8 +26,7 @@ export function semuaStatus(folderProyek = proyek) {
   return fs.readdirSync(folder).filter((f) => f.endsWith('.json')).sort().map((f) => ({ nama: f.slice(0, -5), ...bacaStatus(path.join(folder, f)) }));
 }
 export function mulaiLatar({ komposisi, keluaran, args, hapus = '-' }, folderProyek = proyek) {
-  const aktif = semuaStatus(folderProyek).find((s) => ['mulai', 'jalan'].includes(s.status));
-  if (aktif) throw new Error(`Masih ada render latar yang jalan (${aktif.komposisi}, ${aktif.persen ?? 0}%). Aku tunggu sampai selesai dulu, VPS kecil cuma kuat satu render.`);
+  // Batas satu render sekaligus dihapus atas permintaan owner (2026-11-28): render boleh paralel.
   const nama = path.basename(keluaran, path.extname(keluaran));
   const status = path.join(folderStatus(folderProyek), `${nama}.json`), log = status.replace(/\.json$/, '.log');
   fs.mkdirSync(path.dirname(status), { recursive: true });
