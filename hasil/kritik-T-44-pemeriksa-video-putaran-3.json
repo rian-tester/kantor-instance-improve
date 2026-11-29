@@ -1,0 +1,24 @@
+{
+  "task": "T-44",
+  "pemeriksa": "pemeriksa-video",
+  "putaran": 3,
+  "diperiksa": "hasil/video-T-44-20261207-v3.mp4 (41,0 dtk, 1080x1920, 30 fps) lewat lembar kontak, strip adegan 3/4/6-7 dan frame f-17, f-25, f-31; MP4 tidak diputar langsung; suara tidak dinilai",
+  "skor": {
+    "cerita": {"nilai": 4, "alasan": "urutan jelas, istilah dijelaskan, jujur bukan buatan kami"},
+    "hook": {"nilai": 4, "alasan": "frame awal utuh, judul dan castle bergerak"},
+    "ritme": {"nilai": 4, "alasan": "ketikan terminal dan checklist bertahap; adegan 6 paling statis"},
+    "transisi": {"nilai": 4, "alasan": "pan tanpa fade; judul terpotong sekilas saat pan 2D ke 3D"},
+    "kebaca_hp": {"nilai": 4, "alasan": "bingkai besar, kredit 30 px, caption tidak bertumpuk; masih ada ruang kosong bawah"},
+    "payoff": {"nilai": 4, "alasan": "asteroid 2,5-3 dtk jelas; vampire 1 dtk berisi titik kecil"},
+    "fakta": {"nilai": 4, "alasan": "perintah README, MIT menurut README, kredit konsisten; README tidak diverifikasi ulang"}
+  },
+  "masalah": [
+    {"berat": "ringan", "lokasi": "adegan 6 (f-25) dan adegan 3", "isi": "ruang kosong ±400-500 px di sepertiga bawah", "perbaikan": "turunkan blok ke tengah atau besarkan elemen"},
+    {"berat": "ringan", "lokasi": "adegan 4 (±14 dtk)", "isi": "vampire 1 dtk berisi titik kecil, nyaris tak terbaca", "perbaikan": "potong atau crop ke area aksi"},
+    {"berat": "ringan", "lokasi": "pan 2D ke 3D dan chip Chrome di f-31", "isi": "teks terpotong sekilas di tepi", "perbaikan": "rapikan saat render ulang"},
+    {"berat": "ringan", "lokasi": "adegan 2", "isi": "tiga definisi dalam ±5 dtk", "perbaikan": "potong satu definisi"}
+  ],
+  "lolos": true,
+  "putusan": "LOLOS DENGAN CATATAN",
+  "catatan": "Keputusan tayang tetap di owner."
+}

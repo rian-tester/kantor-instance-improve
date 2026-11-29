@@ -75,6 +75,18 @@ baru bertanggal (CLAUDE.md: kerjaan berulang = 1 task per eksekusi).
 - **Jangan berhenti nunggu owner di tengah produksi.** Ketemu pilihan atau keraguan: pilih rekomendasimu, lanjut, catat
   pilihannya di "Udah", tanyakan di akhir lewat Konten.
 
+## Formula konten (owner 29/11, dari T-46)
+Dasar: angka Repliz per postingan, `hasil/analisis-formula-konten-20261129.md`. Sampel kecil, jadi ini usulan yang diuji
+terus, bukan kepastian.
+- **Reels, bukan carousel.** Reels 108–1.131 views, carousel 1–21 (tayang 8–28/11, dua akun).
+- **Hook 3 detik = hasil konkret + alatnya** ("satu video jadi game browser"), bukan nama topik.
+- **Isi: ada yang dikerjakan atau dihitung di layar**, bisa ditiru penonton hari itu juga. Aturan/regulasi cuma kalau ada
+  hitungan sederhananya.
+- **Penutup: tambah ajakan simpan** ("simpan buat nanti") di samping follow/repost. Ini dugaan, bandingkan angka simpan.
+- **Evaluasi:** 2–3 hari setelah tiap reels tayang, jalankan `node alat/repliz.mjs performa`, catat views/simpan/share di
+  tabel `hasil/analisis-formula-konten-20261129.md`. Benchmark: late30 1.131 views (video-to-game), autoaja 275 (markup vs
+  margin).
+
 ## Rencana posting & penutupan task
 - Tulis rencana lewat skill posting-repliz dengan `"task": "<kode task konten itu>"`. Owner setujui di halaman Konten.
 - **Setuju di Konten = beres:** task langsung `beres` begitu rencana Terjadwal/Tayang (`repliz.mjs rencana`), pertanyaan

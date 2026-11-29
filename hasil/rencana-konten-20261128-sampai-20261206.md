@@ -9,6 +9,8 @@ Aturan owner 28/11: **autoaja selalu REELS** (eksperimen baru), format standar =
 | Rab 2/12 | reels | Buffett: lingkaran kompetensi untuk UMKM | T-38 | riset |
 | Jum 4/12 | reels | Chairul Tanjung: aset orang lain + bagi hasil | T-34 | video jadi, Nunggu kamu setujuin di Konten |
 | Min 6/12 | reels | Munger: inversi, tulis cara bikin usahamu rugi | T-41 | riset |
+| Sen 7/12 | reels (late30) | game-creator (plugin Claude untuk game 2D/3D), rekaman main game contoh dari owner | T-44 | video jadi, Nunggu kamu setujuin di Konten |
+| Sel 8/12 | reels (autoaja) | Echigoya: harga jelas untuk UMKM | T-45 | video jadi, Nunggu kamu setujuin di Konten |
 
 Catatan:
 - Topik dari riset hasil/riset-T-33-budaya-dagang-tokoh-20261122.md. Cadangan: tutup buku akhir tahun ala pedagang Gujarat, Echigoya harga jelas, Bezos, Walton.

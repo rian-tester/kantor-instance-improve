@@ -30,6 +30,10 @@ import {VideoT40} from './T40';
 import naskahT40 from '../naskah-T-40.json';
 import {VideoT39} from './T39';
 import naskahT39 from '../naskah-T-39.json';
+import {VideoT44} from './T44';
+import naskahT44 from '../naskah-T-44.json';
+import {VideoT45} from './T45';
+import naskahT45 from '../naskah-T-45.json';
 
 // Jakarta lokal menjaga huruf yang sama saat render tanpa internet.
 loadFont({family: 'Jakarta', url: staticFile('font/jakarta.woff2'), weight: '100 900'});
@@ -79,6 +83,8 @@ const Root = () => <><Composition id="ReelsT19" component={VideoT19} width={1080
 <Composition id="ReelsT36"component={VideoT36} width={1080} height={1920} fps={30} durationInFrames={1362} defaultProps={naskahT36 as any} calculateMetadata={({props}) => ({durationInFrames: Math.ceil(((props as any).voDurasi ?? 44.2) * 30 + 36)})} />
 <Composition id="ReelsT37"component={VideoT37} width={1080} height={1920} fps={30} durationInFrames={1314} defaultProps={naskahT37 as any} calculateMetadata={({props}) => ({durationInFrames: Math.ceil(((props as any).voDurasi ?? 42.6) * 30 + 36)})} />
 <Composition id="ReelsT39" component={VideoT39} width={1080} height={1920} fps={30} durationInFrames={1305} defaultProps={naskahT39 as any} calculateMetadata={({props}) => ({durationInFrames: Math.ceil(((props as any).voDurasi ?? 42.3) * 30 + 36)})} />
+<Composition id="ReelsT45" component={VideoT45} width={1080} height={1920} fps={30} durationInFrames={1124} defaultProps={naskahT45 as any} calculateMetadata={({props}) => ({durationInFrames: Math.ceil(((props as any).voDurasi ?? 36.65) * 30 + 24)})} />
+<Composition id="ReelsT44"component={VideoT44} width={1080} height={1920} fps={30} durationInFrames={1230} defaultProps={naskahT44 as any} calculateMetadata={({props}) => ({durationInFrames: Math.ceil(((props as any).voDurasi ?? 40.2) * 30 + 24)})} />
 <Composition id="ReelsT40" component={VideoT40} width={1080} height={1920} fps={30} durationInFrames={1263} defaultProps={naskahT40 as any} calculateMetadata={({props}) => ({durationInFrames: Math.ceil(((props as any).voDurasi ?? 40.9) * 30 + 36)})} />
 <Composition id="ReelsT34"component={VideoT34} width={1080} height={1920} fps={30} durationInFrames={1473} defaultProps={naskahT34 as any} calculateMetadata={({props}) => ({durationInFrames: Math.ceil(((props as any).voDurasi ?? 47.57) * 30 + 45)})} />
 <Composition id="ReelsT28"component={VideoT28} width={1080} height={1920} fps={30} durationInFrames={1710} defaultProps={naskahT28 as any} calculateMetadata={({props}) => ({durationInFrames: Math.ceil(((props as any).voDurasi ?? 55.48) * 30 + 45)})} />

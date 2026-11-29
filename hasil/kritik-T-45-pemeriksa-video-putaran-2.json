@@ -1,0 +1,24 @@
+{
+  "task": "T-45",
+  "putaran": 2,
+  "diperiksa": ["hasil/video-T-45-20261208-v2.mp4 (lewat still: lembar kontak, strip 27-35 dtk, frame hero f-0.3, f-14, f-29.8)", "video/src/T45.tsx (dari catatan perubahan)", "hasil/pemeriksa-video-T-45-20261208-putaran1.md"],
+  "cakupan": "Still saja; gerak aktual, sinkron VO, baris terbang 0,8 dtk belum dinilai. Aksen suara tidak dinilai.",
+  "skor": {
+    "cerita": {"nilai": 4, "alasan": "Janji hook dibayar: Echigoya, simulasi chat, daftar diketik, papan, bandingan."},
+    "hook": {"nilai": 4, "alasan": "Dua baris sejak frame 0, terbaca <1 dtk; belum ada angka konkret."},
+    "ritme": {"nilai": 4, "alasan": "Adegan 5 ke 6 bersih di strip 0,5 dtk. Berbasis still."},
+    "transisi": {"nilai": 4, "alasan": "Judul S6 tidak menimpa konten S5; chip terbang menimpa kertas sebentar."},
+    "kebaca_hp": {"nilai": 4, "alasan": "Kartu story/bio dan daftar harga terbaca; catatan 'Harga rekaan' paling kecil."},
+    "payoff": {"nilai": 4, "alasan": "Ketik per karakter, baris terbang, papan, mata dan centang terbukti di still."},
+    "fakta": {"nilai": 4, "alasan": "Cocok naskah beku; SIMULASI, sumber, kredit Hokusai tampil. Chip dipendekkan, diterima."}
+  },
+  "masalah": [
+    {"id": "M1-M7 putaran 1", "berat": "beres", "catatan": "Kabrakan S5-S6, kartu story/bio, ponsel terpotong, label kecil, hook, caption aman: semua teratasi."},
+    {"id": "C1", "berat": "ringan", "lokasi": "±28-28,5 dtk", "masalah": "Chip terbang menimpa kertas dan baris ponsel sebentar.", "perbaikan": "Di T45.tsx redupkan baris ponsel ke 0 saat chip lepas (FS 832-856) atau ubah jalur chip."},
+    {"id": "C2", "berat": "ringan", "lokasi": "S4-S5 bawah ponsel", "masalah": "'Harga rekaan, bukan data nyata' ±18-20 px di 1080.", "perbaikan": "Naikkan ke ≥24 px."},
+    {"id": "C3", "berat": "ringan", "lokasi": "S5-S6", "masalah": "Ponsel/papan masih bisa dibesarkan ±10%.", "perbaikan": "Opsional."}
+  ],
+  "lolos": true,
+  "status": "LOLOS DENGAN CATATAN",
+  "catatan_belum_terbukti": "Gerak aktual belum diputar; disarankan cek sekali di HP sebelum jadwal."
+}

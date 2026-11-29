@@ -1,0 +1,27 @@
+{
+  "task": "T-45",
+  "pemeriksa": "pemeriksa-video",
+  "putaran": 1,
+  "diperiksa": ["hasil/video-T-45-20261208.mp4 (lewat still: lembar kontak, frame hero, strip adegan 5; video tidak diputar)", "hasil/naskah-T-45-20261208.md (sha json d654846b...)", "video/src/T45.tsx"],
+  "cakupan": "Visual still dan komposisi. Gerak/ritme aktual, sinkron VO, frame beku antar sampel belum dinilai. Aksen suara tidak dinilai.",
+  "skor": {
+    "cerita": {"nilai": 4, "alasan": "Janji hook dibayar: sumber, simulasi chat, daftar diketik, papan, bandingan."},
+    "hook": {"nilai": 4, "alasan": "Kalimat tanya utuh terbaca <1 dtk; belum ada hasil konkret dan baris kedua baru muncul ±2 dtk."},
+    "ritme": {"nilai": 3, "alasan": "Tidak terbukti dari still; adegan 5 dan 6 tumpang tindih 870-935 frame; adegan 7 sepi."},
+    "transisi": {"nilai": 3, "alasan": "Pan meja sesuai standar, tapi sambungan 5 ke 6 kabrakan dan ponsel terpotong."},
+    "kebaca_hp": {"nilai": 3, "alasan": "Judul besar jelas; label SIMULASI, kartu story/bio, kredit kecil dan sebagian terpotong."},
+    "payoff": {"nilai": 4, "alasan": "Lima baris diketik per karakter, baris terbang ke papan, gelembung digeser keluar; bukti still saja."},
+    "fakta": {"nilai": 4, "alasan": "Isi layar cocok naskah Satpam LOLOS; sumber dan label SIMULASI ada."}
+  },
+  "masalah": [
+    {"id": "M1", "berat": "berat", "lokasi": "±29,5-31 dtk, T45.tsx RENTANG S5 [570,935] vs S6 [870,1035], V[4]=892", "temuan": "Judul 'Harga kelihatan duluan' tercetak di atas baris ponsel/papan; chip terbang menimpa baris.", "perbaikan": "Akhiri RENTANG S5 <=892 atau tunda judul S6 sampai 935; redupkan konten S5 ke 0 sebelum judul S6; baris asli meredup saat chip lepas."},
+    {"id": "M2", "berat": "sedang", "lokasi": "±29,3 dtk", "temuan": "Kartu story/bio terlalu kecil dan singkat.", "perbaikan": "Perbesar >=1/3 lebar, isi 2-3 baris terbaca, tahan >=1,5 dtk."},
+    {"id": "M3", "berat": "sedang", "lokasi": "±27,7-31 dtk", "temuan": "Ponsel terpotong tepi kiri saat kamera geser.", "perbaikan": "Batasi geser/zoom kamera S5 agar nama barang tetap masuk layar."},
+    {"id": "M4", "berat": "sedang", "lokasi": "adegan 3-6", "temuan": "Label SIMULASI dan catatan ±14-18 px terlalu kecil di HP.", "perbaikan": "Naikkan >=26 px di 1080, singkat jadi chip SIMULASI."},
+    {"id": "M5", "berat": "ringan", "lokasi": "0-2 dtk", "temuan": "Hook tanpa hasil konkret; baris kedua telat.", "perbaikan": "Munculkan dua baris sejak frame 0."},
+    {"id": "M6", "berat": "ringan", "lokasi": "adegan 1 dan 7", "temuan": "Sepertiga bawah kosong.", "perbaikan": "Turunkan/perbesar maskot dan CTA tanpa masuk zona 280 px."},
+    {"id": "M7", "berat": "ringan", "lokasi": "kotak caption", "temuan": "Tepi bawah ±y1630 mepet zona UI 280 px.", "perbaikan": "Naikkan ±40 px."}
+  ],
+  "lolos": false,
+  "catatan": "Laporan lengkap di hasil/pemeriksa-video-T-45-20261208-putaran1.md. Putaran 2 butuh lembar kontak rapat 27-35 dtk."
+}

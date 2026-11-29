@@ -1,0 +1,29 @@
+{
+  "vo": "konten/fal/2026-11-29/suara-1795932465019-76b4fc729220-olah.mp3",
+  "voVolume": 1,
+  "voDurasi": 36.65,
+  "sumber": ["Gambar: Katsushika Hokusai, domain publik, Wikimedia Commons", "Sumber: Perpustakaan Metropolitan Tokyo"],
+  "layar": [
+    ["Capek jawab \"Berapa, Kak?\" terus?", "Toko kain di Edo punya caranya"],
+    ["Echigoya, cikal bakal toko serba ada Mitsukoshi", "Tercatat berjualan tunai dengan harga yang dipasang", "Edo = Tokyo zaman dulu", "Sumber: Perpustakaan Metropolitan Tokyo"],
+    ["SIMULASI: contoh warung kopi", "Berapa, Kak? (muncul tiga kali)", "Pertanyaan rekaan, bukan data nyata"],
+    ["Catatan HP: 5 barang terlaris + harga", "SIMULASI: contoh daftar harga warung kopi", "Kopi susu Rp15.000", "Es teh Rp5.000", "Mie goreng Rp18.000", "Roti bakar Rp12.000", "Gorengan 3 pcs Rp5.000", "Harga rekaan, bukan data nyata"],
+    ["Salin ke kertas, tempel di tempat jualan", "Atau pasang di story dan bio", "SIMULASI: contoh papan harga", "Saran praktis, bukan klaim Echigoya"],
+    ["Harga kelihatan duluan", "Pembeli bisa lihat sendiri sebelum bertanya", "SIMULASI: contoh di atas rekaan"],
+    ["autoaja.agency", "Follow atau repost postingan ini biar yang lain tau juga!"]
+  ],
+  "caption": [
+    {"kalimat": "Capek jawab \"Berapa, Kak?\" terus?", "mulai": 0.28, "akhir": 2.7},
+    {"kalimat": "Toko kain di Edo, Tokyo zaman dulu, punya caranya.", "mulai": 3.06, "akhir": 6.1},
+    {"kalimat": "Namanya Echigoya, cikal bakal toko serba ada Mitsukoshi.", "mulai": 6.5, "akhir": 9.6},
+    {"kalimat": "Menurut Perpustakaan Metropolitan Tokyo, tokonya berjualan tunai dengan harga yang dipasang.", "mulai": 10.04, "akhir": 14.86},
+    {"kalimat": "Di warungmu, \"Berapa, Kak?\" mungkin sering muncul.", "mulai": 15.3, "akhir": 17.92},
+    {"kalimat": "Jawab satu-satu itu capek.", "mulai": 18.42, "akhir": 20.04},
+    {"kalimat": "Coba satu menit aja.", "mulai": 20.38, "akhir": 21.22},
+    {"kalimat": "Buka catatan HP, tulis lima barang terlaris plus harganya.", "mulai": 21.58, "akhir": 25.0},
+    {"kalimat": "Salin ke kertas, tempel di tempat jualan.", "mulai": 25.3, "akhir": 27.44},
+    {"kalimat": "Atau pasang di story dan bio.", "mulai": 27.86, "akhir": 29.4},
+    {"kalimat": "Harganya kelihatan duluan, jadi pembeli bisa lihat sendiri sebelum bertanya.", "mulai": 29.74, "akhir": 32.98},
+    {"kalimat": "Follow atau repost postingan ini biar yang lain tau juga!", "mulai": 33.4, "akhir": 36.28}
+  ]
+}

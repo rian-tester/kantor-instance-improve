@@ -1,0 +1,764 @@
+{
+  "text": "Plug-in cloud ini bikin game 2D dan 3D namanya Game Creator. Tambahan buat agen coding, yaitu AI yang menulis kode. Di terminal tempat mengetik perintah, pasang satu baris dari readme lalu jalankan make game buat bikin game. Contoh 2D, bertahan dari kerumunan musuh dan menghindari asteroid. Contoh 3D, Castle Siege, menjaga benteng dari gelombang musuh. Ketiganya game contoh bawaan repo, bukan buatan kami. Kalau kamu jalankan make game sendiri, hasilmu bisa beda. Syaratnya Cloud Code, Chrome buat tes otomatis, dan Node. Versinya ada di layar. Retro Diffusion berbayar tapi opsional. Follow atau repost postingan ini biar yang lain tahu juga.",
+  "language_code": "ind",
+  "language_probability": 1,
+  "words": [
+    {
+      "text": "Plug-in",
+      "start": 0.26,
+      "end": 0.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "cloud",
+      "start": 0.74,
+      "end": 0.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini",
+      "start": 1.06,
+      "end": 1.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bikin",
+      "start": 1.62,
+      "end": 1.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "game",
+      "start": 1.96,
+      "end": 2.12,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "2D",
+      "start": 2.16,
+      "end": 2.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dan",
+      "start": 2.68,
+      "end": 2.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "3D",
+      "start": 2.88,
+      "end": 3.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "namanya",
+      "start": 3.54,
+      "end": 4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Game",
+      "start": 4.22,
+      "end": 4.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Creator.",
+      "start": 4.46,
+      "end": 5.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Tambahan",
+      "start": 5.36,
+      "end": 5.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "buat",
+      "start": 5.82,
+      "end": 6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "agen",
+      "start": 6.08,
+      "end": 6.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "coding,",
+      "start": 6.34,
+      "end": 6.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yaitu",
+      "start": 6.96,
+      "end": 7.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "AI",
+      "start": 7.56,
+      "end": 7.66,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 7.84,
+      "end": 7.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "menulis",
+      "start": 7.94,
+      "end": 8.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kode.",
+      "start": 8.26,
+      "end": 8.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Di",
+      "start": 8.94,
+      "end": 9.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "terminal",
+      "start": 9.08,
+      "end": 9.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tempat",
+      "start": 9.84,
+      "end": 10.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "mengetik",
+      "start": 10.12,
+      "end": 10.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "perintah,",
+      "start": 10.38,
+      "end": 10.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pasang",
+      "start": 11.06,
+      "end": 11.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "satu",
+      "start": 11.42,
+      "end": 11.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "baris",
+      "start": 11.66,
+      "end": 11.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dari",
+      "start": 11.92,
+      "end": 12.1,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "readme",
+      "start": 12.16,
+      "end": 12.66,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lalu",
+      "start": 12.76,
+      "end": 13.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "jalankan",
+      "start": 13.16,
+      "end": 13.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "make",
+      "start": 13.76,
+      "end": 14.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "game",
+      "start": 14.1,
+      "end": 14.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "buat",
+      "start": 14.46,
+      "end": 14.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bikin",
+      "start": 14.66,
+      "end": 14.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "game.",
+      "start": 14.94,
+      "end": 15.18,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Contoh",
+      "start": 15.56,
+      "end": 15.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "2D,",
+      "start": 15.82,
+      "end": 16.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bertahan",
+      "start": 16.379,
+      "end": 16.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dari",
+      "start": 16.9,
+      "end": 17.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kerumunan",
+      "start": 17.06,
+      "end": 17.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "musuh",
+      "start": 17.42,
+      "end": 17.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dan",
+      "start": 17.92,
+      "end": 18.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "menghindari",
+      "start": 18.08,
+      "end": 18.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "asteroid.",
+      "start": 18.48,
+      "end": 18.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Contoh",
+      "start": 19.2,
+      "end": 19.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "3D,",
+      "start": 19.44,
+      "end": 19.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Castle",
+      "start": 20.04,
+      "end": 20.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Siege,",
+      "start": 20.48,
+      "end": 20.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "menjaga",
+      "start": 21,
+      "end": 21.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "benteng",
+      "start": 21.4,
+      "end": 21.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dari",
+      "start": 21.82,
+      "end": 21.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "gelombang",
+      "start": 21.98,
+      "end": 22.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "musuh.",
+      "start": 22.3,
+      "end": 22.66,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Ketiganya",
+      "start": 23,
+      "end": 23.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "game",
+      "start": 23.68,
+      "end": 23.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "contoh",
+      "start": 23.84,
+      "end": 24.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bawaan",
+      "start": 24.12,
+      "end": 24.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "repo,",
+      "start": 24.44,
+      "end": 24.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bukan",
+      "start": 24.98,
+      "end": 25.18,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "buatan",
+      "start": 25.22,
+      "end": 25.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kami.",
+      "start": 25.48,
+      "end": 25.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Kalau",
+      "start": 26.28,
+      "end": 26.46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kamu",
+      "start": 26.5,
+      "end": 26.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "jalankan",
+      "start": 26.74,
+      "end": 27.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "make",
+      "start": 27.1,
+      "end": 27.22,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "game",
+      "start": 27.26,
+      "end": 27.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sendiri,",
+      "start": 27.42,
+      "end": 27.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "hasilmu",
+      "start": 28.06,
+      "end": 28.46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bisa",
+      "start": 28.48,
+      "end": 28.64,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "beda.",
+      "start": 28.7,
+      "end": 29.1,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Syaratnya",
+      "start": 29.46,
+      "end": 29.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Cloud",
+      "start": 30.3,
+      "end": 30.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Code,",
+      "start": 30.6,
+      "end": 30.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Chrome",
+      "start": 31.08,
+      "end": 31.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "buat",
+      "start": 31.42,
+      "end": 31.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tes",
+      "start": 31.58,
+      "end": 31.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "otomatis,",
+      "start": 31.76,
+      "end": 32.22,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dan",
+      "start": 32.479,
+      "end": 32.64,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Node.",
+      "start": 32.68,
+      "end": 32.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Versinya",
+      "start": 33.2,
+      "end": 33.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ada",
+      "start": 33.6,
+      "end": 33.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 33.72,
+      "end": 33.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "layar.",
+      "start": 33.84,
+      "end": 34.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Retro",
+      "start": 34.6,
+      "end": 34.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Diffusion",
+      "start": 34.86,
+      "end": 35.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "berbayar",
+      "start": 35.28,
+      "end": 35.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tapi",
+      "start": 35.94,
+      "end": 36.1,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "opsional.",
+      "start": 36.14,
+      "end": 36.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Follow",
+      "start": 37.08,
+      "end": 37.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "atau",
+      "start": 37.52,
+      "end": 37.64,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "repost",
+      "start": 37.68,
+      "end": 37.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "postingan",
+      "start": 38,
+      "end": 38.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini",
+      "start": 38.4,
+      "end": 38.66,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "biar",
+      "start": 38.74,
+      "end": 38.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 38.96,
+      "end": 39.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lain",
+      "start": 39.08,
+      "end": 39.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tahu",
+      "start": 39.32,
+      "end": 39.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "juga.",
+      "start": 39.5,
+      "end": 39.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    }
+  ],
+  "kalimat": [
+    {
+      "kalimat": "Plug-in cloud ini bikin game 2D dan 3D namanya Game Creator.",
+      "mulai": 0.26,
+      "akhir": 5.06
+    },
+    {
+      "kalimat": "Tambahan buat agen coding, yaitu AI yang menulis kode.",
+      "mulai": 5.36,
+      "akhir": 8.58
+    },
+    {
+      "kalimat": "Di terminal tempat mengetik perintah, pasang satu baris dari readme lalu jalankan make game buat bikin game.",
+      "mulai": 8.94,
+      "akhir": 15.18
+    },
+    {
+      "kalimat": "Contoh 2D, bertahan dari kerumunan musuh dan menghindari asteroid.",
+      "mulai": 15.56,
+      "akhir": 18.88
+    },
+    {
+      "kalimat": "Contoh 3D, Castle Siege, menjaga benteng dari gelombang musuh.",
+      "mulai": 19.2,
+      "akhir": 22.66
+    },
+    {
+      "kalimat": "Ketiganya game contoh bawaan repo, bukan buatan kami.",
+      "mulai": 23,
+      "akhir": 25.88
+    },
+    {
+      "kalimat": "Kalau kamu jalankan make game sendiri, hasilmu bisa beda.",
+      "mulai": 26.28,
+      "akhir": 29.1
+    },
+    {
+      "kalimat": "Syaratnya Cloud Code, Chrome buat tes otomatis, dan Node.",
+      "mulai": 29.46,
+      "akhir": 32.94
+    },
+    {
+      "kalimat": "Versinya ada di layar.",
+      "mulai": 33.2,
+      "akhir": 34.24
+    },
+    {
+      "kalimat": "Retro Diffusion berbayar tapi opsional.",
+      "mulai": 34.6,
+      "akhir": 36.68
+    },
+    {
+      "kalimat": "Follow atau repost postingan ini biar yang lain tahu juga.",
+      "mulai": 37.08,
+      "akhir": 39.88
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "task": "T-44",
+  "putaran": 2,
+  "diperiksa": "hasil/video-T-44-20261207.mp4 via lembar kontak 2 dtk, frame hero, strip adegan 4 (bukan diputar langsung); suara tidak dinilai",
+  "skor": {"cerita": 4, "hook": 4, "ritme": 3, "transisi": 4, "kebaca_hp": 3, "payoff": 3, "fakta": 4},
+  "masalah": [
+    {"id": "M1", "berat": "sedang", "lokasi": "adegan 4, ±15-19,5 dtk", "isi": "asteroid ±1,5 dtk vs vampire ±3 dtk", "perbaikan": "kurangi jatah vampire, majukan pan, tahan asteroid 2,5-3 dtk"},
+    {"id": "M2", "berat": "sedang", "lokasi": "adegan 3,4,5,6,7", "isi": "bingkai klip kecil, ruang kosong 250-570 px", "perbaikan": "perbesar Node klip ke y ±1300, besarkan thumbnail adegan 6"},
+    {"id": "M3", "berat": "sedang", "lokasi": "adegan 7, ±31-32 dtk", "isi": "dua caption bertumpuk", "perbaikan": "hilangkan caption lama sebelum yang baru muncul"},
+    {"id": "M4-M7", "berat": "ringan", "isi": "teks kredit/label kecil, MIT kecil, caption dekat zona UI, adegan 2 padat"}
+  ],
+  "lolos": false,
+  "catatan": "Detail di hasil/pemeriksa-video-T-44-20261207-putaran2.md"
+}
