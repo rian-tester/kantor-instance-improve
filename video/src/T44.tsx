@@ -21,10 +21,10 @@ import {C, HALF, J, Kw, Lockup, M, Node, Rise, SceneWrap, clamp, inout, pr, sp} 
 type Kalimat = {kalimat: string; mulai: number; akhir: number};
 type Props = {vo?: string; voDurasi?: number; voVolume?: number; caption?: Kalimat[]; naskah?: string; layar?: string[][]};
 
-const MULAI_DTK = [0, 3.54, 8.94, 15.56, 19.2, 23.0, 29.46, 37.08];
+const MULAI_DTK = [0, 3.4, 8.78, 15.36, 19.38, 23.2, 29.6, 34.84]; // v5 (suara 1/12)
 const B = MULAI_DTK.map((s, i) => (i === 0 ? 0 : Math.round(s * 30) - 6));
 // waktu caption (dtk) dari kata.json, dipakai hanya bila caption berisi 8 entri (versi naskah gabungan)
-const CAP_T: [number, number][] = [[0.26, 3.34], [3.54, 8.58], [8.94, 15.18], [15.56, 18.88], [19.2, 22.66], [23.0, 29.1], [29.46, 36.68], [37.08, 39.88]];
+const CAP_T: [number, number][] = [[0.28, 3.1], [3.4, 8.5], [8.78, 15.1], [15.36, 19.1], [19.38, 22.9], [23.2, 29.3], [29.6, 34.5], [34.84, 39.86]];
 
 const KREDIT = 'Game contoh dari repo PlayableIntelligence/game-creator, rekaman: tim late30';
 
@@ -51,7 +51,7 @@ const Cap2: React.FC<{text: string}> = ({text}) => {
 
 const Kredit: React.FC<{vis: number}> = ({vis}) => (
   <div style={{position: 'absolute', left: 72, top: 1366, width: 936, fontFamily: M, fontWeight: 700, fontSize: 30, lineHeight: '40px', color: C.krem, opacity: vis}}>
-    <span style={{color: C.kuning}}>Game contoh</span>{KREDIT.slice(11)}
+    <span style={{color: C.kuning}}>Game contoh</span> dari repo <span style={{whiteSpace: 'nowrap'}}>PlayableIntelligence/game-creator</span>, rekaman: tim late30
   </div>
 );
 
@@ -236,28 +236,28 @@ const S7: React.FC<{t: number}> = ({t}) => {
   return <AbsoluteFill>
     <div style={{opacity: judulOp}}><Judul t={t} d={4} size={104}>SYARATNYA</Judul></div>
     <div style={{position: 'absolute', left: 72, top: 372, width: 936, display: 'flex', flexDirection: 'column', gap: 30}}>
-      {kartu(22, 38, 'a', <>Agen coding (<Kw>Claude Code</Kw>)</>)}
-      {kartu(46, 60, 'b', <><Kw>Chrome</Kw>, untuk tes otomatis</>)}
-      {kartu(98, 124, 'c', <>Node (program penjalan kode JavaScript) <span style={{color: C.kuning, textDecoration: t >= 118 ? `underline ${C.kuning} 4px` : 'none'}}>20.19+ atau 22.12+</span> (catatan praktis tim: Vite butuh versi itu)</>)}
-      {kartu(156, null, 'd', <>/retrodiffusion (pembuat gambar), berbayar, <Kw>opsional</Kw></>, true)}
-      <Rise t={t} d={164} dy={20} o0={0} style={{fontFamily: J, fontWeight: 800, fontSize: 46, lineHeight: '58px', color: C.krem, paddingTop: 6}}>Lisensi: README menulis <Kw>MIT</Kw></Rise>
+      {kartu(16, 28, 'a', <>Agen coding (<Kw>Claude Code</Kw>)</>)}
+      {kartu(40, 52, 'b', <><Kw>Chrome</Kw>, untuk tes otomatis</>)}
+      {kartu(88, 106, 'c', <>Node (program penjalan kode JavaScript) <span style={{color: C.kuning, textDecoration: t >= 100 ? `underline ${C.kuning} 4px` : 'none'}}>20.19+ atau 22.12+</span> (catatan praktis tim: Vite butuh versi itu)</>)}
+      {kartu(118, null, 'd', <>/retrodiffusion (pembuat gambar), berbayar, <Kw>opsional</Kw></>, true)}
+      <Rise t={t} d={128} dy={20} o0={0} style={{fontFamily: J, fontWeight: 800, fontSize: 46, lineHeight: '58px', color: C.krem, paddingTop: 6}}>Lisensi: README menulis <Kw>MIT</Kw></Rise>
     </div>
   </AbsoluteFill>;
 };
 
 const S8: React.FC<{t: number}> = ({t}) => {
-  const baris = [[<Kw key="a">FOLLOW</Kw>, ' ATAU'], [<Kw key="b">REPOST</Kw>, ' POSTINGAN'], ['INI BIAR YANG'], ['LAIN TAU JUGA!']];
+  const baris = [['MAU ', <Kw key="a">PDF</Kw>, ' CARA JALANINNYA?'], ['KOMEN KATA ', <Kw key="b">"MAU"</Kw>], ['NANTI MASUK ', <Kw key="c">DM</Kw>, '.'], [<Kw key="d">FOLLOW</Kw>, ' BIAR GAK'], ['KETINGGALAN!']];
   const kilat = (t % 90) / 90;
   const denyut = 1 + 0.05 * Math.sin(t / 5);
   return <AbsoluteFill>
-    {baris.map((b, i) => <Rise key={i} t={t} d={6 + i * 5} o0={0} style={{position: 'absolute', left: 72, top: 200 + i * 84, fontFamily: J, fontWeight: 800, fontSize: 74, lineHeight: '82px', color: C.krem, whiteSpace: 'nowrap'}}>{b}</Rise>)}
-    <div style={{position: 'absolute', left: 72, top: 580, transform: `scale(${0.8 * sp(t, 24, 16) * denyut})`, transformOrigin: 'top left'}}>
+    {baris.map((b, i) => <Rise key={i} t={t} d={6 + i * 5} o0={0} style={{position: 'absolute', left: 72, top: 200 + i * 86, fontFamily: J, fontWeight: 800, fontSize: 62, lineHeight: '74px', color: C.krem, whiteSpace: 'nowrap'}}>{b}</Rise>)}
+    <div style={{position: 'absolute', left: 72, top: 650, transform: `scale(${0.8 * sp(t, 24, 16) * denyut})`, transformOrigin: 'top left'}}>
       <svg width={150} height={150}><circle cx={60} cy={44} r={28} fill={C.kuning} /><path d="M8 130 a52 52 0 0 1 104 0 Z" fill={C.kuning} /><rect x={116} y={52} width={10} height={44} fill={C.pink} /><rect x={99} y={69} width={44} height={10} fill={C.pink} /></svg>
     </div>
-    <div style={{position: 'absolute', left: 270, top: 585, transform: `scale(${0.8 * sp(t, 32, 16) * denyut})`, transformOrigin: 'top left'}}>
-      <svg width={140} height={130} viewBox="0 0 140 130"><path d="M18 70 V48 a16 16 0 0 1 16 -16 H92" fill="none" stroke={C.pink} strokeWidth={12} strokeLinecap="round" /><polygon points="88,10 120,32 88,54" fill={C.pink} /><path d="M122 60 V82 a16 16 0 0 1 -16 16 H48" fill="none" stroke={C.kuning} strokeWidth={12} strokeLinecap="round" /><polygon points="52,76 20,98 52,120" fill={C.kuning} /></svg>
+    <div style={{position: 'absolute', left: 270, top: 655, transform: `scale(${0.8 * sp(t, 32, 16) * denyut})`, transformOrigin: 'top left'}}>
+      <svg width={150} height={130} viewBox="0 0 150 130"><path d="M14 14 H136 a8 8 0 0 1 8 8 V84 a8 8 0 0 1 -8 8 H62 L30 120 V92 H14 a8 8 0 0 1 -8 -8 V22 a8 8 0 0 1 8 -8 Z" fill={C.kuning} /><circle cx={45} cy={53} r={9} fill={C.gelap} /><circle cx={75} cy={53} r={9} fill={C.gelap} /><circle cx={105} cy={53} r={9} fill={C.gelap} /></svg>
     </div>
-    <div style={{position: 'absolute', left: 0, right: 0, top: 800, height: 520, background: C.krem}}>
+    <div style={{position: 'absolute', left: 0, right: 0, top: 840, height: 500, background: C.krem}}>
       <div style={{position: 'absolute', left: 0, top: 0, height: 10, width: 1080 * pr(t, 4, 30), background: C.kuning}} />
       <div style={{position: 'absolute', left: 120, top: 80, overflow: 'hidden', transform: `scale(${0.9 + 0.1 * sp(t, 18)})`, opacity: pr(t, 16, 26)}}>
         <div style={{position: 'absolute', left: -200 + kilat * 1200, top: 0, width: 90, height: 260, background: 'rgba(255,201,60,0.45)', transform: 'skewX(-20deg)'}} />

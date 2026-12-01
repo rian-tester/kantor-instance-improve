@@ -1,0 +1,123 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 34,
+      "teks_render": "late30_studio\n\nProyek rusak, backup terakhir minggu lalu?\n\nCoba simpan salinan proyek tiap selesai kerja, kasih tanggal di namanya, misalnya “gameku_2026-12-07”. Kalau ada yang rusak, kamu cukup mundur sehari.\n\nKerjaan kamu sekarang terakhir di-backup kapan?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 41,
+      "teks_render": "late30_studio\n\nKenapa karakter gak nembus tembok?\n\nCollider itu kayak pagar yang gak kelihatan: bentuk yang dipakai buat ngecek tabrakan. Di Unity, bentuknya gak harus sama dengan mesh (permukaan model).\n\nGame apa yang pernah bikin kamu nembus tembok?\n\nSumber: Unity Manual, Colliders",
+      "sumber": [
+        {
+          "teks": "Sumber: Unity Manual, Colliders",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 38,
+      "teks_render": "late30_studio\n\nTeman kamu\nbengong di\n10 menit pertama?\n\nPemain ngerti tujuannya tanpa kamu jelasin?\n\nKontrol dasarnya ketemu sendiri?\n\nAda momen dia berhenti dan bingung?\n\nMinta satu teman playtest (main buat nguji) 10 menit. Kamu cukup diam dan catat.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 38,
+      "teks_render": "late30_studio\n\n“Game kecil gak layak dirilis”\n\nGak juga.\nGame kecil yang selesai ngajarin hal yang gak muncul di prototipe (versi coba-coba): bikin menu, beresin bug, sampai nyiapin halaman rilis.\n\nGame kecil apa yang bisa kamu selesaikan bulan ini?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "eac1548111e47cc40ab13d4abdb97f684205f56658ce9b5756b2da23a1a67aa5",
+    "hp-01.png": "293c14b54e089572fddce76cc3d38848f94c742d531750a0ee7a321e9fe3039f",
+    "hp-02.png": "929afbcb5d52daf39b0db9f3730e57d8f02124d10f1f4361e6ff5623f1ddc40c",
+    "hp-03.png": "20c4bbef74eb74283daa55e30d402c436ec559d0abf93fa3d77847e682ff3ca2",
+    "hp-04.png": "ffd4203f12e58aac8101a64fed86ad0805624ca207b2a0d8a6147bba6f1f3992",
+    "kontak.png": "4d7a849227e935d127ae0c17bb0cf60743ac12b239bc0b5f1a1bb65f1f5df84d",
+    "slide-01.png": "93406d9e69670d30099bee124d4de98bcf854668432493e1d7ad35b3833e7016",
+    "slide-02.png": "92b68115d07b84500c2c10b31831102c5fb7474b0eb1ce2db1556682555e8c75",
+    "slide-03.png": "fcf18256a0535c0979f5e9a32814c6a11224d143948e82dfc6e9c900136f154a",
+    "slide-04.png": "1034e28986dda0d6a3b5e616965f3cdc61362b240c1fbbfa27fa78cee4849ae2",
+    "strip-01.png": "b23b575ec02c7fd8596133a4c107a2b840862b268ff1ad53e93982a985b094d1",
+    "strip-02.png": "7b905a09e6339e65bfe07ae7bb951965b6ee2edb0736579f3df074170ad89093",
+    "strip-03.png": "0904995a96737505c837a86df64856b33f562c1ea8fbc9dc4a35703c90876c4e",
+    "strip-04.png": "9a06939d89155fd9a0cb18f403730bb30b3dc0bb3a38cdef8d9601f08e27e86d"
+  },
+  "total_temuan": 0
+}

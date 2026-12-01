@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL T-54 14/12/2026 autoaja (4 gambar MANDIRI, bukan carousel): "hal kecil di sekitar kasir".
+Seri sama dengan hari 1 (T-52 v3): navy, judul putih tebal, garis emas 140x8 di x72, ikon garis putih, pelat logo asli
+320x96 radius 24 (horizontal-trans-crop-logo.png, logo 268 px) kiri atas + wordmark teks[0] sebagai span transparan.
+Hari ini tiap gambar menggambar satu benda yang ada di toko: kotak masuk chat dengan pembeli beda umur, kartu nama
+bertali, papan QRIS di meja kasir yang dipindai dua ponsel, dan pintu harmonika (rolling door) toko yang berisi daftar cek.
+Emas hanya menandai inti (pembeli senior, "sebut nama pembelinya", satu kode, "dicek belum?").
+Tanpa nomor slide, tanpa "geser", tanpa maskot, tanpa foto/fal/gambar AI/jaringan, tanpa logo QRIS/bank/pihak lain.
+Pola di papan QRIS = kotak generik buatan sendiri, bukan kode yang bisa dipindai. Ilustrasi tanpa teks.
+Teks persis hasil/naskah-T-54-20261214-autoaja-final.json (SHA256 7a9275706ebc90fd4e5139be23bb64487e533aaf73d6bb402329ade4c8882ffb,
+lolos Satpam putaran 2). Tidak ada kata yang diubah.
+Palet PERKIRAAN sistem: navy #14155E, navy2 #2B2C8C, emas #E8A33D (aksen tunggal), putih, redup #C9CBEF (isi).
+Font Liberation Sans lokal (satu keluarga). Skala: 112 (judul 3) / 96 (judul 1, 2, 4) / 48 (isi, penutup, butir cek) /
+36 (wordmark transparan); 28 hanya label sumber gambar 3 (data-kecil).
+Peta (tipe | jangkar | motif | susunan):
+1 mitos      | "“Sosmed cuma / buat anak muda”" 96, kutip emas gantung (kutip di x72) | kotak masuk chat lebar: tiga baris chat,
+               avatar anak muda bertopi, avatar polos, avatar senior (sanggul + kacamata) berbingkai emas + titik belum dibaca emas |
+               ilustrasi pita atas, judul rendah, isi dibuka "Belum tentu" putih tebal (koma di luar), penutup berbilah
+2 tips       | "Balasan DM / terasa kaku? / Coba sebut / nama pembelinya" 96 empat baris, "sebut nama pembelinya" emas |
+               kartu nama bertali (pita kepala emas, coretan nama putih) di kanan judul | isi lebar dengan contoh sapaan putih tebal, panel emas
+3 definisi   | "Pembeli nanya / “bisa QRIS?” / Maksudnya apa?" 112, "bisa QRIS" emas (tanda baca putih) |
+               papan kode di meja kasir (pola kotak generik, bingkai emas = satu kode) diapit dua ponsel (ikon dompet, ikon gedung bank
+               generik) dengan garis pindai putus-putus | ilustrasi kanan atas sejajar pelat, judul, isi, kotak navy2, label sumber
+4 checklist  | "Mau tutup toko, / sosmed udah / dicek belum?" 96, "dicek belum?" emas | pintu harmonika toko: rumah gulungan,
+               empat bilah = empat butir cek dengan kotak centang kosong, pegangan bawah | judul atas, pengantar, pintu, penutup berbilah
+Kerangka "judul di bawah pelat + ilustrasi" hanya gambar 2 dan 4. Gambar 1 ilustrasi di atas judul, gambar 3 ilustrasi di samping pelat.
+Pembagian motif (maks 2 gambar): ponsel = 3; avatar orang = 1; kartu nama = 2; pintu harmonika = 4; bilah penutup = 1 dan 4;
+panel emas = 2; kotak navy2 = 3; kutip gantung = 1.
+Gerak: tidak ada. Hasil diam; tidak mengaku lolos aspek gerak.
+-->
+<style>
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; }
+.pelat { position:absolute; left:72px; top:72px; width:320px; height:96px; border-radius:24px; background:#FFFFFF; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.pelat img { width:268px; height:auto; display:block; clip-path:inset(0 0 1px 0); }
+.sr { position:absolute; left:96px; top:102px; font-size:36px; line-height:36px; font-weight:700; opacity:0; white-space:nowrap; }
+h1 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; text-wrap:balance; flex:none; }
+h1.besar { font-size:112px; letter-spacing:-4px; }
+h1 b { color:var(--emas); }
+.kutip { padding-left:45px; text-indent:-45px; }
+.garis { width:140px; height:8px; background:var(--emas); margin:36px 0; flex:none; }
+.isi { font-size:48px; line-height:1.3; margin:0; color:var(--redup); text-wrap:pretty; flex:none; }
+.isi .lead { color:var(--putih); font-weight:700; }
+.isi .contoh { color:var(--putih); font-weight:700; white-space:nowrap; }
+.tutup { font-size:48px; line-height:1.2; margin:0; font-weight:700; text-wrap:balance; flex:none; }
+.bilah { border-left:8px solid var(--emas); padding-left:32px; }
+.panel { background:var(--emas); border-radius:24px; padding:36px 40px; flex:none; }
+.panel p { color:var(--navy); }
+.kotak { background:var(--navy2); border-radius:24px; padding:36px 40px; flex:none; }
+.spasi { flex:1; }
+.abs { position:absolute; display:block; }
+.src { font-size:28px; line-height:36px; margin:20px 0 0; padding:0; color:var(--redup); white-space:nowrap; flex:none; }
+svg { display:block; }
+.w { fill:none; stroke:#FFFFFF; stroke-linecap:round; stroke-linejoin:round; }
+.e { fill:none; stroke:#E8A33D; stroke-linecap:round; stroke-linejoin:round; }
+.r { fill:none; stroke:#C9CBEF; stroke-linecap:round; stroke-linejoin:round; }
+/* pintu harmonika gambar 4 */
+.pintu { flex:none; border:6px solid #FFFFFF; border-top:none; border-radius:20px; overflow:hidden; background:var(--navy); }
+.bilahpintu { display:flex; align-items:center; gap:28px; height:76px; padding:0 32px; background:var(--navy2); border-bottom:6px solid var(--navy); }
+.bilahpintu span { font-size:48px; line-height:1; color:var(--putih); white-space:nowrap; }
+.pegangan { height:32px; background:var(--navy2); display:flex; align-items:center; justify-content:center; }
+.pegangan i { display:block; width:120px; height:12px; border-radius:6px; background:var(--redup); }
+</style>
+</head>
+<body>
+
+<!-- ============ GAMBAR 1: MITOS (kotak masuk chat lebar di atas, kutipan 96 rendah, isi, penutup berbilah) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <svg class="abs" style="left:72px; top:208px" width="936" height="400" viewBox="0 0 936 400" aria-hidden="true">
+    <rect x="0" y="0" width="936" height="400" rx="32" fill="#2B2C8C"/>
+    <!-- baris 1: anak muda bertopi -->
+    <circle cx="96" cy="76" r="52" fill="#14155E" stroke="#FFFFFF" stroke-width="6"/>
+    <circle cx="96" cy="68" r="17" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+    <path d="M76 60 A20 22 0 0 1 116 60 Z" fill="#FFFFFF"/>
+    <path class="w" d="M112 58 H136" stroke-width="9"/>
+    <path class="w" d="M66 112 Q66 88 96 88 Q126 88 126 112" stroke-width="6"/>
+    <path class="w" d="M190 56 H420" stroke-width="14"/>
+    <path class="r" d="M190 98 H620" stroke-width="10"/>
+    <path class="r" d="M800 56 H860" stroke-width="10"/>
+    <path class="r" d="M190 140 H896" stroke-width="3"/>
+    <!-- baris 2: avatar polos -->
+    <circle cx="96" cy="200" r="52" fill="#14155E" stroke="#FFFFFF" stroke-width="6"/>
+    <circle cx="96" cy="188" r="17" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+    <path class="w" d="M66 236 Q66 212 96 212 Q126 212 126 236" stroke-width="6"/>
+    <path class="w" d="M190 180 H380" stroke-width="14"/>
+    <path class="r" d="M190 222 H560" stroke-width="10"/>
+    <path class="r" d="M800 180 H860" stroke-width="10"/>
+    <path class="r" d="M190 270 H896" stroke-width="3"/>
+    <!-- baris 3: pembeli senior (sanggul + kacamata), bertepi emas, pesan belum dibaca -->
+    <circle cx="96" cy="330" r="58" fill="none" stroke="#E8A33D" stroke-width="7"/>
+    <circle cx="96" cy="330" r="48" fill="#14155E" stroke="#FFFFFF" stroke-width="5"/>
+    <circle cx="96" cy="294" r="10" fill="#FFFFFF"/>
+    <circle cx="96" cy="322" r="21" fill="#14155E" stroke="#FFFFFF" stroke-width="6"/>
+    <circle cx="87" cy="324" r="8" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+    <circle cx="105" cy="324" r="8" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+    <path class="w" d="M68 370 Q68 350 96 350 Q124 350 124 370" stroke-width="6"/>
+    <path class="w" d="M190 310 H440" stroke-width="14"/>
+    <path class="w" d="M190 352 H600" stroke-width="10"/>
+    <path class="r" d="M800 310 H860" stroke-width="10"/>
+    <circle cx="846" cy="352" r="18" fill="#E8A33D"/>
+  </svg>
+  <div class="spasi"></div>
+  <h1 class="kutip" style="text-wrap:wrap"><b>“</b>Sosmed cuma<br>buat anak muda<b>”</b></h1>
+  <div class="garis"></div>
+  <p class="isi"><span class="lead">Belum tentu</span>, coba lihat siapa aja yang chat tokomu minggu ini. Bisa jadi ada yang seumuran orang tuamu.</p>
+  <p class="tutup bilah" style="margin-top:40px">Siapa pembeli paling senior yang pernah pesan lewat chat?</p>
+</section>
+
+<!-- ============ GAMBAR 2: TIPS (judul empat baris + kartu nama bertali di kanan, isi lebar, panel emas) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <svg class="abs" style="left:708px; top:72px" width="300" height="400" viewBox="0 0 300 400" aria-hidden="true">
+    <!-- tali -->
+    <path class="r" d="M40 0 L130 108 M260 0 L170 108" stroke-width="10"/>
+    <!-- penjepit -->
+    <rect x="118" y="100" width="64" height="40" rx="10" fill="#14155E" stroke="#FFFFFF" stroke-width="6"/>
+    <!-- kartu nama -->
+    <rect x="20" y="136" width="260" height="256" rx="26" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7"/>
+    <path d="M23.5 230 V162 A22.5 22.5 0 0 1 46 139.5 H254 A22.5 22.5 0 0 1 276.5 162 V230 Z" fill="#E8A33D"/>
+    <rect x="120" y="160" width="60" height="14" rx="7" fill="#14155E"/>
+    <!-- nama ditulis tangan -->
+    <path class="w" d="M58 304 C70 262 86 262 92 300 C98 330 112 270 128 288 C140 302 146 318 160 292 C172 270 188 272 196 300 C204 322 220 300 242 290" stroke-width="8"/>
+    <path class="r" d="M58 346 H242" stroke-width="5"/>
+  </svg>
+  <h1 style="margin-top:168px; text-wrap:wrap">Balasan DM<br>terasa kaku?<br>Coba <b>sebut<br>nama pembelinya</b></h1>
+  <div class="garis" style="margin:56px 0"></div>
+  <p class="isi">Coba buka balasan DM (pesan langsung) pakai nama pembeli, misalnya <span class="contoh">“Halo Kak Rina, stoknya ada”</span>. Kedengarannya jadi kayak ngobrol.</p>
+  <div class="spasi"></div>
+  <div class="panel" style="padding:44px 40px"><p class="tutup">Kalau namanya gak jelas, “Kak” aja udah cukup.</p></div>
+</section>
+
+<!-- ============ GAMBAR 3: DEFINISI (papan kode di meja kasir + dua ponsel kanan atas, judul 112, isi, kotak, sumber) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <svg class="abs" style="left:440px; top:72px" width="568" height="264" viewBox="0 0 568 264" aria-hidden="true">
+    <!-- meja kasir -->
+    <path class="w" d="M0 256 H568" stroke-width="8"/>
+    <!-- ponsel kiri: ikon dompet -->
+    <rect x="4" y="24" width="112" height="188" rx="20" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7"/>
+    <path class="w" d="M44 42 H76" stroke-width="6"/>
+    <rect x="28" y="100" width="64" height="46" rx="8" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+    <path class="w" d="M28 110 L74 88 L80 100" stroke-width="6"/>
+    <rect x="64" y="114" width="28" height="18" rx="5" fill="#FFFFFF"/>
+    <!-- garis pindai kiri -->
+    <path class="r" d="M126 118 H170" stroke-width="6" stroke-dasharray="4 12"/>
+    <!-- papan kode akrilik: bingkai emas = satu kode -->
+    <rect x="186" y="6" width="196" height="222" rx="22" fill="#2B2C8C" stroke="#E8A33D" stroke-width="7"/>
+    <rect x="200" y="20" width="168" height="194" rx="12" fill="#FFFFFF"/>
+    <!-- alas papan, duduk di meja -->
+    <rect x="166" y="226" width="236" height="30" rx="8" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="6"/>
+    <!-- pola kotak generik (bukan kode yang bisa dipindai) -->
+    <g transform="translate(0 -8)">
+    <g fill="#14155E">
+      <rect x="216" y="44" width="40" height="40" rx="4"/>
+      <rect x="312" y="44" width="40" height="40" rx="4"/>
+      <rect x="216" y="140" width="40" height="40" rx="4"/>
+      <rect x="268" y="44" width="16" height="16" rx="2"/>
+      <rect x="288" y="68" width="16" height="16" rx="2"/>
+      <rect x="268" y="92" width="16" height="16" rx="2"/>
+      <rect x="228" y="100" width="16" height="16" rx="2"/>
+      <rect x="312" y="96" width="16" height="16" rx="2"/>
+      <rect x="336" y="116" width="16" height="16" rx="2"/>
+      <rect x="292" y="120" width="16" height="16" rx="2"/>
+      <rect x="268" y="140" width="16" height="16" rx="2"/>
+      <rect x="316" y="148" width="16" height="16" rx="2"/>
+      <rect x="292" y="164" width="16" height="16" rx="2"/>
+      <rect x="340" y="164" width="12" height="16" rx="2"/>
+    </g>
+    <rect x="226" y="54" width="20" height="20" rx="2" fill="#FFFFFF"/>
+    <rect x="322" y="54" width="20" height="20" rx="2" fill="#FFFFFF"/>
+    <rect x="226" y="150" width="20" height="20" rx="2" fill="#FFFFFF"/>
+    <rect x="232" y="60" width="8" height="8" fill="#14155E"/>
+    <rect x="328" y="60" width="8" height="8" fill="#14155E"/>
+    <rect x="232" y="156" width="8" height="8" fill="#14155E"/>
+    <rect x="236" y="200" width="96" height="12" rx="6" fill="#C9CBEF"/>
+    </g>
+    <!-- garis pindai kanan -->
+    <path class="r" d="M398 118 H442" stroke-width="6" stroke-dasharray="4 12"/>
+    <!-- ponsel kanan: ikon gedung bank generik -->
+    <rect x="452" y="24" width="112" height="188" rx="20" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7"/>
+    <path class="w" d="M492 42 H524" stroke-width="6"/>
+    <path class="w" d="M478 104 L508 84 L538 104 Z M484 112 V142 M500 112 V142 M516 112 V142 M532 112 V142 M476 148 H540" stroke-width="6"/>
+  </svg>
+  <div class="spasi" style="flex:none; height:288px"></div>
+  <h1 class="besar" style="text-wrap:wrap">Pembeli nanya<br>“<b>bisa QRIS</b>?”<br>Maksudnya apa?</h1>
+  <div class="garis" style="margin:30px 0"></div>
+  <p class="isi" style="line-height:1.25">QRIS itu standar kode QR pembayaran dari Bank Indonesia. Satu kode bisa dipindai dari dompet digital atau mobile banking berizin Bank Indonesia.</p>
+  <div class="spasi"></div>
+  <div class="kotak" style="padding:32px 40px"><p class="tutup">Kode QRIS tokomu udah dipajang di meja kasir?</p></div>
+  <p class="src" data-sumber data-kecil>Sumber: Bank Indonesia, QRIS</p>
+</section>
+
+<!-- ============ GAMBAR 4: CHECKLIST (judul atas, pengantar, pintu harmonika berisi empat butir, penutup berbilah) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 style="margin-top:128px; text-wrap:wrap">Mau tutup toko,<br>sosmed udah<br><b>dicek belum</b>?</h1>
+  <div class="garis" style="margin:28px 0"></div>
+  <p class="isi">Sebelum lampu toko dimatikan,<br>coba cek ini:</p>
+  <svg width="936" height="76" viewBox="0 0 936 76" aria-hidden="true" style="flex:none; margin-top:28px">
+    <!-- kanopi toko bergaris dengan tepi bergelombang -->
+    <g stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round">
+      <path d="M3 3 H78 V46 A39 26 0 0 1 3 46 Z" fill="#FFFFFF"/>
+      <path d="M78 3 H156 V46 A39 26 0 0 1 78 46 Z" fill="#2B2C8C"/>
+      <path d="M156 3 H234 V46 A39 26 0 0 1 156 46 Z" fill="#FFFFFF"/>
+      <path d="M234 3 H312 V46 A39 26 0 0 1 234 46 Z" fill="#2B2C8C"/>
+      <path d="M312 3 H390 V46 A39 26 0 0 1 312 46 Z" fill="#FFFFFF"/>
+      <path d="M390 3 H468 V46 A39 26 0 0 1 390 46 Z" fill="#2B2C8C"/>
+      <path d="M468 3 H546 V46 A39 26 0 0 1 468 46 Z" fill="#FFFFFF"/>
+      <path d="M546 3 H624 V46 A39 26 0 0 1 546 46 Z" fill="#2B2C8C"/>
+      <path d="M624 3 H702 V46 A39 26 0 0 1 624 46 Z" fill="#FFFFFF"/>
+      <path d="M702 3 H780 V46 A39 26 0 0 1 702 46 Z" fill="#2B2C8C"/>
+      <path d="M780 3 H858 V46 A39 26 0 0 1 780 46 Z" fill="#FFFFFF"/>
+      <path d="M858 3 H933 V46 A37.5 26 0 0 1 858 46 Z" fill="#2B2C8C"/>
+    </g>
+  </svg>
+  <div class="pintu" style="margin-top:4px; border-radius:0 0 20px 20px">
+    <div class="bilahpintu"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true" style="flex:none"><rect x="3" y="3" width="34" height="34" rx="6" fill="none" stroke="#FFFFFF" stroke-width="5"/></svg><span>Chat yang belum dibalas</span></div>
+    <div class="bilahpintu"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true" style="flex:none"><rect x="3" y="3" width="34" height="34" rx="6" fill="none" stroke="#FFFFFF" stroke-width="5"/></svg><span>Komentar yang belum dijawab</span></div>
+    <div class="bilahpintu"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true" style="flex:none"><rect x="3" y="3" width="34" height="34" rx="6" fill="none" stroke="#FFFFFF" stroke-width="5"/></svg><span>Pesanan yang belum dicatat</span></div>
+    <div class="bilahpintu"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true" style="flex:none"><rect x="3" y="3" width="34" height="34" rx="6" fill="none" stroke="#FFFFFF" stroke-width="5"/></svg><span>Story buat besok pagi</span></div>
+    <div class="pegangan"><i></i></div>
+  </div>
+  <div class="spasi"></div>
+  <p class="tutup bilah">Mana yang paling sering kelewat di tokomu?</p>
+</section>
+
+</body>
+</html>

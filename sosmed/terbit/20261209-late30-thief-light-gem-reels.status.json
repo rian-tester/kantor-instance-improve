@@ -1,0 +1,26 @@
+{
+ "status": "terjadwal",
+ "sidik": "bb222e6e2f9952cb42652fffdad98f49f81b6f6b5d433dae2a74eac9395a6e0d",
+ "disetujui": "2026-11-30T23:06:22.510Z",
+ "waktuTayang": "2026-12-09T12:00:00.000Z",
+ "dimajuin": false,
+ "token": "884141f0ceadf9f8234f5ca10684dfff6fff",
+ "media": [
+  {
+   "file": "hasil/video-T-49-20261209-v4.mp4",
+   "sha": "06090b523a9f3913fb21d9d68c9810e23ca18fefa1e0c0f513be82f2f9934c42",
+   "mime": "video/mp4",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/884141f0ceadf9f8234f5ca10684dfff6fff/1.mp4"
+  }
+ ],
+ "jadwal": [
+  {
+   "akunId": "6af0288bfc43f81b786740b4",
+   "platform": "instagram",
+   "username": "late30_studio",
+   "scheduleId": "6b0e016eaa0bb10aec01b4d3",
+   "status": "terjadwal"
+  }
+ ],
+ "diperbarui": "2026-11-30T23:06:22.749Z"
+}

@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL T-54 13/12/2026 autoaja (4 gambar MANDIRI, bukan carousel): "siapa dan apa di sekitar akun toko".
+Seri sama dengan hari 1 (T-52) dan 12/12: navy, judul putih tebal, garis emas 140x8 di x72, ikon garis putih, pelat logo asli
+320x96 (horizontal-trans-crop-logo.png) kiri atas + wordmark teks[0] sebagai span transparan di atas pelat.
+Hari ini tiap gambar menggambar subjek judulnya sendiri: lingkaran sorotan bercincin emas sebagai butir checklist,
+empat sosok calon pemegang HP toko, tetangga ngobrol di pagar soal makanan enak, dan postingan produk vs rak yang kosong.
+Emas hanya menandai inti (masalah/solusi), bukan hiasan; tanda baca tidak ikut emas/tebal.
+Tanpa nomor slide, tanpa "geser", tanpa maskot, tanpa foto/fal/gambar AI/jaringan, tanpa logo pihak lain (Instagram cukup kata).
+Ilustrasi tanpa teks. Teks persis hasil/naskah-T-54-20261213-autoaja-final.json
+(SHA256 ec2f8c83d3072bc60b49aa3e5dc2c77d5d86004face3be5db0611683ed0e7f9c, lolos Satpam putaran 2).
+Palet PERKIRAAN sistem: navy #14155E, navy2 #2B2C8C, emas #E8A33D (aksen tunggal), putih, redup #C9CBEF.
+Font Liberation Sans lokal (satu keluarga). Skala 96 (judul) / 48 (isi, butir, pilihan, penutup) / 36 (isi gambar 1, wordmark
+transparan) / 28 (label sumber gambar 1, data-kecil).
+Peta (tipe | jangkar | motif):
+1 checklist  | "Ditanya itu-itu terus? / Simpan jawabannya / di sorotan" 96, "sorotan" emas | isi 36 dua kalimat, empat butir 48 tebal
+             | masing-masing diawali lingkaran sorotan (cincin emas, ikon: chat, daftar, truk, tanda tanya); penutup berbilah; sumber di kaki
+2 pertanyaan | "Siapa yang pegang / sosmed tokomu?" 96, "Siapa" emas | pita sosok: HP toko (kamera, baris caption, gelembung komentar)
+             | lalu empat sosok netral tanpa emas: satu orang, orang + anak, orang bercelemek, sosok putus-putus; kalimat pilihan utuh
+             | (dua baris, tanpa tombol); penutup di panel emas
+3 analogi    | "Tetangga / bilang enak, / kamu ikut beli?" 96, "bilang enak" emas, judul di tengah bawah ilustrasi | adegan dua rumah,
+             | tetangga di pagar dengan gelembung bertepi emas berisi mangkuk mengepul, kamu dengan tas belanja; penutup di kotak navy2
+4 tips       | "Udah posting, / ternyata / stoknya habis?" 96, "stoknya habis" emas, blok judul turun (ruang kosong di atas judul) | dua kolom: isi kiri, ilustrasi kanan: HP berisi
+             | postingan stoples + rak tiga susun dengan satu tempat stoples kosong bergaris putus emas; penutup berbilah
+Pembagian motif (maks 2 gambar): bilah penutup = 1 dan 4; panel emas = 2; kotak navy2 = 3; sosok orang = 2 dan 3; HP = 2 dan 4;
+lingkaran sorotan = 1; rumah/pagar = 3; rak/stoples = 4.
+Gerak: tidak ada. Hasil diam; tidak mengaku lolos aspek gerak.
+-->
+<style>
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; }
+.pelat { position:absolute; left:72px; top:72px; width:320px; height:96px; border-radius:24px; background:#FFFFFF; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.pelat img { width:268px; height:auto; display:block; clip-path:inset(0 0 1px 0); }
+.sr { position:absolute; left:96px; top:102px; font-size:36px; line-height:36px; font-weight:700; opacity:0; white-space:nowrap; }
+h1 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; text-wrap:wrap; flex:none; }
+h1 b { color:var(--emas); }
+.garis { width:140px; height:8px; background:var(--emas); margin:32px 0; flex:none; }
+.isi { font-size:48px; line-height:1.3; margin:0; color:var(--redup); text-wrap:pretty; flex:none; }
+.isi.kecil { font-size:36px; line-height:1.35; }
+.pilihan { font-size:48px; line-height:1.2; margin:0; font-weight:700; color:var(--putih); flex:none; }
+.tutup { font-size:48px; line-height:1.2; margin:0; font-weight:700; text-wrap:balance; flex:none; }
+.bilah { border-left:8px solid var(--emas); padding-left:32px; }
+.panel { background:var(--emas); border-radius:24px; padding:36px 40px; flex:none; }
+.panel p { color:var(--navy); }
+.kotak { background:var(--navy2); border-radius:24px; padding:36px 40px; flex:none; }
+.spasi { flex:1; }
+.src { font-size:28px; line-height:36px; margin:20px 0 0; padding:0; color:var(--redup); white-space:nowrap; flex:none; }
+ul.sorot { list-style:none; margin:28px 0 0; padding:0; display:flex; flex-direction:column; gap:14px; flex:none; }
+ul.sorot li { display:flex; align-items:center; gap:28px; font-size:48px; line-height:1.2; font-weight:700; white-space:nowrap; }
+ul.sorot svg { flex:none; }
+svg { display:block; }
+.w { fill:none; stroke:#FFFFFF; stroke-linecap:round; stroke-linejoin:round; }
+.e { fill:none; stroke:#E8A33D; stroke-linecap:round; stroke-linejoin:round; }
+.r { fill:none; stroke:#C9CBEF; stroke-linecap:round; stroke-linejoin:round; }
+</style>
+</head>
+<body>
+
+<!-- ============ GAMBAR 1: CHECKLIST (judul tiga baris, isi kecil, empat butir berlingkaran sorotan, penutup berbilah, sumber) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 style="margin-top:124px">Ditanya itu-itu terus?<br> Simpan jawabannya<br> di <b>sorotan</b></h1>
+  <div class="garis"></div>
+  <p class="isi kecil">Sorotan (highlight) itu story yang gak hilang dan tampil sebagai lingkaran di bawah bio.<br> Coba isi dengan empat sorotan ini:</p>
+  <ul class="sorot">
+    <li><svg width="72" height="72" viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="33" fill="none" stroke="#E8A33D" stroke-width="5"/><circle cx="36" cy="36" r="27" fill="#2B2C8C"/><g transform="translate(4 4)"><path class="w" d="M20 22 H44 A4 4 0 0 1 48 26 V37 A4 4 0 0 1 44 41 H29 L22 46 V41 H20 A4 4 0 0 1 16 37 V26 A4 4 0 0 1 20 22 Z" stroke-width="3.5"/></g></svg>Cara pesan lewat chat</li>
+    <li><svg width="72" height="72" viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="33" fill="none" stroke="#E8A33D" stroke-width="5"/><circle cx="36" cy="36" r="27" fill="#2B2C8C"/><g transform="translate(4 4)"><path class="w" d="M28 23 H45 M28 32 H45 M28 41 H45" stroke-width="3.5"/><circle cx="20" cy="23" r="2.6" fill="#FFFFFF"/><circle cx="20" cy="32" r="2.6" fill="#FFFFFF"/><circle cx="20" cy="41" r="2.6" fill="#FFFFFF"/></g></svg>Daftar produk yang ada</li>
+    <li><svg width="72" height="72" viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="33" fill="none" stroke="#E8A33D" stroke-width="5"/><circle cx="36" cy="36" r="27" fill="#2B2C8C"/><g transform="translate(4 4)"><path class="w" d="M15 25 H35 V40 H15 Z M35 29 H43 L48 35 V40 H35" stroke-width="3.2"/><circle cx="22" cy="42" r="3.6" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="3"/><circle cx="42" cy="42" r="3.6" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="3"/></g></svg>Info ongkir dan pengiriman</li>
+    <li><svg width="72" height="72" viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="33" fill="none" stroke="#E8A33D" stroke-width="5"/><circle cx="36" cy="36" r="27" fill="#2B2C8C"/><g transform="translate(4 4)"><path class="w" d="M25 25 A7 7 0 1 1 35.5 31 Q32 33 32 38" stroke-width="3.8"/><circle cx="32" cy="44.5" r="2.8" fill="#FFFFFF"/></g></svg>Pertanyaan yang sering muncul</li>
+  </ul>
+  <div class="spasi"></div>
+  <p class="tutup bilah">Sorotan mana yang belum ada di profilmu?</p>
+  <p class="src" data-sumber data-kecil>Sumber: Wikipedia, Instagram (Stories)</p>
+</section>
+
+<!-- ============ GAMBAR 2: PERTANYAAN (judul atas, isi, pita HP + empat sosok, kalimat pilihan utuh, panel emas) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 style="margin-top:124px"><b>Siapa</b> yang pegang<br> sosmed tokomu?</h1>
+  <div class="garis"></div>
+  <p class="isi">Yang foto produk, nulis caption, dan balas komentar tiap hari, siapa orangnya?</p>
+  <svg width="936" height="220" viewBox="0 0 936 220" aria-hidden="true" style="flex:none; margin-top:44px">
+    <!-- HP toko: kerja sosmed (kamera, caption, komentar) -->
+    <rect x="3" y="3" width="134" height="214" rx="22" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="6"/>
+    <path class="w" d="M52 20 H88" stroke-width="5"/>
+    <path class="w" d="M42 52 H52 L57 44 H83 L88 52 H98 V84 H42 Z" stroke-width="4.5"/>
+    <circle cx="70" cy="68" r="9" fill="none" stroke="#FFFFFF" stroke-width="4.5"/>
+    <path class="r" d="M30 112 H110 M30 130 H90" stroke-width="6"/>
+    <path class="w" d="M42 154 H98 A8 8 0 0 1 106 162 V180 A8 8 0 0 1 98 188 H60 L48 198 V188 H42 A8 8 0 0 1 34 180 V162 A8 8 0 0 1 42 154 Z" stroke-width="4.5"/>
+    <!-- sosok 1: aku sendiri -->
+    <circle cx="266" cy="86" r="26" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+    <path class="w" d="M220 214 V170 A46 46 0 0 1 312 170 V214" stroke-width="6"/>
+    <!-- sosok 2: orang + anak/saudara (celah 24 px, tidak menempel) -->
+    <circle cx="414" cy="86" r="26" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+    <path class="w" d="M368 214 V170 A46 46 0 0 1 460 170 V214" stroke-width="6"/>
+    <circle cx="516" cy="133" r="18" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+    <path class="w" d="M484 214 V184 A32 32 0 0 1 548 184 V214" stroke-width="6"/>
+    <!-- sosok 3: karyawan bercelemek -->
+    <circle cx="668" cy="86" r="26" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+    <path class="w" d="M622 214 V170 A46 46 0 0 1 714 170 V214" stroke-width="6"/>
+    <path d="M644 214 V168 H692 V214" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/>
+    <path class="w" d="M644 168 L656 130 M692 168 L680 130" stroke-width="5"/>
+    <path class="w" d="M656 190 H680" stroke-width="5"/>
+    <!-- sosok 4: belum ada -->
+    <circle cx="840" cy="86" r="26" fill="none" stroke="#C9CBEF" stroke-width="5" stroke-dasharray="9 9"/>
+    <path class="r" d="M794 214 V170 A46 46 0 0 1 886 170 V214" stroke-width="5" stroke-dasharray="12 12"/>
+  </svg>
+  <p class="pilihan" style="margin-top:40px">Aku sendiri, anak atau saudara,<br> karyawan, atau belum ada?</p>
+  <div class="spasi"></div>
+  <div class="panel"><p class="tutup">Kalau dipegang berdua, ceritain cara bagi tugasnya.</p></div>
+</section>
+
+<!-- ============ GAMBAR 3: ANALOGI (adegan tetangga di atas, judul di bawahnya, isi, kotak navy2) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <svg width="936" height="304" viewBox="0 0 936 304" aria-hidden="true" style="flex:none; margin-top:120px">
+    <!-- tanah -->
+    <path class="r" d="M3 300 H933" stroke-width="5"/>
+    <!-- rumah tetangga -->
+    <path d="M3 170 L103 84 L203 170 Z" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+    <path class="w" d="M20 170 V298 M186 170 V298" stroke-width="6"/>
+    <rect x="84" y="226" width="40" height="72" rx="4" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+    <rect x="36" y="192" width="36" height="34" rx="4" fill="none" stroke="#C9CBEF" stroke-width="5"/>
+    <!-- tetangga -->
+    <circle cx="290" cy="162" r="28" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+    <path class="w" d="M242 298 V250 A48 48 0 0 1 338 250 V298" stroke-width="6"/>
+    <!-- gelembung cerita tetangga: mangkuk mengepul -->
+    <path d="M370 4 H590 A28 28 0 0 1 618 32 V84 A28 28 0 0 1 590 112 H404 L330 140 L376 106 A28 28 0 0 1 342 84 V32 A28 28 0 0 1 370 4 Z" fill="#14155E" stroke="#E8A33D" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M428 62 H532 Q530 98 480 98 Q430 98 428 62 Z" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/>
+    <path class="w" d="M458 48 Q450 38 458 28 Q466 18 458 10 M480 48 Q472 38 480 28 Q488 18 480 10 M502 48 Q494 38 502 28 Q510 18 502 10" stroke-width="4"/>
+    <!-- pagar rendah -->
+    <path class="r" d="M380 256 H516 M380 282 H516" stroke-width="5"/>
+    <path class="r" d="M392 298 V244 L400 234 L408 244 V298 M432 298 V244 L440 234 L448 244 V298 M472 298 V244 L480 234 L488 244 V298" stroke-width="5"/>
+    <!-- kamu, ikut beli -->
+    <circle cx="600" cy="162" r="28" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+    <path class="w" d="M552 298 V250 A48 48 0 0 1 648 250 V298" stroke-width="6"/>
+    <path d="M664 252 H700 L706 296 H658 Z" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/>
+    <path class="w" d="M672 252 V246 A10 10 0 0 1 692 246 V252" stroke-width="4"/>
+    <!-- rumah kamu -->
+    <path d="M733 170 L833 84 L933 170 Z" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+    <path class="w" d="M750 170 V298 M916 170 V298" stroke-width="6"/>
+    <rect x="812" y="226" width="40" height="72" rx="4" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+    <rect x="864" y="192" width="36" height="34" rx="4" fill="none" stroke="#C9CBEF" stroke-width="5"/>
+  </svg>
+  <h1 style="margin-top:36px">Tetangga<br> <b>bilang enak</b>,<br> kamu ikut beli?</h1>
+  <div class="garis"></div>
+  <p class="isi">Testimoni di akun toko kerjanya mirip cerita tetangga. Yang cerita pembeli lain, bukan kamu yang muji produk sendiri.</p>
+  <div class="spasi" style="min-height:24px"></div>
+  <div class="kotak" style="padding:28px 40px"><p class="tutup">Cerita pembeli mana yang paling meyakinkan di tokomu?</p></div>
+</section>
+
+<!-- ============ GAMBAR 4: TIPS (judul tiga baris atas, dua kolom isi | HP + rak kosong, penutup berbilah) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <div class="spasi" style="min-height:124px"></div>
+  <h1>Udah posting,<br> ternyata<br> <b>stoknya habis</b>?</h1>
+  <div class="garis"></div>
+  <div style="display:flex; gap:40px; align-items:flex-start; flex:none; margin-top:8px">
+    <p class="isi" style="flex:1">Pembeli udah semangat chat, lalu dijawab <span style="white-space:nowrap">“maaf, habis”.</span> Coba cek rak atau gudang dulu, baru unggah fotonya.</p>
+    <svg width="400" height="400" viewBox="0 0 380 380" aria-hidden="true" style="flex:none">
+      <!-- HP: postingan stoples -->
+      <rect x="3" y="3" width="140" height="236" rx="22" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="6"/>
+      <path class="w" d="M56 20 H90" stroke-width="5"/>
+      <rect x="22" y="40" width="102" height="110" rx="10" fill="#14155E" stroke="#FFFFFF" stroke-width="4.5"/>
+      <rect x="58" y="60" width="30" height="12" rx="3" fill="none" stroke="#FFFFFF" stroke-width="4.5"/>
+      <rect x="50" y="72" width="46" height="60" rx="10" fill="none" stroke="#FFFFFF" stroke-width="4.5"/>
+      <path class="r" d="M24 176 H122 M24 200 H96" stroke-width="6"/>
+      <!-- rak tiga susun -->
+      <path class="w" d="M176 30 V376 M376 30 V376" stroke-width="6"/>
+      <path class="w" d="M176 140 H376 M176 258 H376 M176 376 H376" stroke-width="6"/>
+      <!-- susun atas: dua kotak -->
+      <rect x="196" y="76" width="64" height="60" rx="6" fill="none" stroke="#C9CBEF" stroke-width="5"/>
+      <rect x="284" y="90" width="72" height="46" rx="6" fill="none" stroke="#C9CBEF" stroke-width="5"/>
+      <!-- susun tengah: stoples ada + tempat stoples kosong (emas putus-putus) -->
+      <rect x="204" y="178" width="30" height="12" rx="3" fill="none" stroke="#C9CBEF" stroke-width="5"/>
+      <rect x="196" y="190" width="46" height="64" rx="10" fill="none" stroke="#C9CBEF" stroke-width="5"/>
+      <rect x="304" y="178" width="30" height="12" rx="3" fill="none" stroke="#E8A33D" stroke-width="5" stroke-dasharray="7 7"/>
+      <rect x="296" y="190" width="46" height="64" rx="10" fill="none" stroke="#E8A33D" stroke-width="5" stroke-dasharray="9 9"/>
+      <!-- susun bawah: kotak -->
+      <rect x="196" y="304" width="160" height="68" rx="6" fill="none" stroke="#C9CBEF" stroke-width="5"/>
+    </svg>
+  </div>
+  <p class="tutup bilah" style="margin-top:64px">Produk mana yang paling sering kehabisan di tokomu?</p>
+</section>
+
+</body>
+</html>

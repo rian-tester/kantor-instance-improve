@@ -1,0 +1,86 @@
+{
+  "task": "T-52 (autoaja reels Bezos 70%, tayang 10/12/2026)",
+  "pemeriksa": "pemeriksa-video",
+  "putaran": 1,
+  "tanggal": "2026-12-01",
+  "verdict": "BELUM LOLOS",
+  "lolos": false,
+  "diperiksa": [
+    "hasil/video-T-52-20261210-v2.mp4 (tidak diputar; lewat bukti frame di bawah)",
+    "hasil/video-T-52-20261210-v2-lembar-1fps.png",
+    "hasil/video-T-52-20261210-v2-lembar.jpg",
+    "hasil/video-T-52-v2-f-5.5s.png, f-17.7s, f-25.5s, f-28.3s, f-34.3s",
+    "hasil/still-T-52-f400.png, f700, f1000, f1150",
+    "hasil/naskah-T-52-20261210.json dan .md",
+    "hasil/satpam-T-52-20261210-putaran2.md",
+    "brand/standar-reels.md",
+    "task/T-52-produksi-sosmed-20261201-autoaja-reels-tayang-10-desember-bezos.md (grep saja)"
+  ],
+  "tidak_bisa_dicek": [
+    "Suara: VO, pelafalan, sinkron VO dengan caption atau layar, loudness (-14,64 LUFS hanya klaim manajer).",
+    "Gerak di antara sampel 1 fps: pan, ketikan, stempel jatuh, jam pasir berhenti, pintu ayun.",
+    "Lama sebenarnya layar kosong saat pan (M1).",
+    "Frame terakhir 39,0-39,42 dtk (sel 1 fps terakhir hitam, dugaan: sampel lewat durasi).",
+    "Durasi, fps, beku, dan cut keras hanya klaim cek-hasil manajer."
+  ],
+  "skor": {
+    "cerita": {"nilai": 4, "alasan": "Runtut: hook, sumber, kutipan dan terjemahan, kutipan 2, simulasi, 5/7, bisa dibatalkan lalu stempel, batas Saran kami, ajakan. Dunia meja kasir dari naskah dirender sebagai kanvas grid abstrak (R4)."},
+    "hook": {"nilai": 4, "alasan": "Teks hook utuh di 0,5 dtk, angka menghitung 59 ke 70%, ikon dokumen 7/10 terisi, tanpa logo. Kata 'mau' tinggal sendirian di subjudul."},
+    "ritme": {"nilai": 4, "alasan": "Dari sampel 1 fps hampir tiap detik ada hal baru (ketikan, lingkaran 70%, centang, coretan, stempel, kartu, bar kuning). Kehalusan gerak antar-sampel tidak terbukti."},
+    "transisi": {"nilai": 3, "alasan": "Pan satu dunia rapi dan tanpa teks bertumpuk, tapi layar kosong total di tengah tiga pan (f-5.5s, f-17.7s, ±34,5 dtk). Yang 5,5 dtk jatuh tepat sesudah hook."},
+    "kebaca_hp": {"nilai": 4, "alasan": "Label SIMULASI ±30-36 px, 'Saran kami, bukan kalimat dari surat' ±36 px, label sumber ±30-32 px, caption ±34 px. Ada kata yang tinggal sendirian di 3 tempat."},
+    "payoff": {"nilai": 4, "alasan": "Centang muncul satu per satu, bar naik ke 71%, coretan lewat lalu hilang, stempel muncul, bar adegan 7 berubah kuning. Daftar lengkap hanya ±1,5 dtk sebelum ditutup panel. Jatuhnya stempel tidak terbukti."},
+    "fakta": {"nilai": 5, "alasan": "Dua kutipan Inggris persis, label sumber tampil sekali, tanpa logo Amazon, SIMULASI di adegan 4-6, 'Saran kami' di adegan 7, tanpa harga atau janji untung. Layar dan caption tanpa kata baru."}
+  },
+  "masalah": [
+    {
+      "berat": "sedang",
+      "lokasi": "Pan ±5,0-6,3 dtk (f-5.5s), ±17,5-18,3 dtk (f-17.7s), ±34,4-35,3 dtk (sel 1 fps dtk 34)",
+      "isi": "Jarak antar-node lebih tinggi dari layar, jadi di tengah pan layar kosong total (hanya grid, garis putus, caption). Yang pertama jatuh tepat sesudah hook.",
+      "perbaikan": "Rapatkan jarak antar-node supaya node berikut masuk sebelum node lama keluar (isi minimal ±40% layar di tiap frame), atau percepat bagian kosong pan (≤0,5 dtk). Kirim strip 8-10 fps di 4,5-6,8, 17,0-18,6, dan 33,8-35,6 dtk untuk putaran 2."
+    },
+    {
+      "berat": "ringan",
+      "lokasi": "Subjudul hook 0,5-4,5 dtk; caption 8,5-13,5 dtk dan 21,5-23,5 dtk",
+      "isi": "Kata tinggal sendirian di ujung baris: 'mau', 'mau.', 'persen.'",
+      "perbaikan": "Pemecah baris seimbang atau lebarkan kotak. Kata tidak berubah."
+    },
+    {
+      "berat": "ringan",
+      "lokasi": "Adegan 5 ke 6, ±22,5-24,3 dtk",
+      "isi": "Daftar 7 baris tampil utuh hanya ±1,5 dtk sebelum panel 'Bisa dibatalkan?' menutupinya.",
+      "perbaikan": "Tahan ±0,5 dtk lebih lama atau tutup sebagian saja supaya dua baris 'belum' tetap terlihat."
+    },
+    {
+      "berat": "ringan",
+      "lokasi": "Adegan 8, ±35-39,42 dtk",
+      "isi": "Penutup tampil ±4-4,9 dtk, naskah meminta ≥5 dtk. Frame 39,0-39,42 belum terbukti bukan hitam.",
+      "perbaikan": "Tambah tahan ±0,5-1 dtk dengan gerak kecil. Sertakan frame 39,3 dtk."
+    },
+    {
+      "berat": "ringan",
+      "lokasi": "Seluruh video (dunia visual)",
+      "isi": "Naskah menulis dunia meja kasir warung kopi, render memakai kanvas grid navy abstrak.",
+      "perbaikan": "Catat sebagai keputusan Sutradara di task, atau tambah elemen meja tipis."
+    },
+    {
+      "berat": "ringan",
+      "lokasi": "task/T-52-produksi-sosmed-20261201-autoaja-reels-tayang-10-desember-bezos.md",
+      "isi": "Keputusan Sari bahwa butir 2 standar reels dipenuhi lewat preseden T-38/T-41 (payoff hanya ilustrasi hitungan) belum tercatat di task, padahal diwajibkan oleh naskah dan Satpam. Ada dua task bernomor T-52.",
+      "perbaikan": "Sari catat keputusannya di task. Rapikan penomoran task lewat Builder."
+    }
+  ],
+  "hal_yang_sudah_baik": [
+    "Kutipan Inggris persis dan label sumber 'aboutamazon.com, 2016 Letter to Shareholders' tampil sekali, tanpa logo Amazon.",
+    "Label SIMULASI di adegan 4, 5, dan 6 serta 'Saran kami, bukan kalimat dari surat' di adegan 7, semuanya ±30-36 px.",
+    "Payoff dikerjakan di layar: centang satu per satu, bar ke 71%, '5 dari 7 = 71%', coretan lalu hapus, stempel, bar kuning dengan stempel tertahan.",
+    "11 caption sama kata per kata dengan VO naskah, sinkron dengan elemen layar, tanpa kata baru.",
+    "Penutup: wordmark, pertanyaan, pil Simpan, maskot dengan checklist, ajakan follow/repost persis standar."
+  ],
+  "ringkasan": "BELUM LOLOS putaran 1: Transisi 3 karena layar kosong total di tengah tiga pan, salah satunya tepat sesudah hook. Tidak ada masalah berat. Fakta, label, caption, dan payoff kuat. Perbaiki jarak node atau kecepatan pan, lalu kirim strip transisi rapat untuk putaran 2. Keputusan tayang tetap di owner.",
+  "langkah_berikut": [
+    "Sutradara perbaiki M1, opsional R1-R4, lalu render v3.",
+    "Kirim strip 8-10 fps bagian transisi dan frame 39,3 dtk ke Pemeriksa putaran 2.",
+    "Sari catat keputusan butir 2 (preseden T-38/T-41) di task T-52."
+  ]
+}

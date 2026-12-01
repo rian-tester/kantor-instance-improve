@@ -1,0 +1,10 @@
+{
+  "judul": "Kenapa karakter gak nembus tembok? (gambar 2, late30 siang)",
+  "caption": "Collider itu kayak pagar yang gak kelihatan: bentuk yang dipakai buat ngecek tabrakan. Di Unity, bentuknya gak harus sama dengan mesh, alias permukaan model. Game apa yang pernah bikin kamu nembus tembok? #Unity #GameDev #TipsUnity #PemulaGameDev #late30studio",
+  "media": ["hasil/carousel-T-54-20261207-late30-v2/slide-02.png"],
+  "akun": ["instagram:@late30_studio"],
+  "waktu": "2026-12-07 11:52",
+  "task": "T-54",
+  "labelAI": false,
+  "catatan": "Eksperimen jam posting T-52, hari 6, slot siang. Jam diacak dari jendela 11.00-13.59 (jadwal di hasil/eksperimen-jam-posting-protokol-20261201.md). Jangan ubah jamnya, itu variabel eksperimen. Gambar desain HTML brand (bukan fal). Naskah lolos Satpam (hasil/satpam-T-54-20261207-late30-putaran2.md). Kritikus putaran 2 lolos cakupan diam pada render v2 (hasil/kritik-T-54-20261207-late30-putaran-2.md). Sumber: Unity Manual, Colliders."
+}

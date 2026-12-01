@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><title>late30_studio T-54 16/12/2026: 4 gambar mandiri</title>
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL (sistem: brand/sistem-desain-late30.md, "Graph"; kerangka CSS/token/lockup dari seri T-52 v2 dan T-54).
+BUKAN carousel: tiap section.slide = satu postingan mandiri di jam berbeda. Tanpa nomor slide, tanpa ajakan geser.
+Pemersatu hari ini: "bongkar model 3D sampai ke bagiannya". Tiap gambar memegang satu benda kerja modeling:
+permata pickup low poly yang bagiannya ditandai (vertex/edge/face), rumah low poly yang dindingnya bolong karena
+satu face kebalik, dinding greybox yang ditarik ke titik grid, dan graph alasan -> pilihan -> mulai modeling.
+Semua ilustrasi digambar sendiri (SVG), tanpa teks di dalam ilustrasi, tanpa logo pihak lain (Blender/Maya/Unity cuma kata).
+Tiap gambar membawa wordmark tertulis (teks[0]) DAN lockup asli (hasil/logo-late30-svg-v4 sebagai <img>).
+
+Skala huruf: 96 (judul) / 40 (sub: penutup, pilihan) / 32 (isi, butir definisi) / 28 (label mono: wordmark, sumber).
+Font: Liberation Sans + DejaVu Sans Mono lokal (local()), tanpa URL luar.
+Kuning: satu penekanan per gambar (G1 vertex terpilih, G2 kata "bolong", G3 posisi snap + titik grid, G4 bidang alas saja).
+
+Peran per gambar (tipe | jangkar | motif | alas | kaki/lockup):
+1 definisi  | "Vertex, edge, face: / bedanya apa?" ("bedanya apa?" merah tua) | permata pickup low poly melayang di atas grid lantai editor:
+              satu vertex kuning (bayangan geser putus-putus), satu edge tebal gelap, satu face pink; legenda tiga butir
+              dengan penanda bentuk yang sama | bidang krem penuh | sumber kiri bawah, lockup terang 280 kanan bawah
+2 kesalahan | "Model kamu bolong / dari satu sisi?" ("bolong" kuning) | rumah low poly isometrik, dinding depan
+              ditriangulasi, satu segitiga hilang (latar titik tembus), garis normal krem keluar, normal pink masuk | gelap + titik,
+              visual di atas judul | lockup gelap 260 kanan ATAS, sumber sendirian kiri bawah
+3 tips      | "Dinding level / kamu sering gak / pas nyambung?" ("gak pas nyambung?" pink) | lantai grid isometrik Scene view,
+              dua dinding greybox tersambung, dinding pink sedang digeser (kursor), posisi snap kuning putus-putus + titik
+              grid kuning, kapsul pemain | gelap + titik | lockup gelap 280 kiri bawah, sumber rata kanan bawah
+4 pertanyaan| "Blender atau Maya / buat mulai modeling?" (tanpa warna, dua nama setara) | graph node: tiga node alasan
+              (layar tutorial, dua teman, tas kerja) -> node pilihan dua radio kosong sama besar -> node kubus di-extrude;
+              kalimat pilihan dan kalimat alasan dua elemen terpisah | bidang kuning penuh | lockup gelap di pelat gelap, tengah bawah
+
+Motif: permata/mesh-bagian 1; rumah low poly + normal 1; lantai grid isometrik + dinding 1; node + kabel 1 (G4, motif Graph);
+bidang krem 1, bidang kuning 1, gelap 2; lockup 4 (wajib, mandiri). Empat kaki/posisi lockup berbeda.
+Gerak: tidak ada (statis). Teks persis hasil/naskah-T-54-20261216-late30-final.json (sha256 0a65af7a...55624bb5c0cb9f17455465b83bfb).
+-->
+<style>
+@font-face{font-family:'Liberation Sans';font-weight:400;src:local('Liberation Sans'),local('LiberationSans')}
+@font-face{font-family:'Liberation Sans';font-weight:700;src:local('Liberation Sans Bold'),local('LiberationSans-Bold')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:400;src:local('DejaVu Sans Mono'),local('DejaVuSansMono')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:700;src:local('DejaVu Sans Mono Bold'),local('DejaVuSansMono-Bold')}
+:root{--g:#11131A;--k:#F5F2EA;--p:#FF3B5C;--y:#FFC93C;--n:#1A1D27;--l:#3A4054;--t:#B9B6AD;--m:#C41835}
+.slide{background-color:var(--g);color:var(--k);font-family:'Liberation Sans',sans-serif}
+.dots{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:radial-gradient(circle,#2B2F3D 2.5px,transparent 3px);background-size:54px 54px;background-position:27px 27px}
+.abs{position:absolute}
+.wm{position:absolute;left:72px;top:68px;margin:0;font:700 28px/36px 'DejaVu Sans Mono',monospace;display:flex;align-items:center;gap:14px}
+.wm i{width:18px;height:18px;background:var(--y);display:block}
+.src{position:absolute;bottom:72px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;white-space:nowrap}
+h1{margin:0;font-weight:700;letter-spacing:-.5px}
+.j{font-size:96px;line-height:104px;white-space:nowrap}
+.isi{margin:0;font:400 32px/46px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.tutup{margin:0;font:700 40px/52px 'Liberation Sans',sans-serif;text-wrap:balance}
+.lock{position:absolute;display:block}
+.nw{white-space:nowrap}
+/* gambar 1: legenda */
+.leg{position:absolute;left:560px;width:448px;margin:0}
+.leg svg{position:absolute;left:0;top:4px}
+.leg p{margin:0 0 0 68px;font:400 32px/46px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.leg b{font-weight:700}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <marker id="ujungK" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#F5F2EA"/></marker>
+ <marker id="ujungP" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#FF3B5C"/></marker>
+ <marker id="ujungG" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#11131A"/></marker>
+</defs></svg>
+
+<!-- ============ GAMBAR 1: DEFINISI (permata low poly, bidang krem) ============ -->
+<section class="slide" id="s1" style="background-color:#F5F2EA;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#FFC93C;outline:3px solid #11131A"></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Vertex, edge, face:<br><span style="color:#C41835">bedanya apa?</span></h1>
+ <!-- Ilustrasi: permata pickup low poly (dua piramida segi enam), melayang di atas grid lantai editor.
+      Face kiri atas pink (face), rusuk kiri bawah tebal gelap (edge), vertex depan kanan kuning (vertex) dengan
+      posisi geser putus-putus: rusuk yang ikut berubah ikut putus-putus. Tanpa teks. -->
+ <svg class="abs" style="left:56px;top:420px" width="480" height="600" viewBox="-30 -10 480 600" aria-hidden="true">
+  <!-- grid lantai editor -->
+  <g stroke="#D3CDBF" stroke-width="3" fill="none">
+   <path d="M30 500L210 410L390 500L210 590Z" transform="translate(210 500) scale(.92) translate(-210 -500)"/>
+   <path d="M75 477.5L255 567.5M120 455L300 545M165 432.5L345 522.5M345 477.5L165 567.5M300 455L120 545M255 432.5L75 522.5" transform="translate(210 500) scale(.92) translate(-210 -500)"/>
+  </g>
+  <ellipse cx="210" cy="500" rx="104" ry="20" fill="#11131A" opacity=".16"/>
+  <!-- face -->
+  <g stroke="#11131A" stroke-width="4" stroke-linejoin="round">
+   <path d="M210 20L280 215L380 170Z" fill="#B9B6AD"/>
+   <path d="M210 20L140 215L280 215Z" fill="#E2DCCE"/>
+   <path d="M40 170L140 215L210 430Z" fill="#CFC9BA"/>
+   <path d="M140 215L280 215L210 430Z" fill="#ABA699"/>
+   <path d="M280 215L380 170L210 430Z" fill="#8E8B82"/>
+   <path d="M210 20L40 170L140 215Z" fill="#FF3B5C"/>
+  </g>
+  <!-- edge terpilih: rusuk kiri bawah -->
+  <path d="M40 170L210 430" stroke="#11131A" stroke-width="11" stroke-linecap="round"/>
+  <!-- titik vertex -->
+  <g fill="#F5F2EA" stroke="#11131A" stroke-width="3">
+   <rect x="203" y="13" width="14" height="14"/><rect x="33" y="163" width="14" height="14"/><rect x="133" y="208" width="14" height="14"/>
+   <rect x="373" y="163" width="14" height="14"/><rect x="203" y="423" width="14" height="14"/>
+  </g>
+  <!-- vertex terpilih + gizmo geser (dua panah) -->
+  <g stroke="#11131A" stroke-width="6" marker-end="url(#ujungG)">
+   <path d="M280 200V128"/>
+   <path d="M296 223L352 251"/>
+  </g>
+  <rect x="266" y="201" width="28" height="28" fill="#FFC93C" stroke="#11131A" stroke-width="5"/>
+ </svg>
+ <!-- legenda: penanda bentuk sama dengan ilustrasi -->
+ <div class="leg" style="top:512px">
+  <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect x="8" y="8" width="28" height="28" fill="#FFC93C" stroke="#11131A" stroke-width="5"/></svg>
+  <p><b>Vertex:</b> titik di ruang 3D.</p>
+ </div>
+ <div class="leg" style="top:608px">
+  <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M8 36L36 8" stroke="#11131A" stroke-width="11" stroke-linecap="round"/></svg>
+  <p><b>Edge:</b> garis yang nyambungin dua vertex.</p>
+ </div>
+ <div class="leg" style="top:750px">
+  <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M22 5L40 38H4Z" fill="#FF3B5C" stroke="#11131A" stroke-width="4" stroke-linejoin="round"/></svg>
+  <p><b>Face:</b> bidang yang diapit edge, biasanya segitiga atau <span class="nw">segi empat.</span></p>
+ </div>
+ <p class="tutup abs" style="left:72px;top:1052px;width:900px">Coba geser satu vertex di model kamu. Edge dan face mana yang ikut berubah?</p>
+ <p class="src" style="left:72px;color:#3A3D47" data-sumber data-kecil>Sumber: Wikipedia, Polygon mesh</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-terang.svg" alt="" style="right:60px;bottom:66px;width:280px;height:75px">
+</section>
+
+<!-- ============ GAMBAR 2: KESALAHAN (rumah low poly bolong, normal kebalik) ============ -->
+<section class="slide" id="s2">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:60px;top:52px;width:260px;height:69px">
+ <!-- Ilustrasi: rumah low poly isometrik. Dinding depan dipecah empat segitiga; satu segitiga tidak tergambar
+      (latar titik tembus), garis tepinya pink putus-putus. Normal face yang benar: garis krem keluar dari dinding,
+      atap, dan sisi pelana. Normal face yang kebalik: panah pink masuk ke dalam rumah. Kamera kecil di kiri. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:130px" width="936" height="540" viewBox="-170 60 814 470" aria-hidden="true">
+  <ellipse cx="360" cy="522" rx="230" ry="14" fill="#000" opacity=".35"/>
+  <g stroke="#11131A" stroke-width="4" stroke-linejoin="round">
+   <!-- atap depan -->
+   <path d="M240 85L480 205L390 360L150 240Z" fill="#6B7186"/>
+   <!-- sisi pelana -->
+   <path d="M570 420L390 510L390 360L480 205L570 270Z" fill="#B9B6AD"/>
+   <!-- dinding depan: tiga segitiga yang tergambar -->
+   <path d="M150 390L270 450L270 300Z" fill="#F5F2EA"/>
+   <path d="M150 390L270 300L150 240Z" fill="#F5F2EA"/>
+   <path d="M270 450L390 510L390 360Z" fill="#F5F2EA"/>
+  </g>
+  <!-- garis triangulasi -->
+  <g stroke="#11131A" stroke-width="3" fill="none">
+   <path d="M150 240L360 145M270 300L480 205"/>
+   <path d="M390 510L570 270M390 360L570 270"/>
+  </g>
+  <!-- segitiga yang hilang -->
+  <path d="M270 450L390 360L270 300Z" fill="none" stroke="#FF3B5C" stroke-width="5" stroke-dasharray="12 9" stroke-linejoin="round"/>
+  <!-- normal benar (krem, keluar) -->
+  <g stroke="#F5F2EA" stroke-width="6" fill="none" marker-end="url(#ujungK)">
+   <path d="M196 352L112 394"/>
+   <path d="M492 372L570 411" stroke="#11131A"/>
+   <path d="M300 200L250 140"/>
+  </g>
+  <g fill="#F5F2EA" stroke="#11131A" stroke-width="3"><circle cx="196" cy="352" r="7"/><circle cx="300" cy="200" r="7"/></g>
+  <circle cx="492" cy="372" r="7" fill="#11131A"/>
+  <!-- normal kebalik (pink, masuk) -->
+  <circle cx="310" cy="370" r="8" fill="#FF3B5C"/>
+  <path d="M310 370L392 329" stroke="#FF3B5C" stroke-width="7" marker-end="url(#ujungP)"/>
+  <!-- kamera di kiri, garis pandang ke dinding -->
+  <g transform="translate(-150 420)">
+   <rect x="0" y="0" width="64" height="46" rx="8" fill="none" stroke="#F5F2EA" stroke-width="5"/>
+   <path d="M64 12L86 2V44L64 34Z" fill="#F5F2EA"/>
+   <circle cx="32" cy="23" r="9" fill="#FF3B5C"/>
+  </g>
+  <path d="M-56 432L70 412" stroke="#6B7186" stroke-width="4" stroke-dasharray="6 10" stroke-linecap="round"/>
+ </svg>
+ <h1 class="j abs" style="left:72px;top:690px;width:936px">Model kamu <span style="color:#FFC93C">bolong</span><br>dari satu sisi?</h1>
+ <p class="isi abs" style="left:72px;top:924px;width:900px">Bisa jadi normal-nya terbalik. Normal itu arah hadap face. Kalau kebalik, face dianggap menghadap belakang, dan <span class="nw">back-face culling</span> gak menggambarnya.</p>
+ <p class="tutup abs" style="left:72px;top:1092px;width:820px">Cek arah normal di bagian yang bolong. Ketemu face yang kebalik?</p>
+ <p class="src" style="left:72px;color:#B9B6AD" data-sumber data-kecil>Sumber: Wikipedia, Back-face culling</p>
+</section>
+
+<!-- ============ GAMBAR 3: TIPS (grid snapping, lantai Scene view isometrik) ============ -->
+<section class="slide" id="s3">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Dinding level<br>kamu sering <span style="color:#FF3B5C">gak<br>pas nyambung?</span></h1>
+ <!-- Ilustrasi: lantai grid isometrik. Dinding belakang kanan dan kiri (greybox) sudah tersambung di sudut.
+      Dinding ketiga (pink) sedang digeser kursor, belum di grid; posisi snap-nya kuning putus-putus, titik grid
+      tujuan kuning. Kapsul pemain di dalam ruangan. Tanpa teks. -->
+ <svg class="abs" style="left:24px;top:468px" width="936" height="430" viewBox="0 46 936 430" aria-hidden="true">
+  <!-- grid lantai: i 0..9, j 0..6 -->
+  <g stroke="#3A4054" stroke-width="2.5">
+   <path d="M468 100L180 244M516 124L228 268M564 148L276 292M612 172L324 316M660 196L372 340M708 220L420 364M756 244L468 388M804 268L516 412M852 292L564 436M900 316L612 460"/>
+   <path d="M468 100L900 316M420 124L852 340M372 148L804 364M324 172L756 388M276 196L708 412M228 220L660 436M180 244L612 460"/>
+  </g>
+  <!-- titik snap tujuan (kuning) -->
+  <g fill="#FFC93C"><circle cx="708" cy="268" r="7"/><circle cx="660" cy="292" r="7"/><circle cx="612" cy="316" r="7"/><circle cx="564" cy="340" r="7"/><circle cx="516" cy="364" r="7"/></g>
+  <!-- posisi snap (kuning putus-putus) -->
+  <g fill="none" stroke="#FFC93C" stroke-width="4" stroke-dasharray="10 8" stroke-linejoin="round">
+   <path d="M708 196L720 202L528 298L516 292Z"/>
+   <path d="M720 202L720 274L528 370L528 298"/>
+   <path d="M516 292L516 364L528 370"/>
+  </g>
+  <!-- dinding A (belakang kanan) -->
+  <g stroke="#11131A" stroke-width="3" stroke-linejoin="round">
+   <path d="M468 148L720 274L720 202L468 76Z" fill="#B9B6AD"/>
+   <path d="M732 268L720 274L720 202L732 196Z" fill="#8E8B82"/>
+   <path d="M468 64L732 196L720 202L456 70Z" fill="#F5F2EA"/>
+  <!-- dinding B (belakang kiri) -->
+   <path d="M468 148L276 244L276 172L468 76Z" fill="#8E8B82"/>
+   <path d="M264 238L276 244L276 172L264 166Z" fill="#B9B6AD"/>
+   <path d="M456 70L468 76L276 172L264 166Z" fill="#F5F2EA"/>
+  </g>
+  <!-- kapsul pemain -->
+  <g transform="translate(430 232)">
+   <ellipse cx="0" cy="4" rx="22" ry="10" fill="#0A0B10" opacity=".6"/>
+   <rect x="-17" y="-62" width="34" height="66" rx="17" fill="#F5F2EA" stroke="#11131A" stroke-width="3"/>
+   <rect x="-9" y="-48" width="18" height="7" rx="3.5" fill="#11131A"/>
+  </g>
+  <!-- dinding C (pink) sedang digeser, di luar grid -->
+  <g stroke="#11131A" stroke-width="3" stroke-linejoin="round">
+   <path d="M816 322L624 418L624 346L816 250Z" fill="#C41835"/>
+   <path d="M612 412L624 418L624 346L612 340Z" fill="#E0203F"/>
+   <path d="M804 244L816 250L624 346L612 340Z" fill="#FF3B5C"/>
+  </g>
+  <!-- arah geser ke posisi snap -->
+  <path d="M884 292L824 262" stroke="#F5F2EA" stroke-width="6" marker-end="url(#ujungK)"/>
+  <!-- kursor -->
+  <path d="M716 296L716 344L728 332L737 352L746 348L737 328L754 328Z" fill="#F5F2EA" stroke="#11131A" stroke-width="3" stroke-linejoin="round"/>
+ </svg>
+ <p class="isi abs" style="left:72px;top:918px;width:936px">Grid snapping bikin objek nempel ke titik grid terdekat waktu kamu geser. Di Unity, grid-nya ada di Scene view.</p>
+ <p class="tutup abs" style="left:72px;top:1044px;width:880px">Coba susun satu ruangan pakai grid. Celahnya masih ada?</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="left:72px;bottom:68px;width:280px;height:75px">
+ <p class="src" style="right:72px;color:#B9B6AD" data-sumber data-kecil>Sumber: Unity Manual, Grid snapping</p>
+</section>
+
+<!-- ============ GAMBAR 4: PERTANYAAN (graph alasan -> pilihan -> modeling, bidang kuning) ============ -->
+<section class="slide" id="s4" style="background-color:#FFC93C;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px;letter-spacing:-3px">Blender atau Maya<br>buat mulai modeling?</h1>
+ <p class="tutup abs" style="left:72px;top:400px;width:900px">Kalau hari ini harus pilih satu, kamu ambil Blender atau Maya?</p>
+ <!-- Graph: tiga node alasan (layar tutorial, dua teman, tas kerja) -> node pilihan berisi dua radio kosong sama besar
+      -> node model: kubus yang baru di-extrude. Kabel gelap, pin krem. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:560px" width="936" height="390" viewBox="0 0 936 390" aria-hidden="true">
+  <!-- kabel -->
+  <g stroke="#11131A" stroke-width="7" fill="none">
+   <path d="M150 59C250 59 240 195 330 195"/>
+   <path d="M150 195H330"/>
+   <path d="M150 331C250 331 240 195 330 195"/>
+   <path d="M570 195H690"/>
+  </g>
+  <!-- node alasan -->
+  <g>
+   <rect x="0" y="9" width="150" height="100" rx="16" fill="#11131A"/><path d="M0 25A16 16 0 0 1 16 9H134A16 16 0 0 1 150 25V27H0Z" fill="#FF3B5C"/>
+   <rect x="0" y="145" width="150" height="100" rx="16" fill="#11131A"/><path d="M0 161A16 16 0 0 1 16 145H134A16 16 0 0 1 150 161V163H0Z" fill="#FF3B5C"/>
+   <rect x="0" y="281" width="150" height="100" rx="16" fill="#11131A"/><path d="M0 297A16 16 0 0 1 16 281H134A16 16 0 0 1 150 297V299H0Z" fill="#FF3B5C"/>
+  </g>
+  <!-- ikon: layar tutorial -->
+  <rect x="45" y="44" width="60" height="44" rx="6" fill="none" stroke="#F5F2EA" stroke-width="5"/>
+  <path d="M68 55L86 66L68 77Z" fill="#F5F2EA"/>
+  <path d="M60 96H90" stroke="#F5F2EA" stroke-width="5" stroke-linecap="round"/>
+  <!-- ikon: dua teman -->
+  <g fill="#F5F2EA"><circle cx="58" cy="190" r="11"/><circle cx="92" cy="190" r="11"/>
+   <path d="M38 230C38 212 78 212 78 230Z"/><path d="M72 230C72 212 112 212 112 230Z"/></g>
+  <!-- ikon: tas kerja -->
+  <rect x="43" y="322" width="64" height="44" rx="6" fill="#F5F2EA"/>
+  <path d="M63 322V312H87V322" fill="none" stroke="#F5F2EA" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M43 340H107" stroke="#11131A" stroke-width="4"/>
+  <!-- node pilihan -->
+  <rect x="330" y="65" width="240" height="260" rx="20" fill="#11131A"/>
+  <path d="M330 85A20 20 0 0 1 350 65H550A20 20 0 0 1 570 85V105H330Z" fill="#FF3B5C"/>
+  <circle cx="382" cy="168" r="24" fill="none" stroke="#F5F2EA" stroke-width="6"/>
+  <circle cx="382" cy="262" r="24" fill="none" stroke="#F5F2EA" stroke-width="6"/>
+  <rect x="424" y="160" width="116" height="16" rx="8" fill="#6B7186"/>
+  <rect x="424" y="254" width="116" height="16" rx="8" fill="#6B7186"/>
+  <!-- node model: kubus di-extrude -->
+  <rect x="690" y="25" width="246" height="340" rx="20" fill="#11131A"/>
+  <path d="M690 45A20 20 0 0 1 710 25H916A20 20 0 0 1 936 45V65H690Z" fill="#FF3B5C"/>
+  <g stroke="#11131A" stroke-width="4" stroke-linejoin="round">
+   <path d="M753 200L813 230V310L753 280Z" fill="#B9B6AD"/>
+   <path d="M873 200L813 230V310L873 280Z" fill="#8E8B82"/>
+   <path d="M813 170L873 200L813 230L753 200Z" fill="#F5F2EA"/>
+   <path d="M783 200L813 215V165L783 150Z" fill="#B9B6AD"/>
+   <path d="M843 200L813 215V165L843 150Z" fill="#8E8B82"/>
+   <path d="M813 135L843 150L813 165L783 150Z" fill="#FF3B5C"/>
+  </g>
+  <path d="M813 120V98" stroke="#F5F2EA" stroke-width="5" marker-end="url(#ujungK)"/>
+  <!-- pin -->
+  <g fill="#F5F2EA" stroke="#11131A" stroke-width="4">
+   <circle cx="150" cy="59" r="10"/><circle cx="150" cy="195" r="10"/><circle cx="150" cy="331" r="10"/>
+   <circle cx="330" cy="195" r="11"/><circle cx="570" cy="195" r="11"/><circle cx="690" cy="195" r="11"/>
+  </g>
+ </svg>
+ <p class="abs" style="left:72px;top:984px;width:700px;margin:0;font:400 40px/52px 'Liberation Sans',sans-serif;text-wrap:balance">Alasannya apa: tutorial, temen, atau target kerja?</p>
+ <div class="abs" style="left:360px;top:1150px;width:360px;height:128px;background:#11131A;border-radius:24px">
+  <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="left:40px;top:27px;width:280px;height:75px">
+ </div>
+</section>
+</html>

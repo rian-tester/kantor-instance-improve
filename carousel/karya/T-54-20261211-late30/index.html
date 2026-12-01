@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><title>late30_studio T-54 11/12/2026: 4 gambar mandiri</title>
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL (sistem: brand/sistem-desain-late30.md, "Graph"; kerangka CSS/token/lockup dari seri T-52 v2).
+BUKAN carousel: tiap section.slide = satu postingan mandiri di jam berbeda. Tanpa nomor slide, tanpa ajakan geser.
+Pemersatu hari ini: "keputusan sebelum nambah". Tiap gambar memperlihatkan satu keputusan teknis pemula sebagai benda
+yang bisa diikuti mata: satu lompatan yang dipoles dulu sebelum level, lampu yang dikunci lalu dipanggang jadi gambar,
+salinan aman sebelum engine naik versi, dan dua jalan (piksel datar atau kubus + kamera).
+Semua ilustrasi digambar sendiri (SVG), tanpa teks di dalam ilustrasi, tanpa logo pihak lain.
+Tiap gambar membawa wordmark tertulis (teks[0]) DAN lockup asli (hasil/logo-late30-svg-v4 sebagai <img>, maks 560 px).
+
+Skala huruf: 96 (judul) / 40 (sub: penutup) / 32 (isi) / 28 (label mono: wordmark, sumber).
+Font: Liberation Sans + DejaVu Sans Mono lokal (local()), tanpa URL luar.
+
+Peran per gambar (tipe | jangkar | motif | alas | lockup):
+1 tips       | "Level udah banyak, tapi lompatannya masih gak enak?" ("gak enak?" kuning) | busur lompat: 5 pose kotak (squash/stretch) di satu platform, 3 bingkai level redup putus-putus menunggu di kanan | gelap + titik | gelap 300, kanan bawah, sejajar penutup
+2 definisi   | "Bayangan bagus, tapi lampunya gak bisa digeser?" ("digeser?" di blok gelap) | lampu bergembok + kubus + bayangan -> panah turun -> lembar lightmap berpetak; dua kolom (isi kiri, ilustrasi kanan) | bidang kuning penuh | terang 240, kanan atas; bawah cuma sumber
+3 kesalahan  | "Abis update engine, proyekmu error semua?" ("error semua?" pink) | cabang: jendela proyek -> salin ke drive (kuning = solusi) dan -> naik versi -> jendela pink penuh tanda error | gelap + titik, kaki krem | terang 260, di kaki krem kanan
+4 pertanyaan | "Game pertamamu, 2D atau 3D?" ("2D atau 3D?" merah) | dua jalan berdampingan: kisi piksel datar (2D) vs kubus + kamera berkerucut pandang (3D) | bidang krem penuh | terang 420, kanan bawah, sejajar ajakan
+
+Motif: lompatan 1; lampu/lightmap 1; jendela proyek/drive 1; piksel vs kubus-kamera 1; bidang kuning 1; bidang krem 2 (gambar 3 kaki, gambar 4 penuh); lockup 4 (wajib, mandiri).
+Gerak: tidak ada (statis). Teks persis hasil/naskah-T-54-20261211-late30-final.json (sha256 dcae827f...0598).
+-->
+<style>
+@font-face{font-family:'Liberation Sans';font-weight:400;src:local('Liberation Sans'),local('LiberationSans')}
+@font-face{font-family:'Liberation Sans';font-weight:700;src:local('Liberation Sans Bold'),local('LiberationSans-Bold')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:400;src:local('DejaVu Sans Mono'),local('DejaVuSansMono')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:700;src:local('DejaVu Sans Mono Bold'),local('DejaVuSansMono-Bold')}
+:root{--g:#11131A;--k:#F5F2EA;--p:#FF3B5C;--y:#FFC93C;--n:#1A1D27;--l:#3A4054;--t:#B9B6AD;--m:#C41835}
+.slide{background-color:var(--g);color:var(--k);font-family:'Liberation Sans',sans-serif}
+.dots{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:radial-gradient(circle,#2B2F3D 2.5px,transparent 3px);background-size:54px 54px;background-position:27px 27px}
+.abs{position:absolute}
+.wm{position:absolute;left:72px;top:68px;margin:0;font:700 28px/36px 'DejaVu Sans Mono',monospace;display:flex;align-items:center;gap:14px}
+.wm i{width:18px;height:18px;background:var(--y);display:block}
+.src{position:absolute;left:72px;bottom:72px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;white-space:nowrap}
+h1{margin:0;font-weight:700;letter-spacing:-.5px}
+.j{font-size:96px;line-height:104px;text-wrap:balance}
+.isi{margin:0;font:400 32px/46px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.tutup{margin:0;font:700 40px/52px 'Liberation Sans',sans-serif;text-wrap:balance}
+.y{color:var(--y)}
+.lock{position:absolute;display:block}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <marker id="ujungK" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#F5F2EA"/></marker>
+ <marker id="ujungA" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#6B7186"/></marker>
+ <marker id="ujungG" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#11131A"/></marker>
+ <marker id="ujungY" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#FFC93C"/></marker>
+ <g id="kubus"><path d="M14 2L26 8.5V21.5L14 28L2 21.5V8.5Z M2 8.5L14 15L26 8.5M14 15V28" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></g>
+ <!-- tanda error: segitiga gelap dengan batang + titik (bentuk, bukan huruf) -->
+ <g id="galat"><path d="M0 -26L26 20H-26Z" fill="#11131A" stroke="#11131A" stroke-width="4" stroke-linejoin="round"/><rect x="-3.5" y="-12" width="7" height="18" rx="3" fill="#FF3B5C"/><circle cx="0" cy="12" r="4" fill="#FF3B5C"/></g>
+</defs></svg>
+
+<!-- ============ GAMBAR 1: TIPS (satu lompatan dipoles dulu) ============ -->
+<section class="slide" id="s1">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Level udah banyak, tapi lompatannya masih <span class="y">gak enak?</span></h1>
+ <!-- Ilustrasi: satu platform, busur lompat putus-putus, 5 pose kotak pink (squash saat tolak, stretch naik,
+      bulat di puncak, stretch turun, squash mendarat). Di kanan, 3 bingkai level kosong redup (putus-putus) menunggu,
+      disambung panah abu dari pendaratan: level datang sesudah lompatnya enak. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:540px" width="936" height="320" viewBox="0 0 936 320" aria-hidden="true">
+  <path d="M60 252Q300 -148 540 252" fill="none" stroke="#F5F2EA" stroke-width="5" stroke-dasharray="4 16" stroke-linecap="round"/>
+  <rect x="0" y="282" width="620" height="22" rx="6" fill="#3A4054"/>
+  <path d="M0 282H620" stroke="#F5F2EA" stroke-width="6"/>
+  <g stroke="#11131A" stroke-width="5" stroke-linejoin="round">
+   <rect x="18" y="234" width="84" height="48" rx="12" fill="#6E2434"/>
+   <rect x="128" y="84" width="48" height="84" rx="12" fill="#A82D45" transform="rotate(28 152 126)"/>
+   <rect x="268" y="16" width="64" height="64" rx="12" fill="#FF3B5C"/>
+   <rect x="426" y="84" width="48" height="84" rx="12" fill="#A82D45" transform="rotate(-28 450 126)"/>
+   <rect x="498" y="234" width="84" height="48" rx="12" fill="#FF3B5C"/>
+  </g>
+  <!-- mata kecil di pose puncak dan pendaratan supaya terbaca sebagai tokoh -->
+  <g fill="#11131A"><circle cx="292" cy="44" r="5"/><circle cx="312" cy="44" r="5"/><circle cx="530" cy="256" r="5"/><circle cx="550" cy="256" r="5"/></g>
+  <!-- debu pendaratan -->
+  <g stroke="#F5F2EA" stroke-width="5" stroke-linecap="round"><path d="M478 268L460 256"/><path d="M602 268L620 256"/></g>
+  <!-- panah ke level yang menunggu -->
+  <path d="M600 214C640 160 660 150 690 146" fill="none" stroke="#6B7186" stroke-width="5" stroke-dasharray="10 10" marker-end="url(#ujungA)"/>
+  <g fill="#1A1D27" stroke="#3A4054" stroke-width="4" stroke-dasharray="12 9">
+   <rect x="772" y="20" width="160" height="110" rx="14"/>
+   <rect x="742" y="64" width="160" height="110" rx="14"/>
+   <rect x="712" y="108" width="160" height="110" rx="14"/>
+  </g>
+  <g stroke="#3A4054" stroke-width="6" stroke-linecap="round"><path d="M732 196H782M800 170H850M752 150H800"/></g>
+ </svg>
+ <p class="isi abs" style="left:72px;top:920px;width:900px">Mekanik itu aksi utama pemain, misalnya lompat atau nembak. Bikin satu mekanik sampai seru dimainkan dulu, baru tambah level dan konten.</p>
+ <p class="tutup abs" style="left:72px;bottom:72px;width:600px">Mekanik utama game kamu sekarang apa?</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:60px;bottom:72px;width:300px;height:80px">
+</section>
+
+<!-- ============ GAMBAR 2: DEFINISI (lampu dipanggang jadi lightmap, bidang kuning, dua kolom) ============ -->
+<section class="slide" id="s2" style="background-color:#FFC93C;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-terang.svg" alt="" style="right:60px;top:52px;width:240px;height:64px">
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Bayangan bagus, tapi lampunya gak bisa <span style="background:#11131A;color:#FFC93C;padding:0 16px;border-radius:10px;-webkit-box-decoration-break:clone;box-decoration-break:clone">digeser?</span></h1>
+ <p class="isi abs" style="left:72px;top:540px;width:500px">Baking lighting itu menghitung terang-gelap permukaan sebelum game jalan, lalu menyimpannya jadi gambar bernama lightmap. Bisa lebih ringan, tapi hasilnya gak berubah selama game dimainkan.</p>
+ <!-- Ilustrasi kolom kanan: langit-langit, kabel, lampu bergembok (gak bisa digeser), sinar putus-putus,
+      kubus di lantai dengan bayangan gelap; panah turun; lembar lightmap: petak terang-gelap yang sama dengan
+      bayangan di atas, sudut terlipat (tanda berkas gambar). Tanpa teks. -->
+ <svg class="abs" style="left:616px;top:530px" width="392" height="480" viewBox="0 0 392 480" aria-hidden="true">
+  <path d="M0 4H392" stroke="#11131A" stroke-width="8"/>
+  <path d="M92 4V52" stroke="#11131A" stroke-width="6"/>
+  <!-- gembok di kabel -->
+  <path d="M110 26V18A12 12 0 0 1 134 18V26" fill="none" stroke="#11131A" stroke-width="6"/>
+  <rect x="102" y="26" width="40" height="30" rx="6" fill="#11131A"/>
+  <circle cx="122" cy="40" r="5" fill="#FFC93C"/>
+  <!-- lampu -->
+  <path d="M74 52H110L116 66H68Z" fill="#11131A"/>
+  <circle cx="92" cy="94" r="30" fill="#F5F2EA" stroke="#11131A" stroke-width="6"/>
+  <!-- sinar -->
+  <g stroke="#11131A" stroke-width="5" stroke-dasharray="6 12" stroke-linecap="round"><path d="M112 116L196 160"/><path d="M118 104L232 146"/><path d="M80 128L52 222"/></g>
+  <!-- lantai + bayangan + kubus -->
+  <path d="M0 230H392" stroke="#11131A" stroke-width="6"/>
+  <path d="M232 230L262 214L380 214L350 230Z" fill="#11131A"/>
+  <g stroke="#11131A" stroke-width="5" stroke-linejoin="round">
+   <path d="M196 170L236 150L276 170L236 190Z" fill="#F5F2EA"/>
+   <path d="M196 170V210L236 230V190Z" fill="#F5F2EA"/>
+   <path d="M276 170V210L236 230V190Z" fill="#FF3B5C"/>
+  </g>
+  <!-- panah: dipanggang jadi gambar -->
+  <path d="M196 252V300" stroke="#11131A" stroke-width="8" marker-end="url(#ujungG)"/>
+  <!-- lembar lightmap -->
+  <g transform="translate(66 322) scale(1.3)">
+   <path d="M0 0H176L200 24V116H0Z" fill="#F5F2EA" stroke="#11131A" stroke-width="5" stroke-linejoin="round"/>
+   <path d="M176 0V24H200" fill="none" stroke="#11131A" stroke-width="5" stroke-linejoin="round"/>
+   <g stroke="none">
+    <rect x="16" y="32" width="26" height="26" fill="#E8E2D3"/><rect x="46" y="32" width="26" height="26" fill="#E8E2D3"/><rect x="76" y="32" width="26" height="26" fill="#D7CFBC"/><rect x="106" y="32" width="26" height="26" fill="#D7CFBC"/><rect x="136" y="32" width="26" height="26" fill="#E8E2D3"/><rect x="166" y="32" width="18" height="26" fill="#E8E2D3"/>
+    <rect x="16" y="62" width="26" height="26" fill="#E8E2D3"/><rect x="46" y="62" width="26" height="26" fill="#B9B6AD"/><rect x="76" y="62" width="26" height="26" fill="#3A4054"/><rect x="106" y="62" width="26" height="26" fill="#11131A"/><rect x="136" y="62" width="26" height="26" fill="#3A4054"/><rect x="166" y="62" width="18" height="26" fill="#D7CFBC"/>
+    <rect x="16" y="92" width="26" height="14" fill="#E8E2D3"/><rect x="46" y="92" width="26" height="14" fill="#D7CFBC"/><rect x="76" y="92" width="26" height="14" fill="#B9B6AD"/><rect x="106" y="92" width="26" height="14" fill="#3A4054"/><rect x="136" y="92" width="26" height="14" fill="#B9B6AD"/><rect x="166" y="92" width="18" height="14" fill="#E8E2D3"/>
+   </g>
+  </g>
+ </svg>
+ <p class="tutup abs" style="left:72px;top:1080px;width:936px">Lampu di scene kamu perlu gerak atau diam aja?</p>
+ <p class="src" data-sumber data-kecil>Sumber: Unity Manual, Lightmaps and baking</p>
+</section>
+
+<!-- ============ GAMBAR 3: KESALAHAN (salin dulu, baru naik versi; kaki krem) ============ -->
+<section class="slide" id="s3">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Abis update engine, proyekmu <span style="color:#FF3B5C">error semua?</span></h1>
+ <p class="isi abs" style="left:72px;top:500px;width:880px">Manual Unity nyaranin backup proyek dulu sebelum upgrade. Cara yang disarankan pakai version control, alat yang nyimpen riwayat perubahan file.</p>
+ <!-- Ilustrasi: jendela proyek sehat (krem, kubus) di tengah. Cabang kiri: panah salin (dua kotak bertumpuk)
+      ke drive kuning = salinan aman. Cabang kanan: tangga naik versi -> jendela pink dengan tiga tanda error. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:700px" width="936" height="260" viewBox="0 0 936 260" aria-hidden="true">
+  <!-- drive aman -->
+  <g transform="translate(0 96)">
+   <rect x="2.5" y="2.5" width="211" height="120" rx="18" fill="#FFC93C" stroke="#FFC93C" stroke-width="5"/>
+   <path d="M2.5 78H213.5" stroke="#11131A" stroke-width="5"/>
+   <circle cx="182" cy="100" r="8" fill="#11131A"/>
+   <g stroke="#11131A" stroke-width="5" stroke-linecap="round"><path d="M28 100H120"/></g>
+   <g color="#11131A" transform="translate(80 12) scale(2)"><use href="#kubus"/></g>
+  </g>
+  <!-- panah salin -->
+  <path d="M352 120C300 120 290 160 236 160" fill="none" stroke="#FFC93C" stroke-width="7" marker-end="url(#ujungY)"/>
+  <g fill="#11131A" stroke="#FFC93C" stroke-width="4"><rect x="272" y="76" width="30" height="30" rx="5"/><rect x="284" y="64" width="30" height="30" rx="5"/></g>
+  <!-- jendela proyek sehat -->
+  <g transform="translate(360 40)">
+   <rect x="2.5" y="2.5" width="211" height="160" rx="18" fill="#F5F2EA"/>
+   <path d="M2.5 38H213.5" stroke="#11131A" stroke-width="4"/>
+   <circle cx="24" cy="20" r="6" fill="#11131A"/>
+   <g color="#11131A" transform="translate(72 52) scale(2.6)"><use href="#kubus"/></g>
+  </g>
+  <!-- naik versi: tangga + panah -->
+  <path d="M590 176H620V146H650V116H680V86" fill="none" stroke="#F5F2EA" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M680 104V58" stroke="#F5F2EA" stroke-width="7" marker-end="url(#ujungK)"/>
+  <!-- jendela error -->
+  <g transform="translate(720 40)">
+   <rect x="2.5" y="2.5" width="211" height="160" rx="18" fill="#FF3B5C"/>
+   <path d="M2.5 38H213.5" stroke="#11131A" stroke-width="4"/>
+   <circle cx="24" cy="20" r="6" fill="#11131A"/>
+   <use href="#galat" x="52" y="86"/><use href="#galat" x="108" y="126"/><use href="#galat" x="164" y="86"/>
+  </g>
+ </svg>
+ <div class="abs" style="left:0;top:1010px;width:1080px;height:340px;background-color:#F5F2EA;color:#11131A">
+  <p class="tutup abs" style="left:72px;top:40px;width:640px">Belum pakai version control? Salin dulu folder proyeknya ke drive lain.</p>
+  <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-terang.svg" alt="" style="right:60px;top:48px;width:260px;height:69.3px">
+  <p class="src" style="color:#3A3D47" data-sumber data-kecil>Sumber: Unity Manual, Upgrade your project</p>
+ </div>
+</section>
+
+<!-- ============ GAMBAR 4: PERTANYAAN (2D atau 3D, bidang krem) ============ -->
+<section class="slide" id="s4" style="background-color:#F5F2EA;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#FFC93C;outline:3px solid #11131A"></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Game pertamamu,<br><span style="color:#C41835">2D atau 3D?</span></h1>
+ <!-- Ilustrasi dua jalan berdampingan (kiri 2D, kanan 3D, urut sama dengan judul):
+      kiri = kanvas kisi dengan tokoh piksel datar; kanan = kubus 3D (atap kuning berkontur) dengan kamera
+      dan kerucut pandang putus-putus. Pemisah garis tipis. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:400px" width="936" height="400" viewBox="0 0 936 400" aria-hidden="true">
+  <!-- 2D: kisi 10x10 sel 30 px, diperbesar 1,2 -->
+  <g transform="translate(40 20) scale(1.2)">
+   <path d="M0 0H300V300H0Z M30 0V300M60 0V300M90 0V300M120 0V300M150 0V300M180 0V300M210 0V300M240 0V300M270 0V300 M0 30H300M0 60H300M0 90H300M0 120H300M0 150H300M0 180H300M0 210H300M0 240H300M0 270H300" fill="none" stroke="#D9D3C4" stroke-width="2"/>
+   <g fill="#11131A">
+    <rect x="90" y="30" width="120" height="30"/><rect x="60" y="60" width="30" height="90"/><rect x="210" y="60" width="30" height="90"/><rect x="90" y="150" width="120" height="30"/>
+    <rect x="90" y="240" width="30" height="30"/><rect x="180" y="240" width="30" height="30"/>
+   </g>
+   <g fill="#E0203F"><rect x="90" y="60" width="120" height="90"/><rect x="60" y="180" width="180" height="60"/></g>
+   <g fill="#11131A"><rect x="120" y="90" width="15" height="30"/><rect x="165" y="90" width="15" height="30"/></g>
+   <g fill="#FFC93C" stroke="#11131A" stroke-width="3"><rect x="30" y="180" width="30" height="30"/><rect x="240" y="180" width="30" height="30"/></g>
+  </g>
+  <path d="M468 20V380" stroke="#11131A" stroke-width="3" stroke-dasharray="6 10"/>
+  <!-- 3D: kamera + kerucut pandang + kubus, diperbesar 1,1 -->
+  <g transform="translate(506 30) scale(1.1)">
+   <path d="M98 150L240 40M98 150L240 300" fill="none" stroke="#11131A" stroke-width="4" stroke-dasharray="10 10"/>
+   <rect x="0" y="118" width="80" height="64" rx="10" fill="#11131A"/>
+   <path d="M80 136L104 124V176L80 164Z" fill="#11131A"/>
+   <circle cx="22" cy="108" r="14" fill="#11131A"/><circle cx="56" cy="108" r="14" fill="#11131A"/>
+   <circle cx="40" cy="150" r="12" fill="#E0203F"/>
+   <g stroke="#11131A" stroke-width="5" stroke-linejoin="round">
+    <path d="M220 130L300 90L380 130L300 170Z" fill="#FFC93C"/>
+    <path d="M220 130V230L300 270V170Z" fill="#F5F2EA"/>
+    <path d="M380 130V230L300 270V170Z" fill="#E0203F"/>
+   </g>
+  </g>
+ </svg>
+ <p class="isi abs" style="left:72px;top:880px;width:900px">Masing-masing punya PR sendiri. 2D banyak urusan gambar, 3D banyak urusan model dan kamera.</p>
+ <p class="tutup abs" style="left:72px;top:1098px;width:936px;color:#C41835">Kamu mau mulai dari 2D atau 3D?</p>
+ <p class="isi abs" style="left:72px;bottom:72px;width:500px">Pilih satu, terus ceritain game apa yang mau kamu bikin.</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-terang.svg" alt="" style="right:60px;bottom:72px;width:420px;height:112px">
+</section>
+</html>

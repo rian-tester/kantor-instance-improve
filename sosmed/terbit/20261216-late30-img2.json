@@ -1,0 +1,10 @@
+{
+  "judul": "Model kamu bolong dari satu sisi? (gambar 2, late30 siang)",
+  "caption": "Normal itu arah hadap face, dan arahnya ditentukan urutan vertex-nya. Kalau kebalik, face bisa dianggap menghadap belakang dan gak digambar oleh back-face culling. Model kamu pernah bolong kayak gini? #Blender #3D #GameDev #TipsBlender #late30studio",
+  "media": ["hasil/carousel-T-54-20261216-late30/slide-02.png"],
+  "akun": ["instagram:@late30_studio"],
+  "waktu": "2026-12-16 12:14",
+  "task": "T-54",
+  "labelAI": false,
+  "catatan": "Eksperimen jam posting T-52, hari 15, slot SIANG. Jam diacak dari jendela 11.00-13.59 (jadwal di hasil/eksperimen-jam-posting-batch2-20261201.md). Jangan ubah jamnya, itu variabel eksperimen. Gambar desain HTML brand (bukan fal). Naskah lolos Satpam (hasil/satpam-T-54-20261216-late30-putaran2.md). Kritikus putaran 1 lolos cakupan diam (hasil/kritik-T-54-20261216-late30-putaran-1.md). Sumber: Wikipedia, Back-face culling."
+}

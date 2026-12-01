@@ -1,0 +1,67 @@
+{
+  "task": "T-49",
+  "peran": "pemeriksa-video",
+  "putaran": 1,
+  "tanggal": "2026-11-30",
+  "karya": "hasil/video-T-49-20261209-v2.mp4",
+  "cakupan": "Video v2 dinilai dari bukti gambar (lembar 1 fps, lembar cek 4x3, strip adegan 1, 4, 5, 7, dan 9 frame penuh) serta hasil alat cek-hasil. MP4 tidak diputar langsung. Suara tidak dinilai. Naskah tidak dinilai ulang (sudah Satpam). Versi 1 tidak diperiksa.",
+  "berkas_diperiksa": [
+    "hasil/video-T-49-20261209-v2.mp4 (lewat bukti ekstrak)",
+    "masuk/video-study/t49v2-lembar-1fps.png",
+    "hasil/video-T-49-20261209-v2-lembar.jpg",
+    "masuk/video-study/t49v2-bukti/strip-adegan1-0-3.4s.png",
+    "masuk/video-study/t49v2-bukti/strip-adegan4-11.6-16.6s.png",
+    "masuk/video-study/t49v2-bukti/strip-adegan5-16.4-21.4s.png",
+    "masuk/video-study/t49v2-bukti/strip-adegan7-26-32.7s.png",
+    "masuk/video-study/t49v2-bukti/f-01.2s.png",
+    "masuk/video-study/t49v2-bukti/f-05.3s.png",
+    "masuk/video-study/t49v2-bukti/f-09.6s.png",
+    "masuk/video-study/t49v2-bukti/f-14.0s.png",
+    "masuk/video-study/t49v2-bukti/f-18.6s.png",
+    "masuk/video-study/t49v2-bukti/f-20.2s.png",
+    "masuk/video-study/t49v2-bukti/f-23.4s.png",
+    "masuk/video-study/t49v2-bukti/f-28.8s.png",
+    "masuk/video-study/t49v2-bukti/f-35.0s.png",
+    "hasil/naskah-T-49-v2-final.json",
+    "hasil/naskah-T-49-v2-20261209.md",
+    "hasil/satpam-T-49-v2-20261209-putaran1.md",
+    "brand/standar-reels.md",
+    "brand/sistem-desain-late30.md",
+    "brand/selera-late30.md"
+  ],
+  "skor": {
+    "cerita": {"nilai": 4, "alasan": "Urutannya masalah, kutipan, solusi, cara kerja, hasil, versi kamu, lalu ajakan, sesuai artikel. Ada satu jangkar judul per adegan. Ikon yang ditutup '?' di adegan 2 dibuka di adegan 4."},
+    "hook": {"nilai": 4, "alasan": "Frame 0 sudah berisi judul utuh, klip bergerak, kurung penyorot, dan kaca pembesar dengan ikon terang. Tanpa layar hitam. Ikon terang lalu redup di ±1,4 dtk. Kaitan terang = kelihatan baru jelas di adegan 5."},
+    "ritme": {"nilai": 4, "alasan": "Hal baru tiap 1-2 dtk di sebagian besar adegan, tanpa frame beku menurut alat. Bagian mati di adegan 4 (±14,1-16,4 dtk), akhir adegan 7 (±30,7-32,7 dtk), dan penutup (±34,5-38,4 dtk)."},
+    "transisi": {"nilai": 4, "alasan": "Pan Graph rapi. Satu cut keras di 32,8 dtk ke penutup. Label bertumpuk dengan '?' di adegan 3."},
+    "kebaca_hp": {"nilai": 3, "alasan": "Judul, caption VO, dan kutipan terbaca. Label kejujuran dan kredit 21-26 px, di bawah batas 28 px sistem desain. Label klip 'Remastered' dan label simulasi tidak terbaca di lebar 360 px."},
+    "payoff": {"nilai": 4, "alasan": "Terbukti di strip adegan 5: pintu gelap dibuka ke perpustakaan, ikon berubah dari hijau tua ke kuning-putih di klip dan kaca pembesar, dan chip berpindah dari redup ke terang di ±18,9 dtk bersamaan dengan perubahan ikon. Chip kecil, dan zoom adegan 4 pecah/gelap."},
+    "fakta": {"nilai": 4, "alasan": "Label 'Remastered' dan kredit PC Gamer menetap di semua adegan berklip. Tidak ada klaim tentang Remastered selain judul dan kredit. Arah terang/redup diberi label 'Di klip ini'. Label ilustrasi dan simulasi ada (keterbacaan simulasi masuk M1)."}
+  },
+  "masalah": [
+    {"id": "M1", "berat": "SEDANG", "aspek": "kebaca_hp", "lokasi": "Semua adegan. Label klip pojok kiri atas jendela (adegan 1, 2, 4-6, ±21 px), label simulasi (adegan 7, 26,7-32,7 dtk, ±21 px), chip 'Di klip ini/terang di cahaya/redup di bayangan' (adegan 5, 16,6-21,4 dtk, ±20-24 px), baris kredit (adegan 1-6, ±25 px), gloss stealth dan 'Menurut artikel' (adegan 2), 'Terjemahan bebas' (adegan 3, 6), 'Saran late30_studio' dan 'Skala kelihatan' (adegan 7), sumber penutup (adegan 8, ±24 px)", "masalah": "Di bawah batas 28 px sistem desain late30. Label kejujuran tidak terbaca di lebar 360 px.", "perbaikan": "Naikkan semua label ke minimal 28 px. Label klip, label simulasi, dan chip penanda dibuat ±30-34 px. Label klip boleh 2 baris atau dipendekkan asal kata 'Remastered' tetap ada (lewat JSON dan Satpam kalau katanya berubah)."},
+    {"id": "M2", "berat": "SEDANG", "aspek": "ritme/payoff", "lokasi": "Adegan 4, ±13,6-16,4 dtk (f-14.0s)", "masalah": "Setelah zoom, jendela ±70% hitam, gambar pecah, nyaris diam. Satu-satunya hal baru adalah chip di ±14,1 dtk, lalu ±2,3 dtk tanpa perubahan.", "perbaikan": "Kecilkan faktor zoom supaya ruang terang tetap terlihat, zoom lalu tarik balik sebelum pan, atau persingkat tahan zoom ±1 dtk."},
+    {"id": "M3", "berat": "RINGAN", "aspek": "ritme", "lokasi": "Adegan 7 ±30,7-32,7 dtk; adegan 8 ±34,5-38,4 dtk", "masalah": "Meter diam di angka 1 selama ±2 dtk. Penutup diam ±4 dtk.", "perbaikan": "Siluet masuk cahaya lagi atau mata penjaga berkedip; beri gerak kecil di ikon follow/repost atau lockup penutup."},
+    {"id": "M4", "berat": "RINGAN", "aspek": "transisi", "lokasi": "32,8 dtk (adegan 7 ke 8)", "masalah": "Satu-satunya cut keras; transisi lain pan. Titik progres hilang di penutup.", "perbaikan": "Pan sepanjang kabel ke node penutup, atau catat sebagai pilihan sengaja."},
+    {"id": "M5", "berat": "RINGAN", "aspek": "transisi/tata letak", "lokasi": "Adegan 3, ±9,5-11,5 dtk", "masalah": "Label 'Terjemahan bebas dari kutipan di artikel Game Developer.' menabrak '?' merah yang berdenyut.", "perbaikan": "Geser '?' ke atas garis pemisah, atau batasi lebar label."},
+    {"id": "M6", "berat": "RINGAN", "aspek": "teks vs naskah", "lokasi": "Adegan 3 (judul), adegan 5 (baris 'Di klip ini'), adegan 7 (judul)", "masalah": "Kata sama dengan JSON, tapi tanda baca berubah karena pemecahan: koma setelah 'PAUL NEURATH' hilang; baris adegan 5 jadi tiga chip tanpa koma dan titik; judul adegan 7 dipecah.", "perbaikan": "Catat pemecahan ini sebagai keputusan sengaja di md, atau samakan JSON dengan bentuk yang tampil."},
+    {"id": "M7", "berat": "RINGAN", "aspek": "kebaca_hp", "lokasi": "Adegan 6, ±23-26 dtk (f-23.4s)", "masalah": "Kata 'baik.' tersisa sendirian di baris kedua kutipan.", "perbaikan": "Lebarkan kartu sedikit atau kecilkan huruf kutipan satu tingkat."}
+  ],
+  "jawaban_khusus": {
+    "hook": "Terbukti: judul, klip, penyorot, dan kaca pembesar sudah ada di frame 0. Tanpa layar hitam.",
+    "payoff_adegan5": "Terbukti: ikon redup lalu terang saat pintu dibuka ke perpustakaan, chip berganti di ±18,9 dtk. Baris layar tidak dibuang, cukup dibesarkan.",
+    "payoff_adegan1_6": "Adegan 1 terang lalu redup di ±1,4 dtk, terbukti. Adegan 6 redup, terbukti.",
+    "baris_dibuang": false
+  },
+  "belum_dinilai": [
+    "Suara (VO, pelafalan, sinkron, loudness hanya dari alat)",
+    "Kehalusan gerak di antara sampel 1-6 fps",
+    "Tampilan di bawah UI Instagram",
+    "Ukuran huruf persis (perkiraan dari frame)",
+    "Bukti render tanpa fal selain dari tampilan dan catatan naskah"
+  ],
+  "masalah_berat": 0,
+  "lolos": false,
+  "putusan": "BELUM LOLOS: Kebaca HP 3 (M1). Tanpa masalah berat. Wajib M1, disarankan M2, untuk putaran 2.",
+  "laporan": "hasil/pemeriksa-video-T-49-20261209-v2-putaran1.md"
+}

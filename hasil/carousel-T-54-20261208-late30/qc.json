@@ -1,0 +1,128 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 48,
+      "teks_render": "late30_studio\n\nDraw call itu apa,\nkok bikin berat?\n\nDraw call itu perintah gambar dari CPU (prosesor) ke GPU (kartu grafis). Di Unity, tiap mesh (permukaan model) bawaannya butuh draw call sendiri. Makin banyak mesh, CPU makin sibuk.\n\nScene kamu isinya berapa mesh?\n\nSumber: Unity Manual, Optimizing draw calls",
+      "sumber": [
+        {
+          "teks": "Sumber: Unity Manual, Optimizing draw calls",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 34,
+      "teks_render": "late30_studio\n\nModeling dari\ningatan, hasilnya\nkok aneh?\n\nCoba kumpulin beberapa foto benda aslinya dulu, dari depan, samping, dan atas. Taruh di sebelah layar selama kamu modeling.\n\nModel berikutnya mau kamu bikin dari foto apa?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 40,
+      "teks_render": "late30_studio\n\nKenapa game\npertamamu\ngak kelar-kelar?\n\nBisa jadi kamu kena feature creep: fitur terus ditambah di tengah jalan. Kebiasaan ini sering bikin jadwal molor dan biaya bengkak.\n\nFitur mana yang rela kamu coret dari game pertamamu?\n\nSumber: Wikipedia, Feature creep",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Feature creep",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 34,
+      "teks_render": "late30_studio\n\nGenre apa yang\npaling pengin\nkamu bikin?\n\nPilih yang bikin kamu betah ngerjain lama, bukan yang lagi rame.\n\nPlatformer, puzzle, horor, atau yang lain?\n\nTulis genrenya plus satu game yang jadi patokan kamu.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "bc7306707855b60277ee026dd4efa175079a1f712bb2096fc4c724758181cf3a",
+    "hp-01.png": "5569cd94b5405e41b52303fc1d45d6f79133b8045ca8dc3f83f74c3e89741e5f",
+    "hp-02.png": "5dd5dd16b56c405bf385558f6b5620bc45c6a9d5c3cda08918404f516d22f957",
+    "hp-03.png": "174901067c30e1af5061ef19feec547c4f0463f0df4cbf59cd97781b5f1aaa48",
+    "hp-04.png": "8d4a72835132943c679301c78ec48d7d961181f799c7afcc390d2732a8255d9a",
+    "kontak.png": "30506bc83999ae66289b6ce919ead33d3d05b292c7d748c06ee53f33d8c80e86",
+    "slide-01.png": "b677a7cb5b3da4148fd6bba29a6f8f4459d72b01b0d381094b2fb1a5e28b2ea1",
+    "slide-02.png": "62cfdfd29c7cf770da63fe9f2122ebe7b9c6c2e38aa70323f8ff45f83ae45d1c",
+    "slide-03.png": "7546e41403302517ff3359889c669b8c98d19d9861ddd7120e86d6b6bebe8e04",
+    "slide-04.png": "05bc6fd9b526de367567887900ec5854fe04fd72cf27d3b3ebec613c2893ebf1",
+    "strip-01.png": "6afcb0445b7e1d5db93a495e45f585f2ac416cc02cf9d145a0a91cbd6447ae49",
+    "strip-02.png": "57fc2b5b81dcbf79dd24d89f3077ce0e6b144b34d08ab44dbbb278dcc417c38d",
+    "strip-03.png": "dc9a568389ac53ca040abe1644e6c4ad67718a73b56d7246febae77fa400c9c2",
+    "strip-04.png": "619abe8b9870088c39f5e3f40579e5f4823fdf1711040acd64493c8d37f88e27"
+  },
+  "total_temuan": 0
+}

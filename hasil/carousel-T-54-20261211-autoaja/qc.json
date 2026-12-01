@@ -1,0 +1,123 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 38,
+      "teks_render": "autoaja.agency\nBio Instagram itu\npapan nama tokomu\n\nPapan nama toko biasanya dibaca sekilas sambil lewat. Bio (teks pendek di profil) juga gitu, jadi harus kebaca dalam sekali lirik.\n\nCoba minta teman melirik bio-mu sebentar. Dia langsung nangkep maksudnya?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 39,
+      "teks_render": "autoaja.agency\nPostingan pentingmu\nudah tenggelam\ndi profil?\n\nDi Instagram, kamu bisa menyematkan (pin) postingan pilihan di bagian atas profil. Coba pilih produk andalan atau testimoni pembeli.\n\nPostingan mana yang paling pantas kamu sematkan duluan?\n\nSumber: Engadget, 7 Juni 2022",
+      "sumber": [
+        {
+          "teks": "Sumber: Engadget, 7 Juni 2022",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 29,
+      "teks_render": "autoaja.agency\nProduk paling\nsering ditanya,\njarang diposting?\n\nKadang pembeli nanya terus soal satu produk, tapi produknya jarang muncul di postinganmu.\n\nProduk apa itu di tokomu? Tulis namanya di komentar.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 37,
+      "teks_render": "autoaja.agency\nNomor WA\ndi profil udah\ngak aktif?\n\nPembeli yang udah niat pesan jadi mentok. Sama juga kalau link di bio rusak atau cara pesannya gak ditulis.\n\nMalam ini, coba ketuk sendiri link dan nomor di profilmu.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "e83df714989b41223b7a8e52ee0eb08fc71498f7fcd62cedc6b0e2136e26ea41",
+    "hp-01.png": "88effd6441d8540485328d0f43207240ea6c0a1f9a955b4e010716c939bf39ca",
+    "hp-02.png": "0ffbe78b7d8ba9d7d91f0f46a7cce205ad03fc2aa85fe28253503cc5651788a5",
+    "hp-03.png": "02d4a5c921303a52c2aa08dc8c13d15e6c79486d17eada38f8f312e0043ea2af",
+    "hp-04.png": "6cf9aec6dab915919bd36852ddbed24010b28b4dbdd2b906118a22e5631bc6b9",
+    "kontak.png": "765dca7351bf374ac4ecf7af01968ce2dcf23a7292e9aeaf5513a2818a26ce68",
+    "slide-01.png": "a71e874c9698058b6559353e633b6f32444db68f498af4519982ae8e4d0dccd7",
+    "slide-02.png": "9d7baccaec450ca78b227011035f445907f36abca5283453533716e2d9de3d31",
+    "slide-03.png": "4314ae49f71217781c625540c91da774267e85a0a7a8cdda9eac849e2c38d557",
+    "slide-04.png": "cf0b1a7ba8f2379b3d54c9116fb9af90f2ec5c84e1fa174cee548ec9b373c439",
+    "strip-01.png": "cedf2ed881e78ecce0daa48b579048e95d674610fd2fe625de8a5d77b9324b43",
+    "strip-02.png": "44387dfe93d13285c71074b64afbd1bacd50b36f4ca69ff7da88573ac0077e93",
+    "strip-03.png": "346c3f7d35b01550b9fe73f88e3d139d95f54327e0d4949beb43423b5536e6e6",
+    "strip-04.png": "c629a150bab2158d21b8ccbd2ba02f24f86393b47fb0fcd3a905d8da3897cf07"
+  },
+  "total_temuan": 0
+}

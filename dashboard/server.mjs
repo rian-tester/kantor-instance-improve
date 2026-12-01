@@ -999,7 +999,7 @@ const akunRencana = (p) => (p.tujuan.length ? p.tujuan.map(namaAkun) : [].concat
 const lencanaRz = (p) => `<span class="lencana rz-${p.status}">${esc(statusRz(p.status))}</span>`;
 const taskAsal = (p, d) => { const t = p.task && d.task.find((x) => x.kode.toLowerCase() === p.task.toLowerCase()); return t ? `<a href="/task/${enc(t.f)}" data-task="${esc(t.f)}">${tx('db.konten.dari', { kode: esc(t.kode) })}</a>` : ''; };
 
-function kartuNunggu(p, d, g) {
+function kartuNunggu(p, d, g, massal = false) {
   const tok = `<input type="hidden" name="token" value="${esc(d.token)}"><input type="hidden" name="id" value="${esc(p.id)}">`;
   const nama = d.manajer.find((m) => m.id === (d.task.find((t) => t.kode.toLowerCase() === (p.task || '').toLowerCase())?.pegang || 'sari'))?.nama || tx('db.umum.tim');
   const jam = pilihanJam(p);
@@ -1007,7 +1007,7 @@ function kartuNunggu(p, d, g) {
   const lewat = p.waktu && p.waktu.getTime() < Date.now() + 10 * 60000;
   const tujuan = akunRencana(p);
   return `<article class="rencana konten-nunggu" id="r-${esc(p.id)}">
-<header><b>${esc(p.r?.judul || p.id)}</b>${lencanaRz(p)}</header>
+<header><b>${esc(p.r?.judul || p.id)}</b>${lencanaRz(p)}${massal ? `<label class="pilih-massal"><input type="checkbox" form="massal" name="id" value="${esc(p.id)}"><span>${tx('db.konten.massalCentang')}</span></label>` : ''}</header>
 <p class="redup kecil">${esc(tujuan.join(', ') || tx('db.rencana.akunKosong'))}${p.r?.labelAI ? tx('db.rencana.labelAI') : ''}${taskAsal(p, d) ? ` · ${taskAsal(p, d)}` : ''}</p>
 ${previewKonten(p)}${p.r?.caption ? `<p class="caption-rencana">${esc(p.r.caption)}</p>` : ''}
 ${p.r?.catatan ? `<p class="catatan-tim"><b>${tx('db.konten.catatan', { nama: esc(nama) })}</b> ${esc(p.r.catatan)}</p>` : ''}
@@ -1062,6 +1062,30 @@ function panelPesan(d) {
 ${atur}${daftar.length ? daftar.map(kartu).join('') : `<p class="redup">${tx('db.pesan.kosong')}</p>`}</div></section>`;
 }
 
+// Setujui banyak sekaligus (titipan Sari 01/12). Tombol per hari / per akun-hari bawa daftar id rencana; kartu juga bisa dicentang.
+// Jam tayang selalu usulan tim (gak diubah). Owner tetap yang klik; yang disetujui = persis yang dikirim form ini.
+const BATAS_MASSAL = 24;
+function panelMassal(m, d) {
+  const tok = `<input type="hidden" name="token" value="${esc(d.token)}">`;
+  const kini = Date.now();
+  const hari = new Map();
+  for (const p of m.nunggu) {
+    if (!p.waktu || p.waktu.getTime() < kini + 10 * 60000) continue;
+    const tgl = tglWib(p.waktu);
+    const h = hari.get(tgl) || { dt: p.waktu, semua: [], akun: new Map() };
+    const ak = akunRencana(p).join(', ') || tx('db.rencana.akunKosong');
+    h.semua.push(p.id);
+    h.akun.set(ak, [...(h.akun.get(ak) || []), p.id]);
+    hari.set(tgl, h);
+  }
+  const urut = [...hari.entries()].sort((a, b) => a[0].localeCompare(b[0]));
+  const baris = ([, h]) => `<li><button class="tombol" type="submit" name="ids" value="${esc(h.semua.join(','))}">${tx('db.konten.massalHari', { tgl: esc(hariWib(h.dt)), n: h.semua.length })}</button>${h.akun.size > 1 ? [...h.akun.entries()].map(([ak, ids]) => `<button class="tombol hantu" type="submit" name="ids" value="${esc(ids.join(','))}">${esc(ak)} (${ids.length})</button>`).join('') : ''}</li>`;
+  return `<form class="massal-konten" id="massal" method="post" action="/konten/setuju-massal" data-yakin="${tx('db.konten.massalYakin')}">${tok}
+<p><b>${tx('db.konten.massalJudul')}</b></p><p class="redup kecil">${tx('db.konten.massalKet', { n: BATAS_MASSAL })}</p>
+${urut.length ? `<ul class="massal-hari">${urut.slice(0, 7).map(baris).join('')}</ul>${urut.length > 7 ? `<details><summary class="redup kecil">${txn('db.konten.massalLagi', urut.length - 7)}</summary><ul class="massal-hari">${urut.slice(7).map(baris).join('')}</ul></details>` : ''}` : ''}
+<button class="tombol utama" type="submit" name="ids" value="">${tx('db.konten.massalPilih')}</button></form>`;
+}
+
 function halKonten(d, pesan) {
   const g = d.sosmed;
   const kepala = (ringkas) => `<div class="kepala-hal"><h1>${tx('db.nav.konten')}</h1><span class="redup">${ringkas}</span></div>${pesan ? `<p class="pesan-aksi ${pesan.ok ? 'ok' : 'gagal'}" role="status">${esc(pesan.teks)}</p>` : ''}`;
@@ -1074,7 +1098,7 @@ function halKonten(d, pesan) {
   const aksiBatal = (p) => `<form class="aksi-rencana" method="post" action="/konten/batal" data-yakin="${tx('db.konten.yakinBatal')}">${tok}<input type="hidden" name="id" value="${esc(p.id)}"><button class="tombol hantu" type="submit">${tx('db.konten.batalJadwal')}</button></form>`;
   const kosongSemua = !m.nunggu.length && !m.rusak.length && !m.jadwal.length && !m.selesai.length && !m.revisi.length;
   const kolomKiri = `<div class="kn-kiri">${m.nunggu.length || !kosongSemua ? `<section class="panel panel-nunggu" aria-labelledby="j-k-nunggu"><header><h2 id="j-k-nunggu">${tx('db.konten.nungguJudul')}</h2><span class="jml${m.nunggu.length ? ' ada' : ''}">${m.nunggu.length}</span></header>
-${m.nunggu.length ? `<div class="daftar-rencana">${m.nunggu.map((p) => kartuNunggu(p, d, g)).join('')}</div>` : kosong(tx('db.konten.gakAdaNunggu'), tx('db.konten.gakAdaNungguTeks'))}
+${m.nunggu.length > 1 ? panelMassal(m, d) : ''}${m.nunggu.length ? `<div class="daftar-rencana">${m.nunggu.map((p) => kartuNunggu(p, d, g, m.nunggu.length > 1)).join('')}</div>` : kosong(tx('db.konten.gakAdaNunggu'), tx('db.konten.gakAdaNungguTeks'))}
 ${m.rusak.length ? `<div class="daftar-rencana"><p class="redup kecil">${tx('db.konten.rusak')}</p>${m.rusak.map((p) => kartuRencana(p)).join('')}</div>` : ''}</section>` : ''}</div>
 <div class="kn-kalender"><section class="panel" aria-labelledby="j-k-jadwal"><header><h2 id="j-k-jadwal">${tx('db.konten.jadwalJudul')}</h2><span class="jml">${jmlJadwal}</span></header>
 ${kalenderKonten(m)}${m.jauh ? `<p class="redup kecil pad">${txn('db.konten.jauh', m.jauh)}</p>` : ''}</section></div>
@@ -1108,6 +1132,47 @@ function kabariTim(d, p, teks, { bangun = true } = {}) {
   return bangun && bangunin(pegang, divisi) ? tx('db.kabar.dikabarin', { nama }) : tx('db.kabar.bacaNanti', { nama });
 }
 
+// Setujui banyak rencana sekaligus: jam = usulan tim apa adanya, satu per satu; yang gagal dilaporkan tanpa membatalkan sisanya.
+let massalJalan = false;
+async function setujuiMassal(d, q) {
+  if (massalJalan) return { ok: false, teks: tx('db.konten.massalSedang') };
+  const ids = (q.get('ids') ? q.get('ids').split(',') : q.getAll('id')).map((x) => x.trim()).filter((x, i, a) => /^[a-z0-9][a-z0-9_-]{0,80}$/i.test(x) && a.indexOf(x) === i);
+  if (!ids.length) return { ok: false, teks: tx('db.konten.massalKosong') };
+  massalJalan = true;
+  try {
+    const target = ids.slice(0, BATAS_MASSAL);
+    const sukses = []; const gagal = [];
+    for (const id of target) {
+      const lengkap = RZ.semuaRencana(K, akunRepliz()).find((x) => x.id === id);
+      const p = RZ.periksa(K, id, akunRepliz());
+      if (!p.r || !lengkap) { gagal.push(`${id}: ${tx('db.aksi.rencanaGakAda')}`); continue; }
+      const nama = p.r.judul || id;
+      if (lengkap.status !== 'nunggu') { gagal.push(`${nama}: ${tx('db.aksi.udahStatus', { status: statusRz(lengkap.status).toLowerCase() })}`); continue; }
+      if (p.masalah.length) { gagal.push(`${nama}: ${p.masalah.map(tl).join('; ')}`); continue; }
+      if (!p.waktu || p.waktu.getTime() < Date.now() + 10 * 60000) { gagal.push(`${nama}: ${tx('db.aksi.jamMin')}`); continue; }
+      try {
+        RZ.catatSetuju(K, id, p.sidik);
+        let kapan;
+        if (!RZ.adaKunci(K)) {
+          RZ.tulisStatus(K, id, { status: 'disetujui', sidik: p.sidik, disetujui: new Date().toISOString(), waktuTayang: p.waktu.toISOString() });
+          kapan = tx('db.kabar.disetujuiBelum', { kapan: tampilWib(p.waktu) });
+        } else {
+          const h = await alatRepliz(['jadwal', id], 180000);
+          if (!h.ok || h.teks[0]?.startsWith('⚠️')) { gagal.push(`${nama}: ${h.teks.map(barisAlat).join(' · ').replace(/(✅|⚠️|❌)\s*/g, '') || tx('db.aksi.gagalJadwal')}`); continue; }
+          const st = RZ.semuaRencana(K, akunRepliz()).find((x) => x.id === id);
+          kapan = tx('db.kabar.terjadwal', { kapan: tampilWib(waktuRencana(st)) });
+        }
+        sukses.push({ p, kapan });
+      } catch (e) { gagal.push(`${nama}: ${tl(e.message) || tx('db.aksi.gagalTitik')}`); }
+    }
+    // Tiap persetujuan tetap dicatat ke task asal; manajer cukup dibangunin sekali (di yang terakhir).
+    sukses.forEach(({ p, kapan }, i) => { kabariTim(d, p, kapan, { bangun: i === sukses.length - 1 }); });
+    const lebih = ids.length - target.length;
+    const teks = [tx('db.konten.massalHasil', { ok: sukses.length, n: target.length }), gagal.length ? tx('db.konten.massalGagal', { daftar: gagal.slice(0, 3).join(' | ') + (gagal.length > 3 ? ` (+${gagal.length - 3})` : '') }) : '', lebih > 0 ? tx('db.konten.massalBatas', { n: BATAS_MASSAL }) : ''].filter(Boolean).join(' ');
+    return { ok: sukses.length > 0 && !gagal.length, teks: teks.slice(0, 700) };
+  } finally { massalJalan = false; }
+}
+
 const bolehJam = /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/;
 // Aksi dari halaman Konten. Hasilnya { ok, teks } buat pesan di atas halaman.
 async function aksiKonten(d, aksi, q) {
@@ -1125,6 +1190,7 @@ async function aksiKonten(d, aksi, q) {
     }
     return { ok: false, teks: tx('db.aksi.gagalTitik') };
   }
+  if (aksi === 'setuju-massal') return setujuiMassal(d, q);
   const id = (q.get('id') || '').trim();
   if (!/^[a-z0-9][a-z0-9_-]{0,80}$/i.test(id)) return { ok: false, teks: tx('db.aksi.rencanaGakAda') };
   const J = RZ.jalur(K);
@@ -1699,7 +1765,7 @@ http.createServer((req, res) => {
     const balik = (ok, teks) => { res.writeHead(303, { Location: `/konten?ok=${ok ? 1 : 0}&pesan=${enc(teks)}` }); res.end(); };
     if (!asal || dariLuar) return kirim(403, halaman(d, { judul: tx('db.aturan.ditolak'), aktif: 'konten', isi: `<section class="panel">${kosong(tx('db.aksi.dariLuar'), '')}</section>` }));
     let isi = '';
-    req.on('data', (x) => { isi += x; if (isi.length > (u.pathname.startsWith('/konten/pesan-') ? 32768 : 4096)) req.destroy(); });
+    req.on('data', (x) => { isi += x; if (isi.length > (u.pathname.startsWith('/konten/pesan-') || u.pathname === '/konten/setuju-massal' ? 32768 : 4096)) req.destroy(); });
     return req.on('end', async () => {
       const q = new URLSearchParams(isi);
       const a = Buffer.from(q.get('token') || ''); const b = Buffer.from(d.token);

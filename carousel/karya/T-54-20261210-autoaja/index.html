@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL T-54 autoaja 10/12/2026 (4 gambar MANDIRI, bukan carousel): "ngobrol sama satu pembeli".
+Hari ini semua gambar membahas cara toko kecil tampil di depan pembeli: nada caption, alat foto, cara balas komplain, cara baca insight.
+Ilustrasi ikon garis putih di atas navy; emas hanya menandai inti (masalah di judul, atau solusi di ilustrasi/penutup).
+Tiap gambar berdiri sendiri: pelat logo asli (horizontal-trans-crop-logo.png, pelat 320x96 radius 24, logo 268) kiri atas,
+wordmark teks[0] sebagai span transparan di atas pelat, judul jangkar 96, isi redup #C9CBEF, penutup. Tanpa nomor, tanpa "geser",
+tanpa maskot, tanpa foto/fal/gambar AI, tanpa jaringan, tanpa teks di dalam ilustrasi, tanpa logo pihak lain (Instagram cukup kata).
+Teks persis hasil/naskah-T-54-20261210-autoaja-final.json (SHA256 c8dcf71eb4bfc1204f6e57c12aa67287232da2b348d53b4a6ce5e8ace17f8dfd, Satpam putaran 2).
+Font Liberation Sans lokal. Skala: 96 (judul) / 48 (isi, penutup, butir daftar) / 36 (wordmark transparan) / 28 (label sumber, data-kecil).
+Palet sistem (perkiraan): navy #14155E, navy2 #2B2C8C, emas #E8A33D, putih, redup #C9CBEF.
+Peta (tipe | jangkar | motif | komposisi):
+1 tips      | "Caption-mu / kedengaran / kayak pengumuman?" 96, emas "pengumuman?" | strip lebar: toa ke kerumunan (redup) -> panah emas -> dua orang dengan satu gelembung obrolan emas | judul atas, strip, isi, penutup berbilah
+2 mitos     | "“Jualan online / harus punya / kamera bagus”" 96, kutip gantung emas | kamera besar putus-putus (tidak wajib) di samping HP utuh yang layarnya membingkai produk dengan sudut fokus emas, kilau emas di lensa | ilustrasi besar atas, judul kutipan rendah, isi, kotak navy2
+3 checklist | "Pembeli komplain? / Cek ini sebelum balas" 96, emas "komplain?" | jalur langkah: empat cakram ikon (pesan, data pesanan, hati, panah) diikat garis redup, teks butir di kanan | judul atas, jalur empat baris, panel emas
+4 definisi  | "Insight Instagram / itu apa, sih?" 96, emas "Insight" | tiga kartu postingan + batang di bawahnya, satu batang emas = konten paling direspons | ilustrasi kanan atas sejajar pelat, judul tengah, isi, penutup berbilah, label sumber di kaki
+Motif (maks 2 gambar): gelembung obrolan = 1 dan 3; bilah emas penutup = 1 dan 4; panel emas = 3; kotak navy2 = 2; HP/kamera = 2; kartu postingan + batang = 4; orang = 1.
+Garis emas 140x8 = elemen tetap.
+Gerak: tidak ada; hasil diam, tidak mengaku lolos aspek gerak.
+-->
+<style>
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; }
+.pelat { position:absolute; left:72px; top:72px; width:320px; height:96px; border-radius:24px; background:#FFFFFF; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.pelat img { width:268px; height:auto; display:block; clip-path:inset(0 0 1px 0); }
+.sr { position:absolute; left:96px; top:102px; font-size:36px; line-height:36px; font-weight:700; opacity:0; white-space:nowrap; }
+h1 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; text-wrap:balance; flex:none; }
+h1 b { color:var(--emas); }
+h1.gantung { text-indent:-52px; }
+section.slide .geser { margin-left:52px; }
+.atas { margin-top:136px; }
+.garis { width:140px; height:8px; background:var(--emas); margin:36px 0; flex:none; }
+.isi { font-size:48px; line-height:1.3; margin:0; color:var(--redup); text-wrap:pretty; flex:none; }
+.isi .k { color:#FFFFFF; font-weight:700; white-space:nowrap; }
+.tutup { font-size:48px; line-height:1.2; margin:0; font-weight:700; text-wrap:balance; flex:none; }
+.bilah { border-left:8px solid var(--emas); padding-left:32px; color:var(--putih); }
+.panel { background:var(--emas); border-radius:24px; padding:36px 40px; flex:none; }
+.panel p { color:var(--navy); }
+.kotak { background:var(--navy2); border-radius:24px; padding:36px 40px; flex:none; }
+.spasi { flex:1; }
+.jalur { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:28px; flex:none; position:relative; }
+.jalur::before { content:""; position:absolute; left:60px; top:60px; bottom:60px; width:6px; margin-left:-3px; background:var(--redup); }
+.jalur li svg { width:120px; height:120px; }
+.jalur li { display:flex; align-items:center; gap:36px; font-size:48px; line-height:1.2; color:var(--putih); position:relative; }
+.src { font-size:28px; line-height:36px; margin:20px 0 0; padding:0; color:var(--redup); white-space:nowrap; flex:none; }
+svg { display:block; }
+.w { fill:none; stroke:#FFFFFF; stroke-linecap:round; stroke-linejoin:round; }
+.e { fill:none; stroke:#E8A33D; stroke-linecap:round; stroke-linejoin:round; }
+.r { fill:none; stroke:#C9CBEF; stroke-linecap:round; stroke-linejoin:round; }
+</style>
+</head>
+<body>
+
+<!-- ============ GAMBAR 1: TIPS (judul atas, strip toa -> obrolan berdua, isi, penutup berbilah) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas" style="text-wrap:wrap; letter-spacing:-5px">Caption-mu<br>kedengaran<br>kayak <b>pengumuman?</b></h1>
+  <div class="garis" style="margin:32px 0"></div>
+  <svg width="936" height="196" viewBox="0 0 936 196" aria-hidden="true" style="flex:none">
+    <!-- toa: bicara ke banyak orang sekaligus (redup) -->
+    <rect x="8" y="78" width="34" height="48" rx="8" fill="none" stroke="#C9CBEF" stroke-width="7"/>
+    <path class="r" d="M42 80 L150 30 V174 L42 124 Z" stroke-width="7"/>
+    <path class="r" d="M70 128 L84 170 H108 L98 136" stroke-width="7"/>
+    <path class="r" d="M178 72 Q196 102 178 132 M204 52 Q232 102 204 152" stroke-width="7"/>
+    <!-- kerumunan -->
+    <g class="r" stroke-width="6">
+      <circle cx="276" cy="60" r="16"/><path d="M250 112 Q250 84 276 84 Q302 84 302 112"/>
+      <circle cx="342" cy="60" r="16"/><path d="M316 112 Q316 84 342 84 Q368 84 368 112"/>
+      <circle cx="408" cy="60" r="16"/><path d="M382 112 Q382 84 408 84 Q434 84 434 112"/>
+      <circle cx="276" cy="140" r="16"/><path d="M250 192 Q250 164 276 164 Q302 164 302 192"/>
+      <circle cx="342" cy="140" r="16"/><path d="M316 192 Q316 164 342 164 Q368 164 368 192"/>
+      <circle cx="408" cy="140" r="16"/><path d="M382 192 Q382 164 408 164 Q434 164 434 192"/>
+    </g>
+    <!-- panah emas: ganti jadi ngobrol -->
+    <path class="e" d="M478 102 H548 M524 78 L548 102 L524 126" stroke-width="10"/>
+    <!-- dua orang ngobrol, satu gelembung emas di antaranya -->
+    <g class="w" stroke-width="8">
+      <circle cx="628" cy="108" r="28"/><path d="M582 192 Q582 148 628 148 Q674 148 674 192"/>
+      <circle cx="878" cy="108" r="28"/><path d="M832 192 Q832 148 878 148 Q924 148 924 192"/>
+    </g>
+    <path d="M688 8 H818 Q840 8 840 30 V78 Q840 100 818 100 H736 L708 126 L712 100 H688 Q666 100 666 78 V30 Q666 8 688 8 Z" fill="#E8A33D"/>
+    <circle cx="716" cy="54" r="9" fill="#14155E"/>
+    <circle cx="753" cy="54" r="9" fill="#14155E"/>
+    <circle cx="790" cy="54" r="9" fill="#14155E"/>
+  </svg>
+  <p class="isi" style="margin-top:40px">Coba tulis caption (teks di bawah postingan) seolah lagi chat sama satu pembeli langganan. Pakai <span class="k">“kamu”,</span> bukan <span class="k">“para pelanggan yang terhormat”.</span></p>
+  <div class="spasi"></div>
+  <p class="tutup bilah">Coba bacakan caption terakhirmu. Udah kayak ngobrol belum?</p>
+</section>
+
+<!-- ============ GAMBAR 2: MITOS (kamera putus-putus + HP utuh di atas, judul kutipan rendah gantung, isi, kotak navy2) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <svg width="936" height="240" viewBox="0 0 936 240" aria-hidden="true" style="flex:none; margin-top:112px">
+    <g transform="translate(226 0) scale(0.62)">
+    <!-- kamera besar: tidak wajib (putus-putus, redup) -->
+    <g class="r" stroke-width="9" stroke-dasharray="22 16">
+      <path d="M24 150 H104 L132 108 H236 L264 150 H344 Q364 150 364 170 V330 Q364 350 344 350 H44 Q24 350 24 330 V170 Q24 150 44 150 Z"/>
+      <circle cx="194" cy="246" r="74"/>
+      <circle cx="194" cy="246" r="38"/>
+    </g>
+    <!-- HP yang kamu pakai sekarang: utuh -->
+    <rect x="520" y="8" width="236" height="364" rx="40" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="12"/>
+    <!-- lensa di atas layar, kilau emas = bersih -->
+    <circle cx="638" cy="44" r="14" fill="#FFFFFF"/>
+    <path d="M692 10 L699 31 L720 38 L699 45 L692 66 L685 45 L664 38 L685 31 Z" fill="#E8A33D"/>
+    <!-- layar membingkai produk -->
+    <rect x="544" y="76" width="188" height="256" rx="18" fill="#14155E"/>
+    <!-- sudut fokus emas: produk kelihatan jelas -->
+    <path class="e" d="M572 128 V106 H594 M682 106 H704 V128 M704 280 V302 H682 M594 302 H572 V280" stroke-width="11"/>
+    <!-- produk: toples -->
+    <rect x="606" y="152" width="64" height="20" rx="6" fill="none" stroke="#FFFFFF" stroke-width="9"/>
+    <rect x="598" y="172" width="80" height="96" rx="16" fill="none" stroke="#FFFFFF" stroke-width="9"/>
+    <rect x="616" y="204" width="44" height="30" rx="6" fill="none" stroke="#C9CBEF" stroke-width="6"/>
+    </g>
+    <!-- garis dasar meja di bawah keduanya -->
+    <path class="r" d="M4 236 H932" stroke-width="5"/>
+  </svg>
+  <div class="spasi"></div>
+  <h1 class="gantung geser" style="text-wrap:wrap"><b>“</b>Jualan online<br>harus punya<br>kamera bagus<b>”</b></h1>
+  <div class="garis geser" style="margin-top:28px; margin-bottom:28px"></div>
+  <p class="isi geser">Gak harus. Kamera HP yang kamu pakai sekarang udah bisa buat mulai, asal lensanya bersih dan produknya kelihatan jelas.</p>
+  <div class="kotak" style="margin-top:36px"><p class="tutup">Lap dulu lensa HP-mu sebelum foto berikutnya.</p></div>
+</section>
+
+<!-- ============ GAMBAR 3: CHECKLIST (judul atas, jalur empat langkah dengan cakram ikon, panel emas) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas" style="text-wrap:wrap; letter-spacing:-4px">Pembeli <b>komplain?</b><br>Cek ini sebelum balas</h1>
+  <div class="garis"></div>
+  <ul class="jalur">
+    <li><svg width="104" height="104" viewBox="-52 -52 104 104" aria-hidden="true" style="flex:none">
+        <circle r="50" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="4"/>
+        <!-- pesan dibaca sampai baris terakhir -->
+        <path class="w" d="M-26 -24 H26 Q30 -24 30 -20 V12 Q30 16 26 16 H-6 L-18 28 V16 H-26 Q-30 16 -30 12 V-20 Q-30 -24 -26 -24 Z" stroke-width="5"/>
+        <path class="w" d="M-18 -12 H18 M-18 0 H18" stroke-width="5"/>
+      </svg><span>Baca pesannya sampai habis</span></li>
+    <li><svg width="104" height="104" viewBox="-52 -52 104 104" aria-hidden="true" style="flex:none">
+        <circle r="50" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="4"/>
+        <!-- nota pesanan dicentang -->
+        <path class="w" d="M-22 -30 H22 V30 L14 24 L6 30 L-2 24 L-10 30 L-22 30 Z" stroke-width="5"/>
+        <path class="w" d="M-12 -16 H12 M-12 -4 H6" stroke-width="5"/>
+        <path class="w" d="M-10 12 L-4 18 L10 6" stroke-width="5"/>
+      </svg><span>Cek lagi data pesanannya</span></li>
+    <li><svg width="104" height="104" viewBox="-52 -52 104 104" aria-hidden="true" style="flex:none">
+        <circle r="50" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="4"/>
+        <!-- hati: minta maaf -->
+        <path class="w" d="M0 26 C-30 6 -32 -10 -32 -16 C-32 -28 -22 -32 -15 -32 C-7 -32 -2 -27 0 -22 C2 -27 7 -32 15 -32 C22 -32 32 -28 32 -16 C32 -10 30 6 0 26 Z" stroke-width="5"/>
+      </svg><span>Minta maaf dulu, baru jelasin</span></li>
+    <li><svg width="104" height="104" viewBox="-52 -52 104 104" aria-hidden="true" style="flex:none">
+        <circle r="50" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="4"/>
+        <!-- langkah: jalan berbelok ke panah -->
+        <path class="w" d="M-28 26 H-6 Q4 26 4 16 V-6 Q4 -16 14 -16 H26 M14 -28 L28 -16 L14 -4" stroke-width="6"/>
+      </svg><span>Tawarkan langkah yang jelas</span></li>
+  </ul>
+  <div class="spasi"></div>
+  <div class="panel"><p class="tutup">Tempel daftar ini di dekat tempat kamu biasa balas chat.</p></div>
+</section>
+
+<!-- ============ GAMBAR 4: DEFINISI (tiga kartu + batang kanan atas, judul, isi, penutup berbilah, label sumber) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <svg style="position:absolute; left:456px; top:72px" width="552" height="372" viewBox="0 0 552 372" aria-hidden="true">
+    <!-- tiga postingan -->
+    <g fill="#2B2C8C" stroke="#FFFFFF" stroke-width="6">
+      <rect x="3" y="3" width="160" height="136" rx="18"/>
+      <rect x="196" y="3" width="160" height="136" rx="18"/>
+      <rect x="389" y="3" width="160" height="136" rx="18"/>
+    </g>
+    <g class="w" stroke-width="5">
+      <path d="M30 110 L64 70 L88 96 L106 78 L138 110"/>
+      <path d="M248 46 H304 L312 112 H240 Z M260 46 V38 A16 16 0 0 1 292 38 V46"/>
+      <rect x="436" y="40" width="66" height="72" rx="12"/><path d="M444 28 H494 V40 H444 Z"/>
+    </g>
+    <!-- batang respons di bawah tiap postingan; satu paling tinggi = emas -->
+    <path class="r" d="M3 366 H549" stroke-width="6"/>
+    <rect x="38" y="286" width="90" height="80" rx="8" fill="#C9CBEF"/>
+    <rect x="231" y="172" width="90" height="194" rx="8" fill="#E8A33D"/>
+    <rect x="424" y="244" width="90" height="122" rx="8" fill="#C9CBEF"/>
+  </svg>
+  <h1 style="text-wrap:wrap; margin-top:424px"><b>Insight</b> Instagram<br>itu apa, sih?</h1>
+  <div class="garis"></div>
+  <p class="isi">Insight itu data performa akun dan postinganmu, misalnya jumlah interaksi yang masuk. Dari situ kamu bisa lihat konten mana yang paling direspons orang.</p>
+  <div class="spasi"></div>
+  <p class="tutup bilah">Udah pernah buka insight postingan terakhirmu?</p>
+  <p class="src" data-sumber data-kecil>Sumber: Meta for Business, Instagram</p>
+</section>
+
+</body>
+</html>

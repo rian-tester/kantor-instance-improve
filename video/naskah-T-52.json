@@ -1,0 +1,29 @@
+{
+  "vo": "konten/fal/2026-12-01/suara-1796081484924-0eee067b565e-olah.mp3",
+  "voVolume": 1,
+  "voDurasi": 37.8,
+  "sumber": ["aboutamazon.com, 2016 Letter to Shareholders"],
+  "layar": [
+    ["Keputusan yang kamu tunda bisa diambil hari ini", "Patokannya sekitar 70% info yang kamu mau"],
+    ["Surat Jeff Bezos untuk pemegang saham Amazon, 2016", "\"most decisions should probably be made with somewhere around 70% of the information you wish you had\"", "Kebanyakan keputusan sebaiknya diambil dengan sekitar 70% info yang kamu mau", "aboutamazon.com, 2016 Letter to Shareholders"],
+    ["\"Many decisions are reversible, two-way doors.\"", "Banyak keputusan bisa dibatalkan", "aboutamazon.com, 2016 Letter to Shareholders"],
+    ["SIMULASI: contoh warung kopi", "Tambah menu roti bakar?", "Contoh rekaan, bukan data nyata"],
+    ["Info yang kamu mau:", "Harga bahan roti dan selai: sudah ada", "Alat panggang: sudah ada", "Pelanggan pernah tanya: sudah ada", "Jam ramai warung: sudah ada", "Siapa yang bikin: sudah ada", "Laku berapa porsi sehari: belum", "Rasa cocok buat pelanggan: belum", "5 dari 7 = 71%", "SIMULASI: contoh di atas hanya rekaan"],
+    ["Bisa dibatalkan?", "Ya: kalau sepi, coret dari menu", "Bisa diputuskan hari ini", "SIMULASI: contoh warung kopi, bukan data nyata"],
+    ["Susah dibatalkan: utang besar, sewa tahunan", "Tunggu info lebih lengkap", "Saran kami, bukan kalimat dari surat"],
+    ["Keputusan apa yang kamu tunda minggu ini?", "Simpan postingan ini buat nanti", "autoaja.agency", "Follow atau repost postingan ini biar yang lain tau juga!"]
+  ],
+  "caption": [
+    {"kalimat": "Keputusan yang kamu tunda bisa diambil hari ini, pakai patokan tujuh puluh persen.", "mulai": 0.26, "akhir": 5.38},
+    {"kalimat": "Ini dari surat Jeff Bezos, Amazon, dua ribu enam belas.", "mulai": 5.74, "akhir": 8.72},
+    {"kalimat": "Kebanyakan keputusan sebaiknya diambil dengan sekitar tujuh puluh persen info yang kamu mau.", "mulai": 9.08, "akhir": 13.9},
+    {"kalimat": "Dia juga bilang, banyak keputusan bisa dibatalkan.", "mulai": 14.3, "akhir": 17.56},
+    {"kalimat": "Contoh simulasi: warung kopi mau tambah roti bakar?", "mulai": 17.96, "akhir": 20.5},
+    {"kalimat": "Lima dari tujuh info sudah ada, sekitar tujuh puluh persen.", "mulai": 20.9, "akhir": 24.0},
+    {"kalimat": "Kalau sepi, tinggal dicoret dari menu.", "mulai": 24.36, "akhir": 26.28},
+    {"kalimat": "Jadi bisa diputuskan hari ini.", "mulai": 26.64, "akhir": 28.22},
+    {"kalimat": "Tapi utang besar atau sewa tahunan susah dibatalkan.", "mulai": 28.6, "akhir": 31.9},
+    {"kalimat": "Saran kami, tunggu info lebih lengkap.", "mulai": 32.299, "akhir": 34.26},
+    {"kalimat": "Follow atau repost postingan ini biar yang lain tau juga!", "mulai": 34.6, "akhir": 37.48}
+  ]
+}

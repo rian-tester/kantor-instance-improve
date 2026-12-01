@@ -1,0 +1,128 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 37,
+      "teks_render": "late30_studio\n\nModeling pakai\nsegi empat, kok\njadi segitiga?\n\nPolygon itu bidang datar yang membentuk permukaan model 3D. Sebelum digambar ke layar, polygon dipecah dulu jadi segitiga.\n\nKamu biasa modeling pakai segi empat atau segitiga?\n\nSumber: Wikipedia, Rasterisation",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Rasterisation",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 37,
+      "teks_render": "late30_studio\n\nLevel udah cantik,\nternyata lorongnya\nkesempitan\n\nBlockout itu nyusun level pakai kubus dan balok polos dulu. Coba jalanin karakter di situ, cek lebar lorong dan tinggi pintu.\n\nUdah enak dilewati? Baru ganti kubusnya pakai model asli.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 38,
+      "teks_render": "late30_studio\n\nEngine pertama\nyang kamu\nbuka apa?\n\nEngine itu software buat bikin game. Ada yang bikin betah dari hari pertama, ada juga yang bikin pusing.\n\nUnity, Unreal, Godot, atau yang lain?\n\nKamu masih pakai engine itu sampai sekarang?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 41,
+      "teks_render": "late30_studio\n\nKarakter kaku\nkayak patung?\nMungkin belum di-rig\n\nRigging itu kayak masang tulang di dalam boneka. Model dikasih rangka tulang, lalu kulitnya ikut gerak waktu tulangnya digerakkan.\n\nPaha diangkat, betis ikut naik. Kamu pernah coba rigging sendiri?\n\nSumber: Wikipedia, Skeletal animation",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Skeletal animation",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "c598a6bb0ef1439b952669b1139d0ab95e3c98f90b2e199c13bdd75e8f14f9e8",
+    "hp-01.png": "8cbed83767373f821e149241e2a65dfe19079a2002f5e99663181dc91ee6e875",
+    "hp-02.png": "19c9ceacf5001bb869a6248c9cf855be8c2d9b5e675d2a1f4f4f9c2db79c4986",
+    "hp-03.png": "dfdb0db47705a3c2d9e79a8e6763036ce724f19300503e3298620c717ea45bad",
+    "hp-04.png": "d97724402bf14569eaa3f25f7966d2b18ad48eb663502380f5de7dd76fd65959",
+    "kontak.png": "dfa76a3f437e0f1d5699529a269c8858addf1dae16d7f98d7053bb08df70fb8f",
+    "slide-01.png": "fed2055bef1a39f42cf36ba8e8127ecf2f86a4aa6c576ecfe7d93cac7d4249ae",
+    "slide-02.png": "139e794cda9ce067b9b62f7ec0cdf1f4c5c6fa8fc2ec714cc964fe6984ea3b42",
+    "slide-03.png": "c45756dfd5298c183a7d70a23e3ed5316a7b3cfb5cee8a5afce7b52436f23fb9",
+    "slide-04.png": "28ca96ee406b01b616571c9f08ec48fe060be62bca654171c5db8aa1474246f9",
+    "strip-01.png": "5e9f88c9304ff8491bf6335f4514a5f4d643d67b6ee62adce9437a3e3291283a",
+    "strip-02.png": "37c9adca0635839250e88b2f4a80fdf96230467870fc67b1c95f2a9905fcf852",
+    "strip-03.png": "56b75ba8cca97744433d4c6565ad1e182ca149f974192c9ee3536d3ba5ee54c0",
+    "strip-04.png": "a2320cff0eeec8293dc3321b41338cb3a8bedb01a4840a3e66293f7246369754"
+  },
+  "total_temuan": 0
+}

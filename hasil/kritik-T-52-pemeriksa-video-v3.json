@@ -1,0 +1,58 @@
+{
+  "task": "T-52",
+  "peran": "pemeriksa-video",
+  "putaran": 2,
+  "diperiksa": {
+    "video": "hasil/video-T-52-20261210-v3.mp4",
+    "mp4_diputar_sendiri": false,
+    "bukti": [
+      "hasil/video-T-52-20261210-v3-lembar-1fps.png",
+      "hasil/video-T-52-20261210-v3-lembar.jpg",
+      "hasil/video-T-52-v3-strip-pan1-4.5-6.8s.png",
+      "hasil/video-T-52-v3-strip-pan2-17.0-18.6s.png",
+      "hasil/video-T-52-v3-strip-pan4-33.8-35.6s.png",
+      "hasil/video-T-52-v3-f-23.3s.png",
+      "hasil/video-T-52-v3-f-39.6s.png"
+    ],
+    "acuan": [
+      "hasil/pemeriksa-video-T-52-20261210-v2-putaran1.md",
+      "hasil/naskah-T-52-20261210.md",
+      "brand/standar-reels.md",
+      "task/T-52-produksi-sosmed-20261201-autoaja-reels-tayang-10-desember-bezos.md"
+    ],
+    "klaim_manajer_tidak_diverifikasi": "40,02 dtk, 1080x1920, 30 fps, -14,66 LUFS, tanpa beku >1 dtk, 0 cut keras, teks naskah dan audio sama dengan v2"
+  },
+  "cakupan": "Gerak dinilai dari lembar 1 fps dan tiga strip 8 fps di sekitar pan 1, 2, 4. Pan 3, audio, dan sinkron VO tidak dinilai.",
+  "skor": {
+    "cerita": {"nilai": 4, "alasan": "Urutan runtut dan utuh; dunia meja kasir naskah tidak tampil (R4)."},
+    "hook": {"nilai": 4, "alasan": "Teks hook utuh di dtk 0, angka menghitung, node berikut masuk tanpa jeda kosong; bawah layar hook masih kosong."},
+    "ritme": {"nilai": 4, "alasan": "Hal baru hampir tiap detik, pan tak lagi menyisakan detik mati; 'Tunggu info lebih lengkap' tampil singkat (N2). Di luar strip tidak terbukti."},
+    "transisi": {"nilai": 4, "alasan": "M1 teratasi, dua node selalu bertumpuk saat pan; caption sesaat menimpa isi kanvas (N1)."},
+    "kebaca_hp": {"nilai": 4, "alasan": "Label >=28 px tetap; kata sendirian berkurang; angka terpecah di caption (N3)."},
+    "payoff": {"nilai": 4, "alasan": "Daftar 7 baris tertahan +-2,5-3 dtk, centang bertahap terbukti, stempel tampil; gerak jatuh stempel tidak terbukti; R5 belum."},
+    "fakta": {"nilai": 5, "alasan": "Kutipan persis, sumber sekali, label SIMULASI dan 'Saran kami' lengkap, tanpa klaim baru."}
+  },
+  "status_putaran_1": {
+    "M1": "teratasi",
+    "R1": "sebagian (lihat N3)",
+    "R2": "teratasi",
+    "R3": "teratasi (penutup +-5,1-5,7 dtk, frame akhir penutup)",
+    "R4": "belum",
+    "R5": "belum"
+  },
+  "masalah": [
+    {"id": "N1", "berat": "RINGAN", "lokasi": "+-5,3-5,6 dtk; +-17,6 dtk; +-34,3-34,4 dtk", "kutipan": "caption 'Saran kami, tunggu info lebih lengkap.' menimpa 'Keputusan apa yang kamu tunda' (strip pan4 sel 5)", "perbaikan": "Ganti/fade caption sebelum judul node baru melewati area caption (y +-1475-1590 px), atau geser jarak node."},
+    {"id": "N2", "berat": "RINGAN", "lokasi": "+-33-34,3 dtk", "kutipan": "'Tunggu info lebih lengkap' tampil penuh +-1,3 dtk", "perbaikan": "Munculkan +-0,5 dtk lebih awal bersama VO 'Saran kami', penutup tetap >=5 dtk."},
+    {"id": "N3", "berat": "RINGAN", "lokasi": "+-6-8 dtk; +-21-24 dtk", "kutipan": "'...sekitar tujuh / puluh persen.' dan '...dua ribu / enam belas.'", "perbaikan": "Pemecah baris seimbang atau spasi tak terputus di dalam angka yang dieja; kata tidak berubah."},
+    {"id": "R4", "berat": "RINGAN", "lokasi": "seluruh video", "kutipan": "naskah: 'satu dunia: meja kasir warung kopi'", "perbaikan": "Catat kanvas grid sebagai keputusan Sutradara di task."},
+    {"id": "R5", "berat": "RINGAN", "lokasi": "task T-52 produksi", "kutipan": "naskah: 'Butir #2 standar reels ... dipenuhi lewat preseden T-38/T-41 ... catat di task'", "perbaikan": "Tulis keputusan Sari itu di task (grep 'preseden|butir|T-38' masih nol)."}
+  ],
+  "belum_dinilai": [
+    "suara, pelafalan, sinkron VO-caption, loudness",
+    "gerak pan 3 (+-28-29 dtk), jatuh stempel, jam pasir berhenti, pintu ayun",
+    "tampilan di bawah UI Instagram"
+  ],
+  "verdict": "LOLOS DENGAN CATATAN",
+  "lolos": true,
+  "catatan_keputusan": "Keputusan tayang tetap di owner. Pemeriksa tidak mengubah karya."
+}

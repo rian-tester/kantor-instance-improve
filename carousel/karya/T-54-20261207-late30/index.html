@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><title>late30_studio T-54 7/12/2026: 4 gambar mandiri</title>
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL (sistem: brand/sistem-desain-late30.md, "Graph"; seri T-52 v2 sebagai kerangka).
+BUKAN carousel: tiap section.slide = satu postingan mandiri di jam berbeda. Tanpa nomor slide, tanpa ajakan geser.
+Pemersatu hari ini: "kebiasaan kecil di meja kerja game dev". Tiap gambar memperlihatkan satu kebiasaan sebagai benda
+yang bisa diikuti mata: deret salinan proyek, pagar collider, lembar playtest + stopwatch, jalur dari prototipe ke rilis.
+Semua ilustrasi digambar sendiri (SVG/CSS), tanpa teks di dalam ilustrasi, tanpa logo pihak lain.
+Tiap gambar membawa wordmark tertulis (teks[0]) DAN lockup asli (hasil/logo-late30-svg-v4 sebagai <img>, maks 560 px).
+
+Skala huruf: 96 (judul) / 40 (sub: penutup, butir cek, jawaban mitos) / 32 (isi) / 28 (label mono).
+Font: Liberation Sans + DejaVu Sans Mono lokal (local()), tanpa URL luar.
+
+Peran per gambar (tipe | jangkar | motif | latar | lockup):
+1 tips      | "Proyek rusak, backup terakhir minggu lalu?" ("minggu lalu?" kuning; nama berkas mono krem) | deret salinan harian (folder) + jendela proyek retak + panah mundur sehari | gelap + titik | gelap 300 px, kanan bawah
+2 analogi   | "Kenapa karakter gak nembus tembok?" | pagar collider: tokoh mesh di dalam kapsul putus-putus, tembok di dalam kotak putus-putus, berhenti di titik sentuh | bidang kuning penuh, visual di atas | terang, kanan atas
+3 checklist | "Teman kamu / bengong / di 10 menit pertama?" ("10 menit" kuning) | lembar cek 3 kotak kosong + stopwatch dengan sektor 10 menit | gelap + titik | gelap 260 px, kiri bawah (beda kaki dari gambar 1)
+4 mitos     | "“Game kecil gak layak dirilis”" (kutipan utuh, garis merah vertikal di kiri) + "Gak juga." 40 merah tua = satu-satunya bantahan | jalur rilis: kubus prototipe putus-putus -> menu -> bug -> halaman rilis, garis finis turun ke lockup | bidang krem penuh | terang 420 px, kiri bawah
+v2 (sesudah kritik eksternal putaran 1): coretan "gak" dihapus; jalur 4 turun 40 px, penutup 4 ke y 1000, garis finis mengisi kanan bawah.
+
+Motif: salinan/folder 1; collider 1; lembar cek 1; stopwatch 1; jalur rilis 1; bidang kuning 1; bidang krem 1; lockup 4 (wajib, mandiri).
+Gerak: tidak ada (statis). Teks persis hasil/naskah-T-54-20261207-late30-final.json (sha256 7417e103...45c0).
+-->
+<style>
+@font-face{font-family:'Liberation Sans';font-weight:400;src:local('Liberation Sans'),local('LiberationSans')}
+@font-face{font-family:'Liberation Sans';font-weight:700;src:local('Liberation Sans Bold'),local('LiberationSans-Bold')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:400;src:local('DejaVu Sans Mono'),local('DejaVuSansMono')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:700;src:local('DejaVu Sans Mono Bold'),local('DejaVuSansMono-Bold')}
+:root{--g:#11131A;--k:#F5F2EA;--p:#FF3B5C;--y:#FFC93C;--n:#1A1D27;--l:#3A4054;--t:#B9B6AD;--m:#C41835}
+.slide{background-color:var(--g);color:var(--k);font-family:'Liberation Sans',sans-serif}
+.dots{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:radial-gradient(circle,#2B2F3D 2.5px,transparent 3px);background-size:54px 54px;background-position:27px 27px}
+.abs{position:absolute}
+.wm{position:absolute;left:72px;top:68px;margin:0;font:700 28px/36px 'DejaVu Sans Mono',monospace;display:flex;align-items:center;gap:14px}
+.wm i{width:18px;height:18px;background:var(--y);display:block}
+.src{position:absolute;left:72px;bottom:72px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;white-space:nowrap}
+h1{margin:0;font-weight:700;letter-spacing:-.5px}
+.j{font-size:96px;line-height:104px;text-wrap:balance}
+.isi{margin:0;font:400 32px/46px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.tutup{margin:0;font:700 40px/52px 'Liberation Sans',sans-serif;text-wrap:balance}
+.y{color:var(--y)}
+.lock{position:absolute;display:block}
+.kode{font-family:'DejaVu Sans Mono',monospace;font-size:30px;color:var(--k)}
+/* gambar 3 */
+.cek{position:absolute;left:72px;width:936px;background:var(--n);border:3px solid var(--l);border-radius:22px}
+.butir{position:relative;margin:0;padding:34px 40px 34px 116px;font:400 40px/52px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.butir+.butir{border-top:3px solid var(--l)}
+.butir::before{position:absolute;left:40px;top:38px;width:44px;height:44px;border:5px solid var(--p);border-radius:8px;content:""}
+/* gambar 4 */
+.jawab{display:block;font:700 40px/52px 'Liberation Sans',sans-serif;color:var(--m);margin-bottom:12px}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <path id="folder" d="M0 16Q0 6 10 6H38L50 18H96Q106 18 106 28V74Q106 84 96 84H10Q0 84 0 74Z"/>
+ <marker id="ujungY" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#FFC93C"/></marker>
+ <marker id="ujungG" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#11131A"/></marker>
+ <g id="kubus"><path d="M14 2L26 8.5V21.5L14 28L2 21.5V8.5Z M2 8.5L14 15L26 8.5M14 15V28" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></g>
+</defs></svg>
+
+<!-- ============ GAMBAR 1: TIPS (deret salinan harian) ============ -->
+<section class="slide" id="s1">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Proyek rusak, backup terakhir <span class="y">minggu lalu?</span></h1>
+ <!-- Ilustrasi: 5 salinan harian (folder) di garis waktu; salinan terakhir (kemarin) kuning; jendela proyek hari ini retak (pink);
+      panah kuning dari proyek retak mundur satu langkah ke salinan kemarin. Tanpa teks/tanggal. -->
+ <svg class="abs" style="left:72px;top:500px" width="936" height="300" viewBox="0 0 936 300" aria-hidden="true">
+  <path d="M10 250H926" stroke="#3A4054" stroke-width="4"/>
+  <g fill="#1A1D27" stroke="#6B7186" stroke-width="4" stroke-linejoin="round">
+   <use href="#folder" x="20" y="140"/><use href="#folder" x="160" y="140"/><use href="#folder" x="300" y="140"/><use href="#folder" x="440" y="140"/>
+  </g>
+  <use href="#folder" x="580" y="140" fill="#FFC93C" stroke="#FFC93C" stroke-width="4" stroke-linejoin="round"/>
+  <g fill="#3A4054"><circle cx="73" cy="250" r="9"/><circle cx="213" cy="250" r="9"/><circle cx="353" cy="250" r="9"/><circle cx="493" cy="250" r="9"/></g>
+  <circle cx="633" cy="250" r="11" fill="#FFC93C"/>
+  <!-- proyek hari ini: jendela retak -->
+  <g transform="translate(740 100)">
+   <rect x="0" y="0" width="176" height="128" rx="16" fill="#FF3B5C"/>
+   <path d="M0 34H176" stroke="#11131A" stroke-width="4"/>
+   <g fill="#11131A"><circle cx="20" cy="17" r="6"/></g>
+   <g color="#11131A" transform="translate(30 50) scale(2)"><use href="#kubus"/></g>
+   <path d="M118 34L100 64L126 80L104 110L118 128" fill="none" stroke="#11131A" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+  <circle cx="828" cy="250" r="11" fill="#FF3B5C"/>
+  <!-- panah mundur sehari -->
+  <path d="M800 92C790 30 690 20 650 112" fill="none" stroke="#FFC93C" stroke-width="8" stroke-linecap="round" marker-end="url(#ujungY)"/>
+ </svg>
+ <p class="isi abs" style="left:72px;top:836px;width:880px">Coba simpan salinan proyek tiap selesai kerja, kasih tanggal di namanya, misalnya “<span class="kode">gameku_2026-12-07</span>”. Kalau ada yang rusak, kamu cukup mundur sehari.</p>
+ <p class="tutup abs" style="left:72px;top:1080px;width:600px">Kerjaan kamu sekarang terakhir di-backup kapan?</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:60px;bottom:72px;width:300px;height:80px">
+</section>
+
+<!-- ============ GAMBAR 2: ANALOGI (pagar collider, bidang kuning) ============ -->
+<section class="slide" id="s2" style="background-color:#FFC93C;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-terang.svg" alt="" style="right:60px;top:52px;width:240px;height:64px">
+ <!-- Ilustrasi: garis laju -> tokoh (mesh tak beraturan, pink) di dalam kapsul putus-putus (collider);
+      tembok bata di dalam kotak putus-putus; kapsul berhenti tepat di tepi kotak tembok (titik sentuh). Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:150px" width="936" height="380" viewBox="0 0 936 380" aria-hidden="true">
+  <g stroke="#11131A" stroke-width="6" stroke-linecap="round"><path d="M230 150H370"/><path d="M190 205H370"/><path d="M250 260H370"/></g>
+  <!-- tokoh: kepala, badan, lengan, kaki -->
+  <g fill="#FF3B5C" stroke="#11131A" stroke-width="5" stroke-linejoin="round">
+   <path d="M486 64L524 54L552 80L546 120L510 134L478 112Z"/>
+   <path d="M470 146H560L584 200L604 252L584 260L560 216L556 270H470L464 216L436 262L418 250L444 196Z"/>
+   <path d="M474 270H508L506 344H470Z"/><path d="M520 270H554L562 344H526Z"/>
+  </g>
+  <path d="M486 64L510 134M524 54L510 134M552 80L510 134M470 146L556 270M560 146L470 270" stroke="#11131A" stroke-width="2.5" opacity=".5"/>
+  <!-- kapsul collider -->
+  <rect x="404" y="30" width="216" height="330" rx="108" fill="none" stroke="#11131A" stroke-width="6" stroke-dasharray="20 12"/>
+  <!-- tembok bata -->
+  <g fill="#F5F2EA" stroke="#11131A" stroke-width="5" stroke-linejoin="round">
+   <rect x="660" y="40" width="200" height="320"/>
+  </g>
+  <path d="M660 104H860M660 168H860M660 232H860M660 296H860M760 40V104M710 104V168M810 104V168M760 168V232M710 232V296M810 232V296M760 296V360" stroke="#11131A" stroke-width="4"/>
+  <!-- kotak collider tembok -->
+  <rect x="624" y="20" width="272" height="356" fill="none" stroke="#11131A" stroke-width="6" stroke-dasharray="20 12"/>
+  <!-- titik sentuh -->
+  <g stroke="#E0203F" stroke-width="9" stroke-linecap="round"><path d="M622 150L600 122"/><path d="M622 195H592"/><path d="M622 240L600 268"/></g>
+ </svg>
+ <h1 class="j abs" style="left:72px;top:590px;width:936px">Kenapa karakter gak nembus tembok?</h1>
+ <p class="isi abs" style="left:72px;top:836px;width:900px">Collider itu kayak pagar yang gak kelihatan: bentuk yang dipakai buat ngecek tabrakan. Di Unity, bentuknya gak harus sama dengan mesh (permukaan model).</p>
+ <p class="tutup abs" style="left:72px;top:1050px;width:760px">Game apa yang pernah bikin kamu nembus tembok?</p>
+ <p class="src" data-sumber data-kecil>Sumber: Unity Manual, Colliders</p>
+</section>
+
+<!-- ============ GAMBAR 3: CHECKLIST (lembar cek + stopwatch) ============ -->
+<section class="slide" id="s3">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px;text-wrap:wrap;letter-spacing:-1.5px;word-spacing:-4px">Teman kamu<br>bengong<br><span style="white-space:nowrap">di <span class="y">10 menit</span> pertama?</span></h1>
+ <!-- stopwatch: sektor pink = 10 dari 60 menit (60 derajat). Tanpa angka di ilustrasi. Duduk di kanan dua baris judul pertama. -->
+ <svg class="abs" style="left:790px;top:110px" width="200" height="240" viewBox="0 0 200 240" aria-hidden="true">
+  <rect x="82" y="8" width="36" height="24" rx="6" fill="#F5F2EA"/>
+  <path d="M100 32V48" stroke="#F5F2EA" stroke-width="10"/>
+  <path d="M160 60L174 46" stroke="#F5F2EA" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="100" cy="140" r="88" fill="#1A1D27" stroke="#F5F2EA" stroke-width="8"/>
+  <path d="M100 140L100 64A76 76 0 0 1 165.8 102Z" fill="#FF3B5C"/>
+  <g stroke="#6B7186" stroke-width="5" stroke-linecap="round">
+   <path d="M100 66V78"/><path d="M174 140H162"/><path d="M100 214V202"/><path d="M26 140H38"/>
+  </g>
+  <path d="M100 140L165.8 102" stroke="#F5F2EA" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="100" cy="140" r="9" fill="#F5F2EA"/>
+ </svg>
+ <div class="cek" style="top:550px">
+  <p class="butir">Pemain ngerti tujuannya tanpa kamu jelasin?</p>
+  <p class="butir">Kontrol dasarnya ketemu sendiri?</p>
+  <p class="butir">Ada momen dia berhenti dan bingung?</p>
+ </div>
+ <p class="tutup abs" style="left:72px;top:1050px;width:820px;font-weight:400">Minta satu teman playtest (main buat nguji) 10 menit. Kamu cukup diam dan catat.</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="left:72px;bottom:72px;width:260px;height:69.3px">
+</section>
+
+<!-- ============ GAMBAR 4: MITOS (jalur rilis, bidang krem) ============ -->
+<section class="slide" id="s4" style="background-color:#F5F2EA;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#FFC93C;outline:3px solid #11131A"></i>late30_studio</p>
+ <div class="abs" style="left:48px;top:160px;width:8px;height:190px;background:#E0203F" aria-hidden="true"></div>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">“Game kecil gak layak dirilis”</h1>
+ <p class="isi abs" style="left:72px;top:400px;width:800px"><span class="jawab">Gak juga.</span> Game kecil yang selesai ngajarin hal yang gak muncul di prototipe (versi coba-coba): bikin menu, beresin bug, sampai nyiapin halaman rilis.</p>
+ <!-- Jalur: kubus prototipe (putus-putus) -> menu (tiga batang) -> bug (dicentang) -> halaman rilis (jendela + bendera). Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:690px" width="936" height="240" viewBox="0 0 936 240" aria-hidden="true">
+  <path d="M100 120H836" stroke="#11131A" stroke-width="6"/>
+  <path d="M100 120H250" stroke="#F5F2EA" stroke-width="8" stroke-dasharray="4 14"/>
+  <!-- prototipe: kubus garis putus-putus -->
+  <g transform="translate(100 120)">
+   <circle r="80" fill="#F5F2EA" stroke="#11131A" stroke-width="5" stroke-dasharray="14 10"/>
+   <path d="M0 -42L36 -21V21L0 42L-36 21V-21Z M-36 -21L0 0L36 -21M0 0V42" fill="none" stroke="#11131A" stroke-width="5" stroke-dasharray="10 8" stroke-linejoin="round"/>
+  </g>
+  <!-- menu -->
+  <g transform="translate(345 120)">
+   <circle r="80" fill="#FFC93C" stroke="#11131A" stroke-width="5"/>
+   <g fill="#11131A"><rect x="-38" y="-32" width="76" height="14" rx="7"/><rect x="-38" y="-7" width="76" height="14" rx="7"/><rect x="-38" y="18" width="52" height="14" rx="7"/></g>
+  </g>
+  <!-- bug, sudah dibereskan (dicoret garis) -->
+  <g transform="translate(590 120)">
+   <circle r="80" fill="#FFC93C" stroke="#11131A" stroke-width="5"/>
+   <g fill="none" stroke="#11131A" stroke-width="5" stroke-linecap="round"><path d="M-14 -30L-24 -44M14 -30L24 -44M-26 -6H-42M26 -6H42M-24 16L-40 26M24 16L40 26"/></g>
+   <ellipse cx="0" cy="0" rx="24" ry="32" fill="#11131A"/>
+   <path d="M-46 46L46 -46" stroke="#E0203F" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <!-- halaman rilis: jendela + bendera -->
+  <g transform="translate(836 120)">
+   <circle r="80" fill="#E0203F" stroke="#11131A" stroke-width="5"/>
+   <rect x="-44" y="-36" width="88" height="72" rx="8" fill="#F5F2EA" stroke="#11131A" stroke-width="5"/>
+   <path d="M-44 -18H44" stroke="#11131A" stroke-width="5"/>
+   <path d="M-10 26V-6M-10 -6H18L12 3L18 12H-10" fill="#FFC93C" stroke="#11131A" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+ </svg>
+ <!-- garis finis: dari lingkaran rilis turun lalu berbelok ke lockup late30 (rilis = karya studio). Tanpa teks. -->
+ <svg class="abs" style="left:0;top:0" width="1080" height="1350" aria-hidden="true">
+  <path d="M908 890V1221H520" fill="none" stroke="#11131A" stroke-width="4"/>
+  <circle cx="520" cy="1221" r="8" fill="#E0203F"/>
+ </svg>
+ <p class="tutup abs" style="left:72px;top:1000px;width:760px;color:#C41835">Game kecil apa yang bisa kamu selesaikan bulan ini?</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-terang.svg" alt="" style="left:72px;bottom:72px;width:420px;height:112.5px">
+</section>
+</html>

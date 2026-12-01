@@ -733,6 +733,12 @@ button.pilih[aria-busy='true'] { opacity: 0.6; cursor: progress; }
 .preview-konten a span { position: absolute; right: 8px; bottom: 8px; padding: 1px 8px; border-radius: 99px; font-size: 11.5px; font-weight: 650; background: rgba(10, 18, 34, 0.78); color: var(--teks); }
 .preview-konten.video { display: block; overflow: visible; }
 .preview-konten video { display: block; max-height: 340px; max-width: 100%; border-radius: 12px; background: #000; border: 1px solid var(--garis-2); }
+.massal-konten { display: grid; gap: 10px; justify-items: start; margin: 0 0 12px; padding: 14px 16px; border: 1px solid var(--garis-2); border-radius: 14px; background: rgba(255, 255, 255, 0.03); }
+.massal-konten p { margin: 0; }
+.massal-hari { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; width: 100%; }
+.massal-hari li { display: flex; flex-wrap: wrap; gap: 6px; }
+.pilih-massal { display: inline-flex; align-items: center; gap: 6px; margin-left: auto; font-size: 12.5px; color: var(--redup); cursor: pointer; min-height: 32px; }
+.pilih-massal input { width: 18px; height: 18px; }
 .setuju-konten { display: grid; gap: 12px; justify-items: start; margin: 0; padding-top: 4px; }
 .setuju-konten .tombol.utama { min-height: 46px; padding: 0 22px; }
 .setuju-konten p { margin: 0; }

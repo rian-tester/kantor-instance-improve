@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL T-54 12/12/2026 autoaja (4 gambar MANDIRI, bukan carousel): "meja kerja akun toko".
+Seri sama dengan hari 1 (T-52): navy, judul putih tebal, garis emas 140x8, ikon garis putih, pelat logo asli 320x96.
+Hari ini tiap gambar menggambar satu benda kerja akun toko: panel profil + dasbor, utas komentar, produk diputar
+tiga sudut, tumpukan tagar vs tagar yang terikat ke produk. Emas hanya menandai inti (masalah/solusi), bukan hiasan.
+Tiap gambar berdiri sendiri: pelat logo asli (horizontal-trans-crop-logo.png) kiri atas + wordmark teks[0] sebagai
+span transparan di atas pelat, judul jangkar, isi redup, penutup. Tanpa nomor slide, tanpa "geser", tanpa maskot,
+tanpa foto/fal/gambar AI/jaringan, tanpa logo pihak lain (Instagram cukup kata). Ilustrasi tanpa teks.
+Teks persis hasil/naskah-T-54-20261212-autoaja-final.json (SHA256 219b0c1284fd39683ac0d813ac27a6377cf7d9d4b3d24d5fe70aacd6ae48b2eb,
+lolos Satpam putaran 1). Syarat Satpam C1: "Menurut kami, gak juga." tampil utuh (satu baris, nowrap, putih tebal).
+Palet PERKIRAAN sistem: navy #14155E, navy2 #2B2C8C, emas #E8A33D (aksen tunggal), putih, redup #C9CBEF (isi).
+Font Liberation Sans lokal (satu keluarga). Skala: 112 (judul 4) / 96 (judul 1-3) / 48 (isi, penutup, pengantar judul 3) /
+36 (wordmark transparan); 28 hanya label sumber gambar 1 (data-kecil).
+Peta (tipe | jangkar | motif):
+1 definisi  | "Akun profesional Instagram itu apa?" 96, judul tengah-atas, "profesional" emas | panel profil toko kanan atas (avatar toko, saklar emas menyala, dasbor batang) di samping pelat; isi lebar; penutup di kotak navy2; label sumber di kaki
+2 kesalahan | "Komentar / kritik langsung / kamu hapus?" 96 tiga baris, "langsung kamu hapus" emas | dua kolom: utas komentar (komentar kritik, tong sampah dicoret emas, balasan, gelembung chat) kiri | isi kanan; penutup di panel emas
+3 tips      | pengantar 48 "Pembeli masih nanya" + kutipan 96 "“belakangnya kayak gimana?”" (kutip emas, gantung) | pita navy2 lebar: satu tas dilihat dari depan, samping, belakang (belakang bertepi emas) dengan panah putar; penutup baris berbilah emas
+4 mitos     | "“Hashtag / makin banyak, / makin bagus”" 112, kutip emas gantung, judul rendah | pita banding tanpa teks: tumpukan tanda pagar redup putus-putus (kiri) | tiga tanda pagar putih terikat garis emas ke tas (kanan); isi dibuka "Menurut kami, gak juga." putih tebal utuh; penutup baris berbilah emas (bilah di x72 sejajar kutip gantung)
+Pembagian motif (maks 2 gambar): kotak navy2 penutup = 1; tas produk = 3 dan 4; panel emas = 2; bilah = 3 dan 4; panel profil/dasbor = 1; utas komentar = 2; tanda pagar = 4.
+Putaran kritik diri: (1) gambar 4 ilustrasi menimpa judul + kotak penutup 3 baris -> penutup jadi baris berbilah, ilustrasi 196 tinggi di y212;
+kutip gantung gambar 3 -45 px supaya "b" rata x124; pita gambar 3 360 tinggi dan judul 1 turun 20 px untuk mengurangi kosong di bawah isi.
+(2) tas gambar 4 terbaca seperti gembok -> diganti tas belanja trapesium.
+Gerak: tidak ada. Hasil diam; tidak mengaku lolos aspek gerak.
+-->
+<style>
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; }
+.pelat { position:absolute; left:72px; top:72px; width:320px; height:96px; border-radius:24px; background:#FFFFFF; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.pelat img { width:268px; height:auto; display:block; clip-path:inset(0 0 1px 0); }
+.sr { position:absolute; left:96px; top:102px; font-size:36px; line-height:36px; font-weight:700; opacity:0; white-space:nowrap; }
+h1 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; text-wrap:balance; flex:none; }
+h1.besar { font-size:112px; letter-spacing:-4px; }
+h1 b { color:var(--emas); }
+h1 .pengantar { display:block; font-size:48px; line-height:1.2; letter-spacing:0; margin-bottom:16px; color:var(--putih); }
+.gantung { text-indent:-52px; }
+section.slide .geser { margin-left:52px; }
+.garis { width:140px; height:8px; background:var(--emas); margin:36px 0; flex:none; }
+.isi { font-size:48px; line-height:1.3; margin:0; color:var(--redup); text-wrap:pretty; flex:none; }
+.isi .lead { color:var(--putih); font-weight:700; white-space:nowrap; }
+.tutup { font-size:48px; line-height:1.2; margin:0; font-weight:700; text-wrap:balance; flex:none; }
+.bilah { border-left:8px solid var(--emas); padding-left:32px; }
+.panel { background:var(--emas); border-radius:24px; padding:36px 40px; flex:none; }
+.panel p { color:var(--navy); }
+.kotak { background:var(--navy2); border-radius:24px; padding:36px 40px; flex:none; }
+.spasi { flex:1; }
+.abs { position:absolute; display:block; }
+.src { font-size:28px; line-height:36px; margin:20px 0 0; padding:0; color:var(--redup); white-space:nowrap; flex:none; }
+svg { display:block; }
+.w { fill:none; stroke:#FFFFFF; stroke-linecap:round; stroke-linejoin:round; }
+.e { fill:none; stroke:#E8A33D; stroke-linecap:round; stroke-linejoin:round; }
+.r { fill:none; stroke:#C9CBEF; stroke-linecap:round; stroke-linejoin:round; }
+</style>
+</head>
+<body>
+
+<!-- ============ GAMBAR 1: DEFINISI (panel profil kanan atas, judul, isi lebar, kotak penutup, sumber) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <svg class="abs" style="left:456px; top:72px" width="552" height="300" viewBox="0 0 552 300" aria-hidden="true">
+    <!-- panel profil toko -->
+    <rect x="4" y="4" width="544" height="292" rx="32" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7"/>
+    <!-- avatar toko: atap tenda -->
+    <circle cx="86" cy="84" r="50" fill="#14155E" stroke="#FFFFFF" stroke-width="6"/>
+    <path class="w" d="M58 76 L64 58 H108 L114 76 Z M58 76 Q65 88 72 76 Q79 88 86 76 Q93 88 100 76 Q107 88 114 76" stroke-width="5"/>
+    <path class="w" d="M64 84 V108 H108 V84 M80 108 V92 H92 V108" stroke-width="5"/>
+    <!-- nama akun -->
+    <path class="w" d="M160 66 H300" stroke-width="12"/>
+    <path class="r" d="M160 102 H260" stroke-width="10"/>
+    <!-- saklar akun profesional: menyala -->
+    <rect x="388" y="52" width="128" height="64" rx="32" fill="#E8A33D"/>
+    <circle cx="484" cy="84" r="24" fill="#FFFFFF"/>
+    <!-- dasbor: batang naik -->
+    <path class="r" d="M40 260 H512" stroke-width="5"/>
+    <rect x="56" y="206" width="44" height="50" rx="6" fill="#C9CBEF"/>
+    <rect x="124" y="186" width="44" height="70" rx="6" fill="#C9CBEF"/>
+    <rect x="192" y="196" width="44" height="60" rx="6" fill="#C9CBEF"/>
+    <rect x="260" y="166" width="44" height="90" rx="6" fill="#FFFFFF"/>
+    <rect x="328" y="154" width="44" height="102" rx="6" fill="#FFFFFF"/>
+    <path class="e" d="M78 196 L146 176 L214 186 L282 156 L350 144 L470 168" stroke-width="7"/>
+    <circle cx="470" cy="168" r="14" fill="#E8A33D"/>
+  </svg>
+  <div class="spasi" style="flex:none; height:352px"></div>
+  <h1>Akun <b>profesional</b> Instagram itu apa?</h1>
+  <div class="garis" style="margin:40px 0"></div>
+  <p class="isi">Akun profesional itu jenis akun Instagram buat bisnis atau kreator. Di dalamnya ada alat tambahan, misalnya dasbor profesional untuk memantau akun.</p>
+  <div class="spasi"></div>
+  <div class="kotak"><p class="tutup">Akun tokomu udah profesional, atau masih akun pribadi?</p></div>
+  <p class="src" data-sumber data-kecil>Sumber: Meta for Business, Instagram</p>
+</section>
+
+<!-- ============ GAMBAR 2: KESALAHAN (judul tiga baris di atas, utas komentar kiri | isi kanan, panel emas) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 style="margin-top:136px; text-wrap:wrap">Komentar<br> kritik <b>langsung<br> kamu hapus?</b></h1>
+  <div class="garis"></div>
+  <div style="display:flex; gap:44px; align-items:flex-start; flex:none">
+    <svg width="380" height="420" viewBox="0 0 380 420" aria-hidden="true" style="flex:none">
+      <!-- komentar kritik -->
+      <circle cx="34" cy="44" r="26" fill="none" stroke="#C9CBEF" stroke-width="6"/>
+      <path d="M76 8 H284 A20 20 0 0 1 304 28 V92 A20 20 0 0 1 284 112 H96 L76 128 V28 A20 20 0 0 1 96 8 Z" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+      <path class="r" d="M100 44 H272 M100 78 H220" stroke-width="10"/>
+      <!-- tong sampah, dicoret emas: jangan dihapus -->
+      <path class="r" d="M326 40 H374 M340 40 V30 H360 V40 M332 40 L336 104 H364 L368 40" stroke-width="6"/>
+      <path class="e" d="M320 110 L376 26" stroke-width="9"/>
+      <!-- panah balas -->
+      <path class="w" d="M40 84 V196 Q40 214 58 214 H92" stroke-width="7"/>
+      <path class="w" d="M78 198 L96 214 L78 230" stroke-width="7"/>
+      <!-- balasan tenang -->
+      <path d="M124 160 H352 A20 20 0 0 1 372 180 V248 A20 20 0 0 1 352 268 H144 A20 20 0 0 1 124 248 Z" fill="#14155E" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+      <path class="w" d="M150 198 H340 M150 232 H280" stroke-width="10"/>
+      <!-- lanjut lewat chat -->
+      <path class="e" d="M248 286 V330" stroke-width="7" stroke-dasharray="2 14"/>
+      <path d="M196 336 H340 A24 24 0 0 1 364 360 V384 A24 24 0 0 1 340 408 H232 L204 416 L210 400 A24 24 0 0 1 196 384 V360 A24 24 0 0 1 196 336 Z" fill="#FFFFFF"/>
+      <circle cx="246" cy="372" r="8" fill="#14155E"/>
+      <circle cx="280" cy="372" r="8" fill="#14155E"/>
+      <circle cx="314" cy="372" r="8" fill="#14155E"/>
+    </svg>
+    <p class="isi" style="flex:1">Orang lain yang baca bisa mengira tokomu menutupi sesuatu. Kalau kritiknya sopan, coba balas dengan tenang lalu ajak lanjut lewat chat.</p>
+  </div>
+  <div class="spasi"></div>
+  <div class="panel"><p class="tutup">Biasanya kamu balas kritik pakai kalimat apa?</p></div>
+</section>
+
+<!-- ============ GAMBAR 3: TIPS (pengantar + kutipan besar, pita tiga sudut, isi, penutup berbilah) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 style="margin-top:136px; text-wrap:wrap"><span class="pengantar">Pembeli masih nanya</span> <span style="display:block; padding-left:52px; text-indent:-45px"><b>“</b>belakangnya<br> kayak gimana?<b>”</b></span></h1>
+  <div class="garis"></div>
+  <svg width="936" height="360" viewBox="0 -20 936 360" aria-hidden="true" style="flex:none">
+    <defs>
+      <marker id="putar" viewBox="0 0 10 10" refX="4" refY="5" markerWidth="30" markerHeight="30" markerUnits="userSpaceOnUse" orient="auto">
+        <path d="M0 0 L10 5 L0 10 Z" fill="#FFFFFF"/>
+      </marker>
+    </defs>
+    <rect x="0" y="-20" width="936" height="360" rx="32" fill="#2B2C8C"/>
+    <!-- garis pijak -->
+    <path class="r" d="M40 280 H896" stroke-width="5"/>
+    <!-- DEPAN: tas belanja dengan saku depan -->
+    <path class="w" d="M120 112 V90 A32 32 0 0 1 184 90 V112" stroke-width="8"/>
+    <path d="M96 112 H208 L232 278 H72 Z" fill="#14155E" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+    <rect x="112" y="176" width="80" height="62" rx="8" fill="none" stroke="#C9CBEF" stroke-width="6"/>
+    <path class="r" d="M112 196 H192" stroke-width="6"/>
+    <!-- panah putar 1 -->
+    <path class="w" d="M262 150 Q300 110 338 150" stroke-width="6" marker-end="url(#putar)"/>
+    <!-- SAMPING: sisi lipat tas, tali terlihat dari samping -->
+    <path class="w" d="M436 112 V78 A7 7 0 0 1 450 78 V112" stroke-width="7"/>
+    <path d="M410 112 H476 L486 278 H400 Z" fill="#14155E" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+    <path class="r" d="M410 112 L443 156 L476 112 M443 156 V272" stroke-width="6"/>
+    <!-- panah putar 2 -->
+    <path class="w" d="M548 150 Q586 110 624 150" stroke-width="6" marker-end="url(#putar)"/>
+    <!-- BELAKANG: yang paling sering ditanya, bertepi emas -->
+    <rect x="684" y="22" width="216" height="276" rx="26" fill="none" stroke="#E8A33D" stroke-width="7"/>
+    <path class="w" d="M760 112 V90 A32 32 0 0 1 824 90 V112" stroke-width="8"/>
+    <path d="M736 112 H848 L872 278 H712 Z" fill="#14155E" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+    <path class="r" d="M736 200 H848" stroke-width="6" stroke-dasharray="10 10"/>
+  </svg>
+  <p class="isi" style="margin-top:36px">Coba foto produk dari depan, samping, dan belakang. Pembeli bisa lihat bentuk dan ukurannya tanpa harus nanya dulu.</p>
+  <div class="spasi"></div>
+  <p class="tutup bilah">Mulai dari produk terlaris di tokomu.</p>
+</section>
+
+<!-- ============ GAMBAR 4: MITOS (pita banding tagar, judul kutipan gantung 112 rendah, isi dengan pembuka utuh, kotak) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <svg class="abs" style="left:72px; top:212px" width="936" height="196" viewBox="0 0 936 196" aria-hidden="true">
+    <defs>
+      <g id="pagar"><path d="M-8 -20 L-12 20 M8 -20 L4 20 M-18 -7 H18 M-20 7 H16" stroke-linecap="round" fill="none"/></g>
+    </defs>
+    <!-- kiri: tumpukan tagar asal tempel, redup putus-putus -->
+    <g stroke="#C9CBEF" stroke-width="4" stroke-dasharray="6 6" opacity="0.85">
+      <use href="#pagar" transform="translate(30 40) rotate(-12)"/>
+      <use href="#pagar" transform="translate(88 28) rotate(8)"/>
+      <use href="#pagar" transform="translate(148 52) rotate(-4)"/>
+      <use href="#pagar" transform="translate(206 30) rotate(14)"/>
+      <use href="#pagar" transform="translate(262 58) rotate(-10)"/>
+      <use href="#pagar" transform="translate(54 98) rotate(6)"/>
+      <use href="#pagar" transform="translate(114 112) rotate(-14)"/>
+      <use href="#pagar" transform="translate(176 100) rotate(10)"/>
+      <use href="#pagar" transform="translate(236 118) rotate(-6)"/>
+      <use href="#pagar" transform="translate(296 104) rotate(12)"/>
+      <use href="#pagar" transform="translate(30 160) rotate(-8)"/>
+      <use href="#pagar" transform="translate(92 166) rotate(12)"/>
+      <use href="#pagar" transform="translate(152 158) rotate(-12)"/>
+      <use href="#pagar" transform="translate(214 168) rotate(4)"/>
+      <use href="#pagar" transform="translate(276 162) rotate(-10)"/>
+    </g>
+    <!-- pemisah -->
+    <path class="r" d="M380 20 V176" stroke-width="5"/>
+    <!-- kanan: tiga tagar yang nyambung, terikat ke tas -->
+    <g stroke="#FFFFFF" stroke-width="8">
+      <use href="#pagar" transform="translate(476 40) scale(1.25)"/>
+      <use href="#pagar" transform="translate(476 98) scale(1.25)"/>
+      <use href="#pagar" transform="translate(476 156) scale(1.25)"/>
+    </g>
+    <path class="e" d="M512 40 C 600 40, 620 96, 700 98 M512 98 H700 M512 156 C 600 156, 620 100, 700 98" stroke-width="6"/>
+    <circle cx="700" cy="98" r="9" fill="#E8A33D"/>
+    <!-- tas belanja (produk) -->
+    <path d="M762 62 H886 L904 186 H744 Z" fill="#14155E" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+    <path class="w" d="M792 62 V48 A32 32 0 0 1 856 48 V62" stroke-width="8"/>
+    <path class="w" d="M792 88 V96 A32 32 0 0 0 856 96 V88" stroke-width="7"/>
+  </svg>
+  <div class="spasi"></div>
+  <h1 class="besar gantung geser"><b>“</b>Hashtag<br> makin banyak,<br> makin bagus<b>”</b></h1>
+  <div class="garis geser"></div>
+  <p class="isi geser"><span class="lead">Menurut kami, gak juga.</span> Beberapa hashtag (tagar) yang memang nyambung sama produkmu lebih masuk akal daripada banyak tagar asal tempel.</p>
+  <p class="tutup bilah" style="margin-top:40px; padding-left:44px">Coba cek postingan terakhirmu: tagar mana yang beneran nyambung?</p>
+</section>
+
+</body>
+</html>

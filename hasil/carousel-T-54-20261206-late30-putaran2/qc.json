@@ -1,0 +1,128 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 42,
+      "teks_render": "late30_studio\n\nUV unwrapping itu\nngapain, sih?\n\nPermukaan model 3D dibuka di garis sambungan (seam), lalu digelar rata jadi 2D. Peta rata ini yang ngasih tahu texture (gambar permukaan) harus nempel di mana.\n\nKamu udah pernah unwrap model sendiri?\n\nSumber: Wikipedia, UV mapping",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, UV mapping",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 42,
+      "teks_render": "late30_studio\n\nKursi kamu\nsegede rumah\ndi engine game?\n\nTanpa patokan, ukuran model gampang meleset dan baru ketahuan di engine game seperti Unity atau Unreal. Coba taruh balok setinggi orang di scene sejak awal.\n\nSebelum export, jejerin model kamu di samping balok itu.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 46,
+      "teks_render": "late30_studio\n\nKenapa render\nfilm lama,\ngame instan?\n\nGame pakai render real-time: gambar dibuat dan langsung tampil, berkali-kali tiap detik.\n\nFilm animasi pakai render offline yang lebih lambat demi kualitas, satu frame (satu gambar) bisa makan waktu berjam-jam.\n\nKamu pernah render sampai ditinggal tidur?\n\nSumber: Wikipedia, Rendering",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Rendering",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 39,
+      "teks_render": "late30_studio\n\nBikin game sendiri\natau bareng tim?\n\nSendiri, semua keputusan di tangan kamu. Bareng tim, kerjaan bisa dibagi, tapi kalian harus sering ngobrol.\n\nKamu condong ke sendiri atau bareng tim?\n\nGame pertamamu mau dikerjain dengan cara mana, dan kenapa?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "a2cd8360dc9076959b83822a829c4e52a91bad69ba756c2bf7cd3925df058cda",
+    "hp-01.png": "a0c286f6dc5bbe2184de4228bf8804e27034b2a79f489f506f4cbc6c02638cd2",
+    "hp-02.png": "68a06d756d449338c7c7dfd4bc312cb8283ca3b708c9d6dde9c14178a2e47309",
+    "hp-03.png": "34bba19c6497c1e7c67681767a6975402239b01fa32d8c57b8fcfbf8509f0dac",
+    "hp-04.png": "12c40497766afef894114af8cc328b554a3dfb6327af814a8cae6e7b231378ff",
+    "kontak.png": "a6bd123be41fa6f677533d04871ae76783d4e97f978a73328e8de455f1760bb0",
+    "slide-01.png": "d538446529f11b5f221f31135482a0cd9f9c28a2cbe037999fd45d051a07211f",
+    "slide-02.png": "dfefc25d56cbe0e5a53005b133ef995e85338434d26c056b66c62659c5764e15",
+    "slide-03.png": "017a3bafd91270c59b0f2c85b29ef093e7ede4e7ae237979d566cf9b832b905b",
+    "slide-04.png": "adf6a8acc88d4def0b1cd4c2020e12b38b8977e36337b1cc47b509e9a7ff5bb5",
+    "strip-01.png": "43886daa109ae59c382adec06f932448dbc0150a4ed986e317375729a83e5e7a",
+    "strip-02.png": "6cbb4e4d95a9a0adf027dd654f7579d3123728274441116c6dff396fc0391841",
+    "strip-03.png": "02de113a7ee2f622be2c2ce70e0b4fb586db360ab6a5f63330d8f6706c4009db",
+    "strip-04.png": "71c7d463945c8861100795beb0f1ccddff8ae7e312157f96d46731b16506bf4f"
+  },
+  "total_temuan": 0
+}

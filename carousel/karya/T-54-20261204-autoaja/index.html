@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL T-54 autoaja 4/12/2026 (4 gambar MANDIRI, bukan carousel): "rapikan yang sudah ada".
+Keempat gambar membahas bahan yang sebenarnya sudah dimiliki toko UMKM (caption, pertanyaan pembeli, konten lama,
+followers) lalu menunjukkan cara memakainya dengan benar. Ikon garis putih di atas navy; emas hanya menandai inti:
+masalahnya (G1, G4) atau solusinya (G2, G3). Isi tetap sama di ilustrasi, yang berubah cara menatanya (bukan membuang yang lama).
+Kerangka seri T-52: pelat logo asli 320x96 radius 24 (horizontal-trans-crop-logo.png, logo 268 px), wordmark teks[0]
+sebagai span transparan di atas pelat, isi redup #C9CBEF, garis emas 140x8 elemen tetap. Tanpa nomor slide, tanpa "geser",
+tanpa maskot, tanpa foto/fal/gambar AI, tanpa jaringan. Ilustrasi tanpa huruf/angka.
+Teks persis hasil/naskah-T-54-20261204-autoaja-final.json (SHA256 cf868abca148503fc3aebe5fdabcccb3da346a9739b94f565e031fbc35e7cd56,
+lolos Satpam putaran 2), tidak diubah.
+Font Liberation Sans lokal. Tingkat: 112 (judul G3) / 96 (judul G1, G2, G4) / 48 (isi, penutup) / 36 (wordmark transparan);
+28 hanya label sumber G3 (data-kecil).
+Peta (tipe | jangkar | komposisi | motif):
+1 kesalahan | "Caption kamu satu paragraf rapat tanpa enter?" 96, emas "tanpa enter?" (masalah) | judul, isi, ilustrasi di bawah isi, penutup berbilah | dua kartu caption dengan garis yang sama: blok rapat -> panah -> tiga kelompok berjeda dengan tanda enter emas
+2 tips      | "Bingung bikin konten? Pembeli udah kasih pertanyaannya." 96, emas "kasih pertanyaannya." (solusi) | gelembung tanya di kanan atas samping judul, dua kolom isi | buku catatan | gelembung chat/komentar bertanda tanya + buku catatan bergaris dengan titik emas (motif sistem)
+3 definisi  | "Konten evergreen itu apa, sih?" 112, emas "evergreen" | pita ilustrasi di atas, judul rendah, kotak pertanyaan, label sumber | empat lembar kalender dengan cemara emas yang sama persis di tiap lembar, garis waktu
+4 mitos     | "“Followers banyak, jualan pasti laris”" 96, kutip emas gantung | judul atas, kerumunan, isi, panel emas | kerumunan kepala redup, hanya tiga orang emas membawa tas belanja
+Penutup: bilah emas = 1; kotak navy2 = 2 dan 3; panel emas = 4. Motif lain masing-masing satu gambar.
+Gerak: tidak ada; hasil diam, tidak mengaku lolos aspek gerak.
+-->
+<style>
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; }
+.pelat { position:absolute; left:72px; top:72px; width:320px; height:96px; border-radius:24px; background:#FFFFFF; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.pelat img { width:268px; height:auto; display:block; clip-path:inset(0 0 1px 0); }
+.sr { position:absolute; left:96px; top:102px; font-size:36px; line-height:36px; font-weight:700; opacity:0; white-space:nowrap; }
+h1 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; text-wrap:wrap; flex:none; }
+h1.besar { font-size:112px; letter-spacing:-4px; }
+h1.gantung { text-indent:-40px; }
+section.slide .geser { margin-left:40px; }
+h1 b { color:var(--emas); }
+.atas { margin-top:136px; }
+.garis { width:140px; height:8px; background:var(--emas); margin:32px 0; flex:none; }
+.isi { font-size:48px; line-height:1.3; margin:0; color:var(--redup); text-wrap:pretty; flex:none; }
+.isi b { color:var(--putih); }
+.tutup { font-size:48px; line-height:1.2; margin:0; font-weight:700; text-wrap:balance; flex:none; }
+.bilah { border-left:8px solid var(--emas); padding-left:32px; color:var(--putih); }
+.panel { background:var(--emas); border-radius:24px; padding:36px 40px; flex:none; }
+.panel p { color:var(--navy); }
+.kotak { background:var(--navy2); border-radius:24px; padding:36px 40px; flex:none; }
+.spasi { flex:1; }
+.abs { position:absolute; display:block; }
+.src { font-size:28px; line-height:36px; margin:20px 0 0; padding:0; color:var(--redup); white-space:nowrap; flex:none; }
+svg { display:block; }
+.w { fill:none; stroke:#FFFFFF; stroke-linecap:round; stroke-linejoin:round; }
+.e { fill:none; stroke:#E8A33D; stroke-linecap:round; stroke-linejoin:round; }
+.r { fill:none; stroke:#C9CBEF; stroke-linecap:round; stroke-linejoin:round; }
+</style>
+</head>
+<body>
+
+<!-- ============ GAMBAR 1: KESALAHAN (judul, isi, banding kartu caption rapat -> berjeda, penutup berbilah) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas">Caption kamu satu<br>paragraf rapat<br><b>tanpa enter?</b></h1>
+  <div class="garis"></div>
+  <p class="isi">Caption panjang masih enak dibaca kalau ada jeda baris. Satu blok rapat tanpa enter biasanya bikin orang males baca. Coba pisah tiap ide: produk, stok, lalu cara pesan.</p>
+  <div class="spasi"></div>
+  <svg width="936" height="230" viewBox="0 0 936 230" aria-hidden="true" style="flex:none">
+    <!-- kartu kiri: tujuh baris yang sama, rapat jadi satu blok -->
+    <rect x="3" y="3" width="394" height="224" rx="22" fill="#2B2C8C" stroke="#C9CBEF" stroke-width="6"/>
+    <path class="r" d="M32 52 H360 M32 72 H352 M32 92 H300 M32 112 H344 M32 132 H364 M32 152 H330 M32 172 H250" stroke-width="10"/>
+    <!-- panah: ditata ulang -->
+    <path class="w" d="M428 115 H502 M478 91 L504 115 L478 139" stroke-width="10"/>
+    <!-- kartu kanan: tujuh baris yang sama, dipisah tiga ide dengan enter -->
+    <rect x="539" y="3" width="394" height="224" rx="22" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="6"/>
+    <path class="w" d="M568 32 H896 M568 52 H600" stroke-width="10"/>
+    <path class="w" d="M568 92 H880 M568 112 H846 M568 132 H836" stroke-width="10"/>
+    <path class="w" d="M568 172 H898 M568 192 H786" stroke-width="10"/>
+    <!-- tanda enter emas di ujung tiap ide -->
+    <path class="e" d="M656 38 V52 H624 M634 44 L624 52 L634 60" stroke-width="7"/>
+    <path class="e" d="M892 118 V132 H860 M870 124 L860 132 L870 140" stroke-width="7"/>
+  </svg>
+  <div class="spasi"></div>
+  <p class="tutup bilah">Buka caption terakhirmu, lalu tambah enter tiap ganti ide.</p>
+</section>
+
+<!-- ============ GAMBAR 2: TIPS (judul 4 baris + gelembung tanya kanan atas, dua kolom isi | buku catatan, kotak pertanyaan) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <svg class="abs" style="left:708px; top:196px" width="300" height="290" viewBox="0 0 300 290" aria-hidden="true">
+    <!-- gelembung chat (ekor kiri) -->
+    <path d="M30 6 H194 A26 26 0 0 1 220 32 V100 A26 26 0 0 1 194 126 H72 L34 156 L44 126 H30 A26 26 0 0 1 4 100 V32 A26 26 0 0 1 30 6 Z" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+    <path class="w" d="M96 50 C96 26 136 26 136 50 C136 68 116 66 116 86" stroke-width="10"/>
+    <circle cx="116" cy="106" r="7" fill="#FFFFFF"/>
+    <!-- gelembung komentar (ekor kanan) -->
+    <path d="M106 150 H270 A26 26 0 0 1 296 176 V244 A26 26 0 0 1 270 270 H256 L266 286 L226 270 H106 A26 26 0 0 1 80 244 V176 A26 26 0 0 1 106 150 Z" fill="#14155E" stroke="#C9CBEF" stroke-width="6" stroke-linejoin="round"/>
+    <path class="r" d="M168 194 C168 170 208 170 208 194 C208 212 188 210 188 230" stroke-width="10"/>
+    <circle cx="188" cy="250" r="7" fill="#C9CBEF"/>
+  </svg>
+  <h1 class="atas">Bingung<br>bikin konten?<br>Pembeli udah<br><b>kasih pertanyaannya.</b></h1>
+  <div class="garis"></div>
+  <div style="display:flex; gap:56px; align-items:flex-start; flex:none">
+    <p class="isi" style="flex:1">Tiap ada chat atau komentar yang nanya, salin pertanyaannya ke satu catatan di HP. <span style="white-space:nowrap">Lama-lama</span> catatan itu jadi daftar bahan konten.</p>
+    <svg width="320" height="370" viewBox="0 0 320 370" aria-hidden="true" style="flex:none">
+      <!-- buku catatan: tiap baris satu pertanyaan, titik emas -->
+      <rect x="4" y="18" width="312" height="348" rx="26" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7"/>
+      <g fill="#14155E" stroke="#FFFFFF" stroke-width="6">
+        <rect x="62" y="2" width="16" height="40" rx="8"/>
+        <rect x="126" y="2" width="16" height="40" rx="8"/>
+        <rect x="190" y="2" width="16" height="40" rx="8"/>
+        <rect x="254" y="2" width="16" height="40" rx="8"/>
+      </g>
+      <g fill="#E8A33D">
+        <circle cx="50" cy="98" r="11"/>
+        <circle cx="50" cy="150" r="11"/>
+        <circle cx="50" cy="202" r="11"/>
+        <circle cx="50" cy="254" r="11"/>
+        <circle cx="50" cy="306" r="11"/>
+      </g>
+      <path class="r" d="M80 98 H270 M80 150 H240 M80 202 H276 M80 254 H226 M80 306 H258" stroke-width="10"/>
+    </svg>
+  </div>
+  <div class="spasi"></div>
+  <div class="kotak"><p class="tutup">Hari ini, pertanyaan apa yang paling sering masuk ke chat tokomu?</p></div>
+</section>
+
+<!-- ============ GAMBAR 3: DEFINISI (pita kalender di atas, judul 112 rendah, isi, kotak pertanyaan, label sumber) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <svg class="abs" style="left:72px; top:204px" width="936" height="200" viewBox="0 0 936 200" aria-hidden="true">
+    <defs>
+      <g id="lembar">
+        <rect x="3" y="14" width="186" height="160" rx="18" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="6"/>
+        <path class="w" d="M3 50 H189" stroke-width="6"/>
+        <path class="w" d="M52 2 V28 M140 2 V28" stroke-width="8"/>
+        <path d="M96 62 L126 98 H112 L138 132 H54 L80 98 H66 Z" fill="#E8A33D" stroke="#E8A33D" stroke-width="4" stroke-linejoin="round"/>
+        <rect x="89" y="132" width="14" height="22" rx="3" fill="#FFFFFF"/>
+      </g>
+      <marker id="ujung3" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="30" markerHeight="30" markerUnits="userSpaceOnUse" orient="auto">
+        <path d="M0 0 L10 5 L0 10 Z" fill="#C9CBEF"/>
+      </marker>
+    </defs>
+    <use href="#lembar" x="0" y="0"/>
+    <use href="#lembar" x="248" y="0"/>
+    <use href="#lembar" x="496" y="0"/>
+    <use href="#lembar" x="744" y="0"/>
+    <!-- garis waktu -->
+    <path class="r" d="M4 192 H908" stroke-width="6" marker-end="url(#ujung3)"/>
+  </svg>
+  <div class="spasi"></div>
+  <h1 class="besar">Konten <b>evergreen</b><br>itu apa, sih?</h1>
+  <div class="garis" style="margin:28px 0"></div>
+  <p class="isi">Evergreen artinya konten yang gak terikat waktu atau berita terbaru. Isinya masih nyambung walau dibaca lain waktu, misalnya cara merawat produk atau cara pesan.</p>
+  <div class="kotak" style="margin-top:32px; padding:28px 40px"><p class="tutup">Konten apa di tokomu yang masih berguna sampai tahun depan?</p></div>
+  <p class="src" data-sumber data-kecil>Sumber: Wikipedia, Evergreen (media)</p>
+</section>
+
+<!-- ============ GAMBAR 4: MITOS (judul kutip gantung atas, kerumunan dengan tiga pembeli emas, isi, panel emas) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas gantung geser"><b>“</b>Followers banyak,<br>jualan pasti laris<b>”</b></h1>
+  <div class="garis"></div>
+  <svg width="936" height="232" viewBox="0 0 936 232" aria-hidden="true" style="flex:none">
+    <defs>
+      <g id="orang">
+        <circle cx="0" cy="-22" r="15" fill="none" stroke="#C9CBEF" stroke-width="5"/>
+        <path d="M-26 28 V20 A26 22 0 0 1 26 20 V28" fill="none" stroke="#C9CBEF" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <g id="beli">
+        <circle cx="0" cy="-22" r="16" fill="#E8A33D"/>
+        <path d="M-27 30 V20 A27 23 0 0 1 27 20 V30 Z" fill="#E8A33D"/>
+        <path d="M18 14 C18 2 36 2 36 14" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+        <path d="M8 12 H46 L42 38 H12 Z" fill="#FFFFFF" stroke="#14155E" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M18 18 C18 26 36 26 36 18" fill="none" stroke="#14155E" stroke-width="3" stroke-linecap="round"/>
+      </g>
+    </defs>
+    <g>
+      <use href="#orang" x="36" y="44"/><use href="#orang" x="108" y="44"/><use href="#orang" x="180" y="44"/><use href="#orang" x="252" y="44"/><use href="#orang" x="324" y="44"/><use href="#orang" x="396" y="44"/><use href="#orang" x="468" y="44"/><use href="#orang" x="540" y="44"/><use href="#orang" x="612" y="44"/><use href="#beli" x="684" y="44"/><use href="#orang" x="756" y="44"/><use href="#orang" x="828" y="44"/><use href="#orang" x="900" y="44"/>
+      <use href="#orang" x="36" y="120"/><use href="#orang" x="108" y="120"/><use href="#orang" x="180" y="120"/><use href="#beli" x="252" y="120"/><use href="#orang" x="324" y="120"/><use href="#orang" x="396" y="120"/><use href="#orang" x="468" y="120"/><use href="#orang" x="540" y="120"/><use href="#orang" x="612" y="120"/><use href="#orang" x="684" y="120"/><use href="#orang" x="756" y="120"/><use href="#orang" x="828" y="120"/><use href="#orang" x="900" y="120"/>
+      <use href="#orang" x="36" y="196"/><use href="#orang" x="108" y="196"/><use href="#orang" x="180" y="196"/><use href="#orang" x="252" y="196"/><use href="#orang" x="324" y="196"/><use href="#orang" x="396" y="196"/><use href="#orang" x="468" y="196"/><use href="#orang" x="540" y="196"/><use href="#orang" x="612" y="196"/><use href="#orang" x="684" y="196"/><use href="#orang" x="756" y="196"/><use href="#beli" x="828" y="196"/><use href="#orang" x="900" y="196"/>
+    </g>
+  </svg>
+  <div class="spasi"></div>
+  <p class="isi"><b>Gak pasti.</b> Followers itu orang yang mengikuti akunmu, dan gak semuanya datang buat beli. Pembeli tetap perlu tahu barangnya apa dan cara pesannya gimana.</p>
+  <div class="spasi"></div>
+  <div class="panel"><p class="tutup">Pembeli pertamamu dulu datang dari mana, followers atau kenalan?</p></div>
+</section>
+
+</body>
+</html>

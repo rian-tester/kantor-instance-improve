@@ -1,0 +1,140 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 37,
+      "teks_render": "autoaja.agency\n“Konten harus viral\nbiar jualan jalan”\n\nViral itu susah ditebak kapan datangnya, jadi anggap aja bonus. Yang bisa kamu rencanakan itu konten rutin, misalnya foto barang yang baru masuk.\n\nKonten rutin apa yang cocok buat tokomu?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": [
+        {
+          "jenis": "luar_area_aman",
+          "teks": "“",
+          "nilai": "kiri 32 atas 202 kanan 1003 bawah 1041 px"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "kata": 47,
+      "teks_render": "autoaja.agency\nPembeli tertarik,\ntapi gak tau\ncara pesan\n\nTulis cara pesan di tiap postingan, misalnya “Pesan lewat WA, link di bio”. Dengan link wa.me (link chat WhatsApp), pembeli bisa mulai chat tanpa nyimpen nomormu dulu.\n\nPostingan terakhirmu udah nyebut cara pesan?\n\nSumber: WhatsApp Help, Click to chat",
+      "sumber": [
+        {
+          "teks": "Sumber: WhatsApp Help, Click to chat",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 36,
+      "teks_render": "autoaja.agency\nMau pajang chat\npujian pembeli?\nUdah minta izin?\n\nTanya pembelinya dulu, boleh diposting atau gak. Kalau dia belum mau kelihatan, tutup nama dan nomornya di gambar.\n\nMinggu ini, coba minta izin ke satu pembeli langgananmu.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 36,
+      "teks_render": "autoaja.agency\nPembeli paling\nsering pesan\nlewat mana?\n\nCoba ingat pesanan yang masuk minggu ini.\n\nLewat DM (pesan langsung) Instagram, WhatsApp, atau kolom komentar?\n\nJawab di komentar, ya. Kalau jawabannya WhatsApp, link chat-nya udah ada di bio?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": [
+        {
+          "jenis": "luar_area_aman",
+          "teks": "Jawab di komentar, ya. Kalau jawabannya ",
+          "nilai": "kiri 112 atas 1226 kanan 302 bawah -44 px"
+        },
+        {
+          "jenis": "kepotong",
+          "teks": "Jawab di komentar, ya. Kalau jawabannya ",
+          "nilai": "keluar dari <section.slide>"
+        }
+      ]
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "3a2699f8b8ad9f7151a9c4f2a8042bf9f2b56e424f541e94e47a8d7b7ad3aefb",
+    "hp-01.png": "d7bb4db3b88ab7c72c36121724361dd9fea4721c1fe6d21b85adc08f9bbf18ce",
+    "hp-02.png": "cf2a056863f0fcec93250cfef30e4f251ad8c3bd355d03652b41d4a66aa03b81",
+    "hp-03.png": "aa260b33db6e9233ca872b481d01d03e9ac15ada38b95cb13b22442c09108588",
+    "hp-04.png": "a29716c37ee936e51ad90c61da48e0f942f76759c98e2f011e82384c0a26d242",
+    "kontak.png": "00d3020017e1c1d9d32896f96cc8dc2ba64659cd1e9336d29dd57f4fd7a86da3",
+    "slide-01.png": "dab95ca746726061b8a151797095cbfc59116d01d30c9d752a48d83eb34d5bf2",
+    "slide-02.png": "ae1fda5a68ac44f4976ef1620fc97cbd19e35090f921dbf068f7c5b6a7b79c5d",
+    "slide-03.png": "8e6f179d8873dfe4f8204fd422fb7b19a7bdd5466ba6c9e8f00791d28321e2ff",
+    "slide-04.png": "ff2a78d41a6efd24cf28d54d100fb6c5dd56323e355e963e3eec3d5db14b0e42",
+    "strip-01.png": "4a1d09c0f5cffc8dfe2cfe913b9c554ef2888bcdca6b2f5889bfbdd1ab2a2db9",
+    "strip-02.png": "975ec417e0996bd975c32f9ba5e9e3048ce384c78932f0f9a56f2c39a5e3ed86",
+    "strip-03.png": "80df46cdd6e5ed09b76e4ef7d160586707ac77437353ed9c659abe25b9c4d5e3",
+    "strip-04.png": "f5a03d906b5b466ca81317b3f05b0c9ab521b222d5050f5ff60d6eebc0fa1d42"
+  },
+  "total_temuan": 3
+}

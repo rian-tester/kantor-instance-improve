@@ -1,0 +1,123 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 40,
+      "teks_render": "autoaja.agency\nAkun profesional Instagram itu apa?\n\nAkun profesional itu jenis akun Instagram buat bisnis atau kreator. Di dalamnya ada alat tambahan, misalnya dasbor profesional untuk memantau akun.\n\nAkun tokomu udah profesional, atau masih akun pribadi?\n\nSumber: Meta for Business, Instagram",
+      "sumber": [
+        {
+          "teks": "Sumber: Meta for Business, Instagram",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 34,
+      "teks_render": "autoaja.agency\nKomentar\nkritik langsung\nkamu hapus?\n\nOrang lain yang baca bisa mengira tokomu menutupi sesuatu. Kalau kritiknya sopan, coba balas dengan tenang lalu ajak lanjut lewat chat.\n\nBiasanya kamu balas kritik pakai kalimat apa?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 31,
+      "teks_render": "autoaja.agency\nPembeli masih nanya\n“belakangnya\nkayak gimana?”\n\nCoba foto produk dari depan, samping, dan belakang. Pembeli bisa lihat bentuk dan ukurannya tanpa harus nanya dulu.\n\nMulai dari produk terlaris di tokomu.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 35,
+      "teks_render": "autoaja.agency\n“Hashtag\nmakin banyak,\nmakin bagus”\n\nMenurut kami, gak juga. Beberapa hashtag (tagar) yang memang nyambung sama produkmu lebih masuk akal daripada banyak tagar asal tempel.\n\nCoba cek postingan terakhirmu: tagar mana yang beneran nyambung?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "be08adcfee9d9dde44e5e1db3c7e1b93ea5c87221e6c40ba5b2129128e3a4c70",
+    "hp-01.png": "a2a1bb158a1df94f8a938d5d00fdf8a8514cd828a2bdb0107e2e98d10a1a1303",
+    "hp-02.png": "85cb69ff2220ef167bf1de62f2df36d892e2015b441f99dc1dd9bd2d336ce6ff",
+    "hp-03.png": "c0b65d12f8b35aa7700f5dfbbc5aa653c8ed5de56730d9358c2a33127436fbbf",
+    "hp-04.png": "b15fdb2e75c7efbd98ce97d50e171f7a096f238a34afab36e156323f18031914",
+    "kontak.png": "48a3cb7ddb132b5a5e431707b8b0dbd001caeb1cac95b84a206c9d1604d9367d",
+    "slide-01.png": "acfd7a056a5acfb9a59cc79eb993b94fdd2a06ed9a710c98cd9cd7082fac3759",
+    "slide-02.png": "50464f2d5832c860e38b6425b5f45ce8fcd76a6af27c09d66ce601a6d10536de",
+    "slide-03.png": "f11495d3cbc707d41f86ef1d6b69b12655d511f0cb91cf77aad1bf157f40d2e0",
+    "slide-04.png": "cca2b73e2144833d3ab41ffd2dc5d764f219dbdfc00d2048645d75c8a5ce3e4f",
+    "strip-01.png": "f5a6bba99c63beef8b677ccc372a6c8c360df621a42d15e312baff855ed5e924",
+    "strip-02.png": "83f46804ec8ef408093bbc2048e3893e8e47f3b269444f0e0bd8f2207d25dc57",
+    "strip-03.png": "4605e7d49cbf576662968cedc10de42e30f34c0be96b84b80199e650b640d76b",
+    "strip-04.png": "8d757bee9acc6b7e80549593ced4df3839622d19abda24f56ecd8625490738a0"
+  },
+  "total_temuan": 0
+}

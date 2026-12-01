@@ -23,6 +23,7 @@ Dugaan penyebab (belum diuji, jangan dianggap pasti): janji hasil yang konkret d
 5. Langkah/angka bersumber asli (README/sumber resmi). Biaya/syarat ditulis jujur. Istilah dijelaskan sekali.
 6. Kredit/lisensi aset pihak lain tampil sesuai lisensinya.
 7. Penutup ajakan "Follow atau repost postingan ini biar yang lain tau juga!"
+   - Pengecualian (owner 30/11, T-51): reels yang punya PDF pendamping boleh pakai penutup CTA komen, mis. "Mau PDF cara jalaninnya? Komen mau atau bagi, nanti masuk DM. Follow biar gak ketinggalan!". Janji DM hanya boleh tayang kalau jalur kirimnya sudah jalan (lihat T-48, T-50), kalau belum, kabari owner dulu.
 8. Video tanpa fal. Suara fal boleh (cek harga dan batas harian).
 9. Cek akhir: cek-hasil (durasi, beku, loudness), Pemeriksa video terpisah, dan lembar kontak 360 px.
 

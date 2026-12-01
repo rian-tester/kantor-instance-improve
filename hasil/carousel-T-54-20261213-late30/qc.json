@@ -1,0 +1,128 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 42,
+      "teks_render": "late30_studio\n\nBesok buka scene,\nlupa lagi ngapain?\n\nSebelum tutup laptop, cek:\n\nHapus objek uji yang gak kepakai\nCek lagi objek yang disembunyikan\nKumpulin semua lampu dan kamera di satu grup\nTulis catatan: besok lanjut dari mana\n\nMana yang paling sering kamu lewatin?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 35,
+      "teks_render": "late30_studio\n\nGame indie\nfavoritmu\ntahun ini apa?\n\nGame indie itu game buatan perorangan atau tim kecil, biasanya tanpa dukungan penerbit besar.\n\nSebut judulnya, plus satu hal yang bikin kamu betah main.\n\nSumber: Wikipedia, Indie game",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Indie game",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 41,
+      "teks_render": "late30_studio\n\nKubusmu gak jatuh\nwaktu di-Play?\n\nDi Unity, Rigidbody itu komponen yang bikin gerak objek dihitung oleh fisika. Gravitasinya udah nyala dari awal.\n\nCoba pasang Rigidbody di satu kubus, tekan Play, lalu lihat kubusnya jatuh atau gak.\n\nSumber: Unity Manual, Rigidbody",
+      "sumber": [
+        {
+          "teks": "Sumber: Unity Manual, Rigidbody",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 34,
+      "teks_render": "late30_studio\n\nProgres sebulan\nrasanya gak ada\napa-apanya?\n\nCoba rekam GIF pendek tiap minggu dari sudut kamera yang sama. Pas dijejerin, perubahan kecil jadi kelihatan.\n\nMinggu ini, bagian game mana yang mau kamu rekam duluan?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "a96246b1477f6d622c74d760daee5cdf1af2aaf393f66282fcd8e393cb2eefff",
+    "hp-01.png": "6ad8b5bd739ad57b066a60bc18be3b90243f963086c05ef9b279c063080cc16b",
+    "hp-02.png": "d67d422e05458fd8a3bae967167d1bef930bdaa4c37e392cd416930412f83377",
+    "hp-03.png": "c087ed2b7ab42e3e53e5627609f599161a24991b6ea4ba1560748fabf5265a53",
+    "hp-04.png": "ec6e0a83bb743618890906b9c57b76610df7e9d23a3d1d4de86779c5f8973748",
+    "kontak.png": "99b5895cf6e1240082a67c17e1871fa3b1ee6e316b42dea1e73d98e071e75470",
+    "slide-01.png": "660e4019905afe2c7d6b7b7b8414f8b43a7c9a496b12ba9494e0699b9d0ca6a0",
+    "slide-02.png": "d1bada40cc73ee111501374dc6d50cf1054f87c7a4edb180367216a5002c23c7",
+    "slide-03.png": "f1ec7b223a3cbbff373fb4aa1bc36c74cf47bff59dcd0ce6bb60ed9927e63ea8",
+    "slide-04.png": "2a2756fb0f224ba8a7a5679558afd0125f9997e2f1409265a2136dabcdaf4b8b",
+    "strip-01.png": "702a0b448f44e94a6791bb7e032124dad19a7dd4cf7d6b8306b7e5abf9471ad1",
+    "strip-02.png": "4031f74f5ef21dbb9e3f13205459e651349340f293fdc1a22eb72d040b5f1d39",
+    "strip-03.png": "67f34bc6d801af182923c54923ffeeebd424149fcd21e0f5d5d068c7aebba185",
+    "strip-04.png": "1fb5aafcdec5be76bab18048a1cf13788b96d4a87466b090b04382b3c2baf215"
+  },
+  "total_temuan": 0
+}

@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL T-54 autoaja 8/12/2026 (4 gambar MANDIRI, bukan carousel): "catatan rutin akun toko".
+Hari ini tiap gambar satu alat bantu kecil buat ngurus akun toko: cara baca angka (reach vs impresi), pola caption di catatan HP,
+jadwal buka yang tetap, dan cek akhir bulan. Ikon garis putih di atas navy; emas hanya menandai inti (masalah di judul atau
+solusi di ilustrasi), bukan hiasan.
+Tiap gambar berdiri sendiri: pelat logo asli (horizontal-trans-crop-logo.png, pelat 320x96 radius 24, logo 268) kiri atas,
+wordmark teks[0] sebagai span transparan di atas pelat, judul jangkar 96, isi redup #C9CBEF, penutup. Tanpa nomor, tanpa "geser",
+tanpa maskot, tanpa foto/fal/gambar AI, tanpa jaringan, tanpa logo pihak lain, tanpa teks di dalam ilustrasi.
+Teks persis hasil/naskah-T-54-20261208-autoaja-final.json (SHA256 39c6c684e990c7cb2ca97007ebee1c462535f430ef0a7cfd3413bb90504ea4a5, Satpam putaran 2).
+Font Liberation Sans lokal (satu keluarga). Skala: 96 (judul) / 48 (isi, penutup, butir daftar) / 36 (wordmark transparan) /
+28 (label sumber gambar 1, data-kecil).
+Palet sistem (perkiraan): navy #14155E, navy2 #2B2C8C, emas #E8A33D, putih, redup #C9CBEF.
+Peta (tipe | jangkar | motif | komposisi):
+1 definisi  | "Reach dan impresi, bedanya apa?" 96, emas "Reach" dan "impresi," | kotak navy2 berisi diagram SATU orang (putih) -> TIGA kartu postingan (tepi emas) di kiri, kalimat contoh di kanan: "satu orang"/"satu reach" putih tebal = orangnya, "tiga kali"/"tiga impresi" emas tebal = tiga kartu | judul atas, isi definisi lebar, kotak diagram+contoh, penutup berbilah, label sumber di kaki
+2 tips      | "Tiap posting, / bingung nulis / caption dari nol?" 96, emas "dari nol?" | HP berisi catatan pola tiga baris: ikon produk, kaca pembesar (detail), gelembung chat (cara pesan) bertepi emas + garis isian putus-putus; ikon salin di kaki | judul atas, dua kolom HP kiri | isi kanan, kotak navy2 penutup
+3 analogi   | "Akunmu kayak toko / yang bukanya / gak tentu?" 96, emas "gak tentu?" | pita lebar atas: toko dengan papan jam (kiri) disambung ke deret tujuh hari, hari yang sama tiap minggu terisi emas dengan jarum jam yang sama | ilustrasi atas, judul rendah-kiri, isi lebar, panel emas
+4 checklist | "Sosmed tokomu / dicek tiap / akhir bulan?" 96, emas "tiap akhir bulan?" | lembar kalender kanan atas sejajar pelat, kotak tanggal terakhir dilingkari emas; daftar empat butir dengan ikon garis (simpan, chat, gelembung kosong putus-putus, pensil) | judul tiga baris, daftar bergaris pemisah, penutup berbilah
+Motif (maks 2 gambar): kotak navy2 = 1 (diagram) dan 2 (penutup); bilah emas = 1 dan 4; panel emas = 3; kartu postingan = 1;
+HP/catatan = 2; gelembung chat = 2 dan 4; kalender/hari = 3 (deret hari) dan 4 (lembar bulan); toko = 3. Garis emas 140x8 = elemen tetap.
+Gerak: tidak ada; hasil diam, tidak mengaku lolos aspek gerak.
+-->
+<style>
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; }
+.pelat { position:absolute; left:72px; top:72px; width:320px; height:96px; border-radius:24px; background:#FFFFFF; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.pelat img { width:268px; height:auto; display:block; clip-path:inset(0 0 1px 0); }
+.sr { position:absolute; left:96px; top:102px; font-size:36px; line-height:36px; font-weight:700; opacity:0; white-space:nowrap; }
+h1 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; text-wrap:balance; flex:none; }
+h1 b { color:var(--emas); }
+.atas { margin-top:136px; }
+.garis { width:140px; height:8px; background:var(--emas); margin:36px 0; flex:none; }
+.isi { font-size:48px; line-height:1.3; margin:0; color:var(--redup); text-wrap:pretty; flex:none; }
+.isi .p { color:var(--putih); font-weight:700; white-space:nowrap; }
+.isi .em { color:var(--emas); font-weight:700; white-space:nowrap; }
+.nw { white-space:nowrap; }
+.tutup { font-size:48px; line-height:1.2; margin:0; font-weight:700; text-wrap:balance; flex:none; }
+.bilah { border-left:8px solid var(--emas); padding-left:32px; color:var(--putih); }
+.panel { background:var(--emas); border-radius:24px; padding:36px 40px; flex:none; }
+.panel p { color:var(--navy); }
+.kotak { background:var(--navy2); border-radius:24px; padding:36px 40px; flex:none; }
+.spasi { flex:1; }
+.daftar { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; flex:none; }
+.daftar li { display:flex; align-items:center; gap:32px; font-size:48px; line-height:1.2; color:var(--putih); padding:14px 0; border-top:3px solid var(--navy2); }
+.daftar li span { text-wrap:balance; }
+.daftar li:first-child { border-top:none; padding-top:0; }
+.src { font-size:28px; line-height:36px; margin:20px 0 0; padding:0; color:var(--redup); white-space:nowrap; flex:none; }
+svg { display:block; }
+.w { fill:none; stroke:#FFFFFF; stroke-linecap:round; stroke-linejoin:round; }
+.e { fill:none; stroke:#E8A33D; stroke-linecap:round; stroke-linejoin:round; }
+.r { fill:none; stroke:#C9CBEF; stroke-linecap:round; stroke-linejoin:round; }
+</style>
+</head>
+<body>
+
+<!-- ============ GAMBAR 1: DEFINISI (judul atas, isi lebar, kotak diagram satu orang -> tiga tampil + kalimat contoh, penutup berbilah, sumber) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas" style="text-wrap:wrap"><b>Reach</b> dan <b>impresi,</b><br>bedanya apa?</h1>
+  <div class="garis"></div>
+  <div class="isi">
+    <span>Reach (jangkauan) itu jumlah orang yang lihat postinganmu. Impresi itu berapa kali postinganmu tampil.</span>
+    <div class="kotak" style="display:flex; align-items:center; gap:36px; margin-top:36px">
+      <svg width="300" height="252" viewBox="0 0 300 252" aria-hidden="true" style="flex:none">
+        <!-- SATU orang (putih) -->
+        <circle cx="62" cy="92" r="34" fill="#14155E" stroke="#FFFFFF" stroke-width="7"/>
+        <path d="M10 196 Q10 140 62 140 Q114 140 114 196 Z" fill="#14155E" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round"/>
+        <!-- pandangan ke tiga tampilan -->
+        <path class="r" d="M106 92 L180 44 M106 92 L180 128 M106 92 L180 212" stroke-width="5" stroke-dasharray="2 12"/>
+        <!-- TIGA kali tampil: tiga kartu postingan yang sama, tepi emas -->
+        <g fill="#14155E" stroke="#E8A33D" stroke-width="6">
+          <rect x="184" y="8" width="108" height="72" rx="12"/>
+          <rect x="184" y="92" width="108" height="72" rx="12"/>
+          <rect x="184" y="176" width="108" height="72" rx="12"/>
+        </g>
+        <path class="w" d="M202 64 L224 38 L238 54 L248 44 L274 64 M202 148 L224 122 L238 138 L248 128 L274 148 M202 232 L224 206 L238 222 L248 212 L274 232" stroke-width="5"/>
+      </svg>
+      <p class="isi" style="flex:1">Kalau <span class="p">satu orang</span> lihat <span class="em">tiga kali,</span> hitungannya <span class="p">satu reach</span> dan <span class="em">tiga impresi.</span></p>
+    </div>
+  </div>
+  <div class="spasi"></div>
+  <p class="tutup bilah">Kamu biasanya lebih sering ngecek reach atau impresi?</p>
+  <p class="src" data-sumber data-kecil>Sumber: Wikipedia, Reach (advertising)</p>
+</section>
+
+<!-- ============ GAMBAR 2: TIPS (judul tiga baris atas, HP berisi pola caption kiri | isi kanan, kotak navy2 penutup) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas" style="text-wrap:wrap">Tiap posting,<br>bingung nulis<br>caption <b>dari nol?</b></h1>
+  <div class="garis"></div>
+  <div style="display:flex; gap:48px; align-items:flex-start; flex:none">
+    <svg width="320" height="440" viewBox="0 0 320 440" aria-hidden="true" style="flex:none">
+      <!-- HP: catatan -->
+      <rect x="4" y="4" width="312" height="432" rx="40" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7"/>
+      <path class="w" d="M128 30 H192" stroke-width="8"/>
+      <!-- baris 1: pembuka soal produk (kotak produk) -->
+      <circle cx="68" cy="110" r="34" fill="#14155E" stroke="#E8A33D" stroke-width="6"/>
+      <path class="w" d="M50 100 L68 90 L86 100 V122 L68 132 L50 122 Z M50 100 L68 110 L86 100 M68 110 V132" stroke-width="4"/>
+      <path class="r" d="M122 98 H280 M122 126 H232" stroke-width="8" stroke-dasharray="14 12"/>
+      <!-- baris 2: satu detail (kaca pembesar) -->
+      <circle cx="68" cy="210" r="34" fill="#14155E" stroke="#E8A33D" stroke-width="6"/>
+      <circle cx="64" cy="206" r="13" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+      <path class="w" d="M74 216 L86 228" stroke-width="6"/>
+      <path class="r" d="M122 198 H280 M122 226 H250" stroke-width="8" stroke-dasharray="14 12"/>
+      <!-- baris 3: cara pesan (gelembung chat) -->
+      <circle cx="68" cy="310" r="34" fill="#14155E" stroke="#E8A33D" stroke-width="6"/>
+      <path d="M50 296 H86 A6 6 0 0 1 92 302 V318 A6 6 0 0 1 86 324 H62 L52 332 V324 A6 6 0 0 1 46 318 V302 A6 6 0 0 1 52 296 Z" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" transform="translate(-1 -1)"/>
+      <path class="r" d="M122 298 H280 M122 326 H216" stroke-width="8" stroke-dasharray="14 12"/>
+      <!-- salin -->
+      <rect x="236" y="368" width="40" height="44" rx="8" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+      <rect x="252" y="380" width="40" height="44" rx="8" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="5"/>
+    </svg>
+    <p class="isi" style="flex:1; align-self:center">Bikin satu pola tetap (template): <span class="p">pembuka soal produk,</span> <span class="p">satu detail,</span> lalu <span class="p">cara pesan.</span> Tiap posting tinggal ganti isinya.</p>
+  </div>
+  <div class="spasi"></div>
+  <div class="kotak"><p class="tutup" style="text-wrap:wrap">Simpan polanya di catatan HP<br>biar gampang disalin.</p></div>
+</section>
+
+<!-- ============ GAMBAR 3: ANALOGI (pita toko + deret tujuh hari di atas, judul rendah-kiri, isi lebar, panel emas) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <svg width="936" height="228" viewBox="0 0 936 228" aria-hidden="true" style="flex:none; margin-top:136px">
+    <defs>
+      <g id="jam"><circle r="22" fill="none" stroke-width="5"/><path d="M0 0 V-13 M0 0 L10 6" fill="none" stroke-width="5" stroke-linecap="round"/></g>
+    </defs>
+    <!-- toko: atap tenda, pintu, papan jam -->
+    <path d="M8 40 H232 L248 84 H-8 Z" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round" transform="translate(8 0)"/>
+    <path class="w" d="M0 84 Q16 104 32 84 Q48 104 64 84 Q80 104 96 84 Q112 104 128 84 Q144 104 160 84 Q176 104 192 84 Q208 104 224 84 Q240 104 256 84" stroke-width="6" transform="translate(0 0)"/>
+    <path class="w" d="M20 100 V222 M236 100 V222" stroke-width="7"/>
+    <rect x="126" y="128" width="76" height="94" rx="6" fill="#14155E" stroke="#FFFFFF" stroke-width="6"/>
+    <circle cx="78" cy="160" r="30" fill="#14155E" stroke="#E8A33D" stroke-width="6"/>
+    <path class="e" d="M78 160 V142 M78 160 L92 168" stroke-width="6"/>
+    <path class="w" d="M4 222 H252" stroke-width="7"/>
+    <!-- sambungan -->
+    <path class="r" d="M278 160 H318" stroke-width="5" stroke-dasharray="2 12"/>
+    <!-- deret tujuh hari: hari yang sama terisi emas, jarum sama -->
+    <!-- kalender seminggu: bingkai, kepala, cincin -->
+    <rect x="336" y="40" width="592" height="182" rx="22" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7"/>
+    <path class="w" d="M336 88 H928" stroke-width="7"/>
+    <path class="w" d="M410 22 V58 M854 22 V58" stroke-width="9"/>
+    <g fill="#14155E" stroke="#C9CBEF" stroke-width="4">
+      <rect x="352" y="104" width="72" height="102" rx="12"/>
+      <rect x="434" y="104" width="72" height="102" rx="12"/>
+      <rect x="516" y="104" width="72" height="102" rx="12"/>
+      <rect x="598" y="104" width="72" height="102" rx="12"/>
+      <rect x="680" y="104" width="72" height="102" rx="12"/>
+      <rect x="762" y="104" width="72" height="102" rx="12"/>
+      <rect x="844" y="104" width="72" height="102" rx="12"/>
+    </g>
+    <g fill="#E8A33D">
+      <rect x="434" y="104" width="72" height="102" rx="12"/>
+      <rect x="598" y="104" width="72" height="102" rx="12"/>
+      <rect x="762" y="104" width="72" height="102" rx="12"/>
+    </g>
+    <g stroke="#14155E">
+      <use href="#jam" transform="translate(470 155)"/>
+      <use href="#jam" transform="translate(634 155)"/>
+      <use href="#jam" transform="translate(798 155)"/>
+    </g>
+  </svg>
+  <div class="spasi"></div>
+  <h1 style="text-wrap:wrap">Akunmu kayak toko<br>yang bukanya<br><b>gak tentu?</b></h1>
+  <div class="garis"></div>
+  <p class="isi">Toko yang bukanya tetap gampang diingat pelanggan. Jadwal posting juga gitu: pilih hari dan jam yang sanggup kamu jaga tiap minggu.</p>
+  <div class="panel" style="margin-top:44px"><p class="tutup">Jadwal tetapmu mau di hari apa?</p></div>
+</section>
+
+<!-- ============ GAMBAR 4: CHECKLIST (lembar kalender kanan atas, judul tiga baris, daftar empat butir bergaris, penutup berbilah) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <svg style="position:absolute; left:784px; top:72px" width="224" height="197" viewBox="0 0 264 232" aria-hidden="true">
+    <!-- lembar kalender sebulan -->
+    <rect x="4" y="20" width="256" height="208" rx="22" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7"/>
+    <path class="w" d="M4 70 H260" stroke-width="7"/>
+    <path class="w" d="M64 6 V38 M200 6 V38" stroke-width="9"/>
+    <g fill="#C9CBEF">
+      <rect x="28" y="88" width="28" height="22" rx="5"/><rect x="72" y="88" width="28" height="22" rx="5"/><rect x="116" y="88" width="28" height="22" rx="5"/><rect x="160" y="88" width="28" height="22" rx="5"/><rect x="204" y="88" width="28" height="22" rx="5"/>
+      <rect x="28" y="124" width="28" height="22" rx="5"/><rect x="72" y="124" width="28" height="22" rx="5"/><rect x="116" y="124" width="28" height="22" rx="5"/><rect x="160" y="124" width="28" height="22" rx="5"/><rect x="204" y="124" width="28" height="22" rx="5"/>
+      <rect x="28" y="160" width="28" height="22" rx="5"/><rect x="72" y="160" width="28" height="22" rx="5"/><rect x="116" y="160" width="28" height="22" rx="5"/><rect x="160" y="160" width="28" height="22" rx="5"/>
+    </g>
+    <!-- tanggal terakhir dilingkari emas -->
+    <rect x="204" y="160" width="28" height="22" rx="5" fill="#E8A33D"/>
+    <circle cx="218" cy="171" r="30" fill="none" stroke="#E8A33D" stroke-width="6"/>
+  </svg>
+  <h1 style="text-wrap:wrap; margin-top:224px">Sosmed tokomu<br>dicek <b>tiap<br>akhir bulan?</b></h1>
+  <div class="garis"></div>
+  <ul class="daftar">
+    <li><svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true" style="flex:none"><path class="w" d="M16 8 H48 V58 L32 46 L16 58 Z" stroke-width="6"/></svg><span>Postingan yang paling banyak disimpan</span></li>
+    <li><svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true" style="flex:none"><path class="w" d="M10 10 H54 A6 6 0 0 1 60 16 V40 A6 6 0 0 1 54 46 H26 L12 58 V46 H10 A6 6 0 0 1 4 40 V16 A6 6 0 0 1 10 10 Z" stroke-width="6"/></svg><span>Postingan yang bikin orang chat</span></li>
+    <li><svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true" style="flex:none"><path class="r" d="M10 10 H54 A6 6 0 0 1 60 16 V40 A6 6 0 0 1 54 46 H26 L12 58 V46 H10 A6 6 0 0 1 4 40 V16 A6 6 0 0 1 10 10 Z" stroke-width="5" stroke-dasharray="6 8"/></svg><span>Postingan yang sepi respons</span></li>
+    <li><svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true" style="flex:none"><path class="w" d="M12 52 L16 38 L44 10 L54 20 L26 48 Z M38 16 L48 26" stroke-width="6"/></svg><span>Satu hal yang mau diubah bulan depan</span></li>
+  </ul>
+  <div class="spasi"></div>
+  <p class="tutup bilah">Tulis hasilnya di satu halaman, lalu bandingkan bulan depan.</p>
+</section>
+
+</body>
+</html>

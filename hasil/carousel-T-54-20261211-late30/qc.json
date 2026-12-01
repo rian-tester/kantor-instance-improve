@@ -1,0 +1,128 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 36,
+      "teks_render": "late30_studio\n\nLevel udah banyak, tapi lompatannya masih gak enak?\n\nMekanik itu aksi utama pemain, misalnya lompat atau nembak. Bikin satu mekanik sampai seru dimainkan dulu, baru tambah level dan konten.\n\nMekanik utama game kamu sekarang apa?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 48,
+      "teks_render": "late30_studio\n\nBayangan bagus, tapi lampunya gak bisa digeser?\n\nBaking lighting itu menghitung terang-gelap permukaan sebelum game jalan, lalu menyimpannya jadi gambar bernama lightmap. Bisa lebih ringan, tapi hasilnya gak berubah selama game dimainkan.\n\nLampu di scene kamu perlu gerak atau diam aja?\n\nSumber: Unity Manual, Lightmaps and baking",
+      "sumber": [
+        {
+          "teks": "Sumber: Unity Manual, Lightmaps and baking",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 44,
+      "teks_render": "late30_studio\n\nAbis update engine, proyekmu error semua?\n\nManual Unity nyaranin backup proyek dulu sebelum upgrade. Cara yang disarankan pakai version control, alat yang nyimpen riwayat perubahan file.\n\nBelum pakai version control? Salin dulu folder proyeknya ke drive lain.\n\nSumber: Unity Manual, Upgrade your project",
+      "sumber": [
+        {
+          "teks": "Sumber: Unity Manual, Upgrade your project",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 37,
+      "teks_render": "late30_studio\n\nGame pertamamu,\n2D atau 3D?\n\nMasing-masing punya PR sendiri. 2D banyak urusan gambar, 3D banyak urusan model dan kamera.\n\nKamu mau mulai dari 2D atau 3D?\n\nPilih satu, terus ceritain game apa yang mau kamu bikin.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "8669b7f39752d0d919e64562c3447a814984cc04fbbf5636e6eff22c950f614b",
+    "hp-01.png": "61efd380a8807f3b1904d7baf12724b9c3ac5a2634a9dbed0052ef28dc4535d6",
+    "hp-02.png": "4ed5a0669cfa7d4ca956b164d5f7cedfe364ad1abe4c0bd93fa8680b598594ac",
+    "hp-03.png": "d96e503c6883fd14fe7f342b3e7a791ff2c6f71e1ea270660b23ea71f3eef3a1",
+    "hp-04.png": "97d4fc128d95021fd5b3f4e111d9a5dc971db4dcd8170a6c86e46fdcf43aedf0",
+    "kontak.png": "ce1b7667de08476d41e4e5d524a5776744f5d771feca382f9f86b394ad511df2",
+    "slide-01.png": "b65361d4c5273595cd7a0365ec5486e59298b6866bb067ff5716cca33c9a119a",
+    "slide-02.png": "0490959d9e28c5abd778064b631531979b619b534fd71e3b58e0bfa665e09b30",
+    "slide-03.png": "da9a9eaeeedd20b0c44b6c6efb9a0fe0918e284de4421cced41dd7498f2c6646",
+    "slide-04.png": "edaac2473c3aaf2a3022435a66ff4ac0e25e29cddca5753fd4896acb93084351",
+    "strip-01.png": "f9cf1ad4786a8a9ff59d2f22c116effb1ffe6e02a1962594e0656e0453d50ff1",
+    "strip-02.png": "0f720dc4b23e2e7257a4e96d6418b0a9179ce0a6f0a3beb8d365f98b2fed4ddb",
+    "strip-03.png": "c89f14f5f696da27ecce29b411a583c23506ad37466beda15d5c1a3e161b827a",
+    "strip-04.png": "e656ad6efcc1229f6c1d6908f31233676f3a15831d77e4fbabd1eb92e81844d0"
+  },
+  "total_temuan": 0
+}

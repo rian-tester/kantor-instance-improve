@@ -1,0 +1,123 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 33,
+      "teks_render": "autoaja.agency\n“Sosmed cuma\nbuat anak muda”\n\nBelum tentu, coba lihat siapa aja yang chat tokomu minggu ini. Bisa jadi ada yang seumuran orang tuamu.\n\nSiapa pembeli paling senior yang pernah pesan lewat chat?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 36,
+      "teks_render": "autoaja.agency\nBalasan DM\nterasa kaku?\nCoba sebut\nnama pembelinya\n\nCoba buka balasan DM (pesan langsung) pakai nama pembeli, misalnya “Halo Kak Rina, stoknya ada”. Kedengarannya jadi kayak ngobrol.\n\nKalau namanya gak jelas, “Kak” aja udah cukup.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 41,
+      "teks_render": "autoaja.agency\nPembeli nanya\n“bisa QRIS?”\nMaksudnya apa?\n\nQRIS itu standar kode QR pembayaran dari Bank Indonesia. Satu kode bisa dipindai dari dompet digital atau mobile banking berizin Bank Indonesia.\n\nKode QRIS tokomu udah dipajang di meja kasir?\n\nSumber: Bank Indonesia, QRIS",
+      "sumber": [
+        {
+          "teks": "Sumber: Bank Indonesia, QRIS",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 38,
+      "teks_render": "autoaja.agency\nMau tutup toko,\nsosmed udah\ndicek belum?\n\nSebelum lampu toko dimatikan,\ncoba cek ini:\n\nChat yang belum dibalas\nKomentar yang belum dijawab\nPesanan yang belum dicatat\nStory buat besok pagi\n\nMana yang paling sering kelewat di tokomu?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "5ce5f5df6bb6de3a7112dd1fa6088a022b989f6853b80082af66d36c64f30a9a",
+    "hp-01.png": "b08a7a82504c797100c7471a263530d303ef807a2ec708371827ff4630528e98",
+    "hp-02.png": "eaf0ae923f5b480bb9c7150421c276f635ad8aa97d601b72d73002fc33376ee2",
+    "hp-03.png": "cb02ebd233ba7ee968c75ec8710f0b48fc24fb71a8eefd3ba4e50cf3b26e4e59",
+    "hp-04.png": "889ed480217c1b3ff4f3939da0061e6bbdc506dbc68c360e0f06f0f5eca22d06",
+    "kontak.png": "bf41fbef5bcdfdc35c89f294827c063a8bc0e4b4b42b98be64336e0419dcf15f",
+    "slide-01.png": "ffa1a2b7d1104ce7e0dcf3855e7b6407bc7d4ffe26b722a26024c2c0efaf29aa",
+    "slide-02.png": "b560ecefe48d5bfef241620f24b11b7d980caf193740b2c9d49f0cd29cc5bafb",
+    "slide-03.png": "e3d9879f524c29fab0240373528357780c03f7db5e6a00abbd3e35945ccb0f8a",
+    "slide-04.png": "9073e2829904aa43b190cba9c4345b5abd9316ffa33dd1f2e9c1c2d7f6b10f1b",
+    "strip-01.png": "93ff11de8ba6532240b1afdd856bac33cca2c81eb3b5ddd52415985827d4f04b",
+    "strip-02.png": "e36fc0ba65f7f646e06dc7c0f00d912abbe957c8216e4ec3b0712bb35793d680",
+    "strip-03.png": "1348b1e8a99f0b3010fdedb27280dbb789b306656502b8656d448dc079140f20",
+    "strip-04.png": "b9eb9586ca7396e38fa1220310943e426d0063ae7115e25035fb0c5cf96c3294"
+  },
+  "total_temuan": 0
+}

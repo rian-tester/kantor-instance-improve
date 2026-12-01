@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><title>late30_studio T-54 12/12/2026: 4 gambar mandiri</title>
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL (sistem: brand/sistem-desain-late30.md, "Graph"; kerangka CSS/token/lockup dari T-52 v2 dan T-54 7/12).
+BUKAN carousel: tiap section.slide = satu postingan mandiri di jam berbeda. Tanpa nomor slide, tanpa ajakan geser.
+Pemersatu hari ini: "benda di scene yang bisa dipegang". Tiap gambar memperlihatkan satu benda/kejadian di dunia game
+yang sedang dibahas, digambar sendiri dengan bentuk dasar palet late30: pintu induk -> salinannya, dua hari kerja dari
+nol sampai game jadi, tiga karakter vs lantai, dunia yang semuanya kubus dan kapsul.
+Ilustrasi tanpa teks, tanpa logo pihak lain (Unity/PowerPoint cukup kata di naskah).
+Tiap gambar membawa wordmark tertulis (teks[0]) DAN lockup asli (hasil/logo-late30-svg-v4 sebagai <img>, maks 560 px).
+
+Skala huruf: 96 (judul) / 40 (sub: penutup, jawaban mitos) / 32 (isi) / 28 (label mono: wordmark, sumber).
+Font: Liberation Sans + DejaVu Sans Mono lokal (local()), tanpa URL luar.
+
+Peran per gambar (tipe | jangkar | motif | alas | lockup):
+1 analogi | "Ubah satu pintu, semua pintu ikut berubah?" ("ikut berubah?" kuning) | pintu induk (prefab) di panel + pensil, garis putus ke 4 pintu salinan kembar di dinding | gelap + titik | gelap 240, kanan atas; sumber mono kiri bawah
+2 fakta   | "Bikin game dari nol dalam dua hari?" ("dua hari?" di blok gelap) | dua hari: pita siang-malam-siang-malam + bohlam tema -> kubus putus -> kubus kawat -> kubus jadi -> layar main | bidang kuning penuh, visual di atas | terang 300, kanan bawah; sumber mono kiri bawah
+3 tips    | "Karakter melayang atau tenggelam di lantai?" ("di lantai?" kuning) | v2: teks semua di atas, adegan lantai full-bleed di bawah (garis lantai y 1150), tiga tokoh 1,3x: melayang (pivot pink di bawah telapak, celah ke lantai), tenggelam (pivot pink di perut ditaruh di lantai), pas (pivot kuning di telapak) | gelap + titik, lantai sampai tepi | gelap 300 di pelat lantai kiri bawah
+4 mitos   | "“Gak bisa gambar, gak bisa bikin game”" (kutipan utuh, tanpa coret) + "Gak juga." chip kuning berkontur gelap; merah tua hanya penutup | dunia kubus: tanah kubus, platform kubus, tokoh kapsul melompat, musuh kubus, koin bola | bidang krem penuh | terang 420, tengah bawah
+
+Motif: prefab/pintu 1; pita siang-malam 1; tokoh+pivot 1; dunia kubus 1; bidang kuning 1; bidang krem 1; lockup 4 (wajib, mandiri).
+Tanpa node+kabel hari ini. Gerak: tidak ada (statis).
+Teks persis hasil/naskah-T-54-20261212-late30-final.json (sha256 b53e1003...3c7).
+-->
+<style>
+@font-face{font-family:'Liberation Sans';font-weight:400;src:local('Liberation Sans'),local('LiberationSans')}
+@font-face{font-family:'Liberation Sans';font-weight:700;src:local('Liberation Sans Bold'),local('LiberationSans-Bold')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:400;src:local('DejaVu Sans Mono'),local('DejaVuSansMono')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:700;src:local('DejaVu Sans Mono Bold'),local('DejaVuSansMono-Bold')}
+:root{--g:#11131A;--k:#F5F2EA;--p:#FF3B5C;--y:#FFC93C;--n:#1A1D27;--l:#3A4054;--t:#B9B6AD;--m:#C41835}
+.slide{background-color:var(--g);color:var(--k);font-family:'Liberation Sans',sans-serif}
+.dots{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:radial-gradient(circle,#2B2F3D 2.5px,transparent 3px);background-size:54px 54px;background-position:27px 27px}
+.abs{position:absolute}
+.wm{position:absolute;left:72px;top:68px;margin:0;font:700 28px/36px 'DejaVu Sans Mono',monospace;display:flex;align-items:center;gap:14px}
+.wm i{width:18px;height:18px;background:var(--y);display:block}
+.src{position:absolute;left:72px;bottom:72px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;white-space:nowrap}
+h1{margin:0;font-weight:700;letter-spacing:-.5px}
+.j{font-size:96px;line-height:104px;text-wrap:balance}
+.isi{margin:0;font:400 32px/46px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.tutup{margin:0;font:700 40px/52px 'Liberation Sans',sans-serif;text-wrap:balance}
+.y{color:var(--y)}
+.lock{position:absolute;display:block}
+.jawab{display:table;font:700 40px/52px 'Liberation Sans',sans-serif;color:#11131A;background:#FFC93C;border:3px solid #11131A;border-radius:10px;padding:2px 18px;margin-bottom:16px}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <!-- pintu: daun pintu 100x200, dua panel, gagang kuning. Titik asal kiri atas -->
+ <g id="pintu">
+  <rect x="0" y="0" width="100" height="200" rx="6" fill="#FF3B5C" stroke="#11131A" stroke-width="5"/>
+  <rect x="18" y="20" width="64" height="66" rx="4" fill="none" stroke="#11131A" stroke-width="4"/>
+  <rect x="18" y="104" width="64" height="76" rx="4" fill="none" stroke="#11131A" stroke-width="4"/>
+  <circle cx="82" cy="100" r="8" fill="#FFC93C" stroke="#11131A" stroke-width="3"/>
+ </g>
+ <!-- tokoh: titik asal di telapak kaki (tengah bawah) -->
+ <g id="tokoh">
+  <circle cx="0" cy="-176" r="30"/>
+  <rect x="-40" y="-140" width="80" height="96" rx="30"/>
+  <rect x="-32" y="-50" width="26" height="50" rx="6"/>
+  <rect x="6" y="-50" width="26" height="50" rx="6"/>
+ </g>
+ <!-- gizmo pivot: lingkaran + panah atas + panah kanan -->
+ <g id="gizmo" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M0 0V-58M-10 -46L0 -60L10 -46"/>
+  <path d="M0 0H58M46 -10L60 0L46 10"/>
+  <circle r="11" fill="currentColor"/>
+ </g>
+ <!-- kubus isometrik 72: depan kuning, atas krem, samping pink. Asal kiri atas sisi depan -->
+ <g id="kb" stroke="#11131A" stroke-width="4" stroke-linejoin="round">
+  <rect x="0" y="0" width="72" height="72" fill="#FFC93C"/>
+  <path d="M0 0L18 -18H90L72 0Z" fill="#F5F2EA"/>
+  <path d="M72 0L90 -18V54L72 72Z" fill="#FF3B5C"/>
+ </g>
+</defs></svg>
+
+<!-- ============ GAMBAR 1: ANALOGI (prefab = pintu induk) ============ -->
+<section class="slide" id="s1">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:60px;top:52px;width:240px;height:64px">
+ <h1 class="j abs" style="left:72px;top:150px;width:936px;text-wrap:wrap">Ubah satu pintu,<br>semua pintu<br><span class="y">ikut berubah?</span></h1>
+ <!-- Ilustrasi: panel aset berisi pintu induk + pensil (sedang diedit); garis putus-putus ke 4 pintu salinan yang identik di dinding scene. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:500px" width="936" height="320" viewBox="0 0 936 320" aria-hidden="true">
+  <!-- panel induk -->
+  <rect x="2.5" y="12.5" width="235" height="295" rx="22" fill="#1A1D27" stroke="#FFC93C" stroke-width="5"/>
+  <g transform="translate(64 62) scale(1.12)"><use href="#pintu"/></g>
+  <!-- pensil -->
+  <g transform="translate(196 52) rotate(45)">
+   <rect x="-13" y="-62" width="26" height="86" rx="4" fill="#FFC93C" stroke="#11131A" stroke-width="4"/>
+   <path d="M-13 24L0 50L13 24Z" fill="#F5F2EA" stroke="#11131A" stroke-width="4" stroke-linejoin="round"/>
+   <rect x="-13" y="-62" width="26" height="16" fill="#FF3B5C" stroke="#11131A" stroke-width="4"/>
+  </g>
+  <!-- dinding scene -->
+  <rect x="300" y="40" width="636" height="260" fill="#1A1D27"/>
+  <path d="M300 300H936" stroke="#6B7186" stroke-width="5"/>
+  <!-- tautan induk ke salinan -->
+  <g stroke="#FFC93C" stroke-width="4" stroke-dasharray="4 12" stroke-linecap="round" fill="none">
+   <path d="M240 150H270V62H842"/>
+   <path d="M380 62V88M534 62V88M688 62V88M842 62V88"/>
+  </g>
+  <g fill="#FFC93C"><circle cx="240" cy="150" r="9"/><circle cx="380" cy="88" r="8"/><circle cx="534" cy="88" r="8"/><circle cx="688" cy="88" r="8"/><circle cx="842" cy="88" r="8"/></g>
+  <use href="#pintu" x="330" y="98"/><use href="#pintu" x="484" y="98"/><use href="#pintu" x="638" y="98"/><use href="#pintu" x="792" y="98"/>
+ </svg>
+ <p class="isi abs" style="left:72px;top:860px;width:880px">Prefab di Unity itu mirip master slide di PowerPoint. Satu objek disimpan jadi prefab, lalu dipakai berkali-kali di scene. Prefab-nya diedit, semua salinannya ikut berubah.</p>
+ <p class="tutup abs" style="left:72px;top:1090px;width:760px">Objek apa yang cocok kamu jadiin prefab?</p>
+ <p class="src" style="color:#B9B6AD" data-sumber data-kecil>Sumber: Unity Manual, Prefabs</p>
+</section>
+
+<!-- ============ GAMBAR 2: FAKTA (dua hari dari nol, bidang kuning) ============ -->
+<section class="slide" id="s2" style="background-color:#FFC93C;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <!-- Ilustrasi: bohlam tema di awal -> kubus putus-putus (nol) -> kubus kawat -> kubus jadi -> layar main (game jadi),
+      berdiri di atas pita dua hari (siang, malam, siang, malam). Tanpa teks/angka. -->
+ <svg class="abs" style="left:72px;top:150px" width="936" height="400" viewBox="0 0 936 400" aria-hidden="true">
+  <!-- pita dua hari -->
+  <g stroke="#11131A" stroke-width="5">
+   <rect x="2.5" y="290" width="234" height="80" fill="#F5F2EA"/>
+   <rect x="236.5" y="290" width="234" height="80" fill="#11131A"/>
+   <rect x="470.5" y="290" width="234" height="80" fill="#F5F2EA"/>
+   <rect x="704.5" y="290" width="229" height="80" fill="#11131A"/>
+  </g>
+  <!-- matahari dan bulan -->
+  <g stroke="#11131A" stroke-width="5" stroke-linecap="round"><path d="M119 300V308M119 352V360M89 330H97M141 330H149M98 309L103 314M135 346L140 351M140 309L135 314M98 351L103 346M587 300V308M587 352V360M557 330H565M609 330H617M566 309L571 314M603 346L608 351M608 309L603 314M566 351L571 346"/></g>
+  <g fill="#FF3B5C" stroke="#11131A" stroke-width="4"><circle cx="119" cy="330" r="15"/><circle cx="587" cy="330" r="15"/></g>
+  <g fill="#F5F2EA"><path d="M362 312A22 22 0 1 0 362 348A18 18 0 1 1 362 312Z"/><path d="M830 312A22 22 0 1 0 830 348A18 18 0 1 1 830 312Z"/></g>
+  <!-- jalur kerja -->
+  <path d="M60 250H880" stroke="#11131A" stroke-width="5" stroke-dasharray="4 14" stroke-linecap="round"/>
+  <!-- bohlam tema -->
+  <g transform="translate(60 150)">
+   <path d="M0 -70A44 44 0 0 1 26 10V34H-26V10A44 44 0 0 1 0 -70Z" fill="#F5F2EA" stroke="#11131A" stroke-width="5" stroke-linejoin="round"/>
+   <path d="M-20 48H20M-14 62H14" stroke="#11131A" stroke-width="6" stroke-linecap="round"/>
+   <path d="M-10 34V8M10 34V8M-10 8L-5 -6L0 8L5 -6L10 8" fill="none" stroke="#FF3B5C" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+   <path d="M-56 -44L-46 -38M56 -44L46 -38M0 -92V-80M-48 -78L-40 -68M48 -78L40 -68" stroke="#11131A" stroke-width="5" stroke-linecap="round"/>
+   <path d="M0 66V100" stroke="#11131A" stroke-width="5"/>
+  </g>
+  <!-- kubus nol (putus-putus) -->
+  <g transform="translate(270 180)" fill="none" stroke="#11131A" stroke-width="5" stroke-dasharray="10 8" stroke-linejoin="round">
+   <path d="M0 -50L44 -26V24L0 48L-44 24V-26Z M-44 -26L0 -2L44 -26M0 -2V48"/>
+  </g>
+  <!-- kubus kawat -->
+  <g transform="translate(470 172)" fill="none" stroke="#11131A" stroke-width="6" stroke-linejoin="round">
+   <path d="M0 -58L50 -30V28L0 56L-50 28V-30Z M-50 -30L0 -2L50 -30M0 -2V56"/>
+  </g>
+  <!-- kubus jadi -->
+  <g transform="translate(670 164)" stroke="#11131A" stroke-width="5" stroke-linejoin="round">
+   <path d="M0 -66L56 -34L0 -2L-56 -34Z" fill="#F5F2EA"/>
+   <path d="M-56 -34L0 -2V64L-56 32Z" fill="#FF3B5C"/>
+   <path d="M56 -34L0 -2V64L56 32Z" fill="#E0203F"/>
+  </g>
+  <!-- layar main: game jadi -->
+  <g transform="translate(870 150)">
+   <rect x="-62" y="-80" width="124" height="150" rx="14" fill="#11131A"/>
+   <path d="M-14 -30L26 -5L-14 20Z" fill="#FFC93C"/>
+   <rect x="-40" y="40" width="80" height="10" rx="5" fill="#FF3B5C"/>
+   <path d="M0 70V100" stroke="#11131A" stroke-width="5"/>
+  </g>
+  <g fill="#11131A"><circle cx="60" cy="250" r="10"/><circle cx="870" cy="250" r="12"/></g>
+ </svg>
+ <h1 class="j abs" style="left:72px;top:590px;width:936px;text-wrap:wrap">Bikin game<br>dari nol dalam<br><span style="background:#11131A;color:#FFC93C;padding:0 18px;border-radius:10px">dua hari?</span></h1>
+ <p class="isi abs" style="left:72px;top:944px;width:880px">Itu namanya game jam, acara bikin game dari nol yang bisa punya tema. Durasinya macam-macam, dari 24 jam sampai sebulan.</p>
+ <p class="tutup abs" style="left:72px;top:1130px;width:640px">Kamu berani ikut yang 48 jam?</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-terang.svg" alt="" style="right:60px;bottom:72px;width:300px;height:80px">
+ <p class="src" data-sumber data-kecil>Sumber: Wikipedia, Game jam</p>
+</section>
+
+<!-- ============ GAMBAR 3: TIPS (pivot vs lantai) ============ -->
+<section class="slide" id="s3">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:140px;width:936px;text-wrap:wrap">Karakter melayang<br>atau tenggelam<br><span class="y">di lantai?</span></h1>
+ <p class="isi abs" style="left:72px;top:500px;width:880px">Pivot itu titik acuan objek waktu digeser dan diputar. Coba taruh pivot karakter di telapak kaki, biar gampang diletakkan pas di lantai.</p>
+ <p class="tutup abs" style="left:72px;top:686px;width:936px">Cek pivot karakter kamu sekarang, ada di kaki atau di perut?</p>
+ <!-- v2 Ilustrasi full-bleed (dekorasi sengaja tembus tepi kiri/kanan/bawah): lantai berkisi sampai tepi kanvas, garis lantai y 1150.
+      Tokoh 1,3x. Tokoh 1 melayang: pivot pink di bawah telapak, tapi telapak tidak menyentuh lantai (celah putus-putus).
+      Tokoh 2 tenggelam: pivot pink di perut ditaruh di garis lantai, kaki+perut bawah tertanam (garis putus).
+      Tokoh 3 pas: pivot kuning di telapak, tepat di garis lantai. Pelat lantai gelap kiri bawah untuk lockup. Tanpa teks. -->
+ <svg class="abs" data-bleed style="left:0;top:830px" width="1080" height="520" viewBox="0 0 1080 520" aria-hidden="true">
+  <defs><clipPath id="bawahLantai"><rect x="0" y="320" width="1080" height="200"/></clipPath>
+   <clipPath id="atasLantai"><rect x="0" y="0" width="1080" height="320"/></clipPath></defs>
+  <!-- lantai berkisi -->
+  <rect x="0" y="320" width="1080" height="200" fill="#1A1D27"/>
+  <g stroke="#2E3342" stroke-width="3"><path d="M0 320L-324 520M180 320L36 520M360 320L252 520M540 320V520M720 320L828 520M900 320L1044 520M1080 320L1404 520M0 384H1080M0 460H1080"/></g>
+  <!-- bayangan tokoh melayang -->
+  <ellipse cx="200" cy="320" rx="70" ry="12" fill="#3A4054"/>
+  <path d="M0 320H1080" stroke="#F5F2EA" stroke-width="6"/>
+  <!-- tokoh 1: melayang, pivot di bawah telapak -->
+  <g transform="translate(200 272) scale(1.3)" fill="#3A4054" stroke="#6B7186" stroke-width="3"><use href="#tokoh"/></g>
+  <path d="M200 288V312" stroke="#FF3B5C" stroke-width="5" stroke-dasharray="6 8" stroke-linecap="round"/>
+  <g color="#FF3B5C" transform="translate(200 272) scale(1.2)"><use href="#gizmo"/></g>
+  <!-- tokoh 2: tenggelam, pivot perut di garis lantai -->
+  <g clip-path="url(#atasLantai)"><g transform="translate(540 440) scale(1.3)" fill="#3A4054" stroke="#6B7186" stroke-width="3"><use href="#tokoh"/></g></g>
+  <g clip-path="url(#bawahLantai)"><g transform="translate(540 440) scale(1.3)" fill="none" stroke="#6B7186" stroke-width="3" stroke-dasharray="6 5"><use href="#tokoh"/></g></g>
+  <g color="#FF3B5C" transform="translate(540 320) scale(1.2)"><use href="#gizmo"/></g>
+  <!-- tokoh 3: pas di lantai, pivot kuning di telapak -->
+  <g transform="translate(880 320) scale(1.3)" fill="#FF3B5C" stroke="#11131A" stroke-width="3"><use href="#tokoh"/></g>
+  <g color="#FFC93C" transform="translate(880 320) scale(1.2)"><use href="#gizmo"/></g>
+  <!-- pelat lantai gelap untuk lockup -->
+  <rect x="48" y="346" width="348" height="124" rx="16" fill="#11131A" stroke="#3A4054" stroke-width="3"/>
+ </svg>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="left:72px;bottom:72px;width:300px;height:80px">
+</section>
+
+<!-- ============ GAMBAR 4: MITOS (dunia kubus dan kapsul, bidang krem) ============ -->
+<section class="slide" id="s4" style="background-color:#F5F2EA;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#FFC93C;outline:3px solid #11131A"></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px;text-wrap:wrap">“Gak bisa<br>gambar, gak bisa<br>bikin game”</h1>
+ <p class="isi abs" style="left:72px;top:500px;width:880px"><span class="jawab">Gak juga.</span> Kamu bisa mulai dari bentuk sederhana kayak kubus dan kapsul, terus fokus ke cara mainnya dulu.</p>
+ <!-- Ilustrasi: tanah dari kubus, platform kubus melayang, tokoh kapsul melompat (jejak titik), musuh kubus, koin bola. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:676px" width="936" height="326" viewBox="0 -26 936 326" aria-hidden="true">
+  <!-- tanah -->
+  <g>
+   <use href="#kb" x="0" y="224"/><use href="#kb" x="72" y="224"/><use href="#kb" x="144" y="224"/><use href="#kb" x="216" y="224"/>
+   <use href="#kb" x="288" y="224"/><use href="#kb" x="360" y="224"/><use href="#kb" x="432" y="224"/><use href="#kb" x="504" y="224"/>
+   <use href="#kb" x="576" y="224"/><use href="#kb" x="648" y="224"/><use href="#kb" x="720" y="224"/><use href="#kb" x="792" y="224"/>
+  </g>
+  <!-- platform -->
+  <use href="#kb" x="420" y="92"/><use href="#kb" x="492" y="92"/><use href="#kb" x="564" y="92"/>
+  <!-- jejak lompat -->
+  <path d="M110 214C150 60 300 30 360 70" fill="none" stroke="#11131A" stroke-width="5" stroke-dasharray="2 14" stroke-linecap="round"/>
+  <!-- tokoh kapsul -->
+  <g transform="translate(380 40) rotate(14)">
+   <rect x="-30" y="-54" width="60" height="108" rx="30" fill="#FF3B5C" stroke="#11131A" stroke-width="5"/>
+   <rect x="-4" y="-30" width="30" height="16" rx="8" fill="#11131A"/>
+  </g>
+  <!-- koin bola -->
+  <circle cx="610" cy="30" r="20" fill="#FFC93C" stroke="#11131A" stroke-width="4"/>
+  <circle cx="604" cy="24" r="6" fill="#F5F2EA"/>
+  <!-- musuh kubus -->
+  <g transform="translate(700 168)">
+   <rect x="0" y="0" width="56" height="56" fill="#11131A" stroke="#11131A" stroke-width="4"/>
+   <path d="M0 0L14 -14H70L56 0Z M56 0L70 -14V42L56 56Z" fill="#3A4054" stroke="#11131A" stroke-width="4" stroke-linejoin="round"/>
+   <rect x="10" y="16" width="12" height="12" fill="#F5F2EA"/><rect x="32" y="16" width="12" height="12" fill="#F5F2EA"/>
+  </g>
+ </svg>
+ <p class="tutup abs" style="left:72px;top:1020px;width:900px;color:#C41835">Kalau semua karakter di game kamu harus kubus, game apa yang bakal kamu bikin?</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-terang.svg" alt="" style="left:330px;bottom:72px;width:420px;height:112.5px">
+</section>
+</html>

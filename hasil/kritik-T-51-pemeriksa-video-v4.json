@@ -1,0 +1,104 @@
+{
+  "task": "T-51 (ulang T-44 late30 game-creator, CTA komen mau/bagi ke PDF)",
+  "pemeriksa": "pemeriksa-video",
+  "putaran": 1,
+  "tanggal": "2026-12-01",
+  "verdict": "BELUM LOLOS",
+  "lolos": false,
+  "diperiksa": [
+    "hasil/naskah-T-44-20261207-v4.json",
+    "hasil/naskah-T-44-20261207-v4-vo.txt",
+    "hasil/satpam-T-44-20261207-v4.md",
+    "hasil/video-T-51-penutup-1215.png (still penutup, dilihat langsung)",
+    "brand/standar-reels.md (butir 7 + pengecualian CTA)",
+    "brand/selera-late30.md",
+    "task/T-51, T-48, T-50",
+    "hasil/kritik-T-44-pemeriksa-video-putaran-3.json (v3, pembanding)",
+    "video/naskah-T-44-v4.json dan komentar video/src/T44.tsx (waktu adegan)"
+  ],
+  "tidak_bisa_dicek": [
+    "hasil/video-T-44-20261207-v4.mp4 TIDAK diputar dan tidak ada lembar kontak/strip v4 yang bisa kubaca (aku tak punya alat render/jalankan perintah). Ritme, transisi, gerak payoff, kebaca HP di adegan 1-7, sinkron caption dengan suara, dan potongan teks di tepi TIDAK dinilai.",
+    "Audio/VO tidak didengar: pelafalan TTS (make-game, README, game-creator, PDF, DM), tempo, dan kebocoran instruksi hanya diketahui dari laporan task (cek-suara 0,98), belum kuverifikasi.",
+    "Isi PDF (hasil/pdf-T-44-game-creator-cara-jalanin-20261130.pdf) tidak dibuka; task T-51/T-50 sendiri menulis belum dilihat visual.",
+    "README dan LICENSE repo tidak dibuka ulang; LICENSE gagal terbaca (503) per T-50, jadi 'MIT menurut README' tetap belum terverifikasi sampai lisensi."
+  ],
+  "skor": {
+    "cerita": {"nilai": 4, "alasan": "Naskah/VO berurutan: apa itu, cara pasang, contoh 2D/3D, jujur 'bukan buatan kami', syarat, CTA. Istilah dijelaskan satu kali. Dinilai dari teks, bukan dari video."},
+    "hook": {"nilai": null, "alasan": "Kalimat hook 8 kata ('Plugin Claude ini bikin game 2D dan 3D.') konkret dan sama dengan v3, tapi frame awal v4 tidak kulihat. Belum dinilai."},
+    "ritme": {"nilai": null, "alasan": "Belum dinilai: video tidak diputar. Hanya catatan: adegan 8 di v4 dimulai ±37,08 dtk (kata.json) dan total 41,5 dtk, jadi CTA tampil ±4,4 dtk, wajar. Adegan 6 paling statis di v3, perlu dicek di v4."},
+    "transisi": {"nilai": null, "alasan": "Belum dinilai. Di v3 ada teks terpotong sekilas saat pan 2D ke 3D dan chip Chrome; belum terbukti sudah dirapikan di v4."},
+    "kebaca_hp": {"nilai": null, "alasan": "Hanya still penutup yang dinilai (lihat bawah): teks CTA 5 baris besar, kontras bagus, kredit terbaca walau kecil. Adegan lain belum. Tidak diberi skor total."},
+    "payoff": {"nilai": null, "alasan": "Belum dinilai. Naskah menjanjikan klip asli (castle, vampire, asteroid) dan standar butir 2 terpenuhi di rencana, tapi gerak aktual v4 tidak kulihat."},
+    "fakta": {"nilai": 3, "alasan": "Klaim fitur/syarat konsisten dengan v3 dan Satpam, TAPI CTA 'nanti masuk DM' menjanjikan sesuatu yang belum terbukti jalan (T-50 masih nunggu-kamu, T-48 DM berisi file/tautan belum diuji). Lisensi MIT hanya dari README (LICENSE 503). Teks 'Versinya ada di layar' menunjuk ke angka versi yang tidak bisa kupastikan tampil."}
+  },
+  "masalah": [
+    {
+      "berat": "berat",
+      "lokasi": "VO kalimat 9 dan layar adegan 8 (36,3-41,5 dtk): 'Komen mau atau bagi, nanti masuk DM.'",
+      "isi": "Janji DM otomatis belum punya jalur jalan. T-50 status nunggu-kamu: masa berlaku link belum diputuskan, alat html-ke-pdf belum ada di alat/ (owner yang harus copy), jalur URL publik PDF belum dibuat, paket Repliz untuk DM Comment belum dicek (keputusan 2 belum dijawab). Instagram juga tak punya tipe file di DM Repliz (hanya tautan). standar-reels.md butir 7 mensyaratkan: janji DM hanya tayang kalau jalur kirim sudah jalan; kalau belum, kabari owner dulu. Video dengan CTA ini tidak boleh dijadwalkan sekarang.",
+      "perbaikan": "Jangan tayangkan/jadwalkan v4 sebelum (a) T-50 beres dan DM Comment Repliz diuji sampai tautan PDF benar-benar terkirim dengan izin owner, atau (b) owner memutuskan sendiri membalas komentar manual dan menyetujui tertulis. Opsi cadangan: siapkan versi penutup follow/repost standar (butir 7 awal) supaya slot 7/12 tidak kosong. Keputusan tetap di owner (Keputusan kamu task T-51 masih kosong, kabari lewat Sari)."
+    },
+    {
+      "berat": "berat",
+      "lokasi": "Seluruh video v4 kecuali still penutup",
+      "isi": "Pemeriksaan gerak aktual belum dilakukan. Per aturan, still tidak membuktikan ritme dan belum dinilai tidak boleh dianggap 4. Satu-satunya yang diperiksa langsung: still penutup dan naskah.",
+      "perbaikan": "Sari/Builder siapkan lembar kontak 360 px seluruh v4 plus strip adegan 3, 4, 6, 7 dan frame di batas adegan (pan 2D ke 3D, chip Chrome), lalu panggil Pemeriksa putaran berikut (putaran 2) dengan bahan itu. Atau owner tonton langsung."
+    },
+    {
+      "berat": "sedang",
+      "lokasi": "Still penutup 1215 (adegan 8), bagian bawah",
+      "isi": "Sepertiga bawah layar (±1450-1920 px) hampir kosong, hanya siluet blur samar di kanan bawah. Ini kebiasaan jelek yang sama dengan v3 (ruang kosong 400-500 px) dan di selera-late30 dicatat sebagai keluhan owner (ruang kosong separuh layar di T-49 v1). Selain itu dua ikon (follow, repost) tanpa label berdampingan di bawah teks CTA: ikon repost tidak lagi sesuai ajakan ('repost' dihapus), jadi membingungkan.",
+      "perbaikan": "Turunkan blok CTA/logo ke tengah atau besarkan elemen supaya isi mengisi layar; hapus ikon repost atau ganti ikon komentar (untuk ajakan 'komen mau/bagi'). Konsekuensinya lokasi aman UI Reels (bawah ±250 px) tetap dijaga."
+    },
+    {
+      "berat": "sedang",
+      "lokasi": "VO 'Komen mau atau bagi' dan teks layar KOMEN \"MAU\" ATAU \"BAGI\"",
+      "isi": "Dua kata pemicu ambigu di telinga: 'bagi' bisa terdengar sebagai kata kerja 'bagikan/share'. Di layar sudah diberi tanda kutip tapi pendengar tanpa layar tidak punya itu. Saran Satpam 'Komen kata mau atau bagi' tidak dipakai (naskah dibekukan). Juga 'DM' tidak dijelaskan.",
+      "perbaikan": "Pada pembaruan naskah berikutnya ubah VO jadi 'Komen kata mau atau bagi'. Tak perlu diubah sekarang bila tetap tidak tayang, tapi pertimbangkan saat VO dibuat ulang akibat masalah 1."
+    },
+    {
+      "berat": "sedang",
+      "lokasi": "Teks layar penutup, kalimat 'MAU PDF CARA JALANINNYA?' dan VO 'jalaninnya'",
+      "isi": "Register campur: 'jalaninnya' (santai) di dekat 'jalankan make-game' (baku). Brief: rapi dengan sedikit santai, jadi tidak gugur, tapi di still ini kapital tebal 'JALANINNYA' terlihat kurang rapi.",
+      "perbaikan": "Pertimbangkan 'cara menjalankannya' saat VO dibuat ulang."
+    },
+    {
+      "berat": "sedang",
+      "lokasi": "Kredit repo di still penutup (±1385-1425 px)",
+      "isi": "Kredit 'Game contoh dari repo PlayableIntelligence/game-creator, rekaman: tim late30' ada dan terbaca, tapi lisensi tidak disebut. Standar butir 6: kredit/lisensi sesuai lisensinya. Satu-satunya dasar MIT adalah README, LICENSE belum terbuka (T-50: 503). Teks kredit terpecah di tengah 'game-/creator', dan di caption video lisensi MIT tidak tampil di adegan penutup (muncul di adegan 7 saja per layar naskah).",
+      "perbaikan": "Pastikan LICENSE repo diverifikasi (github.com/PlayableIntelligence/game-creator) sebelum tayang; sebut 'MIT' di kredit bila terbukti; jangan memutus nama repo di tengah kata (pakai tanda hubung tak putus atau lebarkan kotak)."
+    },
+    {
+      "berat": "ringan",
+      "lokasi": "Naskah json 'caption.mulai/akhir' kalimat 8: 36,3-44,0 dtk",
+      "isi": "Rentang di naskah json melebihi durasi video 41,5 dtk (voDurasi 40,7 di props). Kemungkinan waktu sebenarnya dari kata.json (kalimat 8 mulai 37,08), jadi tidak bermasalah, tapi dua sumber waktu berbeda bisa membingungkan.",
+      "perbaikan": "Catat di task bahwa waktu caption pakai kata.json; cek di render bahwa caption terakhir tidak terpotong sebelum 41,5 dtk."
+    },
+    {
+      "berat": "ringan",
+      "lokasi": "Catatan task T-51 'Belum: audio belum didengar'",
+      "isi": "Audio VO belum didengar siapa pun; risiko pelafalan TTS 'make-game', 'README', 'PDF', 'DM' dan sinkron kata-ke-layar belum dibuktikan.",
+      "perbaikan": "Owner/Sari dengarkan VO sekali, khususnya 5 detik pertama dan kalimat CTA."
+    },
+    {
+      "berat": "ringan",
+      "lokasi": "Kebiasaan jelek v3 yang belum terbukti hilang",
+      "isi": "Dari kritik v3: ruang kosong di adegan 3 dan 6, vampire 1 dtk berisi titik kecil, pan 2D ke 3D memotong judul, tiga definisi dalam ±5 dtk di adegan 2. Naskah v4 menyatakan adegan 1-6 sama persis dengan v3, jadi semua kemungkinan masih ada. Tidak ada bukti v4 memperbaikinya.",
+      "perbaikan": "Kerjakan butir perbaikan v3 di render berikutnya (turunkan blok, crop vampire, rapikan pan, potong satu definisi), lalu sertakan strip pembuktian."
+    }
+  ],
+  "hal_yang_sudah_baik": [
+    "Naskah v4 dan VO identik (diperiksa), 8 caption bila digabung = naskah, layar adegan 8 = VO.",
+    "Hook utuh 8 kata, konkret, tanpa intro/logo (sama dengan v3).",
+    "Jujur: 'bukan buatan kami', 'hasilmu bisa beda', syarat Claude Code/Chrome/Node, biaya retrodiffusion tetap di layar adegan 7.",
+    "Pengecualian CTA butir 7 sah (owner 30/11); naskah dan layar tidak memakai gw/lu/Anda; cek-bahasa nol temuan, Satpam LOLOS.",
+    "Still penutup: teks CTA besar, kuning pada kata kunci (PDF, MAU, BAGI, FOLLOW), kontras tinggi, logo dan @late30_studio jelas.",
+    "Durasi 41,5 dtk di bawah batas 46; loudness -14,1 LUFS sesuai laporan cek-hasil (tidak kuukur ulang)."
+  ],
+  "ringkasan": "BELUM LOLOS. Dua hal menghalangi: (1) CTA menjanjikan DM yang belum jalan (T-50 nunggu-kamu, DM Repliz belum diuji), melanggar syarat butir 7 standar reels; (2) gerak v4 belum bisa kuperiksa, jadi hook, ritme, transisi, kebaca HP dan payoff belum dinilai. Naskah/VO/fakta dan still penutup baik, dengan catatan ruang kosong bawah, ikon repost yang tak cocok, dan lisensi repo belum terverifikasi. Ini putaran 1 dari 3; tidak menaikkan skor sendiri. Keputusan tayang tetap di owner.",
+  "langkah_berikut": [
+    "Sari kabari owner: CTA DM belum bisa tayang. Pilihan: tunggu T-50 selesai dan tes DM, atau balas manual, atau pakai penutup follow/repost standar.",
+    "Siapkan lembar kontak 360 px + strip v4, lalu minta Pemeriksa putaran 2.",
+    "Rapikan still penutup (ruang kosong bawah, ikon repost) dan verifikasi LICENSE repo."
+  ]
+}

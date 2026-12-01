@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><title>late30_studio T-54 6/12: 4 gambar mandiri (eksperimen jam posting)</title>
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL (sistem: brand/sistem-desain-late30.md, "Graph"). Seri yang sama dengan T-52 hari 1: kerangka CSS, token,
+wordmark dan lockup asli dipakai lagi; ilustrasi dan komposisi baru.
+Ini BUKAN carousel: tiap section.slide = satu postingan mandiri. Tanpa nomor slide, tanpa ajakan geser.
+Pemersatu: "skala dan waktu di balik layar 3D". Tiap gambar memperlihatkan satu proses yang dibahas isinya
+(kubus dibuka jadi peta UV, viewport dengan balok patokan, dua layar render, satu orang vs tim), digambar
+sendiri dengan garis/bidang palet late30. Ilustrasi tanpa teks.
+Tiap gambar membawa wordmark tertulis (teks[0]) DAN lockup asli (hasil/logo-late30-svg-v4 sebagai <img>, maks 560 px,
+tidak digambar ulang). Posisi lockup berganti: pelat gelap kanan atas, kanan bawah, kanan atas di alas gelap, besar kiri bawah di krem.
+
+Skala huruf = skala sistem, empat tingkat: 96 (judul) / 40 (penutup, pertanyaan) / 32 (isi) / 28 (wordmark, sumber).
+Font: Liberation Sans + DejaVu Sans Mono lokal (local()), tanpa URL luar.
+
+Peran per gambar (tipe | jangkar | motif):
+1 definisi | "UV unwrapping itu ngapain, sih?" 96 di bidang kuning | bidang kuning penuh + jaring UV: kubus isometrik bertanda
+  (lingkaran/segitiga/plus) dengan seam putus-putus -> panah -> jaring silang di ruang UV berkisi gelap, tanda sama ikut ke
+  kotak jaring (texture nempel di mana). "garis sambungan (seam)" digaris bawah putus-putus seperti seam di gambar.
+2 kesalahan | "Kursi kamu segede rumah di engine game?" 96 ("segede rumah" pink = kursi raksasa pink) | viewport berlantai
+  kisi perspektif: kursi raksasa garis putus pink tembus atap viewport -> panah kuning -> balok kuning setinggi orang + kursi
+  krem ukuran benar. "balok setinggi orang" di isi kuning = balok di gambar.
+3 fakta (banding real-time vs offline) | "Kenapa render film lama, game instan?" 96 ("film lama," pink, "game instan?" kuning) |
+  dua layar sama tinggi kiri-kanan: game (tepi kuning, stopwatch jarum pendek, 8 frame jadi semua) dan film (tepi pink,
+  bulan, satu frame dengan ubin render baru sebagian). Kalimat isi dibagi ke layarnya sendiri (kalimat game di layar game).
+4 pertanyaan pilihan | "Bikin game sendiri atau bareng tim?" 96 di bidang krem | node + kabel: satu orang tersambung ke empat
+  tugas vs tiga orang saling tersambung (balon obrolan di tengah), tugas dibagi. Pertanyaan teks[3] satu baris utuh merah
+  #C41835, teks[4] di bawahnya, lockup terang 560 kiri bawah.
+
+Motif: jaring UV 1; viewport+lantai kisi 1; dua layar render 1; node+kabel 1; bidang kuning 1; bidang krem 1; lockup 4
+(wajib karena tiap gambar mandiri). Tipe: definisi, kesalahan, fakta/banding, pertanyaan (4 tipe).
+Gerak: tidak ada (statis). Teks persis hasil/naskah-T-54-20261206-late30-final.json (sha256 dbf3cf2e...f8d1aa).
+Tanpa logo Unity/Unreal/Blender, tanpa tangkapan layar, foto, atau angka karangan.
+-->
+<style>
+@font-face{font-family:'Liberation Sans';font-weight:400;src:local('Liberation Sans'),local('LiberationSans')}
+@font-face{font-family:'Liberation Sans';font-weight:700;src:local('Liberation Sans Bold'),local('LiberationSans-Bold')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:400;src:local('DejaVu Sans Mono'),local('DejaVuSansMono')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:700;src:local('DejaVu Sans Mono Bold'),local('DejaVuSansMono-Bold')}
+:root{--g:#11131A;--k:#F5F2EA;--p:#FF3B5C;--y:#FFC93C;--n:#1A1D27;--l:#3A4054;--t:#B9B6AD;--m:#C41835}
+.slide{background-color:var(--g);color:var(--k);font-family:'Liberation Sans',sans-serif}
+.dots{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:radial-gradient(circle,#2B2F3D 2.5px,transparent 3px);background-size:54px 54px;background-position:27px 27px}
+.dots.krem{background-image:radial-gradient(circle,#E2DDD0 2.5px,transparent 3px)}
+.abs{position:absolute}
+.wm{position:absolute;left:72px;top:68px;margin:0;font:700 28px/36px 'DejaVu Sans Mono',monospace;display:flex;align-items:center;gap:14px}
+.wm i{width:18px;height:18px;background:var(--y);display:block}
+.src{position:absolute;left:72px;bottom:72px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;color:var(--t);white-space:nowrap}
+h1{margin:0;font-weight:700;letter-spacing:-.5px}
+.j{font-size:96px;line-height:104px}
+.isi{margin:0;font:400 32px/46px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.tutup{margin:0;font:700 40px/52px 'Liberation Sans',sans-serif;text-wrap:balance}
+.y{color:var(--y)}
+.pk{color:var(--p)}
+.lock{position:absolute;display:block}
+.seam{text-decoration:underline dashed #11131A;text-decoration-thickness:3px;text-underline-offset:7px}
+/* gambar 3 */
+.nw{white-space:nowrap}
+.layar{position:absolute;top:506px;width:450px;height:520px;background:var(--n);border:3px solid var(--l);border-radius:22px}
+.layar svg{position:absolute;left:32px;top:32px}
+.layar .isi{position:absolute;left:32px;top:236px;width:386px;color:var(--k)}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <!-- isi permukaan kubus (koordinat 0..100): tanda yang sama muncul di kubus dan di jaring UV -->
+ <g id="fTop"><rect width="100" height="100" fill="#F5F2EA"/><circle cx="50" cy="50" r="22" fill="none" stroke="#11131A" stroke-width="7"/></g>
+ <g id="fKiri"><rect width="100" height="100" fill="#FF3B5C"/><polygon points="50,22 78,76 22,76" fill="none" stroke="#11131A" stroke-width="7" stroke-linejoin="round"/></g>
+ <g id="fKanan"><rect width="100" height="100" fill="#FFC93C"/><path d="M50 24V76M24 50H76" stroke="#11131A" stroke-width="8"/></g>
+ <marker id="ujungG" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#11131A"/></marker>
+ <marker id="ujungY" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#FFC93C"/></marker>
+ <!-- kursi tampak depan (0..100 x 0..200), garis tidak ikut diskalakan -->
+ <g id="kursi" stroke-linejoin="round"><rect x="8" y="0" width="84" height="78" rx="6" vector-effect="non-scaling-stroke"/><path d="M16 78V100M84 78V100M8 118V200M92 118V200M28 118V172M72 118V172" vector-effect="non-scaling-stroke"/><rect x="0" y="100" width="100" height="18" rx="4" vector-effect="non-scaling-stroke"/></g>
+ <!-- orang (ikon) -->
+ <g id="orang"><circle cx="0" cy="-16" r="15"/><path d="M-27 28A27 25 0 0 1 27 28Z"/></g>
+ <pattern id="kisiUV" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M50 0H0V50" fill="none" stroke="#2B2F3D" stroke-width="2"/></pattern>
+</defs></svg>
+
+<!-- ============ GAMBAR 1: DEFINISI (bidang kuning, jaring UV) ============ -->
+<section class="slide" id="s1" style="background-color:#FFC93C;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <div class="abs" style="right:72px;top:44px;width:276px;height:84px;border-radius:16px;background:#11131A">
+  <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="left:18px;top:10px;width:240px;height:64px">
+ </div>
+ <h1 class="j abs" style="left:72px;top:160px;width:936px">UV unwrapping itu<br>ngapain, sih?</h1>
+ <!-- Ilustrasi: kubus bertanda, seam putus-putus pink di dua rusuk atas -> panah -> jaring silang di ruang UV berkisi -->
+ <svg class="abs" style="left:72px;top:420px" width="936" height="400" viewBox="0 0 936 400" aria-hidden="true">
+  <g transform="translate(186 214)">
+   <use href="#fTop" transform="matrix(1.299,-0.75,1.299,0.75,-129.9,-75)"/>
+   <use href="#fKiri" transform="matrix(1.299,0.75,0,1.5,-129.9,-75)"/>
+   <use href="#fKanan" transform="matrix(1.299,-0.75,0,1.5,0,0)"/>
+   <path d="M0 -150L129.9 -75V75L0 150L-129.9 75V-75Z M-129.9 -75L0 0L129.9 -75 M0 0V150" fill="none" stroke="#11131A" stroke-width="6" stroke-linejoin="round"/>
+   <!-- seam: rusuk yang digunting -->
+   <path d="M-129.9 -75L0 -150L129.9 -75" fill="none" stroke="#11131A" stroke-width="12" stroke-linejoin="round"/>
+   <path d="M-129.9 -75L0 -150L129.9 -75" fill="none" stroke="#FF3B5C" stroke-width="6" stroke-dasharray="16 10" stroke-linejoin="round"/>
+  </g>
+  <path d="M352 196C400 150 446 150 490 186" fill="none" stroke="#11131A" stroke-width="8" marker-end="url(#ujungG)"/>
+  <!-- ruang UV -->
+  <rect x="524" y="2" width="400" height="396" rx="18" fill="#11131A"/>
+  <rect x="524" y="2" width="400" height="396" rx="18" fill="url(#kisiUV)"/>
+  <g stroke="#11131A" stroke-width="3">
+   <use href="#fTop" transform="translate(680 26) scale(.88)"/>
+   <use href="#fKiri" transform="translate(680 114) scale(.88)"/>
+   <use href="#fKanan" transform="translate(768 114) scale(.88)"/>
+  </g>
+  <g fill="#2B2F3D" stroke="#6B7186" stroke-width="3" stroke-dasharray="8 6">
+   <rect x="592" y="114" width="88" height="88"/>
+   <rect x="680" y="202" width="88" height="88"/>
+   <rect x="680" y="290" width="88" height="88"/>
+  </g>
+  <!-- tepi jaring = seam yang sudah dibuka -->
+  <path d="M680 26H768V114H856V202H768V378H680V202H592V114H680Z" fill="none" stroke="#FF3B5C" stroke-width="5" stroke-dasharray="16 10" stroke-linejoin="round"/>
+ </svg>
+ <p class="isi abs" style="left:72px;top:880px;width:936px">Permukaan model 3D dibuka di <span class="seam">garis sambungan (seam)</span>, lalu digelar rata jadi 2D. Peta rata ini yang ngasih tahu texture (gambar permukaan) harus nempel di mana.</p>
+ <p class="tutup abs" style="left:72px;top:1090px;width:936px">Kamu udah pernah unwrap model sendiri?</p>
+ <p class="src" style="color:#11131A" data-sumber data-kecil>Sumber: Wikipedia, UV mapping</p>
+</section>
+
+<!-- ============ GAMBAR 2: KESALAHAN (viewport, balok patokan) ============ -->
+<section class="slide" id="s2">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Kursi kamu<br><span class="pk">segede rumah</span><br>di engine game?</h1>
+ <!-- Viewport: lantai kisi perspektif; kursi raksasa (garis putus pink) tembus atap -> panah kuning -> balok setinggi orang + kursi benar -->
+ <svg class="abs" style="left:72px;top:498px" width="936" height="412" viewBox="0 0 936 412" aria-hidden="true">
+  <defs><clipPath id="vp"><rect x="3" y="46" width="930" height="363" rx="0"/></clipPath></defs>
+  <rect x="1.5" y="1.5" width="933" height="409" rx="22" fill="#1A1D27" stroke="#3A4054" stroke-width="3"/>
+  <path d="M3 46V24A21 21 0 0 1 24 3H912A21 21 0 0 1 933 24V46Z" fill="#151821"/>
+  <path d="M3 46H933" stroke="#3A4054" stroke-width="3"/>
+  <!-- header tanpa teks: ikon kamera, gizmo sumbu -->
+  <g fill="none" stroke="#6B7186" stroke-width="3" stroke-linejoin="round"><rect x="24" y="14" width="26" height="18" rx="3"/><path d="M50 19L60 14V32L50 27"/></g>
+  <g stroke-width="4" stroke-linecap="round"><path d="M880 30L906 30" stroke="#FF3B5C"/><path d="M880 30L880 10" stroke="#FFC93C"/><path d="M880 30L866 40" stroke="#F5F2EA"/></g>
+  <g clip-path="url(#vp)">
+   <rect x="0" y="250" width="936" height="170" fill="#151821"/>
+   <g stroke="#3A4054" stroke-width="2" fill="none">
+    <path d="M0 262H936M0 280H936M0 306H936M0 342H936M0 392H936"/>
+    <path d="M468 250L-300 420M468 250L-60 420M468 250L180 420M468 250L420 420M468 250L516 420M468 250L756 420M468 250L996 420M468 250L1236 420"/>
+   </g>
+  </g>
+  <!-- kursi raksasa (salah ukuran): garis putus pink, hampir tiga kali balok orang -->
+  <g fill="none" stroke="#FF3B5C" stroke-width="9" stroke-dasharray="20 11" transform="translate(90 50) scale(1.55)"><use href="#kursi"/></g>
+  <path d="M290 150C400 150 520 200 566 282" fill="none" stroke="#FFC93C" stroke-width="8" marker-end="url(#ujungY)"/>
+  <ellipse cx="652" cy="362" rx="84" ry="8" fill="#11131A" opacity=".6"/>
+  <!-- balok patokan setinggi orang -->
+  <rect x="598" y="246" width="44" height="114" fill="#FFC93C" stroke="#11131A" stroke-width="3"/>
+  <!-- kursi ukuran benar -->
+  <g fill="none" stroke="#F5F2EA" stroke-width="6" transform="translate(656 290) scale(.35)"><use href="#kursi"/></g>
+ </svg>
+ <p class="isi abs" style="left:72px;top:950px;width:936px">Tanpa patokan, ukuran model gampang meleset dan baru ketahuan di engine game seperti Unity atau Unreal. Coba taruh <span class="y">balok setinggi orang</span> di scene sejak awal.</p>
+ <p class="tutup abs" style="left:72px;top:1122px;width:640px">Sebelum export, jejerin model kamu di samping balok itu.</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:60px;bottom:72px;width:300px;height:80px">
+</section>
+
+<!-- ============ GAMBAR 3: FAKTA (dua layar: real-time vs offline) ============ -->
+<section class="slide" id="s3">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:72px;top:52px;width:240px;height:64px">
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Kenapa render<br><span class="pk">film lama,<br><span class="y">game instan?</span></span></h1>
+ <!-- layar game (kiri, tepi kuning): stopwatch jarum pendek + delapan frame sudah jadi -->
+ <div class="layar" style="left:72px;border-color:#FFC93C">
+  <svg width="386" height="200" viewBox="0 0 386 200" aria-hidden="true">
+   <g fill="none" stroke="#FFC93C" stroke-width="6" stroke-linecap="round"><circle cx="40" cy="58" r="34"/><path d="M40 16V10M32 8H48"/><path d="M40 58V36"/></g>
+   <path d="M40 58L40 24A34 34 0 0 1 58 29Z" fill="#FFC93C" opacity=".5"/>
+   <g transform="translate(100 4)">
+    <g fill="#11131A" stroke="#FFC93C" stroke-width="3">
+     <rect x="0" y="0" width="64" height="48" rx="6"/><rect x="74" y="0" width="64" height="48" rx="6"/><rect x="148" y="0" width="64" height="48" rx="6"/><rect x="222" y="0" width="64" height="48" rx="6"/>
+     <rect x="0" y="62" width="64" height="48" rx="6"/><rect x="74" y="62" width="64" height="48" rx="6"/><rect x="148" y="62" width="64" height="48" rx="6"/><rect x="222" y="62" width="64" height="48" rx="6"/>
+    </g>
+    <!-- bola bergerak frame ke frame -->
+    <g fill="#F5F2EA"><circle cx="14" cy="34" r="8"/><circle cx="96" cy="26" r="8"/><circle cx="174" cy="18" r="8"/><circle cx="252" cy="14" r="8"/><circle cx="18" cy="76" r="8"/><circle cx="100" cy="82" r="8"/><circle cx="180" cy="90" r="8"/><circle cx="262" cy="96" r="8"/></g>
+   </g>
+   <!-- bilah progres: penuh -->
+   <path d="M103 168H383" stroke="#FFC93C" stroke-width="8" stroke-linecap="round"/>
+  </svg>
+  <p class="isi">Game pakai render <span class="nw">real-time:</span> gambar dibuat dan langsung tampil, <span class="nw">berkali-kali</span> tiap detik.</p>
+ </div>
+ <!-- layar film (kanan, tepi pink): bulan + satu frame, ubin render baru sebagian -->
+ <div class="layar" style="left:558px;border-color:#FF3B5C">
+  <svg width="386" height="200" viewBox="0 0 386 200" aria-hidden="true">
+   <path d="M58 26A34 34 0 1 0 66 82A28 28 0 1 1 58 26Z" fill="#FF3B5C"/>
+   <g transform="translate(100 4)">
+    <rect x="0" y="0" width="286" height="142" rx="8" fill="#11131A" stroke="#3A4054" stroke-width="3"/>
+    <!-- ubin selesai (3 baris atas sebagian) -->
+    <g fill="#FF3B5C"><rect x="6" y="6" width="42" height="42"/><rect x="52" y="6" width="42" height="42"/><rect x="98" y="6" width="42" height="42"/><rect x="144" y="6" width="42" height="42"/><rect x="190" y="6" width="42" height="42"/><rect x="236" y="6" width="44" height="42"/></g>
+    <g fill="#C41835"><rect x="6" y="52" width="42" height="42"/><rect x="52" y="52" width="42" height="42"/><rect x="98" y="52" width="42" height="42"/></g>
+    <g fill="none" stroke="#2B2F3D" stroke-width="2"><path d="M48 52V136M94 52V136M140 52V136M186 52V136M232 52V136M6 94H280"/></g>
+    <!-- ubin yang sedang dirender: siku kuning -->
+    <g fill="none" stroke="#FFC93C" stroke-width="4"><path d="M144 64V54H154M176 54H186V64M186 82V92H176M154 92H144V82"/></g>
+   </g>
+   <!-- bilah progres: baru sedikit -->
+   <path d="M103 168H383" stroke="#3A4054" stroke-width="8" stroke-linecap="round"/>
+   <path d="M103 168H150" stroke="#FF3B5C" stroke-width="8" stroke-linecap="round"/>
+  </svg>
+  <p class="isi">Film animasi pakai render offline yang lebih lambat demi kualitas, satu frame (satu gambar) bisa makan waktu <span class="nw">berjam-jam.</span></p>
+ </div>
+ <p class="tutup abs" style="left:72px;top:1080px;width:936px">Kamu pernah render sampai ditinggal tidur?</p>
+ <p class="src" data-sumber data-kecil>Sumber: Wikipedia, Rendering</p>
+</section>
+
+<!-- ============ GAMBAR 4: PERTANYAAN PILIHAN (bidang krem, sendiri vs tim) ============ -->
+<section class="slide" id="s4" style="background-color:#F5F2EA;color:#11131A">
+ <div class="dots krem"></div>
+ <p class="wm" style="color:#11131A"><i style="outline:3px solid #11131A"></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Bikin game sendiri<br>atau bareng tim?</h1>
+ <!-- Kiri: satu orang tersambung ke empat tugas. Kanan: tiga orang saling tersambung + balon obrolan, tugas dibagi. Tanpa teks -->
+ <svg class="abs" style="left:72px;top:404px" width="936" height="340" viewBox="0 0 936 340" aria-hidden="true">
+  <!-- kiri -->
+  <g fill="none" stroke="#11131A" stroke-width="5">
+   <path d="M164 170C220 170 220 40 290 40"/><path d="M164 170C230 170 230 126 290 126"/><path d="M164 170C230 170 230 214 290 214"/><path d="M164 170C220 170 220 300 290 300"/>
+  </g>
+  <rect x="24" y="110" width="140" height="120" rx="20" fill="#11131A"/>
+  <g fill="#FFC93C" transform="translate(94 172)"><use href="#orang"/></g>
+  <g stroke="#11131A" stroke-width="4">
+   <rect x="290" y="14" width="56" height="52" rx="10" fill="#FF3B5C"/><rect x="290" y="100" width="56" height="52" rx="10" fill="#FFC93C"/>
+   <rect x="290" y="188" width="56" height="52" rx="10" fill="#FF3B5C"/><rect x="290" y="274" width="56" height="52" rx="10" fill="#FFC93C"/>
+  </g>
+  <path d="M440 10V330" stroke="#B9B6AD" stroke-width="3" stroke-dasharray="4 12" stroke-linecap="round"/>
+  <!-- kanan: tiga orang -->
+  <g fill="none" stroke="#11131A" stroke-width="5"><path d="M592 80H780M592 80L686 250M780 80L686 250"/></g>
+  <!-- balon obrolan di tengah segitiga -->
+  <path d="M664 120H710A10 10 0 0 1 720 130V156A10 10 0 0 1 710 166H690L676 180V166H664A10 10 0 0 1 654 156V130A10 10 0 0 1 664 120Z" fill="#F5F2EA" stroke="#C41835" stroke-width="5" stroke-linejoin="round"/>
+  <g fill="#11131A"><rect x="540" y="30" width="104" height="100" rx="18"/><rect x="728" y="30" width="104" height="100" rx="18"/><rect x="634" y="200" width="104" height="100" rx="18"/></g>
+  <g fill="#F5F2EA"><use href="#orang" transform="translate(592 82) scale(.82)"/><use href="#orang" transform="translate(780 82) scale(.82)"/><use href="#orang" transform="translate(686 252) scale(.82)"/></g>
+  <!-- tugas dibagi: satu-dua per orang -->
+  <g stroke="#11131A" stroke-width="4">
+   <path d="M644 80H668" /><path d="M832 80H860"/><path d="M738 250H768"/>
+   <rect x="860" y="56" width="56" height="52" rx="10" fill="#FFC93C"/>
+   <rect x="768" y="196" width="56" height="52" rx="10" fill="#FF3B5C"/><rect x="768" y="256" width="56" height="52" rx="10" fill="#FFC93C"/>
+   <path d="M506 80H540"/>
+   <rect x="472" y="54" width="56" height="52" rx="10" fill="#FF3B5C"/>
+  </g>
+ </svg>
+ <p class="isi abs" style="left:72px;top:786px;width:936px">Sendiri, semua keputusan di tangan kamu. Bareng tim, kerjaan bisa dibagi, tapi kalian harus sering ngobrol.</p>
+ <p class="tutup abs" style="left:72px;top:908px;width:936px;color:#C41835;white-space:nowrap">Kamu condong ke sendiri atau bareng tim?</p>
+ <p class="isi abs" style="left:72px;top:968px;width:936px">Game pertamamu mau dikerjain dengan cara mana, dan kenapa?</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-terang.svg" alt="" style="left:72px;bottom:72px;width:560px;height:150px">
+</section>
+</html>

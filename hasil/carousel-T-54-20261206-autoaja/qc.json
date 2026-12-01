@@ -1,0 +1,128 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 42,
+      "teks_render": "autoaja.agency\nHashtag buat apa?\nAnggap papan petunjuk jalan\n\nHashtag (kata berawalan tanda #) bantu orang nemu postingan yang topiknya sama. Kalau orang cari #kuebasah di Instagram, postingan yang pakai #kuebasah bisa ikut muncul.\n\nPilih papan yang beneran nunjuk ke jualanmu.\n\nSumber: Wikipedia, Hashtag",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Hashtag",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 40,
+      "teks_render": "autoaja.agency\nCuma posting\nbarang jadi?\nCoba tunjukin\nproses bikinnya\n\nMisalnya adonan yang lagi kamu uleni, jahitan yang lagi dirapiin, atau paket yang lagi dibungkus. Pembeli jadi bisa lihat kerja di balik produkmu.\n\nBesok, foto satu langkah kerja sebelum produknya jadi.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 47,
+      "teks_render": "autoaja.agency\nKalimat ajakan\nbiasanya pakai\nkata apa?\n\nDalam pemasaran, kalimat ajakan disebut CTA (call to action), tujuannya bikin orang langsung bertindak. Biasanya CTA pakai kata kerja perintah, misalnya “telepon sekarang”.\n\nAjakan di postinganmu udah pakai kata kerja kayak “chat” atau “pesan”?\n\nSumber: Wikipedia, Call to action (marketing)",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Call to action (marketing)",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 35,
+      "teks_render": "autoaja.agency\nFoto udah\nsiap posting?\nCek empat hal dulu\n\nProduk tajam, gak buram\n\nLatar bersih dari barang pribadi\n\nPosisi produk gak miring\n\nGak ada bagian yang kepotong\n\nDari empat ini, mana yang paling sering kelewat?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "bc5283d49c013385bc3c1cfe66430d3c78ff7264a5da36c5d1a177e52753aca4",
+    "hp-01.png": "99fce690cd53902bf4ca74454fa8e950cd71365b5ca4a6ae1b7658dd8d95dc7a",
+    "hp-02.png": "c53a5d8357e29cb604f7b7aa533bbdfcb14499028418bf7fc4f31c10bbed8043",
+    "hp-03.png": "7cd9f6cd3816ce2b1c8bfda1e001ddfabcb68611ad48ad51879ec380ca5960c3",
+    "hp-04.png": "4a2954c5bc589f9aff6fe8e251f0acbe5e3d19a78db65e8126cb12965d919512",
+    "kontak.png": "230b35588c2bde887cbbea1d805dbc9c1962513345d171178a0c93ec4163e98d",
+    "slide-01.png": "989c00c47c188f63b4ff1074a4c0fcc9636096e06d37a07f5f48e141bfda1e8a",
+    "slide-02.png": "4f8ab879e42eacff46e600c22cd072fe9e4625355f52b5da288b35c2866f2a29",
+    "slide-03.png": "e85c0b48ccfe6399c0c40646683096063925a31c918f5aed41351ca002274b69",
+    "slide-04.png": "4a5d55c0dddc0bbf0a4ae76b6612d0cb8aa15cd96b6d69d4aa85c4941dced4f4",
+    "strip-01.png": "587245377c358c0f7ce5523553c635acf767de5bffde8c3cc8fd92f8ab27af01",
+    "strip-02.png": "34bc0360cccf7dd47947e051cf86d2938c50efbc70eee529b44bb4cbad8daa88",
+    "strip-03.png": "b3ce7aab831b731814e2e23bda0b7640c114c2d3e1a67838a7d6bc6ef7bcd52f",
+    "strip-04.png": "6a7f87c4b4f16ef0a21b1444748a4b7b8f645b0d6998821b30c12e2c4fa857ad"
+  },
+  "total_temuan": 0
+}

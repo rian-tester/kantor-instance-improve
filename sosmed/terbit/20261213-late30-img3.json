@@ -1,0 +1,10 @@
+{
+  "judul": "Kubusmu gak jatuh waktu di-Play? (gambar 3, late30 sore)",
+  "caption": "Rigidbody bikin gerak objek di Unity dihitung oleh fisika. Opsi Use Gravity udah nyala dari awal, jadi objeknya ikut ditarik gravitasi. Kubus pertamamu tadi jatuh ke mana? #Unity #GameDev #TipsUnity #PemulaGameDev #late30studio",
+  "media": ["hasil/carousel-T-54-20261213-late30/slide-03.png"],
+  "akun": ["instagram:@late30_studio"],
+  "waktu": "2026-12-13 17:17",
+  "task": "T-54",
+  "labelAI": false,
+  "catatan": "Eksperimen jam posting T-52, hari 12, slot SORE. Jam diacak dari jendela 15.30-17.59 (jadwal di hasil/eksperimen-jam-posting-batch2-20261201.md). Jangan ubah jamnya, itu variabel eksperimen. Gambar desain HTML brand (bukan fal). Naskah lolos Satpam (hasil/satpam-T-54-20261213-late30-putaran2.md). Kritikus putaran 1 lolos cakupan diam (hasil/kritik-T-54-20261213-late30-putaran-1.md). Sumber: Unity Manual, Rigidbody."
+}

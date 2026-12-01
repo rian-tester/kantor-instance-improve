@@ -1,0 +1,123 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 38,
+      "teks_render": "autoaja.agency\nFoto produkmu sering\nkelihatan miring?\n\nFoto yang miring bikin tampilan tokomu kelihatan kurang rapi. Kalau kamera HP-mu punya garis bantu (grid), coba nyalakan biar posisi produk di foto gak miring.\n\nCoba foto ulang satu produk, lalu bandingkan.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 41,
+      "teks_render": "autoaja.agency\nApa itu carousel\ndi Instagram?\n\nCarousel itu satu postingan Instagram yang berisi beberapa foto atau video. Pembeli bisa lihat isinya satu per satu di postingan yang sama.\n\nProduk mana di tokomu yang enak dijelasin langkah demi langkah?\n\nSumber: Wikipedia, Instagram",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Instagram",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 35,
+      "teks_render": "autoaja.agency\nCapek ngetik\njawaban yang sama\ntiap hari?\n\nCoba simpan jawabannya di catatan HP, misalnya soal ongkir atau cara pesan. Tinggal salin, sesuaikan sedikit, lalu kirim.\n\nJawaban mana yang paling sering kamu ketik minggu ini?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 27,
+      "teks_render": "autoaja.agency\nJam berapa chat\ntokomu paling rame?\n\nKapan HP-mu paling sering bunyi karena pesanan?\n\nPagi, siang, sore, atau malam?\n\nTulis jamnya di komentar, sekalian sebut jenis usahamu.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "e9e1294490c1b01f1d4f120492c3945ebb0a3e39234cd52190382079bf4e1a95",
+    "hp-01.png": "d1f70f6deeea9b1c0a5dcf0a8c6d15521a03584e373e9c99842adf799b8d4546",
+    "hp-02.png": "49458f8b95c5070750e1f8c502e86c7f9b1f34ab78261dbb6e7b63b5f3261021",
+    "hp-03.png": "8083bf46bc3a96d8db862a2bf15b4fc0b6c2bdbe2965bc0fe1dec54c43b7a4e0",
+    "hp-04.png": "cc5d672fce1c6948767054569f20993cffa7388211747184747a5e3ba8ec18ad",
+    "kontak.png": "c0c2198174d1de90c3153a470b342a7a0ed519e9a5fcc5b8c30b148f27b31abd",
+    "slide-01.png": "acb9ff6df72f358675efc71b9129f7962c38f15b3af46c7df0ba5f669fb012b1",
+    "slide-02.png": "160ecec39da3bee695ee7dd67215e1eb117f280fd3feea5d55ba34bee9b892c9",
+    "slide-03.png": "f18a1aad4a135626ae9336e37f2b343280107b01bc3121174cb3753914f6c5b7",
+    "slide-04.png": "cf5fd4ef381daf5eca5bf9999e0c02914ed418d0849f2a031b0b3a8072163fdc",
+    "strip-01.png": "05716d3f3a7516d46b690885fdded0ce8ae1e519cee1ab1886d247f156c8c3fb",
+    "strip-02.png": "c2036d0ea89542be267237764d47e191cb19a5d874948dd5e29c4f1bb5dbee71",
+    "strip-03.png": "029d8f65bc622a78256de733064b977d6c1f0a0c2829beda65036e1b37cb0b1c",
+    "strip-04.png": "27ecfa1941efdfd3dc108150271d42da286733679090e4680e056adf7ece5593"
+  },
+  "total_temuan": 0
+}

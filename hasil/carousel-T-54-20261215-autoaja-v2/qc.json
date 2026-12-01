@@ -1,0 +1,123 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 37,
+      "teks_render": "autoaja.agency\nSatu postingan bahas\nlima produk sekaligus?\n\nPembeli bisa bingung, produk mana yang mau dilihat duluan. Coba pilih satu produk atau satu kabar per postingan, sisanya buat besok.\n\nKabar apa yang mau kamu bahas di postingan besok?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 42,
+      "teks_render": "autoaja.agency\nBarang paling dicari\nditaruh di rak bawah?\n\nDi toko, barang yang sejajar mata pembeli lebih banyak dilirik. Di foto produk, posisi itu kira-kira bagian tengah foto, bukan pojok bawah.\n\nProduk di foto terakhirmu ada di bagian mana?\n\nSumber: Wikipedia, Visual merchandising",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Visual merchandising",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 33,
+      "teks_render": "autoaja.agency\nTulisan di gambar\nharus di-zoom dulu?\n\nKalau pembeli harus memperbesar layar buat baca nama produk atau alamat, pesannya bisa kelewat.\n\nSebelum unggah, coba lihat gambarnya dari HP yang dipegang sejauh satu lengan.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 29,
+      "teks_render": "autoaja.agency\nKonten apa yang\npaling susah\nkamu bikin?\n\nPilih satu yang paling sering bikin kamu nunda posting.\n\nVideo, foto produk, caption, atau story?\n\nTulis pilihanmu di komentar,\nplus alasannya.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "0b1289a92b215f86c7a118f1f92f4c58773c10322d1ff737231e06e75a1e2f72",
+    "hp-01.png": "70f1bb08f28fe3e62aaf67d711ee59d1b8ab6040463b4fad606009356c52cc72",
+    "hp-02.png": "036e9ffe1651ec96e5a7b9c5b2b9d35e008fd2776754b9328a12db20379d248a",
+    "hp-03.png": "b83d6223d3eca475b154bd54acfafa2d09238687eef627ce444bc02bc8b0db0b",
+    "hp-04.png": "a57b1fe088e78577b9fbe3847b845a4319e2e39cd01dce78c00e58a4f584c510",
+    "kontak.png": "fed7cbbb9804bb37de78db475be2e89d55f726945e51a6f6ed9a7fa0be7691ad",
+    "slide-01.png": "9d256aecfd363ab1c89bd25eb49ceb5deaf658f9151209a46f53ab6f4fabb149",
+    "slide-02.png": "264d84cbc7f6870f45a5f261879086b9d8680dc09f80c772910f15ab831d4fa2",
+    "slide-03.png": "41574df47598566c7d1607069524a15709d9d7ab0331ba8675c2ef4d13e077a8",
+    "slide-04.png": "50a3097e8d3fe8b254078ebcb73633104d3ef7c1a769dbf2ba51c117d9490da2",
+    "strip-01.png": "dfb0d59762000a6c08e22892cc366bf6754fee1dfa08145588e108998e1563b3",
+    "strip-02.png": "8f590b2ea13dec99bb9bdd5a9882abea996b37b297462e9b6aa0d6c3b0797446",
+    "strip-03.png": "e8a8e8868eae0cd2ebcd7c1448bae149562e70d997d0177c137f1a9d3ce62ff8",
+    "strip-04.png": "7f4706132bf769f07f5ad3b99ab2e7d2ff202408a667b9f7ce86c918dc08e7d1"
+  },
+  "total_temuan": 0
+}

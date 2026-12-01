@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><title>late30_studio T-54 8/12: 4 gambar mandiri (eksperimen jam posting)</title>
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL (sistem: brand/sistem-desain-late30.md, "Graph"; seri sama dengan T-52 2/12).
+BUKAN carousel: tiap section.slide = satu postingan mandiri, tayang sendiri di jam berbeda. Tanpa nomor slide, tanpa ajakan geser.
+Pemersatu: "meja kerja 3D pemula", hari 8/12 = "apa yang bikin kerjamu berat". Tiap gambar memperlihatkan
+satu benda kerja yang dibahas isinya, digambar sendiri dengan garis/bidang palet late30, tanpa teks di ilustrasi.
+Tiap gambar membawa wordmark tertulis (teks[0]) DAN lockup asli (hasil/logo-late30-svg-v4, <img>, tidak digambar ulang).
+Posisi lockup berganti: kanan di bidang gelap (1), kanan atas (2), kiri bawah di atas sumber (3), lockup terang besar kanan bawah (4).
+
+Skala huruf = sistem, empat tingkat: 96 (judul) / 40 (penutup, pilihan) / 32 (isi) / 28 (wordmark, sumber mono).
+Font: Liberation Sans + DejaVu Sans Mono lokal (local()), tanpa URL luar. Teks persis naskah final sha256 1e900920...2875a.
+
+Peran per gambar (tipe | jangkar | motif | komposisi):
+1 definisi | "Draw call itu apa, kok bikin berat?" ("berat?" digaris bawah pink) | jalur CPU -> GPU: chip prosesor, empat jalur panah,
+  tiap jalur membawa satu mesh (kubus, bola, silinder, limas), masuk ke kartu grafis | terbelah: kuning atas (judul+isi), gelap bawah
+  (ilustrasi lebar, penutup kuning 40, lockup, sumber mono)
+2 tips | "Modeling dari ingatan, hasilnya kok aneh?" ("aneh?" kuning) | monitor viewport dengan mug kawat + tiga foto acuan
+  ditempel di sebelah layar (tampak depan, samping, atas; siluet datar, bukan foto karangan) | visual atas, judul tengah, isi, penutup
+3 kesalahan | "Kenapa game pertamamu gak kelar-kelar?" | menara fitur: blok inti (ikon stik) + garis rencana putus-putus berbendera,
+  blok fitur terus ditumpuk melewati garis, satu blok jatuh masuk, satu blok dicoret kuning (= penutup "rela kamu coret") |
+  judul lebar atas, dua kolom: teks kiri (isi, penutup, lockup, sumber), menara kanan
+4 pertanyaan | "Genre apa yang paling pengin kamu bikin?" ("Genre" di sorotan kuning) | empat ubin ikon tanpa teks
+  (platformer: lompatan, puzzle: keping, horor: hantu, yang lain: slot kosong putus-putus) + kalimat pilihan utuh satu baris |
+  bidang krem penuh (versi terang), ajakan merah #C41835, lockup terang kanan bawah
+
+Motif: jalur CPU-GPU 1; viewport+foto acuan 1; menara blok 1; ubin ikon 1; bidang kuning 1; bidang krem 1; lockup 4 (wajib, mandiri).
+Tidak memakai node+kabel, outliner, kartu pilihan, atau mesh-bola hari 1. Tidak ada logo Unity/pihak lain, angka, atau foto.
+Gerak: tidak ada (statis).
+-->
+<style>
+@font-face{font-family:'Liberation Sans';font-weight:400;src:local('Liberation Sans'),local('LiberationSans')}
+@font-face{font-family:'Liberation Sans';font-weight:700;src:local('Liberation Sans Bold'),local('LiberationSans-Bold')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:400;src:local('DejaVu Sans Mono'),local('DejaVuSansMono')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:700;src:local('DejaVu Sans Mono Bold'),local('DejaVuSansMono-Bold')}
+:root{--g:#11131A;--k:#F5F2EA;--p:#FF3B5C;--y:#FFC93C;--n:#1A1D27;--l:#3A4054;--t:#B9B6AD;--m:#C41835}
+.slide{background-color:var(--g);color:var(--k);font-family:'Liberation Sans',sans-serif}
+.dots{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:radial-gradient(circle,#2B2F3D 2.5px,transparent 3px);background-size:54px 54px;background-position:27px 27px}
+.abs{position:absolute}
+.wm{position:absolute;left:72px;top:68px;margin:0;font:700 28px/36px 'DejaVu Sans Mono',monospace;display:flex;align-items:center;gap:14px}
+.wm i{width:18px;height:18px;background:var(--y);display:block}
+.src{position:absolute;left:72px;bottom:72px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;color:var(--t);white-space:nowrap}
+h1{margin:0;font-weight:700;letter-spacing:-.5px}
+.j{font-size:96px;line-height:104px}
+.isi{margin:0;font:400 32px/46px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.tutup{margin:0;font:700 40px/52px 'Liberation Sans',sans-serif;text-wrap:balance}
+.y{color:var(--y)}
+.lock{position:absolute;display:block}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <marker id="panahK" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#F5F2EA"/></marker>
+ <!-- kubus garis (ukuran 56) -->
+ <g id="kubusM"><path d="M28 3L52 16V42L28 55L4 42V16Z" fill="#FF3B5C"/><path d="M28 3L52 16V42L28 55L4 42V16Z M4 16L28 29L52 16M28 29V55" fill="none" stroke="#F5F2EA" stroke-width="3.5" stroke-linejoin="round"/></g>
+</defs></svg>
+
+<!-- ============ GAMBAR 1: DEFINISI (kuning atas, gelap bawah, jalur CPU -> GPU) ============ -->
+<section class="slide" id="s1" style="background-color:#FFC93C;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:140px;width:936px">Draw call itu apa,<br>kok bikin <span style="text-decoration:underline;text-decoration-color:#FF3B5C;text-decoration-thickness:10px;text-underline-offset:14px">berat?</span></h1>
+ <p class="isi abs" style="left:72px;top:384px;width:936px">Draw call itu perintah gambar dari CPU (prosesor) ke GPU (kartu grafis). Di Unity, tiap mesh (permukaan model) bawaannya butuh draw call sendiri. Makin banyak mesh, CPU makin sibuk.</p>
+ <div class="abs" style="left:0;top:580px;width:1080px;height:770px;background:#11131A;color:#F5F2EA">
+  <!-- Ilustrasi: chip prosesor kiri, empat jalur perintah, tiap jalur membawa satu mesh, masuk ke kartu grafis kanan. Tanpa teks -->
+  <svg class="abs" style="left:0;top:80px" width="1080" height="330" viewBox="0 0 1080 330" aria-hidden="true">
+   <!-- chip prosesor -->
+   <g fill="#F5F2EA">
+    <rect x="104" y="58" width="12" height="26" rx="3"/><rect x="134" y="58" width="12" height="26" rx="3"/><rect x="164" y="58" width="12" height="26" rx="3"/><rect x="194" y="58" width="12" height="26" rx="3"/><rect x="224" y="58" width="12" height="26" rx="3"/>
+    <rect x="104" y="266" width="12" height="26" rx="3"/><rect x="134" y="266" width="12" height="26" rx="3"/><rect x="164" y="266" width="12" height="26" rx="3"/><rect x="194" y="266" width="12" height="26" rx="3"/><rect x="224" y="266" width="12" height="26" rx="3"/>
+    <rect x="58" y="104" width="26" height="12" rx="3"/><rect x="58" y="134" width="26" height="12" rx="3"/><rect x="58" y="164" width="26" height="12" rx="3"/><rect x="58" y="194" width="26" height="12" rx="3"/><rect x="58" y="224" width="26" height="12" rx="3"/>
+   </g>
+   <rect x="80" y="80" width="190" height="190" rx="16" fill="#1A1D27" stroke="#F5F2EA" stroke-width="5"/>
+   <rect x="125" y="125" width="100" height="100" rx="8" fill="#FF3B5C"/>
+   <path d="M145 145H205V205H145Z" fill="none" stroke="#11131A" stroke-width="4"/>
+   <!-- empat jalur perintah -->
+   <g stroke="#F5F2EA" stroke-width="5" fill="none" marker-end="url(#panahK)">
+    <path d="M282 106H752"/><path d="M282 152H752"/><path d="M282 198H752"/><path d="M282 244H752"/>
+   </g>
+   <!-- mesh di tiap jalur (latar gelap supaya garis terputus di belakangnya) -->
+   <g transform="translate(372 78)"><rect x="-8" y="-1" width="72" height="58" fill="#11131A"/><use href="#kubusM"/></g>
+   <g transform="translate(540 152)"><circle r="30" fill="#11131A"/><circle r="22" fill="#FF3B5C" stroke="#F5F2EA" stroke-width="3.5"/><ellipse rx="22" ry="8" fill="none" stroke="#F5F2EA" stroke-width="2.5"/><ellipse rx="9" ry="22" fill="none" stroke="#F5F2EA" stroke-width="2.5"/></g>
+   <g transform="translate(450 198)"><rect x="-30" y="-30" width="60" height="60" fill="#11131A"/><path d="M-20 -16V16A20 7 0 0 0 20 16V-16" fill="#FF3B5C" stroke="#F5F2EA" stroke-width="3.5"/><ellipse cy="-16" rx="20" ry="7" fill="#FF3B5C" stroke="#F5F2EA" stroke-width="3.5"/></g>
+   <g transform="translate(630 244)"><rect x="-30" y="-28" width="60" height="56" fill="#11131A"/><path d="M0 -24L24 18L0 24L-24 18Z" fill="#FF3B5C" stroke="#F5F2EA" stroke-width="3.5" stroke-linejoin="round"/><path d="M0 -24V24" stroke="#F5F2EA" stroke-width="3"/></g>
+   <!-- kartu grafis -->
+   <rect x="772" y="72" width="236" height="172" rx="16" fill="#1A1D27" stroke="#F5F2EA" stroke-width="5"/>
+   <g fill="none" stroke="#F5F2EA" stroke-width="4">
+    <circle cx="836" cy="158" r="44"/><circle cx="944" cy="158" r="44"/>
+   </g>
+   <g fill="#FF3B5C"><circle cx="836" cy="158" r="12"/><circle cx="944" cy="158" r="12"/></g>
+   <g fill="#F5F2EA">
+    <g transform="translate(836 158) rotate(20)"><ellipse cy="-24" rx="10" ry="14"/><ellipse cy="-24" rx="10" ry="14" transform="rotate(120)"/><ellipse cy="-24" rx="10" ry="14" transform="rotate(240)"/></g>
+    <g transform="translate(944 158) rotate(20)"><ellipse cy="-24" rx="10" ry="14"/><ellipse cy="-24" rx="10" ry="14" transform="rotate(120)"/><ellipse cy="-24" rx="10" ry="14" transform="rotate(240)"/></g>
+   </g>
+   <rect x="806" y="244" width="168" height="20" rx="3" fill="#FFC93C"/>
+   <g stroke="#11131A" stroke-width="3"><path d="M830 244V264M854 244V264M878 244V264M902 244V264M926 244V264M950 244V264"/></g>
+  </svg>
+  <p class="tutup abs y" style="left:72px;top:504px;width:640px;white-space:nowrap">Scene kamu isinya berapa mesh?</p>
+  <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:72px;top:498px;width:240px;height:64px">
+  <p class="src" style="color:#B9B6AD" data-sumber data-kecil>Sumber: Unity Manual, Optimizing draw calls</p>
+ </div>
+</section>
+
+<!-- ============ GAMBAR 2: TIPS (viewport + foto acuan ditempel) ============ -->
+<section class="slide" id="s2">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:72px;top:52px;width:240px;height:64px">
+ <!-- Ilustrasi: monitor dengan viewport (lantai berkisi, mug kawat) + tiga foto acuan mug ditempel di kanan layar: depan, samping, atas -->
+ <svg class="abs" style="left:72px;top:150px" width="936" height="430" viewBox="0 0 936 430" aria-hidden="true">
+  <rect x="1.5" y="1.5" width="597" height="369" rx="22" fill="#1A1D27" stroke="#3A4054" stroke-width="3"/>
+  <path d="M3 48V24A21 21 0 0 1 24 3H576A21 21 0 0 1 597 24V48Z" fill="#151821"/>
+  <path d="M3 48H597" stroke="#3A4054" stroke-width="3"/>
+  <g fill="none" stroke="#6B7186" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+   <path d="M34 25H58M46 13V37M34 25l5-5M34 25l5 5M58 25l-5-5M58 25l-5 5"/>
+   <path d="M90 25a12 12 0 1 1 4 9M90 34v-9h8"/>
+   <rect x="122" y="14" width="22" height="22" rx="3"/><path d="M128 20H138V30H128Z"/>
+  </g>
+  <!-- lantai berkisi perspektif -->
+  <g stroke="#2E3342" stroke-width="2">
+   <path d="M20 300H580M60 330H540M100 355H500"/>
+   <path d="M300 270L300 368M220 270L160 368M380 270L440 368M140 270L30 360M460 270L570 360"/>
+   <path d="M30 270H570"/>
+  </g>
+  <!-- mug kawat -->
+  <g fill="none" stroke="#F5F2EA" stroke-width="4" stroke-linejoin="round">
+   <path d="M396 140C450 132 466 168 462 200C458 236 430 250 396 248"/>
+   <path d="M396 162C432 160 442 180 440 200C438 222 424 230 396 228"/>
+   <path d="M204 112V270A96 24 0 0 0 396 270V112"/>
+   <ellipse cx="300" cy="112" rx="96" ry="24"/>
+  </g>
+  <g fill="none" stroke="#F5F2EA" stroke-width="2" opacity=".7">
+   <path d="M204 165A96 24 0 0 0 396 165M204 218A96 24 0 0 0 396 218"/>
+   <path d="M252 133V292M348 133V292M300 136V294"/>
+  </g>
+  <g fill="#FF3B5C"><rect x="198" y="106" width="12" height="12"/><rect x="390" y="106" width="12" height="12"/><rect x="294" y="130" width="12" height="12"/><rect x="198" y="264" width="12" height="12"/><rect x="390" y="264" width="12" height="12"/><rect x="294" y="288" width="12" height="12"/><rect x="456" y="194" width="12" height="12"/></g>
+  <!-- kaki monitor -->
+  <rect x="270" y="371" width="60" height="34" fill="#3A4054"/>
+  <rect x="190" y="405" width="220" height="16" rx="8" fill="#3A4054"/>
+  <!-- tiga foto acuan ditempel -->
+  <g transform="translate(648 6) rotate(-2.5 140 64)">
+   <rect width="280" height="128" rx="6" fill="#F5F2EA"/><rect x="12" y="12" width="256" height="104" rx="3" fill="#D9D3C4"/>
+   <rect x="104" y="30" width="62" height="74" rx="6" fill="#FF3B5C"/><path d="M166 46C190 46 194 62 194 68C194 80 184 88 166 88" fill="none" stroke="#FF3B5C" stroke-width="10"/>
+   <rect x="110" y="-10" width="60" height="22" fill="#FFC93C" opacity=".9" transform="rotate(4 140 0)"/>
+  </g>
+  <g transform="translate(656 148) rotate(2 140 64)">
+   <rect width="280" height="128" rx="6" fill="#F5F2EA"/><rect x="12" y="12" width="256" height="104" rx="3" fill="#D9D3C4"/>
+   <rect x="109" y="30" width="62" height="74" rx="6" fill="#FF3B5C"/><rect x="133" y="40" width="14" height="44" rx="5" fill="#C41835"/>
+   <rect x="110" y="-10" width="60" height="22" fill="#FFC93C" opacity=".9" transform="rotate(-3 140 0)"/>
+  </g>
+  <g transform="translate(646 290) rotate(-1.5 140 64)">
+   <rect width="280" height="128" rx="6" fill="#F5F2EA"/><rect x="12" y="12" width="256" height="104" rx="3" fill="#D9D3C4"/>
+   <rect x="168" y="58" width="34" height="14" rx="5" fill="#FF3B5C"/><circle cx="140" cy="65" r="38" fill="#FF3B5C"/><circle cx="140" cy="65" r="27" fill="#C41835"/>
+   <rect x="110" y="-10" width="60" height="22" fill="#FFC93C" opacity=".9" transform="rotate(3 140 0)"/>
+  </g>
+ </svg>
+ <h1 class="j abs" style="left:72px;top:616px;width:936px">Modeling dari<br>ingatan, hasilnya<br>kok <span class="y">aneh?</span></h1>
+ <p class="isi abs" style="left:72px;top:968px;width:900px">Coba kumpulin beberapa foto benda aslinya dulu, dari depan, samping, dan atas. Taruh di sebelah layar selama kamu modeling.</p>
+ <p class="tutup abs" style="left:72px;top:1162px;width:800px">Model berikutnya mau kamu bikin dari foto apa?</p>
+</section>
+
+<!-- ============ GAMBAR 3: KESALAHAN (menara fitur) ============ -->
+<section class="slide" id="s3">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Kenapa game<br>pertamamu<br>gak kelar-kelar?</h1>
+ <p class="isi abs" style="left:72px;top:510px;width:540px">Bisa jadi kamu kena <span class="y">feature creep</span>: fitur terus ditambah di tengah jalan. Kebiasaan ini sering bikin jadwal molor dan biaya bengkak.</p>
+ <p class="tutup abs" style="left:72px;top:770px;width:540px">Fitur mana yang rela kamu coret dari game pertamamu?</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="left:72px;top:1080px;width:300px;height:80px">
+ <!-- Ilustrasi: blok inti (stik) + garis rencana berbendera; blok fitur terus ditumpuk melewati rencana, satu jatuh masuk, satu dicoret -->
+ <svg class="abs" style="left:648px;top:486px" width="360" height="792" viewBox="0 0 360 792" aria-hidden="true">
+  <path d="M0 788H360" stroke="#3A4054" stroke-width="4"/>
+  <!-- blok inti: game pertama -->
+  <rect x="30" y="678" width="300" height="108" rx="12" fill="#F5F2EA"/>
+  <g transform="translate(180 732)"><path d="M-62 -22H62A26 26 0 0 1 86 12L74 34A16 16 0 0 1 46 34L34 18H-34L-46 34A16 16 0 0 1 -74 34L-86 12A26 26 0 0 1 -62 -22Z" fill="#11131A"/><path d="M-50 -6V14M-60 4H-40" stroke="#F5F2EA" stroke-width="6"/><circle cx="46" cy="-2" r="6" fill="#FF3B5C"/><circle cx="60" cy="10" r="6" fill="#FFC93C"/></g>
+  <!-- blok rencana -->
+  <rect x="50" y="590" width="260" height="88" rx="12" fill="#1A1D27" stroke="#3A4054" stroke-width="3"/>
+  <circle cx="180" cy="634" r="16" fill="none" stroke="#F5F2EA" stroke-width="4"/>
+  <!-- garis rencana + bendera finis -->
+  <path d="M0 588H360" stroke="#F5F2EA" stroke-width="3" stroke-dasharray="12 10"/>
+  <path d="M344 588V506" stroke="#F5F2EA" stroke-width="4"/>
+  <path d="M344 508H310V538H344Z" fill="#F5F2EA"/><g fill="#11131A"><rect x="310" y="508" width="11" height="10"/><rect x="332" y="508" width="12" height="10"/><rect x="321" y="518" width="11" height="10"/><rect x="310" y="528" width="11" height="10"/><rect x="332" y="528" width="12" height="10"/></g>
+  <!-- blok fitur yang terus ditambah (makin miring) -->
+  <g transform="rotate(-1.5 180 545)"><rect x="40" y="502" width="250" height="86" rx="12" fill="#FF3B5C"/><path d="M165 524L172 540H189L175 550L181 567L165 557L149 567L155 550L141 540H158Z" fill="#11131A"/></g>
+  <g transform="rotate(2 180 460)"><rect x="70" y="418" width="230" height="84" rx="12" fill="#1A1D27" stroke="#3A4054" stroke-width="3"/><path d="M185 474C150 452 160 428 185 444C210 428 220 452 185 474Z" fill="#F5F2EA"/></g>
+  <!-- blok yang dicoret -->
+  <g transform="rotate(-3 170 376)"><rect x="34" y="334" width="250" height="84" rx="12" fill="#FF3B5C"/><g fill="none" stroke="#11131A" stroke-width="6"><circle cx="159" cy="376" r="14"/><path d="M159 350V357M159 395V402M133 376H140M178 376H185M141 358L146 363M172 389L177 394M141 394L146 389M172 363L177 358"/></g><path d="M8 400L310 352" stroke="#FFC93C" stroke-width="12" stroke-linecap="round"/></g>
+  <g transform="rotate(4 180 290)"><rect x="80" y="252" width="210" height="80" rx="12" fill="#1A1D27" stroke="#3A4054" stroke-width="3"/><path d="M190 266L170 296H186L178 318L204 286H188L196 266Z" fill="#F5F2EA"/></g>
+  <g transform="rotate(-5 170 212)"><rect x="48" y="174" width="240" height="78" rx="12" fill="#FF3B5C"/><path d="M160 196V232M160 196L186 190V224" fill="none" stroke="#11131A" stroke-width="6"/><circle cx="154" cy="232" r="8" fill="#11131A"/><circle cx="180" cy="224" r="8" fill="#11131A"/></g>
+  <!-- blok jatuh masuk -->
+  <g transform="rotate(9 200 70)"><rect x="100" y="40" width="200" height="74" rx="12" fill="none" stroke="#FF3B5C" stroke-width="5" stroke-dasharray="14 10"/></g>
+  <g stroke="#FF3B5C" stroke-width="5" stroke-linecap="round"><path d="M160 6V24M206 0V22M252 8V28"/></g>
+  <path d="M200 124V156" stroke="#F5F2EA" stroke-width="5" marker-end="url(#panahK)"/>
+ </svg>
+ <p class="src" data-sumber data-kecil>Sumber: Wikipedia, Feature creep</p>
+</section>
+
+<!-- ============ GAMBAR 4: PERTANYAAN GENRE (krem penuh, ubin ikon) ============ -->
+<section class="slide" id="s4" style="background-color:#F5F2EA;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#FFC93C;outline:3px solid #11131A;outline-offset:-3px"></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px"><span style="background:#FFC93C;padding:0 16px;margin-left:-16px;border-radius:12px">Genre</span> apa yang<br>paling pengin<br>kamu bikin?</h1>
+ <p class="isi abs" style="left:72px;top:496px;width:860px">Pilih yang bikin kamu betah ngerjain lama, bukan yang lagi rame.</p>
+ <!-- Ilustrasi: empat ubin tanpa teks. Platformer (lompatan antar pijakan), puzzle (keping), horor (hantu), yang lain (slot kosong) -->
+ <svg class="abs" style="left:72px;top:620px" width="936" height="204" viewBox="0 0 936 204" aria-hidden="true">
+  <rect x="0" y="0" width="204" height="204" rx="20" fill="#11131A"/>
+  <rect x="244" y="0" width="204" height="204" rx="20" fill="#11131A"/>
+  <rect x="488" y="0" width="204" height="204" rx="20" fill="#11131A"/>
+  <rect x="734" y="2" width="200" height="200" rx="19" fill="none" stroke="#11131A" stroke-width="4" stroke-dasharray="14 10"/>
+  <!-- platformer -->
+  <rect x="22" y="146" width="62" height="20" rx="4" fill="#F5F2EA"/><rect x="124" y="118" width="60" height="20" rx="4" fill="#F5F2EA"/>
+  <rect x="38" y="112" width="30" height="34" rx="6" fill="#FF3B5C"/><rect x="54" y="120" width="7" height="7" fill="#11131A"/>
+  <path d="M60 104C80 40 130 40 150 106" fill="none" stroke="#FFC93C" stroke-width="5" stroke-dasharray="4 10" stroke-linecap="round"/>
+  <path d="M142 98L152 112L158 96" fill="none" stroke="#FFC93C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- puzzle -->
+  <path d="M296 62H330A16 16 0 1 1 362 62H396V96A16 16 0 1 0 396 128V162H362A16 16 0 1 0 330 162H296Z" fill="#FF3B5C" stroke="#F5F2EA" stroke-width="4" stroke-linejoin="round"/>
+  <!-- horor -->
+  <path d="M548 172V102A42 42 0 0 1 632 102V172L618 160L604 172L590 160L576 172L562 160Z" fill="#F5F2EA"/>
+  <ellipse cx="574" cy="104" rx="8" ry="12" fill="#11131A"/><ellipse cx="606" cy="104" rx="8" ry="12" fill="#11131A"/>
+  <circle cx="650" cy="44" r="16" fill="#FFC93C"/><circle cx="658" cy="38" r="14" fill="#11131A"/>
+  <!-- yang lain -->
+  <path d="M834 74V130M806 102H862" stroke="#C41835" stroke-width="8" stroke-linecap="round"/>
+ </svg>
+ <p class="tutup abs" style="left:72px;top:868px;width:936px;white-space:nowrap">Platformer, puzzle, horor, atau yang lain?</p>
+ <p class="tutup abs" style="left:72px;top:1000px;width:520px;color:#C41835">Tulis genrenya plus satu game yang jadi patokan kamu.</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-terang.svg" alt="" style="right:72px;bottom:72px;width:400px;height:107px">
+</section>
+</html>

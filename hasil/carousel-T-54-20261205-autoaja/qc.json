@@ -1,0 +1,123 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 38,
+      "teks_render": "autoaja.agency\nTiap hari bingung\nmau posting apa?\n\nCoba siapkan konten buat seminggu dalam sekali duduk:\n\nTulis satu ide buat tiap hari\nKumpulkan foto yang dibutuhkan\nTulis caption-nya sekalian\nSimpan semua di satu folder\n\nMinggu ini, ide pertamamu apa?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 25,
+      "teks_render": "autoaja.agency\nKamu biasanya\nposting jam berapa?\n\nPilih yang paling mirip kebiasaanmu.\n\nPagi, siang, sore, malam, atau gak tentu?\n\nKenapa jam itu? Ceritain alasannya di komentar.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 54,
+      "teks_render": "autoaja.agency\nFeed kamu\nganti warna\ntiap posting?\n\nCoba pilih satu warna utama dan pakai terus, misalnya buat latar atau garis tepi. Dalam desain merek, warna juga bisa dipakai sebagai ciri yang konsisten, biar merek tetap akrab di mata yang lihat.\n\nKalau harus pilih satu warna buat tokomu, warna apa?\n\nSumber: Wikipedia, Visual brand language",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Visual brand language",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 47,
+      "teks_render": "autoaja.agency\nMinggu lalu santai,\nminggu ini\nkaku banget?\n\nKalau cara nyapa dan gaya tulisanmu ganti-ganti, akunmu bisa kedengaran kayak dikelola orang yang beda tiap minggu. Coba tentuin satu sapaan buat pembeli, misalnya “kak”, dan pakai di semua balasan.\n\nSapaan apa yang paling sering kamu pakai ke pembeli?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "e68bebd996848613b09b1c7528c4295ceea01c4089f0a3167f941c4662ad787c",
+    "hp-01.png": "ef81c33d9a54d56cd72b6e5349039513dab3edd6b574808aa9da40f7b1ab40be",
+    "hp-02.png": "6f174158f4bf61ef650a09a97784be8618287c7b1fcc90446dc234d1a4031c14",
+    "hp-03.png": "396d1987298418219689151b090b1f7a786a8e60c25b20fc06c2fbf59cd624e2",
+    "hp-04.png": "6be0c65ba59aa2411e7abebeb1a698579fb52ac9071f6a46d6c52b9332ab4423",
+    "kontak.png": "8e3745b76db17b1533d3e5ee7e2b4ee083534a00fe63c1b05878cd40257c66cb",
+    "slide-01.png": "705edafffe38accb024c73d0b7fc4016de775c7c71974772c1f178737300d9f6",
+    "slide-02.png": "27656322fd535e40d47ccf093af7a1d8cc4502520ffb2a248f1ea8906f753b55",
+    "slide-03.png": "f52cddebf81ecba576f076ddf069d70dfce78e2e08e6bbd47f17f68cd1a669a0",
+    "slide-04.png": "a9356818da88769c1f9e0434c8340423b2cf81f05e7accad0c395be52dc71b02",
+    "strip-01.png": "e0fc7f424b6e25eddcf3dde9d5c8431a86ad1057adf3904cdbd225be5f488171",
+    "strip-02.png": "440eaf956a5cb67d801ffb9f9c3e3e4063100df2ab50a79f3b73698c723c991f",
+    "strip-03.png": "efb79c5b084411503405206d18a535f4df87b02c1e8f512b29c075ed37d57ae3",
+    "strip-04.png": "ffacc8a7f6bb642d994c37e4513435a205bec6e9ee6bde1add3dafdb1b2ad2d7"
+  },
+  "total_temuan": 0
+}

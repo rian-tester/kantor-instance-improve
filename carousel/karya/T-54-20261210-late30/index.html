@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><title>late30_studio T-54 10/12: 4 gambar mandiri (eksperimen jam posting)</title>
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL (sistem: brand/sistem-desain-late30.md, "Graph"; seri sama dengan T-52 hari 1, ilustrasi baru).
+Bukan carousel: tiap section.slide = satu postingan mandiri. Tanpa nomor slide, tanpa ajakan geser.
+Pemersatu: "lihat dari kamera pemain". Keempat gambar membahas apa yang dilihat/dijalankan pemain dan pembuat:
+objek jauh (LOD), layar laptop sendiri, layar awal saat game dicoba teman, dan pandangan kamera third-person.
+Tiap gambar membawa wordmark tertulis (teks[0]) DAN lockup asli (hasil/logo-late30-svg-v4, <img>, maks 560 px).
+Posisi lockup berganti: pelat gelap kanan bawah / kanan atas / besar kiri bawah di krem / kiri bawah.
+Skala huruf: 96 (judul) / 40 (sub: jawaban, penutup) / 32 (isi) / 28 (label). Kolom kiri tunggal x=72.
+
+Peran per gambar (tipe | jangkar | motif):
+1 fakta/definisi (LOD) | "Gedung di kejauhan perlu detail penuh?" 96 gelap di bidang kuning | bidang kuning + mesh: gedung yang sama tiga kali di sepanjang garis tanah, makin jauh makin kecil dan makin sedikit polygon (grid segitiga rapat -> 2x2 -> kotak polos); pelat gelap berisi lockup kanan bawah, sumber mono kiri bawah
+2 mitos (PC mahal) | "“Bikin game harus punya PC mahal”" ("harus" dicoret pink) + "Gak harus." kuning 40 | layar: laptop biasa yang layarnya menampilkan satu ruangan low poly + kubus pemain (isi naskah: kecil, low poly, satu ruangan); lockup kanan atas
+3 checklist (sebelum dicoba teman) | "Masukan temanmu cuma “seru kok”?" (“seru kok” merah #C41835) | bidang krem penuh; tiga kotak centang kosong (kontur gelap + cincin dalam kuning, belum dicentang) + ikon kanan tanpa teks (putar = bisa dibuka, tombol = kontrol, batang tahap = progres); balon gelap berisi pertanyaan spesifik, ekor kiri turun ke lockup terang 560 px (saran dari late30)
+4 kesalahan (kamera third-person) | "Jalan di depan ketutup badan karakter sendiri?" | layar: dua bingkai pandangan kamera tanpa teks, kiri (pink) punggung karakter menutup jalan, panah kuning, kanan (kuning) kamera mundur: karakter kecil, jalan dan rintangan terlihat; lockup kiri bawah
+
+Motif: mesh 1; bidang kuning 1; bidang krem 1; layar 2 (gambar 2 dan 4); checklist 1; balon 1; coret 1; lockup 4 (wajib, tiap gambar mandiri).
+Font: Liberation Sans + DejaVu Sans Mono lokal (local()), tanpa URL luar. Statis, tanpa gerak.
+Teks persis hasil/naskah-T-54-20261210-late30-final.json (sha256 fe6665dc...02aa). Ilustrasi buatan sendiri tanpa teks,
+tanpa logo Unity/engine lain, tanpa foto, tanpa angka.
+-->
+<style>
+@font-face{font-family:'Liberation Sans';font-weight:400;src:local('Liberation Sans'),local('LiberationSans')}
+@font-face{font-family:'Liberation Sans';font-weight:700;src:local('Liberation Sans Bold'),local('LiberationSans-Bold')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:400;src:local('DejaVu Sans Mono'),local('DejaVuSansMono')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:700;src:local('DejaVu Sans Mono Bold'),local('DejaVuSansMono-Bold')}
+:root{--g:#11131A;--k:#F5F2EA;--p:#FF3B5C;--y:#FFC93C;--n:#1A1D27;--l:#3A4054;--t:#B9B6AD;--m:#C41835}
+.slide{background-color:var(--g);color:var(--k);font-family:'Liberation Sans',sans-serif}
+.dots{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:radial-gradient(circle,#2B2F3D 2.5px,transparent 3px);background-size:54px 54px;background-position:27px 27px}
+.abs{position:absolute}
+.wm{position:absolute;left:72px;top:68px;margin:0;font:700 28px/36px 'DejaVu Sans Mono',monospace;display:flex;align-items:center;gap:14px}
+.wm i{width:18px;height:18px;background:var(--y);display:block}
+.src{position:absolute;left:72px;bottom:72px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;white-space:nowrap}
+.kol{position:absolute;left:72px;width:936px;display:flex;flex-direction:column}
+h1{margin:0;font-weight:700;letter-spacing:-.5px}
+.j{font-size:96px;line-height:104px;text-wrap:balance}
+.isi{margin:0;font:400 32px/46px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.tutup{margin:0;font:700 40px/52px 'Liberation Sans',sans-serif;text-wrap:balance}
+.y{color:var(--y)}
+.lock{position:absolute;display:block}
+.coret{text-decoration:line-through;text-decoration-color:var(--p);text-decoration-thickness:7px}
+.jawab{display:block;font:700 40px/52px 'Liberation Sans',sans-serif;color:var(--y);margin-bottom:10px}
+/* gambar 3 */
+.cek{display:flex;align-items:center;gap:28px;margin:0;font:400 32px/46px 'Liberation Sans',sans-serif}
+.cek b.kt{flex:none;width:52px;height:52px;border:5px solid var(--g);border-radius:8px;background:transparent;box-shadow:inset 0 0 0 5px #FFC93C}
+.cek span.tx{flex:1}
+.cek svg{flex:none}
+.balon{position:relative;background:var(--g);color:var(--k);border-radius:24px;padding:34px 44px}
+</style>
+
+<!-- ============ GAMBAR 1: FAKTA/DEFINISI (bidang kuning, gedung LOD) ============ -->
+<section class="slide" id="s1" style="background-color:#FFC93C;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <div class="kol" style="top:150px">
+  <h1 class="j">Gedung di kejauhan perlu detail penuh?</h1>
+  <p class="isi" style="margin-top:32px"><b>LOD</b> (level of detail) itu teknik buat ngurangin kerja komputer waktu menggambar scene. Objek yang makin kecil di layar bisa diganti versi dengan polygon lebih sedikit.</p>
+  <!-- Ilustrasi: gedung yang sama tiga kali di sepanjang garis tanah. Dekat: grid segitiga rapat. Tengah: 2x2. Jauh: kotak polos. Tanpa teks -->
+  <svg style="margin-top:56px" width="936" height="400" viewBox="0 -20 936 380" aria-hidden="true">
+   <path d="M0 353L936 238" stroke="#11131A" stroke-width="4" opacity=".35"/>
+   <path d="M0 353L936 300" stroke="#11131A" stroke-width="3" opacity=".2" stroke-dasharray="12 10"/>
+   <!-- dekat -->
+   <g stroke="#11131A" stroke-linejoin="round">
+    <polygon points="20,60 280,60 280,350 20,350" fill="#FF3B5C" stroke-width="5"/>
+    <polygon points="280,60 350,25 350,315 280,350" fill="#C41835" stroke-width="5"/>
+    <polygon points="20,60 90,25 350,25 280,60" fill="#F5F2EA" stroke-width="5"/>
+    <path fill="none" stroke-width="2.5" d="M85 60V350M150 60V350M215 60V350M20 118H280M20 176H280M20 234H280M20 292H280
+     M20 60l65 58M85 60l65 58M150 60l65 58M215 60l65 58
+     M20 118l65 58M85 118l65 58M150 118l65 58M215 118l65 58
+     M20 176l65 58M85 176l65 58M150 176l65 58M215 176l65 58
+     M20 234l65 58M85 234l65 58M150 234l65 58M215 234l65 58
+     M20 292l65 58M85 292l65 58M150 292l65 58M215 292l65 58
+     M280 118l70 -35M280 176l70 -35M280 234l70 -35M280 292l70 -35M315 42.5V332.5
+     M280 60l35 40.5M315 42.5l35 40.5M280 118l35 40.5M315 100.5l35 40.5M280 176l35 40.5M315 158.5l35 40.5M280 234l35 40.5M315 216.5l35 40.5M280 292l35 40.5M315 274.5l35 40.5
+     M55 42.5H315M85 60l70 -35M150 60l70 -35M215 60l70 -35"/>
+   </g>
+   <!-- tengah -->
+   <g stroke="#11131A" stroke-linejoin="round">
+    <polygon points="430,140 573,140 573,300 430,300" fill="#FF3B5C" stroke-width="4.5"/>
+    <polygon points="573,140 611.5,120.75 611.5,280.75 573,300" fill="#C41835" stroke-width="4.5"/>
+    <polygon points="430,140 468.5,120.75 611.5,120.75 573,140" fill="#F5F2EA" stroke-width="4.5"/>
+    <path fill="none" stroke-width="2.5" d="M501.5 140V300M430 220H573M430 140l71.5 80M501.5 140l71.5 80M430 220l71.5 80M501.5 220l71.5 80M573 220l38.5 -19.25M573 140l38.5 60.75M573 220l38.5 60.75"/>
+   </g>
+   <!-- jauh -->
+   <g stroke="#11131A" stroke-linejoin="round" stroke-width="4">
+    <polygon points="760,175 838,175 838,262 760,262" fill="#FF3B5C"/>
+    <polygon points="838,175 859,164.5 859,251.5 838,262" fill="#C41835"/>
+    <polygon points="760,175 781,164.5 859,164.5 838,175" fill="#F5F2EA"/>
+   </g>
+  </svg>
+  <p class="tutup" style="margin-top:48px">Pernah lihat pohon jauh berubah bentuk pas kamu mendekat?</p>
+ </div>
+ <div class="abs" style="right:72px;bottom:58px;width:276px;height:84px;background:#11131A;border-radius:16px">
+  <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="left:13px;top:6px;width:250px;height:67px">
+ </div>
+ <p class="src" style="color:#11131A" data-sumber data-kecil>Sumber: Unity Manual, Level of detail</p>
+</section>
+
+<!-- ============ GAMBAR 2: MITOS (laptop, satu ruangan low poly) ============ -->
+<section class="slide" id="s2">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:60px;top:52px;width:240px;height:64px">
+ <div class="kol" style="top:150px">
+  <h1 class="j">“Bikin game <span class="coret">harus</span> punya PC mahal”</h1>
+  <p class="isi" style="margin-top:36px;width:900px"><span class="jawab">Gak harus.</span> Game pertama bisa dimulai kecil, misalnya 2D, low poly (model dengan sedikit polygon), atau satu ruangan aja.</p>
+  <!-- Ilustrasi: laptop biasa, layarnya satu ruangan low poly dengan kubus pemain. Tanpa teks -->
+  <svg style="margin-top:44px" width="936" height="458" viewBox="100 0 736 360" aria-hidden="true">
+   <rect x="178" y="2" width="580" height="330" rx="18" fill="#1A1D27" stroke="#3A4054" stroke-width="4"/>
+   <rect x="198" y="22" width="540" height="290" rx="6" fill="#11131A"/>
+   <path d="M120 334H816L784 358H152Z" fill="#3A4054"/>
+   <path d="M410 334H526L518 342H418Z" fill="#11131A"/>
+   <g stroke="#11131A" stroke-width="3" stroke-linejoin="round">
+    <!-- dinding kiri, dinding kanan, lantai -->
+    <polygon points="318,215 468,140 468,40 318,115" fill="#FF3B5C"/>
+    <polygon points="468,140 618,215 618,115 468,40" fill="#C41835"/>
+    <polygon points="318,215 468,140 618,215 468,290" fill="#F5F2EA"/>
+    <path d="M393 177.5L543 252.5M543 177.5L393 252.5" fill="none"/>
+    <!-- jendela di dinding kiri -->
+    <polygon points="356,150 420,118 420,78 356,110" fill="#11131A" stroke="#F5F2EA"/>
+    <!-- kubus pemain -->
+    <polygon points="468,196 500,212 468,228 436,212" fill="#FFC93C"/>
+    <polygon points="436,212 468,228 468,262 436,246" fill="#C99A1F"/>
+    <polygon points="468,228 500,212 500,246 468,262" fill="#E0AE2C"/>
+   </g>
+  </svg>
+  <p class="tutup" style="margin-top:44px;font-weight:400">Coba dulu di laptop yang ada, lalu catat bagian mana yang beneran berat.</p>
+ </div>
+</section>
+
+<!-- ============ GAMBAR 3: CHECKLIST (bidang krem) ============ -->
+<section class="slide" id="s3" style="background-color:#F5F2EA;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <div class="kol" style="top:150px">
+  <h1 class="j">Masukan temanmu cuma <span style="color:#C41835">“seru kok”</span>?</h1>
+  <p class="isi" style="margin-top:56px;font-weight:700">Sebelum game kamu tunjukkan, cek ini dulu:</p>
+  <p class="cek" style="margin-top:32px"><b class="kt"></b><span class="tx">Game-nya bisa dibuka di laptop dia?</span>
+   <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><path d="M16 8L48 28L16 48Z" fill="#FF3B5C" stroke="#11131A" stroke-width="4" stroke-linejoin="round"/></svg></p>
+  <p class="cek" style="margin-top:32px"><b class="kt"></b><span class="tx">Tombol kontrolnya udah ditulis di layar awal?</span>
+   <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><rect x="5" y="9" width="46" height="40" rx="8" fill="#FF3B5C" stroke="#11131A" stroke-width="4"/><path d="M5 39H51" stroke="#11131A" stroke-width="4"/><path d="M28 19V31M22 25L28 18L34 25" fill="none" stroke="#11131A" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></svg></p>
+  <p class="cek" style="margin-top:32px"><b class="kt"></b><span class="tx">Dia tahu game ini masih tahap apa?</span>
+   <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><rect x="3" y="19" width="50" height="18" rx="9" fill="none" stroke="#11131A" stroke-width="4"/><rect x="7" y="23" width="20" height="10" rx="5" fill="#FF3B5C"/></svg></p>
+  <div class="balon" style="margin-top:72px;width:936px">
+   <p class="tutup">Siapin satu pertanyaan spesifik, misalnya <span class="y">“Lompatnya kerasa berat gak?”</span></p>
+   <svg class="abs" style="left:96px;bottom:-38px" width="60" height="40" viewBox="0 0 60 40" aria-hidden="true"><path d="M0 0H60L12 40Z" fill="#11131A"/></svg>
+  </div>
+ </div>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-terang.svg" alt="" style="left:72px;bottom:72px;width:560px;height:150px">
+</section>
+
+<!-- ============ GAMBAR 4: KESALAHAN (dua pandangan kamera) ============ -->
+<section class="slide" id="s4">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <div class="kol" style="top:140px">
+  <!-- Kiri (pink): kamera terlalu mepet, punggung menutup jalan. Kanan (kuning): kamera mundur, jalan dan rintangan terlihat. Tanpa teks -->
+  <svg width="936" height="300" viewBox="0 0 936 300" aria-hidden="true">
+   <defs>
+    <clipPath id="kA"><rect x="3" y="3" width="414" height="294" rx="16"/></clipPath>
+    <clipPath id="kB"><rect x="519" y="3" width="414" height="294" rx="16"/></clipPath>
+    <g id="lorong">
+     <rect x="0" y="0" width="420" height="300" fill="#1A1D27"/>
+     <polygon points="0,0 196,112 196,132 0,300" fill="#232735"/>
+     <polygon points="420,0 224,112 224,132 420,300" fill="#232735"/>
+     <polygon points="60,300 196,132 224,132 360,300" fill="#3A4054"/>
+     <path d="M210 140V300" stroke="#1A1D27" stroke-width="5" stroke-dasharray="18 14"/>
+     <path d="M0 0L196 112M420 0L224 112M196 112H224M196 112V132M224 112V132" stroke="#3A4054" stroke-width="3" fill="none"/>
+    </g>
+    <g id="rintangan" stroke="#11131A" stroke-width="2.5" stroke-linejoin="round">
+     <polygon points="210,150 230,160 210,170 190,160" fill="#FFC93C"/>
+     <polygon points="190,160 210,170 210,192 190,182" fill="#C99A1F"/>
+     <polygon points="210,170 230,160 230,182 210,192" fill="#E0AE2C"/>
+    </g>
+   </defs>
+   <g clip-path="url(#kA)">
+    <use href="#lorong"/><use href="#rintangan"/>
+    <path d="M24 300C34 236 104 214 156 210H264C316 214 386 236 396 300Z" fill="#F5F2EA"/>
+    <rect x="182" y="176" width="56" height="40" fill="#F5F2EA"/>
+    <circle cx="210" cy="140" r="64" fill="#F5F2EA"/>
+   </g>
+   <rect x="3" y="3" width="414" height="294" rx="16" fill="none" stroke="#FF3B5C" stroke-width="6"/>
+   <g clip-path="url(#kB)">
+    <g transform="translate(516 0)"><use href="#lorong"/><use href="#rintangan"/>
+     <path d="M158 300C162 266 186 254 200 252H220C234 254 258 266 262 300Z" fill="#F5F2EA"/>
+     <circle cx="210" cy="234" r="22" fill="#F5F2EA"/>
+    </g>
+   </g>
+   <rect x="519" y="3" width="414" height="294" rx="16" fill="none" stroke="#FFC93C" stroke-width="6"/>
+   <path d="M432 150H496" stroke="#FFC93C" stroke-width="8"/>
+   <path d="M490 136L506 150L490 164Z" fill="#FFC93C" stroke="#FFC93C" stroke-width="4" stroke-linejoin="round"/>
+  </svg>
+  <h1 class="j" style="margin-top:44px">Jalan di depan ketutup badan karakter sendiri?</h1>
+  <p class="isi" style="margin-top:32px">Kamera third-person (kamera di belakang karakter) yang terlalu mepet bisa bikin badan karakter nutupin layar. Pemain bisa susah lihat jalan di depannya.</p>
+  <p class="tutup" style="margin-top:32px;font-weight:400">Coba <span class="y">mundurin kameranya sedikit,</span> lalu tes di lorong sempit dan area terbuka.</p>
+ </div>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="left:72px;bottom:72px;width:300px;height:80px">
+</section>
+</html>

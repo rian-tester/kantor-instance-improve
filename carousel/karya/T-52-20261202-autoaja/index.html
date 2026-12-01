@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL T-52 autoaja v2 (4 gambar MANDIRI, bukan carousel): "kartu kerja meja toko".
+Tiap gambar satu kebiasaan kecil di meja toko UMKM, digambar sebagai ikon garis putih di atas navy dengan emas
+yang menunjuk ke tindakan/penanda (cahaya jendela, kata "Jangan", panah cerita ulang, judul pertanyaan, panel ajakan).
+Tiap gambar berdiri sendiri: pelat logo asli (horizontal-trans-crop-logo.png) kiri atas, judul jangkar besar, isi, penutup.
+Tanpa nomor slide, tanpa "geser", tanpa maskot (aturan pakai maskot belum jelas), tanpa foto/fal/gambar AI, tanpa jaringan.
+Teks persis hasil/naskah-T-52-20261202-autoaja-final.json (SHA256 2e8eb4a90858599df2e292e011d19608a8f11c0a47647aecec4c6a5d287213ad, lolos Satpam putaran 3), tidak diubah.
+Wordmark teks[0] = span transparan di atas pelat logo (pola T-21).
+v2 (keputusan Sari): pelat logo 320x96 radius 24, logo 268 px, di semua gambar (dulu 400x120) supaya tidak menyaingi judul.
+Palet PERKIRAAN sistem: navy #14155E, navy2 #2B2C8C, emas #E8A33D (aksen tunggal), putih, redup #C9CBEF (warna isi di semua gambar).
+Font Liberation Sans lokal. Tingkat ukuran: 112 (judul 3) / 96 (judul 1, 2, 4) / 48 (isi, penutup, label pilihan) / 36 (wordmark transparan).
+Peta (tipe | jangkar | motif):
+1 poin         | "Foto produk pakai cahaya jendela" 96, judul atas | adegan lebar satu garis dasar: jendela duduk di meja, sinar, bohlam mati, alas polos, toples; penutup baris berbilah emas
+2 fakta/rumus  | "Jangan posting tanpa ajakan" 96, "Jangan" emas   | dua kolom: kartu postingan 340 px dengan tombol ajakan kosong + tanda tambah emas | isi kanan rata bawah sejajar tombol; panel ajakan emas
+3 cover        | "“Konten harus selalu baru”" 112, kutip gantung, judul rendah-kiri | kartu konten lama putus-putus (kiri) -> panah emas -> kartu yang diceritain ulang (kanan); penutup kotak navy2
+4 penutup      | "Kendala terbesar / kelola sosmed toko?" 96, "Kendala terbesar" emas | jajak pendapat tiga baris mengikuti urutan kata naskah: jam "Waktu,", bohlam "ide,", kamera "atau foto?" + lingkaran pilihan kosong; panel ajakan emas + panah ke komentar
+Pembagian motif (maks 2 gambar): kartu postingan = 2 dan 3; panel ajakan emas = 2 dan 4; bohlam = 1 (mati) dan 4 (ide); jendela/meja = 1; panah cerita ulang = 3; baris jajak pendapat = 4.
+v3 (hanya gambar 1): naskah SHA256 a76b09dbe188dee8c1792014362c2641c575b6093e1d401b848f80687f8f1563 (Satpam putaran 4). Judul masalah
+"Foto produk kekuningan? Coba cahaya jendela" 96, emas di solusi "cahaya jendela"; adegan 340 tinggi (kaki meja dipendekkan), garis margin 28;
+label sumber teks[4] satu baris 28/36 redup di kaki sesudah penutup (urutan baca naskah). Gambar 2-4 tidak disentuh.
+Garis emas 140x8 = elemen tetap. Gerak: tidak ada; hasil diam, tidak mengaku lolos aspek gerak.
+-->
+<style>
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; }
+.pelat { position:absolute; left:72px; top:72px; width:320px; height:96px; border-radius:24px; background:#FFFFFF; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.pelat img { width:268px; height:auto; display:block; clip-path:inset(0 0 1px 0); }
+.sr { position:absolute; left:96px; top:102px; font-size:36px; line-height:36px; font-weight:700; opacity:0; white-space:nowrap; }
+h1 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; text-wrap:balance; flex:none; }
+h1.besar { font-size:112px; letter-spacing:-4px; }
+h1.gantung { text-indent:-52px; }
+section.slide .geser { margin-left:52px; }
+h1 b { color:var(--emas); }
+.atas { margin-top:136px; }
+.garis { width:140px; height:8px; background:var(--emas); margin:36px 0; flex:none; }
+.isi { font-size:48px; line-height:1.3; margin:0; color:var(--redup); text-wrap:pretty; flex:none; }
+.tutup { font-size:48px; line-height:1.2; margin:0; font-weight:700; text-wrap:balance; flex:none; }
+.bilah { border-left:8px solid var(--emas); padding-left:32px; color:var(--putih); }
+.panel { background:var(--emas); border-radius:24px; padding:36px 40px; display:flex; align-items:center; justify-content:space-between; gap:32px; flex:none; }
+.panel p { color:var(--navy); }
+.kotak { background:var(--navy2); border-radius:24px; padding:36px 40px; flex:none; }
+.spasi { flex:1; }
+.abs { position:absolute; display:block; }
+.pilih { display:flex; flex-direction:column; gap:28px; flex:none; }
+.opsi { display:flex; align-items:center; gap:32px; height:140px; padding:0 40px 0 18px; background:var(--navy2); border-radius:70px; }
+.opsi span { font-size:48px; line-height:1; font-weight:700; color:var(--putih); flex:1; }
+.src { font-size:28px; line-height:36px; margin:20px 0 0; padding:0; color:var(--redup); white-space:nowrap; flex:none; }
+svg { display:block; }
+.w { fill:none; stroke:#FFFFFF; stroke-linecap:round; stroke-linejoin:round; }
+.e { fill:none; stroke:#E8A33D; stroke-linecap:round; stroke-linejoin:round; }
+.r { fill:none; stroke:#C9CBEF; stroke-linecap:round; stroke-linejoin:round; }
+</style>
+</head>
+<body>
+
+<!-- ============ GAMBAR 1: POIN (judul atas, adegan lebar satu garis dasar, isi, penutup berbilah) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas" style="text-wrap:wrap">Foto produk kekuningan?<br>Coba <b>cahaya jendela</b></h1>
+  <div class="garis" style="margin:24px 0"></div>
+  <svg width="936" height="314" viewBox="0 20 936 314" aria-hidden="true" style="flex:none">
+    <!-- sinar dari jendela ke meja -->
+    <polygon points="318,64 318,318 860,318" fill="#2B2C8C"/>
+    <path class="e" d="M334 116 L660 300 M334 196 L580 300 M334 270 L480 304" stroke-width="7" stroke-dasharray="2 22"/>
+    <!-- jendela duduk di garis meja yang sama -->
+    <rect x="24" y="60" width="290" height="258" rx="14" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="8"/>
+    <path class="w" d="M169 60 V318 M24 189 H314" stroke-width="8"/>
+    <!-- matahari kecil di kaca -->
+    <circle cx="96" cy="124" r="26" fill="#E8A33D"/>
+    <!-- bohlam kuning dimatikan -->
+    <path class="r" d="M470 0 V34" stroke-width="6"/>
+    <rect x="456" y="34" width="28" height="18" rx="4" fill="none" stroke="#C9CBEF" stroke-width="6"/>
+    <circle cx="470" cy="84" r="30" fill="none" stroke="#C9CBEF" stroke-width="6"/>
+    <path class="r" d="M436 46 L506 122" stroke-width="7"/>
+    <!-- alas polos melengkung -->
+    <path d="M600 92 H900 V318 H560 Q600 318 600 270 Z" fill="#2B2C8C" stroke="#C9CBEF" stroke-width="5" stroke-linejoin="round"/>
+    <!-- produk: satu toples -->
+    <rect x="694" y="150" width="116" height="30" rx="8" fill="#14155E" stroke="#FFFFFF" stroke-width="8"/>
+    <rect x="684" y="180" width="136" height="138" rx="22" fill="#14155E" stroke="#FFFFFF" stroke-width="8"/>
+    <rect x="712" y="226" width="80" height="44" rx="8" fill="none" stroke="#C9CBEF" stroke-width="5"/>
+    <path class="e" d="M700 200 V300" stroke-width="10"/>
+    <!-- satu garis dasar meja dari kiri ke kanan -->
+    <path class="w" d="M4 318 H932" stroke-width="10"/>
+    <path class="w" d="M60 318 V334 M876 318 V334" stroke-width="10"/>
+  </svg>
+  <div class="spasi"></div>
+  <p class="isi">Coba taruh produk dekat jendela dan matikan lampu kuning di ruangan. Warna produk di foto jadi lebih mirip aslinya. Pakai alas polos dan satu produk per foto.</p>
+  <p class="tutup bilah" style="margin-top:32px">Besok pagi, tes di jendela rumahmu.</p>
+  <p class="src" data-sumber data-kecil>Sumber: Wikipedia, Color temperature</p>
+</section>
+
+<!-- ============ GAMBAR 2: KESALAHAN (judul atas "Jangan" emas, dua kolom: kartu postingan | isi rata bawah, panel ajakan emas) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas"><b>Jangan</b> posting tanpa ajakan</h1>
+  <div class="garis"></div>
+  <div style="display:flex; gap:48px; align-items:flex-end; flex:none">
+    <svg width="340" height="560" viewBox="0 0 340 560" aria-hidden="true" style="flex:none">
+      <rect x="4" y="4" width="332" height="552" rx="34" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7"/>
+      <circle cx="50" cy="50" r="18" fill="none" stroke="#C9CBEF" stroke-width="6"/>
+      <path class="r" d="M84 50 H190" stroke-width="10"/>
+      <!-- foto produk di postingan -->
+      <rect x="26" y="88" width="288" height="250" rx="18" fill="#14155E"/>
+      <path class="w" d="M122 164 H218 L232 296 H108 Z" stroke-width="8"/>
+      <path class="w" d="M142 164 V146 A28 28 0 0 1 198 146 V164" stroke-width="8"/>
+      <!-- suka -->
+      <path d="M60 410 C36 392 26 378 26 364 C26 352 36 344 46 344 C53 344 58 348 60 353 C62 348 67 344 74 344 C84 344 94 352 94 364 C94 378 84 392 60 410 Z" fill="#FFFFFF"/>
+      <path class="r" d="M118 376 H300" stroke-width="10"/>
+      <path class="r" d="M26 436 H250" stroke-width="10"/>
+      <!-- tombol ajakan kosong -->
+      <rect x="26" y="470" width="232" height="56" rx="28" fill="none" stroke="#C9CBEF" stroke-width="5" stroke-dasharray="14 12"/>
+      <circle cx="294" cy="498" r="32" fill="#E8A33D"/>
+      <path d="M294 481 V515 M277 498 H311" stroke="#14155E" stroke-width="8" stroke-linecap="round"/>
+    </svg>
+    <p class="isi" style="flex:1; padding-bottom:24px">Orang udah suka fotonya, lalu bingung harus ngapain. Coba tambahkan satu ajakan: <span style="white-space:nowrap; color:#FFFFFF; font-weight:700">“chat buat pesan”</span> atau <span style="white-space:nowrap; color:#FFFFFF; font-weight:700">“simpan dulu”.</span></p>
+  </div>
+  <div class="spasi"></div>
+  <div class="panel"><p class="tutup">Satu postingan, satu ajakan.</p></div>
+</section>
+
+<!-- ============ GAMBAR 3: MITOS/COVER (lama -> panah -> diceritain ulang, judul kutipan gantung rendah-kiri, isi, kotak pertanyaan) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <svg class="abs" style="left:72px; top:204px" width="936" height="330" viewBox="0 0 936 330" aria-hidden="true">
+    <defs>
+      <marker id="ujung" viewBox="0 0 10 10" refX="3" refY="5" markerWidth="64" markerHeight="64" markerUnits="userSpaceOnUse" orient="auto">
+        <path d="M0 0 L10 5 L0 10 Z" fill="#E8A33D"/>
+      </marker>
+    </defs>
+    <!-- konten lama: putus-putus, miring -->
+    <g transform="rotate(-8 130 180)">
+      <rect x="24" y="44" width="212" height="272" rx="24" fill="none" stroke="#C9CBEF" stroke-width="6" stroke-dasharray="14 12"/>
+      <rect x="48" y="68" width="164" height="118" rx="14" fill="none" stroke="#C9CBEF" stroke-width="5" stroke-dasharray="10 10"/>
+      <path class="r" d="M48 226 H200 M48 266 H160" stroke-width="10" stroke-dasharray="18 14"/>
+    </g>
+    <!-- panah: diceritain ulang -->
+    <path class="e" d="M258 120 C 340 0, 540 0, 610 98" stroke-width="20" marker-end="url(#ujung)"/>
+    <!-- konten yang sama, versi baru -->
+    <rect x="652" y="22" width="256" height="300" rx="26" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7"/>
+    <rect x="676" y="46" width="208" height="134" rx="14" fill="#14155E"/>
+    <path class="w" d="M706 156 L748 110 L776 140 L798 118 L854 156" stroke-width="7"/>
+    <circle cx="840" cy="80" r="14" fill="#E8A33D"/>
+    <path class="r" d="M676 222 H870 M676 264 H808" stroke-width="10"/>
+  </svg>
+  <div class="spasi"></div>
+  <h1 class="besar gantung geser"><b>“</b>Konten harus selalu baru<b>”</b></h1>
+  <div class="garis geser"></div>
+  <p class="isi geser">Gak harus baru terus. Pertanyaan pembeli yang sama bisa kamu jawab lagi dari sisi lain atau pakai contoh lain.</p>
+  <div class="kotak" style="margin-top:40px; padding-left:52px"><p class="tutup">Konten lama mana yang pengin kamu ceritain ulang?</p></div>
+</section>
+
+<!-- ============ GAMBAR 4: PENUTUP/PERTANYAAN (judul 96 dua baris, jajak pendapat tiga baris sesuai urutan naskah, isi, panel komentar) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas" style="text-wrap:wrap"><b>Kendala terbesar</b><br>kelola sosmed toko?</h1>
+  <div class="garis"></div>
+  <div class="pilih">
+    <div class="opsi">
+      <svg width="104" height="104" viewBox="-52 -52 104 104" aria-hidden="true" style="flex:none">
+        <circle r="52" fill="#14155E"/>
+        <g transform="scale(0.46)">
+          <circle r="76" fill="none" stroke="#FFFFFF" stroke-width="12"/>
+          <path class="e" d="M0 0 V-48 M0 0 L34 22" stroke-width="12"/>
+          <path class="w" d="M-26 -94 H26" stroke-width="12"/>
+        </g>
+      </svg>
+      <span>Waktu,</span>
+      <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true" style="flex:none"><circle cx="24" cy="24" r="20" fill="none" stroke="#C9CBEF" stroke-width="5"/></svg>
+    </div>
+    <div class="opsi">
+      <svg width="104" height="104" viewBox="-52 -52 104 104" aria-hidden="true" style="flex:none">
+        <circle r="52" fill="#14155E"/>
+        <g transform="translate(0 2) scale(0.46)">
+          <path class="w" d="M-28 34 C-58 12 -60 -62 0 -68 C60 -62 58 12 28 34 V52 H-28 Z" stroke-width="12"/>
+          <path class="w" d="M-22 76 H22" stroke-width="12"/>
+          <circle cx="0" cy="-14" r="18" fill="#E8A33D"/>
+        </g>
+      </svg>
+      <span>ide,</span>
+      <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true" style="flex:none"><circle cx="24" cy="24" r="20" fill="none" stroke="#C9CBEF" stroke-width="5"/></svg>
+    </div>
+    <div class="opsi">
+      <svg width="104" height="104" viewBox="-52 -52 104 104" aria-hidden="true" style="flex:none">
+        <circle r="52" fill="#14155E"/>
+        <g transform="translate(0 -6) scale(0.46)">
+          <path class="w" d="M-80 -36 H-40 L-26 -58 H26 L40 -36 H80 V64 H-80 Z" stroke-width="12"/>
+          <circle cx="0" cy="14" r="32" fill="none" stroke="#E8A33D" stroke-width="12"/>
+        </g>
+      </svg>
+      <span>atau foto?</span>
+      <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true" style="flex:none"><circle cx="24" cy="24" r="20" fill="none" stroke="#C9CBEF" stroke-width="5"/></svg>
+    </div>
+  </div>
+  <p class="isi" style="margin-top:36px">Kamu paling mentok di mana?</p>
+  <div class="spasi"></div>
+  <div class="panel">
+    <p class="tutup">Ceritain di komentar ya.</p>
+    <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true" style="flex:none"><path d="M32 6 V54 M12 36 L32 56 L52 36" fill="none" stroke="#14155E" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </div>
+</section>
+
+</body>
+</html>

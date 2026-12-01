@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><title>late30_studio T-54 15/12/2026: 4 gambar mandiri</title>
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL (sistem: brand/sistem-desain-late30.md, "Graph"; kerangka CSS/token/lockup dari seri T-52 v2).
+BUKAN carousel: tiap section.slide = satu postingan mandiri di jam berbeda. Tanpa nomor slide, tanpa ajakan geser.
+Pemersatu hari ini: "yang kelihatan dan yang gak kelihatan di layar". Pohon low poly yang tiap sisinya kena cahaya
+(pilihan pembuat kelihatan), denah dua ruangan + lorong dari atas (yang ketutup tembok gak digambar), empat node
+tahap bikin game yang sama rata (kamu yang milih), dan satu layar game dapur: tikus kurir, keju, lampu yang belum nyala.
+Semua ilustrasi digambar sendiri (SVG), tanpa teks di dalam ilustrasi, tanpa logo pihak lain (Unity cukup kata).
+Tiap gambar membawa wordmark tertulis (teks[0]) DAN lockup asli (hasil/logo-late30-svg-v4 sebagai <img>, maks 560 px).
+
+Skala huruf: 96 (judul) / 40 (sub: penutup, pilihan, ajakan) / 32 (isi) / 28 (label mono: wordmark, sumber).
+Font: Liberation Sans + DejaVu Sans Mono lokal (local()), tanpa URL luar.
+Kuning: satu penekanan per gambar (G1 alas bidang kuning saja, tanpa blok kata gelap; G2 "tetap digambar?";
+G3 hanya kotak wordmark berkontur; G4 keju). Kutipan mitos G1 utuh, tidak dicoret; bantahan = kalimat tebal di isi.
+
+Peran per gambar (tipe | jangkar | motif | alas | kaki/lockup):
+1 mitos      | "“Low poly cuma biar cepat kelar”, katanya" (96; "katanya" regular) | pohon low poly flat-shaded (krem/pink/merah tua),
+               satu sisi terpilih bersimpul, matahari low poly kanan atas + sinar putus-putus ke sisi terang, tanah bersegi | bidang kuning penuh |
+               lockup gelap 240 di pelat #11131A (radius 12, padding 16) kanan atas; kaki = sumber saja
+2 definisi   | "Objek di balik tembok tetap digambar?" ("tetap digambar?" kuning) | denah dari atas: ruang A (kamera) - lorong - ruang B;
+               kerucut pandang pink terpotong tembok; objek kelihatan padat, objek ketutup putus-putus | gelap + titik, dua kolom |
+               lockup gelap 280 di kolom kiri di atas sumber
+3 pertanyaan | "Bagian paling susah bikin game, menurutmu?" ("susah" merah #C41835) + kalimat pilihan utuh 40 | empat node Graph sama
+               rata (lampu ide, baris kode, kubus kawat, bendera finis) disambung kabel, tiap node radio kosong; tidak ada yang ditonjolkan |
+               bidang krem | kaki = ajakan kiri + lockup terang 400 kanan
+4 tips       | "Ide game kamu susah dijelasin?" ("susah dijelasin?" pink) | layar game dapur (visual atas): tikus low poly bawa keju,
+               jalur titik ke lubang tikus, lampu gantung mati dengan kerucut cahaya putus-putus di jalur | gelap + titik |
+               kaki = lockup gelap 280 kiri + pertanyaan kanan
+
+Motif: pohon+matahari 1; denah+kerucut pandang 1; node+kabel 1 (Graph hadir); layar game dapur 1; bidang kuning 1; bidang krem 1;
+lockup 4 (wajib, mandiri) dengan empat posisi berbeda. Tidak memakai: bidang kuning + blok kata gelap, layar platformer berbendera, bola + lampu.
+Gerak: tidak ada (statis). Teks persis hasil/naskah-T-54-20261215-late30-final.json (sha256 07976384...5c80c1a053f18a6d09d95444b33109401c8191d3d30b7765f465c).
+v2 (sesudah kritik putaran 1): naskah baru G1 isi + G2 penutup; G1 dua sinar berakhir di sisi krem terpilih, lockup pindah ke pelat
+gelap; G2 judul dipatah "Objek di balik / tembok tetap / digambar?", penutup 5 baris; G4 telinga tikus jadi segitiga low poly krem.
+-->
+<style>
+@font-face{font-family:'Liberation Sans';font-weight:400;src:local('Liberation Sans'),local('LiberationSans')}
+@font-face{font-family:'Liberation Sans';font-weight:700;src:local('Liberation Sans Bold'),local('LiberationSans-Bold')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:400;src:local('DejaVu Sans Mono'),local('DejaVuSansMono')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:700;src:local('DejaVu Sans Mono Bold'),local('DejaVuSansMono-Bold')}
+:root{--g:#11131A;--k:#F5F2EA;--p:#FF3B5C;--y:#FFC93C;--n:#1A1D27;--l:#3A4054;--t:#B9B6AD;--m:#C41835}
+.slide{background-color:var(--g);color:var(--k);font-family:'Liberation Sans',sans-serif}
+.dots{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:radial-gradient(circle,#2B2F3D 2.5px,transparent 3px);background-size:54px 54px;background-position:27px 27px}
+.abs{position:absolute}
+.wm{position:absolute;left:72px;top:68px;margin:0;font:700 28px/36px 'DejaVu Sans Mono',monospace;display:flex;align-items:center;gap:14px}
+.wm i{width:18px;height:18px;background:var(--y);display:block}
+.src{position:absolute;left:72px;bottom:72px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;white-space:nowrap}
+h1{margin:0;font-weight:700;letter-spacing:-.5px}
+.j{font-size:96px;line-height:104px;white-space:nowrap}
+.isi{margin:0;font:400 32px/46px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.tutup{margin:0;font:700 40px/52px 'Liberation Sans',sans-serif;text-wrap:balance}
+.lock{position:absolute;display:block}
+</style>
+
+<!-- ============ GAMBAR 1: MITOS (bidang kuning, pohon low poly) ============ -->
+<section class="slide" id="s1" style="background-color:#FFC93C;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <div class="abs" style="right:72px;top:40px;padding:16px;background:#11131A;border-radius:12px;line-height:0"><img src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="display:block;width:240px;height:65px"></div>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">“Low poly<br>cuma biar cepat<br>kelar”, <span style="font-weight:400">katanya</span></h1>
+ <p class="isi abs" style="left:72px;top:500px;width:936px">Low poly memang lebih cepat dibikin. Tapi <b>polygon yang sedikit bikin bentuk, cahaya, dan tekstur jadi sorotan</b>.<br>Tiap pilihanmu ikut kelihatan.</p>
+ <!-- Ilustrasi: pohon low poly flat-shaded; sisi kanan atas terang (krem) karena matahari low poly di kanan atas,
+      sisi kiri bawah gelap (merah tua). Satu sisi terang dipilih (kontur tebal + simpul persegi) = pilihan pembuat
+      yang kelihatan. Tanah bersegi gelap. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:664px" width="936" height="540" viewBox="0 0 936 540" aria-hidden="true">
+  <!-- tanah bersegi -->
+  <g stroke="#11131A" stroke-width="4" stroke-linejoin="round">
+   <path d="M0 500L110 482L250 496L390 476L560 492L720 478L936 490V540H0Z" fill="#11131A"/>
+   <path d="M110 482L180 540M250 496L330 540M390 476L460 540M560 492L620 540M720 478L800 540" stroke="#3A4054" stroke-width="4" fill="none"/>
+  </g>
+  <!-- bayangan pohon di tanah (ke kiri, karena cahaya dari kanan atas) -->
+  <path d="M232 494L40 488L20 500L200 508Z" fill="#3A4054"/>
+  <!-- batang bersegi -->
+  <g stroke="#11131A" stroke-width="4" stroke-linejoin="round">
+   <path d="M232 430L256 438V500L226 496Z" fill="#3A4054"/>
+   <path d="M256 438L282 430L290 496L256 500Z" fill="#6B7186"/>
+  </g>
+  <!-- tajuk cemara low poly, tiga tingkat: sisi kiri bayangan (merah tua), sisi kanan kena cahaya (pink) -->
+  <g stroke="#11131A" stroke-width="4" stroke-linejoin="round">
+   <polygon points="260,226 46,432 254,448" fill="#C41835"/>
+   <polygon points="260,226 254,448 474,430" fill="#FF3B5C"/>
+   <path d="M260 226L150 440M260 226L372 439" fill="none" stroke-width="3"/>
+   <polygon points="260,110 96,302 252,316" fill="#C41835"/>
+   <polygon points="260,110 252,316 424,300" fill="#FF3B5C"/>
+   <path d="M260 110L176 309M260 110L340 308" fill="none" stroke-width="3"/>
+   <polygon points="260,8 146,172 250,184" fill="#C41835"/>
+  </g>
+  <!-- sisi terpilih (kena cahaya, dipilih pembuat): krem, kontur tebal + simpul -->
+  <polygon points="260,8 250,184 374,170" fill="#F5F2EA" stroke="#11131A" stroke-width="7" stroke-linejoin="round"/>
+  <g fill="#F5F2EA" stroke="#11131A" stroke-width="4">
+   <rect x="250" y="-2" width="20" height="20" transform="translate(0 4)"/><rect x="240" y="174" width="20" height="20"/><rect x="364" y="160" width="20" height="20"/>
+  </g>
+  <!-- matahari low poly (oktagon bersegi) + sinar putus-putus ke sisi kanan pohon -->
+  <g transform="translate(840 64)" stroke="#11131A" stroke-width="4" stroke-linejoin="round">
+   <polygon points="44,0 31,31 0,44 -31,31 -44,0 -31,-31 0,-44 31,-31" fill="#F5F2EA"/>
+   <polygon points="0,0 44,0 31,31 0,44" fill="#FFE08A" stroke="none" transform="scale(.9)"/>
+  </g>
+  <g stroke="#11131A" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14" fill="none">
+   <path d="M780 62L330 92"/><path d="M786 92L354 156"/>
+  </g>
+ </svg>
+ <p class="tutup abs" style="left:568px;top:912px;width:440px;text-wrap:pretty">Coba bikin satu pohon low poly. Bagian mana yang paling lama kamu atur?</p>
+ <p class="src" style="color:#11131A" data-sumber data-kecil>Sumber: Wikipedia, Low poly</p>
+</section>
+
+<!-- ============ GAMBAR 2: DEFINISI (denah dua ruangan + lorong) ============ -->
+<section class="slide" id="s2">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Objek di balik<br>tembok <span style="color:#FFC93C">tetap<br>digambar?</span></h1>
+ <p class="isi abs" style="left:72px;top:500px;width:476px"><b>Occlusion culling</b> bikin Unity gak ngitung render objek yang ketutup penuh, jadi kerja prosesor dan kartu grafis bisa lebih hemat.</p>
+ <p class="tutup abs" style="left:72px;top:772px;width:476px;white-space:nowrap">Paling cocok buat<br>ruangan yang<br>disambung lorong.<br>Level kamu bentuknya<br>kayak gitu gak?</p>
+ <!-- Ilustrasi: denah dari atas. Ruang A (bawah) berisi kamera yang menghadap ke atas; kerucut pandang pink
+      terpotong tembok, cuma lolos lewat lorong. Objek dalam pandangan = padat krem (digambar); objek di ruang B
+      yang ketutup tembok = garis putus-putus (gak dihitung). Tanpa teks. -->
+ <svg class="abs" style="left:588px;top:536px" width="420" height="640" viewBox="0 0 420 640" aria-hidden="true">
+  <!-- lantai ruangan -->
+  <rect x="6" y="6" width="408" height="254" fill="#1A1D27"/>
+  <rect x="176" y="260" width="68" height="140" fill="#1A1D27"/>
+  <rect x="6" y="400" width="408" height="234" fill="#1A1D27"/>
+  <!-- daerah yang kelihatan kamera (kerucut terpotong tembok) -->
+  <path d="M210 572L44 400H176V260L150 6H278L244 260V400H376Z" fill="#FF3B5C" fill-opacity=".2"/>
+  <path d="M210 572L44 400M210 572L376 400M176 260L150 6M244 260L278 6" stroke="#FF3B5C" stroke-width="3" stroke-dasharray="10 8" fill="none"/>
+  <!-- objek ketutup tembok: putus-putus, tanpa isi -->
+  <g fill="none" stroke="#6B7186" stroke-width="4" stroke-dasharray="9 7">
+   <rect x="34" y="40" width="70" height="70" rx="4"/>
+   <circle cx="356" cy="76" r="36"/>
+   <rect x="306" y="168" width="58" height="58" rx="4"/>
+   <rect x="48" y="170" width="50" height="50" rx="4"/>
+  </g>
+  <!-- objek kelihatan: padat -->
+  <g fill="#F5F2EA" stroke="#11131A" stroke-width="3">
+   <rect x="190" y="92" width="40" height="40" rx="4"/>
+   <rect x="120" y="440" width="48" height="48" rx="4"/>
+   <circle cx="282" cy="462" r="24"/>
+  </g>
+  <!-- tembok -->
+  <path d="M6 6H414V260H244V400H414V634H6V400H176V260H6Z" fill="none" stroke="#B9B6AD" stroke-width="12" stroke-linejoin="miter"/>
+  <!-- kamera (dari atas): badan + lensa menghadap ke atas -->
+  <g transform="translate(210 588)">
+   <rect x="-26" y="-6" width="52" height="34" rx="6" fill="#FF3B5C" stroke="#11131A" stroke-width="3"/>
+   <path d="M-14 -6L-20 -24H20L14 -6Z" fill="#F5F2EA" stroke="#11131A" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+ </svg>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="left:72px;top:1100px;width:280px;height:75px">
+ <p class="src" style="color:#B9B6AD" data-sumber data-kecil>Sumber: Unity Manual, Occlusion culling</p>
+</section>
+
+<!-- ============ GAMBAR 3: PERTANYAAN (empat node sama rata, bidang krem) ============ -->
+<section class="slide" id="s3" style="background-color:#F5F2EA;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#FFC93C;outline:3px solid #11131A"></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Bagian paling<br><span style="color:#C41835">susah</span> bikin<br>game, menurutmu?</h1>
+ <p class="tutup abs" style="left:72px;top:526px;width:936px;white-space:nowrap">Ide, coding, aset 3D, atau nyelesain?</p>
+ <!-- Ilustrasi: empat node Graph sama ukuran, sama warna kepala, disambung kabel berpin: lampu (ide), baris kode
+      (coding), kubus kawat bersimpul (aset 3D), bendera kotak-kotak (nyelesain). Tiap node punya radio kosong:
+      kamu yang milih, tidak ada node yang ditonjolkan. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:648px" width="936" height="400" viewBox="0 0 936 400" aria-hidden="true">
+  <g stroke="#11131A" stroke-width="4" fill="#1A1D27">
+   <rect x="2" y="20" width="200" height="360" rx="22"/>
+   <rect x="246" y="20" width="200" height="360" rx="22"/>
+   <rect x="490" y="20" width="200" height="360" rx="22"/>
+   <rect x="734" y="20" width="200" height="360" rx="22"/>
+  </g>
+  <g fill="#FF3B5C">
+   <path d="M4 42a20 20 0 0 1 20-20h156a20 20 0 0 1 20 20v26H4Z"/>
+   <path d="M248 42a20 20 0 0 1 20-20h156a20 20 0 0 1 20 20v26H248Z"/>
+   <path d="M492 42a20 20 0 0 1 20-20h156a20 20 0 0 1 20 20v26H492Z"/>
+   <path d="M736 42a20 20 0 0 1 20-20h156a20 20 0 0 1 20 20v26H736Z"/>
+  </g>
+  <!-- kabel antar node -->
+  <g stroke="#11131A" stroke-width="6" fill="none">
+   <path d="M210 200C226 200 222 200 238 200"/><path d="M454 200C470 200 466 200 482 200"/><path d="M698 200C714 200 710 200 726 200"/>
+  </g>
+  <g fill="#F5F2EA" stroke="#11131A" stroke-width="3">
+   <circle cx="202" cy="200" r="10"/><circle cx="246" cy="200" r="10"/><circle cx="446" cy="200" r="10"/><circle cx="490" cy="200" r="10"/><circle cx="690" cy="200" r="10"/><circle cx="734" cy="200" r="10"/>
+  </g>
+  <!-- ikon 1: lampu ide -->
+  <g transform="translate(102 190)" fill="none" stroke="#F5F2EA" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+   <path d="M-22 26C-22 10 -40 2 -40 -22A40 40 0 0 1 40 -22C40 2 22 10 22 26Z"/>
+   <path d="M-16 42H16M-10 56H10"/>
+   <path d="M0 -92V-80M-60 -70L-52 -62M60 -70L52 -62" stroke-width="6"/>
+  </g>
+  <!-- ikon 2: baris kode (kurung sudut + baris menjorok) -->
+  <g transform="translate(346 190)" fill="none" stroke="#F5F2EA" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M-46 -40L-70 -12L-46 16"/><path d="M46 -40L70 -12L46 16"/><path d="M14 -48L-14 24"/>
+   <path d="M-60 50H20M-40 72H50" stroke="#B9B6AD" stroke-width="6"/>
+  </g>
+  <!-- ikon 3: kubus kawat bersimpul (aset 3D) -->
+  <g transform="translate(590 196)">
+   <path d="M0 -62L54 -32V30L0 60L-54 30V-32Z M-54 -32L0 -2L54 -32M0 -2V60" fill="none" stroke="#F5F2EA" stroke-width="6" stroke-linejoin="round"/>
+   <g fill="#FF3B5C" stroke="#F5F2EA" stroke-width="3"><rect x="-8" y="-70" width="16" height="16"/><rect x="46" y="-40" width="16" height="16"/><rect x="-62" y="-40" width="16" height="16"/><rect x="-8" y="-10" width="16" height="16"/><rect x="46" y="22" width="16" height="16"/><rect x="-62" y="22" width="16" height="16"/><rect x="-8" y="52" width="16" height="16"/></g>
+  </g>
+  <!-- ikon 4: bendera finis kotak-kotak -->
+  <g transform="translate(834 190)">
+   <path d="M-44 76V-74" stroke="#F5F2EA" stroke-width="7" stroke-linecap="round"/>
+   <rect x="-40" y="-70" width="88" height="66" fill="#11131A" stroke="#F5F2EA" stroke-width="5"/>
+   <g fill="#F5F2EA"><rect x="-40" y="-70" width="22" height="22"/><rect x="4" y="-70" width="22" height="22"/><rect x="-18" y="-48" width="22" height="22"/><rect x="26" y="-48" width="22" height="22"/><rect x="-40" y="-26" width="22" height="22"/><rect x="4" y="-26" width="22" height="22"/></g>
+  </g>
+  <!-- radio kosong di tiap node -->
+  <g fill="none" stroke="#F5F2EA" stroke-width="5">
+   <circle cx="102" cy="330" r="18"/><circle cx="346" cy="330" r="18"/><circle cx="590" cy="330" r="18"/><circle cx="834" cy="330" r="18"/>
+  </g>
+ </svg>
+ <p class="tutup abs" style="left:72px;bottom:72px;width:500px;text-wrap:pretty">Pilih satu, lalu ceritain kapan terakhir kamu mentok di situ.</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-terang.svg" alt="" style="right:60px;bottom:72px;width:400px;height:107px">
+</section>
+
+<!-- ============ GAMBAR 4: TIPS (layar game dapur: tikus kurir, keju, lampu) ============ -->
+<section class="slide" id="s4">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <!-- Ilustrasi (visual atas): layar game dari samping. Dinding + lantai ubin dapur. Tikus low poly (siapa) bawa
+      keju kuning di punggung (ngapain), jalur titik ke lubang tikus di dinding kanan. Lampu gantung mati di atas
+      jalur, kerucut cahaya putus-putus = daerah yang bakal terang (yang menghalangi). Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:140px" width="936" height="460" viewBox="0 0 936 460" aria-hidden="true">
+  <defs><clipPath id="layar"><rect x="3" y="3" width="930" height="454" rx="20"/></clipPath></defs>
+  <rect x="1.5" y="1.5" width="933" height="457" rx="22" fill="#1A1D27" stroke="#3A4054" stroke-width="3"/>
+  <g clip-path="url(#layar)">
+   <!-- lantai ubin -->
+   <rect x="0" y="372" width="936" height="88" fill="#2A2E3B"/>
+   <g fill="#3A4054"><rect x="0" y="372" width="78" height="44"/><rect x="156" y="372" width="78" height="44"/><rect x="312" y="372" width="78" height="44"/><rect x="468" y="372" width="78" height="44"/><rect x="624" y="372" width="78" height="44"/><rect x="780" y="372" width="78" height="44"/>
+    <rect x="78" y="416" width="78" height="44"/><rect x="234" y="416" width="78" height="44"/><rect x="390" y="416" width="78" height="44"/><rect x="546" y="416" width="78" height="44"/><rect x="702" y="416" width="78" height="44"/><rect x="858" y="416" width="78" height="44"/></g>
+   <path d="M0 372H936" stroke="#6B7186" stroke-width="4"/>
+   <!-- lis dinding -->
+   <path d="M0 352H936" stroke="#2A2E3B" stroke-width="6"/>
+   <!-- lubang tikus di dinding kanan -->
+   <path d="M790 372V318A52 52 0 0 1 894 318V372Z" fill="#0A0B10" stroke="#6B7186" stroke-width="5"/>
+   <!-- lampu gantung mati -->
+   <path d="M560 0V96" stroke="#6B7186" stroke-width="5"/>
+   <path d="M524 96H596L632 150H488Z" fill="#3A4054" stroke="#6B7186" stroke-width="5" stroke-linejoin="round"/>
+   <path d="M540 150A20 20 0 0 0 580 150" fill="#2A2E3B" stroke="#6B7186" stroke-width="5"/>
+   <!-- kerucut cahaya yang belum nyala -->
+   <path d="M492 158L404 372M628 158L716 372" stroke="#6B7186" stroke-width="4" stroke-dasharray="10 10"/>
+   <ellipse cx="560" cy="380" rx="156" ry="16" fill="none" stroke="#6B7186" stroke-width="4" stroke-dasharray="10 10"/>
+   <!-- jalur titik tikus ke lubang -->
+   <path d="M462 352H770" stroke="#F5F2EA" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 22"/>
+   <path d="M762 338L782 352L762 366" fill="none" stroke="#F5F2EA" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+   <!-- tikus low poly (menghadap kanan), diperbesar 1,5x dari titik lantai -->
+   <g transform="translate(140 370) scale(1.5) translate(-140 -370)">
+   <g stroke="#11131A" stroke-width="4" stroke-linejoin="round">
+    <path d="M134 340C100 336 86 356 50 350" fill="none" stroke="#B9B6AD" stroke-width="5" stroke-linecap="round"/>
+    <polygon points="270,284 274,254 290,248" fill="#F5F2EA"/>
+    <polygon points="270,284 290,248 300,264 294,288" fill="#D9D3C4"/>
+    <polygon points="136,352 154,296 222,322" fill="#B9B6AD"/>
+    <polygon points="154,296 216,272 222,322" fill="#F5F2EA"/>
+    <polygon points="216,272 272,282 222,322" fill="#F5F2EA"/>
+    <polygon points="272,282 300,310 222,322" fill="#D9D3C4"/>
+    <polygon points="300,310 336,338 296,352" fill="#D9D3C4"/>
+    <polygon points="222,322 300,310 296,352" fill="#8A8F9E"/>
+    <polygon points="136,352 222,322 296,352" fill="#6B7186"/>
+   </g>
+   <circle cx="310" cy="322" r="5" fill="#11131A"/>
+   <circle cx="338" cy="338" r="6" fill="#FF3B5C" stroke="#11131A" stroke-width="3"/>
+   <g stroke="#11131A" stroke-width="6" stroke-linecap="round"><path d="M176 352L170 368"/><path d="M268 352L276 368"/></g>
+   <!-- keju di punggung (satu-satunya kuning) -->
+   <g stroke="#11131A" stroke-width="4" stroke-linejoin="round">
+    <polygon points="176,252 262,236 258,270 180,284" fill="#FFC93C"/>
+    <polygon points="176,252 236,212 262,236" fill="#FFE08A"/>
+   </g>
+   <g fill="#11131A" opacity=".45"><circle cx="204" cy="262" r="7"/><circle cx="236" cy="256" r="5"/><circle cx="222" cy="232" r="5"/></g>
+   </g>
+  </g>
+ </svg>
+ <h1 class="j abs" style="left:72px;top:640px;width:936px">Ide game kamu<br><span style="color:#FF3B5C">susah dijelasin?</span></h1>
+ <p class="isi abs" style="left:72px;top:884px;width:936px">Coba tulis dalam satu kalimat: pemainnya jadi siapa, ngapain, dan apa yang menghalangi.</p>
+ <p class="isi abs" style="left:72px;top:1010px;width:936px;padding-left:28px;border-left:6px solid #FF3B5C"><b>Contoh:</b> kamu tikus kurir yang harus antar keju sebelum lampu dapur nyala.</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="left:72px;bottom:72px;width:280px;height:75px">
+ <p class="tutup abs" style="left:400px;bottom:72px;width:608px">Kalimat ide game kamu bunyinya gimana?</p>
+</section>
+</html>

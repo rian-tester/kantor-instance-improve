@@ -1,0 +1,123 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 48,
+      "teks_render": "late30_studio\n\nGedung di kejauhan perlu detail penuh?\n\nLOD (level of detail) itu teknik buat ngurangin kerja komputer waktu menggambar scene. Objek yang makin kecil di layar bisa diganti versi dengan polygon lebih sedikit.\n\nPernah lihat pohon jauh berubah bentuk pas kamu mendekat?\n\nSumber: Unity Manual, Level of detail",
+      "sumber": [
+        {
+          "teks": "Sumber: Unity Manual, Level of detail",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 39,
+      "teks_render": "late30_studio\n\n“Bikin game harus punya PC mahal”\n\nGak harus.\nGame pertama bisa dimulai kecil, misalnya 2D, low poly (model dengan sedikit polygon), atau satu ruangan aja.\n\nCoba dulu di laptop yang ada, lalu catat bagian mana yang beneran berat.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 42,
+      "teks_render": "late30_studio\n\nMasukan temanmu cuma “seru kok”?\n\nSebelum game kamu tunjukkan, cek ini dulu:\n\nGame-nya bisa dibuka di laptop dia?\n\nTombol kontrolnya udah ditulis di layar awal?\n\nDia tahu game ini masih tahap apa?\n\nSiapin satu pertanyaan spesifik, misalnya “Lompatnya kerasa berat gak?”",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 42,
+      "teks_render": "late30_studio\n\nJalan di depan ketutup badan karakter sendiri?\n\nKamera third-person (kamera di belakang karakter) yang terlalu mepet bisa bikin badan karakter nutupin layar. Pemain bisa susah lihat jalan di depannya.\n\nCoba mundurin kameranya sedikit, lalu tes di lorong sempit dan area terbuka.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "8c16eff7dfb06e7dc30e5b973d0ccc7bfa811b03fbea09910c3247373c07111f",
+    "hp-01.png": "239dca7c6844b2d8e8e9403e4397db4abff0e75193110619088a49da4c89e777",
+    "hp-02.png": "af0521a9c9359dfb3ed85bee550707a85cf93e6f079444218fc2ae7e9789cca7",
+    "hp-03.png": "508e93048cb4680e4fe768048170271239738c21ca280d01bc4b32603d5056f5",
+    "hp-04.png": "fde0139d43aef071cdaf5403d1f4a706f9ca84aa314c16fe17e1263726b15c93",
+    "kontak.png": "a66d05b9f2bdc23eda1b76defce8b4928f8665b1b2bdead7aec95d1471495673",
+    "slide-01.png": "be735dbac581eb50d0352812ec33c02e1deee400892e9a4bf9b13a8e21e05a5f",
+    "slide-02.png": "3a947481ccacec0612417cd21fd942e245f8954cf92b759008fd5f3bbf163b36",
+    "slide-03.png": "24c11a4a16c0fc4d16bfbb8117882ee269bb7890464e35d3620e08938e26a85d",
+    "slide-04.png": "38499039032f53ec99569bd55702c9c43a9682611ff015eba1898a670f41c521",
+    "strip-01.png": "a5cabd155c4aa86197aaf906b10e99d73128acc995b09dc523f18a096a75791e",
+    "strip-02.png": "ee0e330f3b663e8d019cba805212e8220bc6ef4f039ba0efb8afc11e8077817e",
+    "strip-03.png": "7bec1675ad0b9c089892e7bd92ae83cae5f2564d0b30d9961007b90bf39b3e16",
+    "strip-04.png": "a2a3560e996dc0fd5b3e928bc47a0580a821d0a55c96d8c0a0f14308cbb39ab7"
+  },
+  "total_temuan": 0
+}

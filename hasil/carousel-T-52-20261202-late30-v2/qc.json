@@ -1,0 +1,128 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 41,
+      "teks_render": "late30_studio\n\nApa itu polygon?\n\nPolygon itu bidang datar, biasanya segitiga atau segi empat. Banyak polygon yang disambung membentuk permukaan model 3D.\n\nMakin banyak polygon, model bisa makin detail, tapi juga makin berat buat ditampilkan.\n\nSumber: Wikipedia, Polygon mesh dan Low poly",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Polygon mesh dan Low poly",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 33,
+      "teks_render": "late30_studio\n\nCube.027\nitu apa, ya?\n\nNama kayak “Cube.027” bikin pusing waktu scene udah penuh. Rename sejak awal, misalnya jadi “Pintu_Depan” atau “Kursi_Kayu”.\n\nNanti pas scene udah rame, kamu langsung nemu objek yang dicari.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 45,
+      "teks_render": "late30_studio\n\n“Game dev wajib jago coding”\n\nGak selalu.\nDi Unreal dan Unity ada visual scripting: logika disusun dari kotak yang disambung, tanpa ngetik kode.\n\nBanyak game juga dikerjakan tim yang bagi tugas. Mulai dari tugas yang kamu suka.\n\nSumber: dokumentasi Unreal Blueprint, Unity Visual Scripting",
+      "sumber": [
+        {
+          "teks": "Sumber: dokumentasi Unreal Blueprint, Unity Visual Scripting",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 23,
+      "teks_render": "late30_studio\n\nUnity\natau\nUnreal\nbuat pemula?\n\nDua-duanya bisa dipakai belajar dari nol.\n\nKalau mulai hari ini, kamu pilih Unity atau Unreal, dan kenapa?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "c047683d4a86715e9cc8bbb6fd493315a8a9791aa6da25f0795af3abf1b64ae5",
+    "hp-01.png": "ab826747ae853ff33695dab728ffa5f3f2b392d4ff337e94b02cbcd049db36c6",
+    "hp-02.png": "a9c39bfce3f74229a86c466d5c5ce2390b4abe1e823becfd8a79ceac9dc4eb2e",
+    "hp-03.png": "d452ad7b5947b0dd508742189c9175af092cc3716b7fbac973e3d9b575310ee7",
+    "hp-04.png": "c45b563b23d8a488e6e18ce19093404c12973bd26af7aba19fc95c2eec3c70b5",
+    "kontak.png": "f19d00aef3d89d4e29478b9491761338c201b6d0879151f0b7f27b4ee419e223",
+    "slide-01.png": "ee8ae4d21b944aeb42ee45f1093f164c2a94a53a38fb457a50cad40d7e3d0a64",
+    "slide-02.png": "abef009e61e96fdb9b43e356e439772e3b7d0991bd0140f3aba908fcd38c6a8f",
+    "slide-03.png": "e3ea32553b622ab8721e72f7714281bd0bd41e445778edc5eedb8d2eba020b4a",
+    "slide-04.png": "664ad4e0b8ccc579d99c900466ba0a0a18faca2e242e531c247bfca7c01f2636",
+    "strip-01.png": "9b7e28bcc23cb279c9932aa12cfcf3a912b2c27b852bd8d549c3934d92bc1467",
+    "strip-02.png": "04dd3d538229bec52888d22e036a6216292a2fe80962e1cbffb0aae4dd4de86b",
+    "strip-03.png": "f5a2094285b2714aafd46aadcc3d41e1a9cb92df63a8c636883b4ae57ef3fb48",
+    "strip-04.png": "613d7dac76983e86583c8502c13becfd23504447c06b540a74cc2940989e0f47"
+  },
+  "total_temuan": 0
+}

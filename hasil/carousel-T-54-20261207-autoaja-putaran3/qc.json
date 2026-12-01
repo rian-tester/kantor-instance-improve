@@ -1,0 +1,123 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 37,
+      "teks_render": "autoaja.agency\n“Konten harus viral\nbiar jualan jalan”\n\nViral itu susah ditebak kapan datangnya, jadi anggap aja bonus. Yang bisa kamu rencanakan itu konten rutin, misalnya foto barang yang baru masuk.\n\nKonten rutin apa yang cocok buat tokomu?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 47,
+      "teks_render": "autoaja.agency\nPembeli tertarik,\ntapi gak tau\ncara pesan\n\nTulis cara pesan di tiap postingan, misalnya “Pesan lewat WA, link di bio”. Dengan link wa.me (link chat WhatsApp), pembeli bisa mulai chat tanpa nyimpen nomormu dulu.\n\nPostingan terakhirmu udah nyebut cara pesan?\n\nSumber: WhatsApp Help, Click to chat",
+      "sumber": [
+        {
+          "teks": "Sumber: WhatsApp Help, Click to chat",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 36,
+      "teks_render": "autoaja.agency\nMau pajang chat\npujian pembeli?\nUdah minta izin?\n\nTanya pembelinya dulu, boleh diposting atau gak. Kalau dia belum mau kelihatan, tutup nama dan nomornya di gambar.\n\nMinggu ini, coba minta izin ke satu pembeli langgananmu.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 36,
+      "teks_render": "autoaja.agency\nPembeli paling\nsering pesan\nlewat mana?\n\nCoba ingat pesanan yang masuk minggu ini.\n\nLewat DM (pesan langsung) Instagram, WhatsApp, atau kolom komentar?\n\nJawab di komentar, ya. Kalau jawabannya WhatsApp, link chat-nya udah ada di bio?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "db4783fc4a68e4389da104a2832fd54a95e1ad52faff52a33f36170467da71d7",
+    "hp-01.png": "c41563e5bd256c02e6e8da1b921b1b4029efa46ad1ab17a36551164bf45ed794",
+    "hp-02.png": "f7d7c0d7de33db39c7e8bef6a9bac3e7a07adda5cb6e2c97d0b3c841e47129db",
+    "hp-03.png": "aa260b33db6e9233ca872b481d01d03e9ac15ada38b95cb13b22442c09108588",
+    "hp-04.png": "04d2035a1a9f928b781271513a7cea2fce6d4ed659012e7a4647247eb2c8d997",
+    "kontak.png": "b64d7e201021234512390228173003d90c1615353a28c66b2b06977c224c784f",
+    "slide-01.png": "8b4562a485e4ac87ce8e2e362dcbfc5d521867167b117fd999875fe8b31654e0",
+    "slide-02.png": "057f405ea7ae6f34e71db1f9002601c3a78eab652accea27e9ba66058eddaefc",
+    "slide-03.png": "8e6f179d8873dfe4f8204fd422fb7b19a7bdd5466ba6c9e8f00791d28321e2ff",
+    "slide-04.png": "47da3b3c02a4df421aa1da33fb5051d5d13ca68df90cd4221a71c40c076235c3",
+    "strip-01.png": "946b1bb66bc8ca29ffab146658e99c736c3708160a5af1bc7cf82ae3a01c52ca",
+    "strip-02.png": "0018840c96c2b84ddad5a40249b8f9d9aab094139e1fe43478d9a16dbc90cefd",
+    "strip-03.png": "80df46cdd6e5ed09b76e4ef7d160586707ac77437353ed9c659abe25b9c4d5e3",
+    "strip-04.png": "c93b9d785e8c389d4358c40eefee8921b7d58f2c91d8fca5b726bd54a1514d34"
+  },
+  "total_temuan": 0
+}

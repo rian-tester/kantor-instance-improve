@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><title>late30_studio T-54 14/12/2026: 4 gambar mandiri</title>
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL (sistem: brand/sistem-desain-late30.md, "Graph"; kerangka CSS/token/lockup dari T-52 v2 dan seri T-54).
+BUKAN carousel: tiap section.slide = satu postingan mandiri di jam berbeda. Tanpa nomor slide, tanpa ajakan geser.
+Pemersatu hari ini: "yang terjadi di balik layar game". Tiap gambar membuka satu kerja mesin/kerja kita yang biasanya
+tidak kelihatan: graph material yang dobel, putaran game loop yang terus berdetak, cahaya yang memantul tipis dari beton,
+dan paket build yang mau naik. Semua ilustrasi digambar sendiri (SVG), tanpa teks di dalam ilustrasi, tanpa logo pihak lain
+(Unity cukup kata di naskah). Tiap gambar membawa wordmark tertulis (teks[0]) DAN lockup asli
+(hasil/logo-late30-svg-v4 sebagai <img>, 260-280 px).
+
+Skala huruf hari ini: 88 (judul) / 40 (penutup, butir cek) / 32 (isi) / 28 (label mono: wordmark, sumber).
+Judul turun dari 96 ke 88 untuk SEMUA gambar hari ini: "memantulkan cahaya?" (gambar 3) selebar 1030 px di 96,
+tidak muat 936 px tanpa memisahkan "cahaya?" sendirian. Empat tingkat tetap empat.
+Font: Liberation Sans + DejaVu Sans Mono lokal (local()), tanpa URL luar.
+Kuning: satu penekanan per gambar (G1 kata judul, G2 tidak ada, G3 sinar pantul tipis, G4 alas bidang).
+Urutan alas: gelap, krem, gelap, kuning (12/12: gelap, kuning, gelap, krem; 13/12: gelap, krem, kuning, gelap).
+
+Peran per gambar (tipe | jangkar | motif | alas | kaki/lockup):
+1 kesalahan | "Tiap objek punya material sendiri?" ("material sendiri?" kuning) | node graph: 4 node material kembar, kabel ke 4 objek berbahan sama di panel scene | gelap + titik | sumber kiri + lockup gelap 280 kanan, satu baris
+2 analogi   | "Kamu diam, kok game-nya tetap jalan?" ("tetap jalan?" merah) | putaran 3 stasiun (gamepad diam -> dunia kubus -> layar) mengelilingi jantung + garis detak | bidang krem penuh | lockup terang 260 kanan atas; kaki cuma sumber
+3 fakta     | "Beton juga memantulkan cahaya?" (krem, kuning dipakai di sinar pantul) | viewport 3D: lampu, blok beton berpori, sinar masuk krem tebal, sinar pantul kuning tipis ke mata | gelap + lantai grid | penutup kiri + lockup gelap 270 kanan, sumber di bawahnya
+4 checklist | "Build pertama mau di-upload, udah dicek?" | paket build berisi game naik ke awan (kanan judul) + 3 butir dengan kotak cek kosong dan ikon (dua laptop, pintu keluar, tombol panah) | bidang kuning penuh | lockup terang 280 kiri bawah sendirian
+
+Motif: node+kabel 1; putaran+jantung 1; sinar cahaya 1; paket build + daftar cek 1; bidang krem 1; bidang kuning 1; lockup 4 (wajib, mandiri).
+Gerak: tidak ada (statis). Teks persis hasil/naskah-T-54-20261214-late30-final.json (sha256 dc688126...ecf43047d).
+-->
+<style>
+@font-face{font-family:'Liberation Sans';font-weight:400;src:local('Liberation Sans'),local('LiberationSans')}
+@font-face{font-family:'Liberation Sans';font-weight:700;src:local('Liberation Sans Bold'),local('LiberationSans-Bold')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:400;src:local('DejaVu Sans Mono'),local('DejaVuSansMono')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:700;src:local('DejaVu Sans Mono Bold'),local('DejaVuSansMono-Bold')}
+:root{--g:#11131A;--k:#F5F2EA;--p:#FF3B5C;--y:#FFC93C;--n:#1A1D27;--l:#3A4054;--t:#B9B6AD;--m:#C41835}
+.slide{background-color:var(--g);color:var(--k);font-family:'Liberation Sans',sans-serif}
+.dots{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:radial-gradient(circle,#2B2F3D 2.5px,transparent 3px);background-size:54px 54px;background-position:27px 27px}
+.abs{position:absolute}
+.wm{position:absolute;left:72px;top:68px;margin:0;font:700 28px/36px 'DejaVu Sans Mono',monospace;display:flex;align-items:center;gap:14px}
+.wm i{width:18px;height:18px;background:var(--y);display:block}
+.src{position:absolute;left:72px;bottom:72px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;white-space:nowrap}
+h1{margin:0;font-weight:700;letter-spacing:-1px}
+.j{font-size:88px;line-height:96px;white-space:nowrap}
+.isi{margin:0;font:400 32px/46px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.tutup{margin:0;font:700 40px/52px 'Liberation Sans',sans-serif;text-wrap:balance}
+.lock{position:absolute;display:block}
+.butir{position:absolute;left:72px;width:936px;height:104px}
+.butir svg{position:absolute;left:0;top:0}
+.butir p{position:absolute;left:224px;top:26px;margin:0;font:400 40px/52px 'Liberation Sans',sans-serif;white-space:nowrap}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <!-- node material: kotak node, pratinjau bola bahan, dua baris properti, pin keluar -->
+ <g id="matNode">
+  <rect x="1.5" y="1.5" width="247" height="75" rx="14" fill="#1A1D27" stroke="#3A4054" stroke-width="3"/>
+  <circle cx="44" cy="39" r="25" fill="#C41835"/>
+  <circle cx="38" cy="33" r="19" fill="#FF3B5C"/>
+  <circle cx="33" cy="28" r="6" fill="#F5F2EA"/>
+  <rect x="88" y="24" width="112" height="11" rx="5.5" fill="#3A4054"/>
+  <rect x="88" y="44" width="76" height="11" rx="5.5" fill="#3A4054"/>
+  <circle cx="249" cy="39" r="10" fill="#FF3B5C" stroke="#11131A" stroke-width="3"/>
+ </g>
+ <marker id="panah" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#11131A"/></marker>
+ <!-- kotak cek kosong 52 -->
+ <g id="cek"><rect x="3" y="3" width="52" height="52" rx="8" fill="#F5F2EA" stroke="#11131A" stroke-width="5"/></g>
+</defs></svg>
+
+<!-- ============ GAMBAR 1: KESALAHAN (material kembar, node graph) ============ -->
+<section class="slide" id="s1">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px">Tiap objek punya<br><span style="color:#FFC93C">material sendiri?</span></h1>
+ <!-- Ilustrasi: empat node material identik (bola bahan sama) di kiri, masing-masing berkabel ke satu objek di panel scene:
+      kubus, tabung, tiang, ramp. Semua objek berbahan sama = material kembar. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:392px" width="936" height="464" viewBox="0 0 936 464" aria-hidden="true">
+  <!-- panel scene -->
+  <rect x="381.5" y="9.5" width="553" height="445" rx="18" fill="#161922" stroke="#3A4054" stroke-width="3"/>
+  <g transform="translate(0 60)">
+  <path d="M383 300H933V376Q933 393 916 393H400Q383 393 383 376Z" fill="#1F2330"/>
+  <g stroke="#2E3342" stroke-width="3"><path d="M383 300H933M470 300L430 393M570 300L555 393M670 300L680 393M770 300L805 393M870 300L920 393M383 340H933"/></g>
+  <!-- kubus -->
+  <g stroke="#11131A" stroke-width="4" stroke-linejoin="round">
+   <rect x="430" y="232" width="76" height="76" fill="#FF3B5C"/>
+   <path d="M430 232L450 212H526L506 232Z" fill="#FF8095"/>
+   <path d="M506 232L526 212V288L506 308Z" fill="#C41835"/>
+  </g>
+  <!-- tabung -->
+  <g stroke="#11131A" stroke-width="4">
+   <path d="M574 216V296A40 13 0 0 0 654 296V216" fill="#FF3B5C"/>
+   <path d="M634 222V303" stroke="#C41835" stroke-width="14"/>
+   <path d="M574 216V296A40 13 0 0 0 654 296V216" fill="none"/>
+   <ellipse cx="614" cy="216" rx="40" ry="13" fill="#FF8095"/>
+  </g>
+  <!-- tiang -->
+  <g stroke="#11131A" stroke-width="4" stroke-linejoin="round">
+   <rect x="700" y="172" width="58" height="136" fill="#FF3B5C"/>
+   <path d="M700 172L718 154H776L758 172Z" fill="#FF8095"/>
+   <path d="M758 172L776 154V290L758 308Z" fill="#C41835"/>
+  </g>
+  <!-- ramp -->
+  <g stroke="#11131A" stroke-width="4" stroke-linejoin="round">
+   <path d="M900 308L918 290V206L900 224Z" fill="#C41835"/>
+   <path d="M808 308L900 224L918 206L826 290Z" fill="#FF8095"/>
+   <path d="M808 308H900V224Z" fill="#FF3B5C"/>
+  </g>
+  </g>
+  <!-- empat node material kembar -->
+  <use href="#matNode" x="0" y="8"/>
+  <use href="#matNode" x="0" y="130"/>
+  <use href="#matNode" x="0" y="252"/>
+  <use href="#matNode" x="0" y="374"/>
+  <!-- kabel: tiap node ke satu objek -->
+  <g fill="none" stroke="#FF3B5C" stroke-width="5" stroke-linecap="round">
+   <path d="M259 47C640 47 865 120 865 308"/>
+   <path d="M259 169C560 169 738 150 738 212"/>
+   <path d="M259 291C330 291 360 230 440 230H560C600 230 614 236 614 256"/>
+   <path d="M259 413C350 413 350 330 418 330"/>
+  </g>
+  <g fill="#F5F2EA" stroke="#11131A" stroke-width="3">
+   <circle cx="865" cy="318" r="9"/><circle cx="738" cy="220" r="9"/><circle cx="614" cy="264" r="9"/><circle cx="426" cy="330" r="9"/>
+  </g>
+ </svg>
+ <p class="isi abs" style="left:72px;top:900px;width:936px">Di Unity, static batching menggabungkan mesh (bentuk 3D) diam yang materialnya sama, jadi render-nya lebih jarang ganti setting.</p>
+ <p class="isi abs" style="left:72px;top:1036px;width:936px">Unity sendiri nyaranin satu material dipakai bareng di sebanyak mungkin objek. <b>Ada material kembar di scene-mu?</b></p>
+ <p class="src" style="color:#B9B6AD" data-sumber data-kecil>Sumber: Unity Manual, Static batching</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:72px;bottom:56px;width:280px;height:75px">
+</section>
+
+<!-- ============ GAMBAR 2: ANALOGI (game loop = detak jantung, bidang krem) ============ -->
+<section class="slide" id="s2" style="background-color:#F5F2EA;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#FFC93C;outline:3px solid #11131A"></i>late30_studio</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-terang.svg" alt="" style="right:72px;top:50px;width:260px;height:70px">
+ <!-- Ilustrasi: putaran searah jarum jam lewat tiga stasiun: gamepad diam (input) -> dunia kubus dengan awan bergerak (update)
+      -> layar berisi scene (gambar). Di tengah putaran: jantung dengan garis detak. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:140px" width="936" height="440" viewBox="0 0 936 470" aria-hidden="true">
+  <g fill="none" stroke="#11131A" stroke-width="7" stroke-linecap="round" marker-end="url(#panah)">
+   <path d="M126.4 160.5A380 170 0 0 1 560 70"/>
+   <path d="M741.3 116.9A380 170 0 0 1 759 344"/>
+   <path d="M560 400A380 170 0 0 1 138.9 320"/>
+  </g>
+  <!-- jantung + garis detak -->
+  <g transform="translate(392 238) scale(1.35)">
+   <path d="M0 44C-60 4 -66 -46 -30 -50C-12 -52 0 -38 0 -28C0 -38 12 -52 30 -50C66 -46 60 4 0 44Z" fill="#FF3B5C" stroke="#11131A" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <path d="M214 238H316M468 238H574" fill="none" stroke="#11131A" stroke-width="7" stroke-linecap="round"/>
+  <path d="M320 238H348L362 212L378 266L394 186L410 280L424 238H464" fill="none" stroke="#F5F2EA" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- stasiun 1: gamepad diam -->
+  <g transform="translate(88 235)">
+   <circle r="72" fill="#11131A"/>
+   <rect x="-48" y="-26" width="96" height="52" rx="26" fill="#F5F2EA"/>
+   <path d="M-34 -4H-14V4H-34ZM-28 -10H-20V10H-28Z" fill="#11131A"/>
+   <circle cx="20" cy="-6" r="7" fill="#FF3B5C"/><circle cx="34" cy="6" r="7" fill="#FF3B5C"/>
+  </g>
+  <!-- stasiun 2: dunia (kubus) dengan awan bergerak -->
+  <g transform="translate(658 90)">
+   <circle r="72" fill="#11131A"/>
+   <g stroke="#11131A" stroke-width="3" stroke-linejoin="round">
+    <path d="M0 -14L34 4L0 22L-34 4Z" fill="#F5F2EA"/>
+    <path d="M-34 4L0 22V54L-34 36Z" fill="#FF3B5C"/>
+    <path d="M34 4L0 22V54L34 36Z" fill="#E0203F"/>
+   </g>
+   <path d="M-26 -30a10 10 0 0 1 14 -10a12 12 0 0 1 22 2a8 8 0 0 1 2 16h-36a8 8 0 0 1 -2 -8Z" transform="translate(-2 -6)" fill="#F5F2EA"/>
+   <path d="M-52 -34H-40M-56 -22H-42" stroke="#F5F2EA" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- stasiun 3: layar (gambar ulang) -->
+  <g transform="translate(658 382)">
+   <circle r="72" fill="#11131A"/>
+   <rect x="-46" y="-38" width="92" height="62" rx="6" fill="#F5F2EA"/>
+   <path d="M-46 8H46" stroke="#11131A" stroke-width="4"/>
+   <rect x="-20" y="-18" width="14" height="26" rx="7" fill="#FF3B5C"/>
+   <circle cx="24" cy="-20" r="8" fill="#FFC93C" stroke="#11131A" stroke-width="2.5"/>
+   <path d="M-8 24V36M-22 38H22" stroke="#F5F2EA" stroke-width="5" stroke-linecap="round"/>
+  </g>
+ </svg>
+ <h1 class="j abs" style="left:72px;top:612px">Kamu diam,<br>kok game-nya<br><span style="color:#C41835">tetap jalan?</span></h1>
+ <p class="isi abs" style="left:72px;top:932px;width:936px">Game loop itu detak jantung game. Tiap putaran, game baca input (tombol yang kamu tekan), update keadaan dunia, lalu gambar layar.</p>
+ <p class="tutup abs" style="left:72px;top:1100px;width:936px">Coba diam sebentar di game favoritmu. Apa yang masih bergerak?</p>
+ <p class="src" style="color:#4A4D57" data-sumber data-kecil>Sumber: Game Programming Patterns, Game Loop</p>
+</section>
+
+<!-- ============ GAMBAR 3: FAKTA (PBR, beton memantul tipis) ============ -->
+<section class="slide" id="s3">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px">Beton juga<br>memantulkan cahaya?</h1>
+ <p class="isi abs" style="left:72px;top:382px;width:936px">Menurut PBR (physically based rendering), iya, sedikit. PBR menghitung cahaya dan permukaan dengan meniru optik dunia nyata.</p>
+ <!-- Ilustrasi: viewport 3D. Lampu kiri atas, sinar masuk krem tebal ke sisi blok beton berpori; sinar pantul kuning tipis
+      menuju mata di lantai. Lantai grid perspektif. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:550px" width="936" height="452" viewBox="0 0 936 452" aria-hidden="true">
+  <!-- lantai grid -->
+  <g stroke="#2A2E3B" stroke-width="3">
+   <path d="M0 330H936M0 368H936M0 414H936"/>
+   <path d="M90 300L-140 452M230 300L120 452M370 300L340 452M510 300L560 452M650 300L780 452M790 300L1000 452"/>
+   <path d="M0 300H936" stroke="#3A4054"/>
+  </g>
+  <!-- bayangan blok -->
+  <path d="M600 430L760 340L900 380L740 470Z" fill="#0B0C11"/>
+  <!-- blok beton -->
+  <g stroke="#11131A" stroke-width="4" stroke-linejoin="round">
+   <path d="M600 110L760 196L600 282L440 196Z" fill="#A3A7B0"/>
+   <path d="M440 196L600 282V432L440 346Z" fill="#7E8390"/>
+   <path d="M760 196L600 282V432L760 346Z" fill="#555A67"/>
+  </g>
+  <!-- pori beton -->
+  <g fill="#5E6370">
+   <circle cx="520" cy="190" r="4"/><circle cx="610" cy="150" r="3"/><circle cx="660" cy="200" r="5"/><circle cx="580" cy="230" r="3"/><circle cx="700" cy="190" r="3"/>
+   <circle cx="470" cy="250" r="4"/><circle cx="505" cy="330" r="5"/><circle cx="560" cy="300" r="3"/><circle cx="575" cy="380" r="4"/><circle cx="470" cy="320" r="3"/>
+  </g>
+  <g fill="#3E4250"><circle cx="660" cy="320" r="4"/><circle cx="720" cy="270" r="3"/><circle cx="700" cy="380" r="5"/><circle cx="640" cy="360" r="3"/></g>
+  <!-- lampu -->
+  <g transform="translate(110 70)">
+   <path d="M0 -58V-40M0 40V58M-58 0H-40M40 0H58M-41 -41L-28 -28M28 28L41 41M41 -41L28 -28M-28 28L-41 41" stroke="#F5F2EA" stroke-width="6" stroke-linecap="round"/>
+   <circle r="28" fill="#F5F2EA"/>
+  </g>
+  <!-- sinar masuk: krem tebal -->
+  <g fill="none" stroke="#F5F2EA" stroke-width="5" stroke-dasharray="16 12" stroke-linecap="round" marker-end="url(#panahK)">
+   <path d="M150 96L478 248"/>
+   <path d="M150 104L516 318"/>
+   <path d="M146 112L548 386"/>
+  </g>
+  <!-- sinar pantul: kuning tipis menuju mata -->
+  <g fill="none" stroke="#FFC93C" stroke-width="3" stroke-dasharray="6 9" stroke-linecap="round">
+   <path d="M490 262L262 384"/>
+   <path d="M528 330L270 396"/>
+   <path d="M560 398L270 408"/>
+  </g>
+  <g fill="#FFC93C"><circle cx="490" cy="262" r="7"/><circle cx="528" cy="330" r="7"/><circle cx="560" cy="398" r="7"/></g>
+  <!-- mata -->
+  <g transform="translate(196 398)">
+   <path d="M-74 0Q0 -58 74 0Q0 58 -74 0Z" fill="#F5F2EA" stroke="#11131A" stroke-width="4"/>
+   <circle r="24" fill="#FF3B5C"/><circle r="11" fill="#11131A"/><circle cx="7" cy="-8" r="5" fill="#F5F2EA"/>
+  </g>
+  <defs><marker id="panahK" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3.6" markerHeight="3.6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#F5F2EA"/></marker></defs>
+ </svg>
+ <p class="tutup abs" style="left:72px;top:1066px;width:600px">Coba lihat tembok di dekatmu. Kelihatan pantulan tipisnya?</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:72px;top:1082px;width:270px;height:72px">
+ <p class="src" style="color:#B9B6AD" data-sumber data-kecil>Sumber: Wikipedia, Physically based rendering</p>
+</section>
+
+<!-- ============ GAMBAR 4: CHECKLIST (build pertama, bidang kuning) ============ -->
+<section class="slide" id="s4" style="background-color:#FFC93C;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px">Build pertama<br>mau di-upload,<br>udah dicek?</h1>
+ <!-- Ilustrasi: paket build (kotak berisi game, tanda main di sisinya) terangkat panah ke awan. Tanpa teks. -->
+ <svg class="abs" style="left:740px;top:150px" width="268" height="320" viewBox="0 0 268 320" aria-hidden="true">
+  <path d="M70 92a26 26 0 0 1 36 -30a36 36 0 0 1 66 4a26 26 0 0 1 14 50h-110a24 24 0 0 1 -6 -24Z" fill="#F5F2EA" stroke="#11131A" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M134 162V130" stroke="#11131A" stroke-width="10" stroke-linecap="round"/>
+  <path d="M110 150L134 124L158 150" fill="none" stroke="#11131A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <g stroke="#11131A" stroke-width="5" stroke-linejoin="round">
+   <path d="M134 172L222 214L134 256L46 214Z" fill="#F5F2EA"/>
+   <path d="M46 214L134 256V316L46 274Z" fill="#FF3B5C"/>
+   <path d="M222 214L134 256V316L222 274Z" fill="#E0203F"/>
+  </g>
+  <path d="M90 193L178 235" stroke="#11131A" stroke-width="5"/>
+  <path d="M76 246L106 266L76 280Z" fill="#F5F2EA" stroke="#11131A" stroke-width="3" stroke-linejoin="round"/>
+ </svg>
+ <p class="isi abs" style="left:72px;top:500px;width:936px">Build itu versi game yang bisa dimainin tanpa buka engine. Sebelum di-upload, coba cek daftar ini:</p>
+ <!-- butir 1: dua laptop -->
+ <div class="butir" style="top:650px">
+  <svg width="210" height="104" viewBox="0 0 210 104" aria-hidden="true">
+   <use href="#cek" x="0" y="23"/>
+   <g fill="none" stroke="#11131A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="82" y="32" width="44" height="32" rx="3"/><path d="M74 72H134L128 64H80Z"/>
+    <rect x="152" y="32" width="44" height="32" rx="3" fill="#F5F2EA"/><path d="M144 72H204L198 64H150Z"/>
+   </g>
+   <path d="M98 40L112 48L98 56Z" fill="#11131A"/><path d="M168 40L182 48L168 56Z" fill="#E0203F"/>
+  </svg>
+  <p>Bisa jalan di laptop lain</p>
+ </div>
+ <!-- butir 2: pintu keluar -->
+ <div class="butir" style="top:784px">
+  <svg width="210" height="104" viewBox="0 0 210 104" aria-hidden="true">
+   <use href="#cek" x="0" y="23"/>
+   <g stroke="#11131A" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M96 92V16H140V92" fill="none"/>
+    <path d="M96 16L124 26V100L96 92Z" fill="#F5F2EA"/>
+    <path d="M148 54H196M182 40L196 54L182 68" fill="none" stroke-width="7"/>
+   </g>
+   <circle cx="117" cy="58" r="4" fill="#11131A"/>
+  </svg>
+  <p>Ada cara keluar dari game</p>
+ </div>
+ <!-- butir 3: tombol panah -->
+ <div class="butir" style="top:918px">
+  <svg width="210" height="104" viewBox="0 0 210 104" aria-hidden="true">
+   <use href="#cek" x="0" y="23"/>
+   <g fill="#F5F2EA" stroke="#11131A" stroke-width="4" stroke-linejoin="round">
+    <rect x="124" y="14" width="36" height="36" rx="7"/>
+    <rect x="84" y="56" width="36" height="36" rx="7"/><rect x="124" y="56" width="36" height="36" rx="7"/><rect x="164" y="56" width="36" height="36" rx="7"/>
+   </g>
+   <g fill="#11131A"><path d="M142 24L151 38H133Z"/><path d="M142 82L133 68H151Z"/><path d="M94 74L108 65V83Z"/><path d="M190 74L176 65V83Z"/></g>
+  </svg>
+  <p>Kontrol game udah ditulis jelas</p>
+ </div>
+ <p class="tutup abs" style="left:72px;top:1080px;width:936px">Mana yang hampir kamu lupa?</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-terang.svg" alt="" style="left:72px;bottom:72px;width:280px;height:75px">
+</section>
+</html>

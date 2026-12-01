@@ -1,0 +1,128 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 32,
+      "teks_render": "late30_studio\n\nLevel udah\ndetail, terus\nlayout-nya berubah?\n\nCoba bikin greybox dulu: level disusun dari kotak abu-abu polos, lalu kamu tes jalan di dalamnya.\n\nKalau alurnya udah enak, baru kotaknya diganti model detail.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 43,
+      "teks_render": "late30_studio\n\nPolygon-nya dikit,\nkok permukaannya\npenuh lekukan?\n\nItu kerjaan normal map: gambar yang bikin cahaya seolah kena tonjolan dan lekukan. Jumlah polygon (bidang datar penyusun model) gak perlu ditambah.\n\nCoba matiin normal map di satu model, lalu bandingin hasilnya.\n\nSumber: Wikipedia, Normal mapping",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Normal mapping",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 34,
+      "teks_render": "late30_studio\n\nGame apa yang\nbikin kamu pengin\nbikin game?\n\nBisa satu level yang nempel di kepala, atau satu karakter yang sampai sekarang gak kelupaan.\n\nSebut judul game-nya dan momen yang bikin kamu pengin mulai.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 43,
+      "teks_render": "late30_studio\n\nModel bagus,\nkok hasil\nrender-nya datar?\n\nBisa jadi lampu pengisi (fill light) kelewat terang. Bagian yang harusnya gelap ikut terang, hasilnya datar dan kontrasnya rendah.\n\nCoba redupin fill light, biar lampu utama (key light) tetap yang paling terang.\n\nSumber: Wikipedia, Three-point lighting",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Three-point lighting",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "9f81830435fd97691908e8e69f5fb6e6963380209047cc62aa07d98dc4ed8558",
+    "hp-01.png": "f9cb31229d811fe65cc53dcfaa7e3abcee415ca0f9d323f7039d7512313c1555",
+    "hp-02.png": "69eab0f5e12d4c89424882ed9aa4f771b48e03d266731c96e4a8046d20ca1e28",
+    "hp-03.png": "de7b5ce5d68731c1568775ebadab3fc5a3706be0dc71d17242cf091804a1425b",
+    "hp-04.png": "a91277252e9b03df0758b7d25d8b439c966ff10c2f3b9094e96b623db6e53eda",
+    "kontak.png": "7cd4bb1048f6a3cd51376e9eca8751b684c25cbf523b3f6746547cc587aacbf8",
+    "slide-01.png": "5098e9f33da4038d5b09264511079bee926bc9d7066b22ed3fc4d469f78ab67e",
+    "slide-02.png": "1ad1db304953af89af683343eb2b21efe09914e567cd20d38fca90908014aa25",
+    "slide-03.png": "449e811e1b23ef9c1fd7e55c17c6ce0d63d0bd71893388675157ff4ce89aba17",
+    "slide-04.png": "9d95e81e68bd3026bccfb550498450e44a796e987fd74caa9e4a293ff9e4e610",
+    "strip-01.png": "3a8b5aa7d396b0192581f4ff7ecb62e5ed749edf648937cb2c72abb95492e56c",
+    "strip-02.png": "8f74e9b53ae0369a65a2d8712310437b0cf03464be9be87c5d6e28ac2f4f1feb",
+    "strip-03.png": "b031ea926d01c3298071c483ec4af30d15cc3d76dc73885d19d0b5f4f6d916eb",
+    "strip-04.png": "471bce2a9ef261eae79afda52f7a4293401aee20bd167ed9e77d6a5000c889a8"
+  },
+  "total_temuan": 0
+}

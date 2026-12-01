@@ -1,5 +1,5 @@
 {
- "status": "terjadwal",
+ "status": "batal",
  "sidik": "c99f82b299ff607f1aaf0194ee64154b6768cf8c17cd202c4830949328d30b87",
  "disetujui": "2026-11-29T07:02:08.737Z",
  "waktuTayang": "2026-12-07T12:00:00.000Z",
@@ -19,8 +19,8 @@
    "platform": "instagram",
    "username": "late30_studio",
    "scheduleId": "6b0bcdf07a5f5494d3568db0",
-   "status": "terjadwal"
+   "status": "batal"
   }
  ],
- "diperbarui": "2026-11-29T07:02:08.979Z"
+ "diperbarui": "2026-11-30T12:26:07.321Z"
 }

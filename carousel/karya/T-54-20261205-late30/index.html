@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><title>late30_studio T-54 5/12: 4 gambar mandiri (eksperimen jam posting)</title>
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL (sistem: brand/sistem-desain-late30.md "Graph"; kerangka token/lockup dari T-52-20261202-late30 v2).
+BUKAN carousel: tiap section.slide = satu postingan mandiri. Tanpa nomor slide, tanpa ajakan geser.
+Pemersatu hari ini: "sebelum dan sesudah kamu ngerti". Tiap gambar memperlihatkan benda yang dibahas
+dalam keadaan "dipakai": daftar cek proyek baru, cat + cahaya, level game piksel yang seru, viewport yang
+dibersihkan satu tombol. Semua digambar sendiri (SVG), tanpa teks di ilustrasi, tanpa logo Unity/Blender.
+Tiap gambar membawa wordmark tertulis (teks[0]) + lockup asli hasil/logo-late30-svg-v4 sebagai <img> (maks 560 px).
+
+Skala huruf: 96 (judul, tombol "/") / 40 (sub: jawaban, penutup) / 32 (isi) / 28 (label mono: wordmark, sumber).
+Font: Liberation Sans + DejaVu Sans Mono lokal (local()), tanpa URL luar.
+
+Peran per gambar (tipe | jangkar | motif):
+1 checklist (poin) | "Baru bikin proyek Unity, cek apa dulu?" ("cek apa dulu?" kuning) | panel daftar cek: 3 kotak tercentang pink + 1 kotak putus-putus kosong
+  (butir 4 opsional, kalimatnya bertanya "juga?"); ikon garis per butir: label versi, blok template, map, awan unggah. Alas gelap, lockup kanan atas.
+2 analogi (fakta/definisi) | "Shader sama material, bedanya apa?" | bidang krem penuh. Kiri: kaleng cat pink + stiker texture (material = cat).
+  Panah ke kanan: lampu + sinar putus-putus menyinari bola, sisi terang/gelap (shader = resep tampilan kena cahaya). Kalimat naskah dibagi dua kolom
+  di bawah gambarnya masing-masing (urutan kata tetap). Ajakan merah #C41835. Lockup terang kanan bawah.
+3 mitos | "“Grafik bagus, pasti game-nya bagus”" ("pasti" dicoret pink) + "Gak selalu." kuning 40 | layar piksel besar di atas: level sederhana
+  (karakter kotak lompat di atas jurang berduri ke bendera), jejak lompatan kuning = kontrol dan tantangan. Lockup kanan bawah, tanpa sumber.
+4 tips | "Scene penuh, susah fokus ke satu objek?" + tombol "/" 96 kuning (karakter dari naskah, posisi sama) | dua viewport: penuh objek tumpuk
+  -> hanya objek terpilih; panah atas "masuk", panah bawah "balik" (tekan lagi). Lockup kanan bawah, sumber kiri bawah.
+
+Motif: daftar cek 1; bidang krem 1; sinar cahaya 1; piksel 1; viewport sebelum/sesudah 1; lockup 4 (wajib, tiap gambar mandiri). Node+kabel tidak dipakai.
+Gerak: tidak ada (statis). Teks persis hasil/naskah-T-54-20261205-late30-final.json (sha256 15571e30...6ec2b).
+Tidak ada logo pihak lain, tangkapan layar, foto, atau angka karangan.
+-->
+<style>
+@font-face{font-family:'Liberation Sans';font-weight:400;src:local('Liberation Sans'),local('LiberationSans')}
+@font-face{font-family:'Liberation Sans';font-weight:700;src:local('Liberation Sans Bold'),local('LiberationSans-Bold')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:400;src:local('DejaVu Sans Mono'),local('DejaVuSansMono')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:700;src:local('DejaVu Sans Mono Bold'),local('DejaVuSansMono-Bold')}
+:root{--g:#11131A;--k:#F5F2EA;--p:#FF3B5C;--y:#FFC93C;--n:#1A1D27;--l:#3A4054;--t:#B9B6AD;--m:#C41835}
+.slide{background-color:var(--g);color:var(--k);font-family:'Liberation Sans',sans-serif}
+.dots{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:radial-gradient(circle,#2B2F3D 2.5px,transparent 3px);background-size:54px 54px;background-position:27px 27px}
+.abs{position:absolute}
+.wm{position:absolute;left:72px;top:68px;margin:0;font:700 28px/36px 'DejaVu Sans Mono',monospace;display:flex;align-items:center;gap:14px}
+.wm i{width:18px;height:18px;background:var(--y);display:block}
+.src{position:absolute;left:72px;bottom:72px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;color:var(--t);white-space:nowrap}
+h1{margin:0;font-weight:700;letter-spacing:-1px}
+.j{font-size:96px;line-height:112px}
+.isi{margin:0;font:400 32px/46px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.tutup{margin:0;font:700 40px/52px 'Liberation Sans',sans-serif;text-wrap:balance}
+.y{color:var(--y)}
+.nw{white-space:nowrap}
+.lock{position:absolute;display:block}
+/* gambar 1: daftar cek */
+.cek{position:absolute;left:72px;top:414px;width:936px;background:var(--n);border:3px solid var(--l);border-radius:22px;padding:6px 0}
+.row{display:flex;align-items:center;gap:28px;padding:30px 36px 30px 30px;border-top:2px solid #2B2F3D}
+.row:first-child{border-top:0}
+.row svg{flex:none;display:block}
+.row p{margin:0;flex:1;font:400 32px/46px 'Liberation Sans',sans-serif;color:var(--t);text-wrap:pretty}
+.row b{color:var(--k)}
+/* gambar 3 */
+.coret{text-decoration:line-through;text-decoration-color:var(--p);text-decoration-thickness:8px}
+.jawab{display:block;font:700 40px/52px 'Liberation Sans',sans-serif;color:var(--y);margin-bottom:8px}
+/* gambar 4: tombol */
+.key{position:absolute;left:72px;top:474px;width:200px;height:200px;margin:0;background:var(--y);color:var(--g);border:4px solid var(--g);border-radius:28px;box-shadow:0 14px 0 #B98A10,0 14px 0 4px var(--g);font:700 96px/192px 'DejaVu Sans Mono',monospace;text-align:center}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <!-- kotak cek tercentang -->
+ <g id="cekOn"><rect x="2" y="2" width="52" height="52" rx="12" fill="#FF3B5C"/><path d="M14 29L24 39L42 18" fill="none" stroke="#F5F2EA" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+ <!-- kotak cek kosong putus-putus (opsional) -->
+ <g id="cekOff"><rect x="3.5" y="3.5" width="49" height="49" rx="12" fill="none" stroke="#B9B6AD" stroke-width="4" stroke-dasharray="9 7"/></g>
+ <marker id="ujungG" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#11131A"/></marker>
+ <marker id="ujungK" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#F5F2EA"/></marker>
+ <marker id="ujungY" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#FFC93C"/></marker>
+ <radialGradient id="bola" cx=".32" cy=".3" r=".85"><stop offset="0" stop-color="#FFE1E6"/><stop offset=".22" stop-color="#FF3B5C"/><stop offset=".7" stop-color="#C41835"/><stop offset="1" stop-color="#5A0E1C"/></radialGradient>
+ <pattern id="kisi" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0V24H0" fill="none" stroke="#232736" stroke-width="2"/></pattern>
+ <!-- kubus kawat kecil (objek scene) -->
+ <g id="kb"><path d="M0 -30L34 -12V24L0 42L-34 24V-12Z M-34 -12L0 6L34 -12M0 6V42" fill="#1A1D27" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/></g>
+</defs></svg>
+
+<!-- ============ GAMBAR 1: CHECKLIST (proyek Unity baru) ============ -->
+<section class="slide" id="s1">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:60px;top:52px;width:240px;height:64px">
+ <h1 class="j abs" style="left:72px;top:150px;width:936px"><span class="nw">Baru bikin proyek</span><br><span class="nw">Unity, <span class="y">cek apa dulu?</span></span></h1>
+ <div class="cek">
+  <div class="row">
+   <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><use href="#cekOn"/></svg>
+   <p><b>Versi editor</b> sama dengan tutorial yang kamu ikutin</p>
+   <!-- ikon label versi -->
+   <svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><path d="M6 6H26L46 26L26 46L6 26Z" fill="none" stroke="#FF3B5C" stroke-width="4" stroke-linejoin="round"/><circle cx="17" cy="17" r="4.5" fill="#FF3B5C"/></svg>
+  </div>
+  <div class="row">
+   <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><use href="#cekOn"/></svg>
+   <p><b>Template</b> (proyek siap pakai buat mulai) sesuai game kamu</p>
+   <!-- ikon blok template: kubus, bidang, bola, kosong -->
+   <svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><g fill="none" stroke="#FF3B5C" stroke-width="4"><rect x="4" y="4" width="19" height="19" rx="4"/><rect x="29" y="4" width="19" height="19" rx="4"/><rect x="4" y="29" width="19" height="19" rx="4"/></g><rect x="29" y="29" width="19" height="19" rx="4" fill="#FF3B5C"/></svg>
+  </div>
+  <div class="row">
+   <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><use href="#cekOn"/></svg>
+   <p><b>Nama proyek</b> jelas, karena dipakai jadi nama folder</p>
+   <!-- ikon map -->
+   <svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><path d="M4 12A4 4 0 0 1 8 8H20L25 14H44A4 4 0 0 1 48 18V40A4 4 0 0 1 44 44H8A4 4 0 0 1 4 40Z" fill="none" stroke="#FF3B5C" stroke-width="4" stroke-linejoin="round"/></svg>
+  </div>
+  <div class="row">
+   <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><use href="#cekOff"/></svg>
+   <p>Mau nyimpen proyek di <b>GitHub atau GitLab</b> juga?</p>
+   <!-- ikon awan unggah -->
+   <svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><path d="M15 40H12A9 9 0 0 1 11 22A14 14 0 0 1 38 18A10 10 0 0 1 40 40H37" fill="none" stroke="#B9B6AD" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M26 46V27M18 34L26 26L34 34" fill="none" stroke="#B9B6AD" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </div>
+ </div>
+ <p class="tutup abs" style="left:72px;top:1112px;width:936px">Template mana yang biasanya kamu pilih?</p>
+ <p class="src" data-sumber data-kecil>Sumber: Unity Hub docs, Create a project</p>
+</section>
+
+<!-- ============ GAMBAR 2: ANALOGI (shader vs material), bidang krem ============ -->
+<section class="slide" id="s2" style="background-color:#F5F2EA;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="box-shadow:0 0 0 3px #11131A"></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Shader sama<br>material,<br>bedanya apa?</h1>
+ <!-- Ilustrasi: kiri kaleng cat + stiker texture (material); panah; kanan lampu, sinar, bola terang-gelap (shader) -->
+ <svg class="abs" style="left:72px;top:522px" width="936" height="300" viewBox="0 0 936 300" aria-hidden="true">
+  <!-- kaleng cat -->
+  <g stroke="#11131A" stroke-width="5" stroke-linejoin="round">
+   <path d="M40 112V262A90 26 0 0 0 220 262V112" fill="#E6E1D5"/>
+   <ellipse cx="130" cy="112" rx="90" ry="26" fill="#FF3B5C"/>
+   <path d="M196 129C200 160 204 176 198 190C192 204 182 196 184 178C186 160 182 146 176 134" fill="#FF3B5C"/>
+   <path d="M44 96C60 30 200 30 216 96" fill="none" stroke-width="6"/>
+  </g>
+  <!-- stiker texture (gambar tempelan), sudut terkelupas -->
+  <g transform="translate(262 92) rotate(-7)">
+   <path d="M0 0H150V108L108 150H0Z" fill="#FFC93C" stroke="#11131A" stroke-width="5" stroke-linejoin="round"/>
+   <g stroke="#11131A" stroke-width="4" fill="none">
+    <path d="M0 38H150M0 76H150M0 114H128"/>
+    <path d="M50 0V38M110 0V38M25 38V76M85 38V76M140 38V76M50 76V114M110 76V114M25 114V150M85 114V150"/>
+   </g>
+   <path d="M150 108L108 150L116 112Z" fill="#F5F2EA" stroke="#11131A" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+  <!-- panah material -> shader -->
+  <path d="M432 170H486" stroke="#11131A" stroke-width="8" marker-end="url(#ujungG)"/>
+  <!-- lampu -->
+  <g stroke="#11131A" stroke-width="5" stroke-linecap="round">
+   <circle cx="572" cy="56" r="30" fill="#FFC93C"/>
+   <path d="M572 12V2M532 24L524 16M612 24L620 16M528 56H518M546 92L538 100"/>
+  </g>
+  <!-- sinar cahaya putus-putus, dari lampu ke sisi terang bola -->
+  <g stroke="#11131A" stroke-width="4" stroke-dasharray="12 10" fill="none">
+   <path d="M608 66L718 86"/><path d="M604 80L694 120"/><path d="M594 96L684 156"/>
+  </g>
+  <!-- bola dihitung shader: sisi kena cahaya terang, sisi jauh gelap -->
+  <ellipse cx="790" cy="276" rx="120" ry="16" fill="#11131A" opacity=".18"/>
+  <circle cx="790" cy="172" r="110" fill="url(#bola)" stroke="#11131A" stroke-width="5"/>
+  <ellipse cx="752" cy="128" rx="22" ry="14" fill="#FFF6F0" transform="rotate(-30 752 128)"/>
+ </svg>
+ <p class="isi abs" style="left:72px;top:852px;width:420px">Material itu catnya, isinya warna dan texture (gambar tempelan) yang kamu pilih.</p>
+ <p class="isi abs" style="left:564px;top:852px;width:444px">Shader itu resep yang ngitung gimana cat itu kelihatan pas kena cahaya.</p>
+ <p class="tutup abs" style="left:72px;top:1050px;width:760px;color:#C41835">Coba buka satu material di Unity dan cek shader-nya.</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-terang.svg" alt="" style="right:60px;bottom:62px;width:262px;height:70px">
+ <p class="src" style="color:#4A4F60" data-sumber data-kecil>Sumber: Wikipedia Shader, Unity Manual</p>
+</section>
+
+<!-- ============ GAMBAR 3: MITOS (layar piksel) ============ -->
+<section class="slide" id="s3">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <!-- Ilustrasi: level piksel sederhana; karakter kotak lompat di atas jurang berduri menuju bendera. Tanpa teks -->
+ <svg class="abs" style="left:72px;top:140px" width="936" height="432" viewBox="0 0 936 432" aria-hidden="true">
+  <rect x="1.5" y="1.5" width="933" height="429" rx="22" fill="#1A1D27" stroke="#3A4054" stroke-width="3"/>
+  <rect x="24" y="24" width="888" height="384" fill="url(#kisi)"/>
+  <!-- awan piksel -->
+  <g fill="#2B2F3D"><path d="M120 72H216V96H240V120H96V96H120Z"/><path d="M648 48H720V72H768V96H624V72H648Z"/></g>
+  <!-- tanah kiri -->
+  <rect x="24" y="312" width="336" height="96" fill="#3A4054"/><rect x="24" y="312" width="336" height="24" fill="#FF3B5C"/>
+  <!-- jurang + duri -->
+  <g fill="#FFC93C" stroke="#11131A" stroke-width="3" stroke-linejoin="round"><path d="M360 408L384 372L408 408Z"/><path d="M408 408L432 372L456 408Z"/><path d="M456 408L480 372L504 408Z"/><path d="M504 408L528 372L552 408Z"/></g>
+  <!-- tanah kanan, lebih tinggi -->
+  <rect x="552" y="264" width="360" height="144" fill="#3A4054"/><rect x="552" y="264" width="360" height="24" fill="#FF3B5C"/>
+  <g fill="#2B2F3D"><rect x="600" y="312" width="24" height="24"/><rect x="696" y="360" width="24" height="24"/><rect x="96" y="360" width="24" height="24"/><rect x="240" y="384" width="24" height="24"/></g>
+  <!-- jejak lompatan (kontrol) -->
+  <g fill="#FFC93C"><rect x="276" y="252" width="12" height="12"/><rect x="312" y="204" width="12" height="12"/><rect x="354" y="170" width="12" height="12"/><rect x="516" y="150" width="12" height="12"/><rect x="560" y="166" width="12" height="12"/><rect x="600" y="196" width="12" height="12"/><rect x="632" y="234" width="12" height="12"/></g>
+  <!-- karakter kotak di udara -->
+  <g transform="translate(408 120)">
+   <rect x="0" y="0" width="72" height="72" fill="#F5F2EA" stroke="#11131A" stroke-width="4"/>
+   <rect x="42" y="18" width="12" height="18" fill="#11131A"/><rect x="24" y="18" width="12" height="18" fill="#11131A"/>
+   <rect x="0" y="72" width="24" height="24" fill="#F5F2EA" stroke="#11131A" stroke-width="4"/><rect x="48" y="72" width="24" height="24" fill="#F5F2EA" stroke="#11131A" stroke-width="4"/>
+  </g>
+  <!-- bendera tujuan -->
+  <rect x="828" y="120" width="12" height="144" fill="#F5F2EA"/>
+  <path d="M840 120H900V144H876V168H840Z" fill="#FFC93C" stroke="#11131A" stroke-width="3"/>
+ </svg>
+ <h1 class="j abs" style="left:72px;top:606px;width:936px"><span class="nw">“Grafik bagus, <span class="coret">pasti</span></span><br><span class="nw">game-nya bagus”</span></h1>
+ <p class="isi abs" style="left:72px;top:866px;width:860px"><span class="jawab">Gak selalu.</span> Grafik sederhana pun bisa tetap seru kalau kontrolnya enak dan tantangannya jelas.</p>
+ <p class="tutup abs" style="left:72px;top:1068px;width:620px">Game grafik simpel apa yang pernah bikin kamu begadang?</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:60px;bottom:72px;width:300px;height:80px">
+</section>
+
+<!-- ============ GAMBAR 4: TIPS (local view Blender) ============ -->
+<section class="slide" id="s4">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px"><span class="nw">Scene penuh, susah</span><br><span class="nw">fokus ke satu objek?</span></h1>
+ <div class="abs" style="left:72px;top:420px;width:936px;height:290px">
+  <p class="isi abs" style="left:0;top:0;width:936px;font-weight:700">Di Blender, tekan</p>
+  <p class="key" style="left:0;top:70px">/</p>
+  <p class="isi abs" style="left:250px;top:124px;width:686px">(slash) buat local view: cuma objek yang dipilih yang kelihatan. Tekan lagi buat balik.</p>
+ </div>
+ <!-- Ilustrasi: viewport penuh objek -> viewport hanya objek terpilih; panah atas masuk, panah bawah balik. Tanpa teks -->
+ <svg class="abs" style="left:72px;top:744px" width="936" height="300" viewBox="0 0 936 300" aria-hidden="true">
+  <rect x="1.5" y="1.5" width="377" height="297" rx="20" fill="#1A1D27" stroke="#3A4054" stroke-width="3"/>
+  <rect x="557.5" y="1.5" width="377" height="297" rx="20" fill="#1A1D27" stroke="#3A4054" stroke-width="3"/>
+  <!-- lantai grid tipis -->
+  <g stroke="#2B2F3D" stroke-width="2"><path d="M20 250H360M40 210H340M576 250H916M596 210H896"/></g>
+  <!-- scene penuh: objek bertumpuk (di belakang) -->
+  <g color="#6B7186">
+   <use href="#kb" transform="translate(80 96)"/>
+   <use href="#kb" transform="translate(300 92) scale(1.1)"/>
+   <use href="#kb" transform="translate(140 70) scale(.8)"/>
+  </g>
+  <path d="M248 40L292 128H204Z" fill="#1A1D27" stroke="#6B7186" stroke-width="4" stroke-linejoin="round"/>
+  <!-- objek terpilih, ketutup objek lain -->
+  <g color="#FF3B5C"><use href="#kb" transform="translate(196 140) scale(1.05)"/></g>
+  <!-- objek di depan yang menutupi -->
+  <g color="#6B7186"><use href="#kb" transform="translate(120 196) scale(.95)"/></g>
+  <circle cx="262" cy="206" r="46" fill="#1A1D27" stroke="#6B7186" stroke-width="4"/>
+  <path d="M216 206A46 14 0 0 0 308 206" fill="none" stroke="#6B7186" stroke-width="3"/>
+  <path d="M310 150H352V246H310Z" fill="#1A1D27" stroke="#6B7186" stroke-width="4" stroke-linejoin="round"/>
+  <!-- sesudah: cuma objek terpilih; yang lain tersembunyi sementara (bayangan putus-putus, balik lagi kalau tekan lagi) -->
+  <g fill="none" stroke="#3A4054" stroke-width="3" stroke-dasharray="8 8"><circle cx="840" cy="206" r="40"/><path d="M640 120L670 180H610Z"/></g>
+  <g color="#FF3B5C"><use href="#kb" transform="translate(746 136) scale(1.9)"/></g>
+  <!-- panah masuk / balik -->
+  <path d="M404 112H530" stroke="#FFC93C" stroke-width="8" marker-end="url(#ujungY)" fill="none"/>
+  <path d="M530 190H404" stroke="#B9B6AD" stroke-width="6" stroke-dasharray="12 10" marker-end="url(#ujungK)" fill="none"/>
+ </svg>
+ <p class="tutup abs" style="left:72px;top:1078px;width:936px">Objek mana di scene kamu yang paling sering ketutup objek lain?</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:60px;bottom:64px;width:262px;height:70px">
+ <p class="src" data-sumber data-kecil>Sumber: Blender Manual, Local View</p>
+</section>
+</html>

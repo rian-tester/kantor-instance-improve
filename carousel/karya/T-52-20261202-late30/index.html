@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><title>late30_studio T-52: 4 gambar mandiri (eksperimen jam posting), v2</title>
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL v2 (sistem: brand/sistem-desain-late30.md, "Graph").
+Ini BUKAN carousel: tiap section.slide = satu postingan mandiri. Tidak ada nomor slide, tidak ada ajakan geser.
+Pemersatu: "satu meja kerja 3D pemula". Tiap gambar memperlihatkan satu benda kerja yang benar-benar dibahas
+isinya (mesh, outliner objek, graph node, pilihan engine), digambar sendiri dengan garis/bidang palet late30.
+Karena tiap gambar berdiri sendiri, tiap gambar membawa wordmark tertulis (teks[0]) DAN lockup asli
+(hasil/logo-late30-svg-v4, dipasang sebagai <img>, tidak digambar ulang). Posisi lockup berganti tiap gambar.
+
+Skala huruf v2 = skala sistem, empat tingkat: 96 (judul) / 40 (sub: penutup, jawaban) / 32 (isi) / 28 (label).
+Ukuran 48 dari v1 dihapus (di luar sistem).
+
+Peran per gambar (tipe | jangkar | motif):
+1 fakta/definisi | "Apa itu polygon?" ("polygon?" di blok gelap) | bidang kuning penuh + mesh (segitiga/segi empat -> bola 8 sisi -> bola 16 sisi); kaki gelap: lockup + sumber mono
+2 poin dengan visual | "Cube.027" (chip mono 96 = bagian judul, baris terpilih di tengah outliner 8 baris rapat) + "itu apa, ya?" 96 | outliner objek: header berikon + 7 baris placeholder abu, baris terpilih pink dengan kursor ketik kuning (sedang di-rename); panel atas, judul di dalam panel. Tanpa node
+3 mitos | "“Game dev wajib jago coding”" ("wajib" dicoret pink 7 px; kutip pembuka digantung di margin 72, kolom teks gambar ini mulai x=120 supaya G rata dengan isi) + "Gak selalu." kuning 40 | node + kabel: event (petir) -> cabang (belah ketupat, dua keluaran) -> aksi (kubus); pin eksekusi berbentuk panah, tanpa teks
+4 penutup/pertanyaan pilihan | "Unity atau Unreal buat pemula?" (dua kartu sama tinggi, celah 96 px, pil "atau" 80 px di celah) | kartu pilihan, chip jawaban kuning, bidang krem: balon pertanyaan di kanan atas, ekornya turun ke lockup terang 560 px di kiri bawah (diagonal; 560 = batas ukuran asli SVG)
+
+Motif: mesh 1; outliner 1; node+kabel 1; kartu pilihan 1; bidang kuning 1; bidang krem 1; lockup 4 (wajib, tiap gambar mandiri).
+Font: Liberation Sans + DejaVu Sans Mono lokal (local()), tanpa URL luar.
+Label sumber: gambar 1 mono 28 (muat satu baris); gambar 3 Liberation Sans 28 karena 61 karakter mono 28 = ~1030 px > 936 px.
+Gerak: tidak ada (statis). Teks persis hasil/naskah-T-52-20261202-late30-final.json (sha256 682344b5...dc00e).
+Ilustrasi buatan sendiri; tidak ada logo Unity/Unreal, tangkapan layar, foto, atau angka karangan.
+-->
+<style>
+@font-face{font-family:'Liberation Sans';font-weight:400;src:local('Liberation Sans'),local('LiberationSans')}
+@font-face{font-family:'Liberation Sans';font-weight:700;src:local('Liberation Sans Bold'),local('LiberationSans-Bold')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:400;src:local('DejaVu Sans Mono'),local('DejaVuSansMono')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:700;src:local('DejaVu Sans Mono Bold'),local('DejaVuSansMono-Bold')}
+:root{--g:#11131A;--k:#F5F2EA;--p:#FF3B5C;--y:#FFC93C;--n:#1A1D27;--l:#3A4054;--t:#B9B6AD;--m:#C41835}
+.slide{background-color:var(--g);color:var(--k);font-family:'Liberation Sans',sans-serif}
+.dots{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:radial-gradient(circle,#2B2F3D 2.5px,transparent 3px);background-size:54px 54px;background-position:27px 27px}
+.abs{position:absolute}
+.wm{position:absolute;left:72px;top:68px;margin:0;font:700 28px/36px 'DejaVu Sans Mono',monospace;display:flex;align-items:center;gap:14px}
+.wm i{width:18px;height:18px;background:var(--y);display:block}
+.src{position:absolute;left:72px;bottom:72px;margin:0;font:400 28px/36px 'Liberation Sans',sans-serif;color:var(--t);white-space:nowrap}
+.src.mono{font-family:'DejaVu Sans Mono',monospace}
+h1{margin:0;font-weight:700;letter-spacing:-.5px}
+.j{font-size:96px;line-height:104px;text-wrap:balance}
+.isi{margin:0;font:400 32px/46px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.tutup{margin:0;font:700 40px/52px 'Liberation Sans',sans-serif;text-wrap:balance}
+.y{color:var(--y)}
+.lock{position:absolute;display:block}
+/* gambar 2 */
+.kode{font-family:'DejaVu Sans Mono',monospace;font-size:30px}
+.cube{position:absolute;font:700 96px/104px 'DejaVu Sans Mono',monospace;letter-spacing:-2px;color:var(--k);white-space:nowrap}
+/* gambar 3 */
+.coret{text-decoration:line-through;text-decoration-color:var(--p);text-decoration-thickness:7px}
+.jawab{display:block;font:700 40px/52px 'Liberation Sans',sans-serif;color:var(--y);margin-bottom:12px}
+/* gambar 4 */
+.kartu{position:absolute;top:0;width:420px;height:260px;background:var(--n);border:3px solid var(--l);border-radius:22px}
+.kartu .r{position:absolute;left:48px;top:36px;width:44px;height:44px;border:5px solid var(--k);border-radius:50%}
+.kartu .w{position:absolute;left:48px;bottom:30px;display:block}
+.atau{position:absolute;z-index:2;left:428px;top:104px;width:80px;height:52px;border-radius:26px;background:var(--p);color:var(--g);font:700 32px/52px 'Liberation Sans',sans-serif;text-align:center;letter-spacing:0}
+.chip{display:inline-block;background:var(--y);color:var(--g);border-radius:10px;padding:8px 22px;font:700 32px/46px 'Liberation Sans',sans-serif}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <!-- mesh rendah: 3 segitiga per irisan 45 derajat, 8 irisan -->
+ <g id="irisRendah"><polygon points="0,0 75,0 53,53"/><polygon points="75,0 138.6,57.4 53,53"/><polygon points="138.6,57.4 53,53 57.4,138.6"/></g>
+ <!-- mesh rapat: 5 segitiga per irisan 22,5 derajat, 16 irisan -->
+ <g id="irisRapat"><polygon points="0,0 55,0 50.8,21"/><polygon points="55,0 103,20.5 50.8,21"/><polygon points="103,20.5 50.8,21 87.3,58.3"/><polygon points="150,0 103,20.5 138.6,57.4"/><polygon points="103,20.5 138.6,57.4 87.3,58.3"/></g>
+ <radialGradient id="bayang" cx=".3" cy=".28" r=".9"><stop offset="0" stop-color="#FFE1E6" stop-opacity=".55"/><stop offset=".35" stop-color="#FF3B5C" stop-opacity="0"/><stop offset="1" stop-color="#11131A" stop-opacity=".6"/></radialGradient>
+ <marker id="ujung" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#11131A"/></marker>
+ <!-- ikon kubus outliner (garis) -->
+ <g id="kubus"><path d="M14 2L26 8.5V21.5L14 28L2 21.5V8.5Z M2 8.5L14 15L26 8.5M14 15V28" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></g>
+ <!-- ikon mata (visibilitas) -->
+ <g id="mata"><path d="M2 12C7 4 21 4 26 12C21 20 7 20 2 12Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><circle cx="14" cy="12" r="4" fill="currentColor"/></g>
+ <!-- satu baris outliner placeholder: segitiga buka, kubus, batang nama abu, mata -->
+ <g id="baris" color="#3A4054"><path d="M0 16L10 22L0 28Z" fill="#3A4054"/><use href="#kubus" x="22" y="7"/></g>
+ <!-- pin eksekusi (panah) -->
+ <path id="pinX" d="M-10 -11H2L12 0L2 11H-10Z"/>
+</defs></svg>
+
+<!-- ============ GAMBAR 1: FAKTA/DEFINISI (bidang kuning, mesh) ============ -->
+<section class="slide" id="s1" style="background-color:#FFC93C;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Apa itu <span style="background:#11131A;color:#FFC93C;padding:0 18px;border-radius:10px">polygon?</span></h1>
+ <p class="isi abs" style="left:72px;top:296px;width:860px">Polygon itu bidang datar, biasanya segitiga atau segi empat. Banyak polygon yang disambung membentuk permukaan model 3D.</p>
+ <!-- Ilustrasi: satu segitiga + satu segi empat -> disambung jadi bola 8 sisi -> bola sama dengan polygon lebih banyak (lebih halus) -->
+ <svg class="abs" style="left:72px;top:470px" width="936" height="360" viewBox="0 0 936 360" aria-hidden="true">
+  <g stroke="#11131A" stroke-width="5" stroke-linejoin="round">
+   <polygon points="10,150 75,30 140,150" fill="#FF3B5C"/>
+   <polygon points="10,205 140,205 140,330 10,330" fill="#F5F2EA"/>
+   <path d="M10 330L140 205" fill="none" stroke-width="3" stroke-dasharray="10 8"/>
+  </g>
+  <g fill="#F5F2EA" stroke="#11131A" stroke-width="2.5">
+   <rect x="4" y="144" width="12" height="12"/><rect x="69" y="24" width="12" height="12"/><rect x="134" y="144" width="12" height="12"/>
+   <rect x="4" y="199" width="12" height="12"/><rect x="134" y="199" width="12" height="12"/><rect x="134" y="324" width="12" height="12"/><rect x="4" y="324" width="12" height="12"/>
+  </g>
+  <path d="M168 180H222" stroke="#11131A" stroke-width="8" marker-end="url(#ujung)"/>
+  <g transform="translate(398 180)">
+   <g fill="#FF3B5C" stroke="#11131A" stroke-width="3.5" stroke-linejoin="round">
+    <use href="#irisRendah"/><use href="#irisRendah" transform="rotate(45)"/><use href="#irisRendah" transform="rotate(90)"/><use href="#irisRendah" transform="rotate(135)"/>
+    <use href="#irisRendah" transform="rotate(180)"/><use href="#irisRendah" transform="rotate(225)"/><use href="#irisRendah" transform="rotate(270)"/><use href="#irisRendah" transform="rotate(315)"/>
+   </g>
+   <polygon points="138.6,57.4 57.4,138.6 -57.4,138.6 -138.6,57.4 -138.6,-57.4 -57.4,-138.6 57.4,-138.6 138.6,-57.4" fill="url(#bayang)" stroke="#11131A" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+  <path d="M566 180H612" stroke="#11131A" stroke-width="8" marker-end="url(#ujung)"/>
+  <g transform="translate(782 180)">
+   <g fill="#FF3B5C" stroke="#11131A" stroke-width="2.5" stroke-linejoin="round">
+    <use href="#irisRapat"/><use href="#irisRapat" transform="rotate(22.5)"/><use href="#irisRapat" transform="rotate(45)"/><use href="#irisRapat" transform="rotate(67.5)"/>
+    <use href="#irisRapat" transform="rotate(90)"/><use href="#irisRapat" transform="rotate(112.5)"/><use href="#irisRapat" transform="rotate(135)"/><use href="#irisRapat" transform="rotate(157.5)"/>
+    <use href="#irisRapat" transform="rotate(180)"/><use href="#irisRapat" transform="rotate(202.5)"/><use href="#irisRapat" transform="rotate(225)"/><use href="#irisRapat" transform="rotate(247.5)"/>
+    <use href="#irisRapat" transform="rotate(270)"/><use href="#irisRapat" transform="rotate(292.5)"/><use href="#irisRapat" transform="rotate(315)"/><use href="#irisRapat" transform="rotate(337.5)"/>
+   </g>
+   <polygon points="150,0 138.6,57.4 106.1,106.1 57.4,138.6 0,150 -57.4,138.6 -106.1,106.1 -138.6,57.4 -150,0 -138.6,-57.4 -106.1,-106.1 -57.4,-138.6 0,-150 57.4,-138.6 106.1,-106.1 138.6,-57.4" fill="url(#bayang)" stroke="#11131A" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+ </svg>
+ <p class="tutup abs" style="left:72px;top:900px;width:900px">Makin banyak polygon, model bisa makin detail, tapi juga makin berat buat ditampilkan.</p>
+ <div class="abs" style="left:0;top:1110px;width:1080px;height:240px;background:#11131A">
+  <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:60px;top:36px;width:300px;height:80px">
+  <p class="src mono" data-sumber data-kecil>Sumber: Wikipedia, Polygon mesh dan Low poly</p>
+ </div>
+</section>
+
+<!-- ============ GAMBAR 2: POIN DENGAN VISUAL (outliner objek) ============ -->
+<section class="slide" id="s2">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <!-- Outliner: header berikon (tanpa teks) + 3 baris abu, baris terpilih besar, 4 baris abu. Panel x72 y140 936x544 -->
+ <svg class="abs" style="left:72px;top:140px" width="936" height="544" viewBox="0 0 936 544" aria-hidden="true">
+  <rect x="1.5" y="1.5" width="933" height="541" rx="22" fill="#1A1D27" stroke="#3A4054" stroke-width="3"/>
+  <path d="M3 56V24A21 21 0 0 1 24 3H912A21 21 0 0 1 933 24V56Z" fill="#151821"/>
+  <path d="M3 56H933" stroke="#3A4054" stroke-width="3"/>
+  <!-- header: ikon mode tampilan, kolom cari (kaca pembesar + batang abu), ikon saring -->
+  <g fill="none" stroke="#6B7186" stroke-width="3" stroke-linejoin="round">
+   <rect x="26" y="17" width="22" height="22" rx="4"/><path d="M26 28H48M37 17V39"/>
+   <rect x="72" y="12" width="420" height="32" rx="16" fill="#11131A" stroke="#3A4054"/>
+   <circle cx="96" cy="27" r="7"/><path d="M101 32L107 38"/>
+   <path d="M862 16H900L886 31V41L876 37V31Z"/>
+  </g>
+  <rect x="122" y="22" width="150" height="12" rx="6" fill="#2E3342"/>
+  <!-- baris abu (44 px) -->
+  <g fill="#2E3342">
+   <use href="#baris" x="24" y="56"/><rect x="92" y="72" width="210" height="14" rx="7"/>
+   <use href="#baris" x="56" y="100"/><rect x="124" y="116" width="170" height="14" rx="7"/>
+   <use href="#baris" x="56" y="144"/><rect x="124" y="160" width="240" height="14" rx="7"/>
+   <use href="#baris" x="56" y="352"/><rect x="124" y="368" width="190" height="14" rx="7"/>
+   <use href="#baris" x="24" y="396"/><rect x="92" y="412" width="230" height="14" rx="7"/>
+   <use href="#baris" x="56" y="440"/><rect x="124" y="456" width="160" height="14" rx="7"/>
+   <use href="#baris" x="56" y="484"/><rect x="124" y="500" width="200" height="14" rx="7"/>
+  </g>
+  <g color="#3A4054"><use href="#mata" x="884" y="67"/><use href="#mata" x="884" y="111"/><use href="#mata" x="884" y="155"/><use href="#mata" x="884" y="363"/><use href="#mata" x="884" y="407"/><use href="#mata" x="884" y="451"/><use href="#mata" x="884" y="495"/></g>
+  <!-- baris terpilih: Cube.027, sedang di-rename (kursor ketik kuning) -->
+  <rect x="14" y="200" width="908" height="144" rx="16" fill="#FF3B5C" fill-opacity=".14" stroke="#FF3B5C" stroke-width="4"/>
+  <g color="#FF3B5C" transform="translate(40 244) scale(2)"><use href="#kubus"/></g>
+  <rect x="610" y="226" width="8" height="92" rx="2" fill="#FFC93C"/>
+  <g color="#FF3B5C"><use href="#mata" x="884" y="260"/></g>
+ </svg>
+ <h1 class="j abs" style="left:72px;top:140px;width:936px;height:690px">
+  <span class="cube" style="left:136px;top:220px">Cube.027</span>
+  <span class="abs" style="left:0;top:580px;white-space:nowrap">itu apa, ya?</span>
+ </h1>
+ <p class="isi abs" style="left:72px;top:870px;width:780px">Nama kayak “<span class="kode" style="color:#FF7A90">Cube.027</span>” bikin pusing waktu scene udah penuh. Rename sejak awal, misalnya jadi “<span class="kode y">Pintu_Depan</span>” atau “<span class="kode y">Kursi_Kayu</span>”.</p>
+ <p class="tutup abs" style="left:72px;top:1060px;width:620px;font-weight:400">Nanti pas scene udah rame, kamu <b class="y" style="white-space:nowrap">langsung nemu</b> objek yang dicari.</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:60px;bottom:72px;width:300px;height:80px">
+</section>
+
+<!-- ============ GAMBAR 3: MITOS (node + kabel) ============ -->
+<section class="slide" id="s3">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:60px;top:52px;width:240px;height:64px">
+ <h1 class="j abs" style="left:120px;top:150px;width:888px;text-indent:-.5em">“Game dev <span class="coret">wajib</span> jago coding”</h1>
+ <p class="isi abs" style="left:120px;top:394px;width:760px"><span class="jawab">Gak selalu.</span> Di Unreal dan Unity ada visual scripting: logika disusun dari kotak yang disambung, tanpa ngetik kode.</p>
+ <!-- Ilustrasi: event (petir) -> cabang (belah ketupat, dua keluaran) -> aksi (kubus). Pin eksekusi = panah. Tanpa teks/kode -->
+ <svg class="abs" style="left:72px;top:640px" width="936" height="330" viewBox="0 0 936 330" aria-hidden="true">
+  <g stroke="#3A4054" stroke-width="3" fill="#1A1D27">
+   <rect x="1.5" y="21.5" width="250" height="190" rx="20"/>
+   <rect x="341.5" y="121.5" width="250" height="190" rx="20"/>
+   <rect x="683.5" y="21.5" width="250" height="190" rx="20"/>
+  </g>
+  <path d="M3 43a20 20 0 0 1 20-20h208a20 20 0 0 1 20 20v22H3Z" fill="#FF3B5C"/>
+  <path d="M343 143a20 20 0 0 1 20-20h208a20 20 0 0 1 20 20v22H343Z" fill="#FFC93C"/>
+  <path d="M685 43a20 20 0 0 1 20-20h208a20 20 0 0 1 20 20v22H685Z" fill="#F5F2EA"/>
+  <!-- ikon di badan node: petir (kejadian), belah ketupat (cabang), kubus (aksi pada objek) -->
+  <path d="M110 86L80 140H106L96 186L136 124H110L122 86Z" fill="#FF3B5C"/>
+  <path d="M440 186L476 222L440 258L404 222Z" fill="none" stroke="#FFC93C" stroke-width="7" stroke-linejoin="round"/>
+  <g color="#F5F2EA" transform="translate(770 88) scale(2.6)"><use href="#kubus"/></g>
+  <!-- kabel eksekusi -->
+  <path d="M264 116C312 116 290 196 330 196" stroke="#F5F2EA" stroke-width="7" fill="none"/>
+  <path d="M604 196C640 196 636 116 672 116" stroke="#F5F2EA" stroke-width="7" fill="none"/>
+  <path d="M604 270C650 270 700 290 760 250" stroke="#F5F2EA" stroke-width="7" fill="none" stroke-dasharray="2 14" stroke-linecap="round" opacity=".55"/>
+  <circle cx="764" cy="246" r="9" fill="none" stroke="#F5F2EA" stroke-width="4" opacity=".55"/>
+  <!-- pin eksekusi (panah) -->
+  <g fill="#F5F2EA" stroke="#11131A" stroke-width="3">
+   <use href="#pinX" x="254" y="116"/><use href="#pinX" x="338" y="196"/><use href="#pinX" x="596" y="196"/><use href="#pinX" x="596" y="270"/><use href="#pinX" x="680" y="116"/>
+  </g>
+ </svg>
+ <p class="tutup abs" style="left:120px;top:1020px;width:820px;font-weight:400">Banyak game juga dikerjakan tim yang bagi tugas. <span class="y">Mulai dari tugas yang kamu suka.</span></p>
+ <p class="src" style="left:120px" data-sumber data-kecil>Sumber: dokumentasi Unreal Blueprint, Unity Visual Scripting</p>
+</section>
+
+<!-- ============ GAMBAR 4: PENUTUP / PERTANYAAN PILIHAN ============ -->
+<section class="slide" id="s4">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="abs" style="left:72px;top:150px;width:936px;height:420px">
+  <span class="kartu" style="left:0"><span class="r"></span><span class="j w">Unity</span></span>
+  <span class="atau">atau</span>
+  <span class="kartu" style="left:516px"><span class="r"></span><span class="j w">Unreal</span></span>
+  <span class="j abs" style="left:0;top:296px;width:936px;display:block">buat <span class="y">pemula?</span></span>
+ </h1>
+ <p class="abs" style="left:72px;top:596px;margin:0"><span class="chip">Dua-duanya bisa dipakai belajar dari nol.</span></p>
+ <div class="abs" style="left:0;top:730px;width:1080px;height:620px;background:#F5F2EA">
+  <!-- balon komentar: pertanyaan dari late30, ekor kanan bawah menunjuk lockup (penanya) -->
+  <svg class="abs" style="left:308px;top:44px" width="700" height="270" viewBox="0 0 700 270" aria-hidden="true">
+   <path d="M28 4H672a24 24 0 0 1 24 24V160a24 24 0 0 1-24 24H200L96 262L118 184H28A24 24 0 0 1 4 160V28A24 24 0 0 1 28 4Z" fill="none" stroke="#11131A" stroke-width="8" stroke-linejoin="round"/>
+  </svg>
+  <p class="tutup abs" style="left:360px;top:90px;width:600px;color:#C41835">Kalau mulai hari ini, kamu pilih Unity atau Unreal, dan kenapa?</p>
+  <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-terang.svg" alt="" style="left:72px;bottom:88px;width:560px;height:150px">
+ </div>
+</section>
+</html>

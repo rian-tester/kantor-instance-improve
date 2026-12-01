@@ -1,0 +1,753 @@
+{
+  "text": "Satu ikon bikin pemain Thief tahu dirinya kelihatan. Setahun setengah dikerjain, sistem stealth Thief belum juga beres. \"Dulu pemain nggak selalu tahu seberapa bagus mereka sembunyi,\" kata Paul Neurath. Solusinya sederhana. Salah satu anggota tim mengusulkan ikon permata di bawah layar, namanya Light Gem. Terang atau redupnya tergantung seberapa kelihatan kamu. Kata Neurath, ikon ini sangat membantu. Tinggal lirik langsung tahu udah sembunyi dengan baik. Bikin game stealth? Coba tampilkan seberapa kelihatan pemainmu lewat satu ikon. Ini saran kami, bukan dari artikelnya. Simpan video ini buat nanti. Follow atau repost postingan ini biar yang lain tahu juga",
+  "language_code": "ind",
+  "language_probability": 1,
+  "words": [
+    {
+      "text": "Satu",
+      "start": 0.4,
+      "end": 0.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ikon",
+      "start": 0.9,
+      "end": 1.46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bikin",
+      "start": 1.58,
+      "end": 1.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pemain",
+      "start": 1.88,
+      "end": 2.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Thief",
+      "start": 2.34,
+      "end": 2.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tahu",
+      "start": 2.66,
+      "end": 2.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dirinya",
+      "start": 3,
+      "end": 3.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kelihatan.",
+      "start": 3.32,
+      "end": 3.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Setahun",
+      "start": 4.28,
+      "end": 4.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "setengah",
+      "start": 4.66,
+      "end": 5.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dikerjain,",
+      "start": 5.14,
+      "end": 5.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sistem",
+      "start": 6.28,
+      "end": 6.64,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "stealth",
+      "start": 6.68,
+      "end": 7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Thief",
+      "start": 7.04,
+      "end": 7.22,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "belum",
+      "start": 7.34,
+      "end": 7.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "juga",
+      "start": 7.64,
+      "end": 7.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "beres.",
+      "start": 7.86,
+      "end": 8.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "\"Dulu",
+      "start": 8.4,
+      "end": 9.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pemain",
+      "start": 9.62,
+      "end": 9.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "nggak",
+      "start": 9.96,
+      "end": 10.1,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "selalu",
+      "start": 10.14,
+      "end": 10.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tahu",
+      "start": 10.42,
+      "end": 10.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "seberapa",
+      "start": 10.78,
+      "end": 11.1,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bagus",
+      "start": 11.14,
+      "end": 11.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "mereka",
+      "start": 11.5,
+      "end": 11.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sembunyi,\"",
+      "start": 11.76,
+      "end": 12.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kata",
+      "start": 12.4,
+      "end": 12.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Paul",
+      "start": 12.66,
+      "end": 12.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Neurath.",
+      "start": 12.86,
+      "end": 13.22,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Solusinya",
+      "start": 13.62,
+      "end": 14.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sederhana.",
+      "start": 14.06,
+      "end": 14.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Salah",
+      "start": 14.98,
+      "end": 15.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "satu",
+      "start": 15.2,
+      "end": 15.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "anggota",
+      "start": 15.42,
+      "end": 15.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tim",
+      "start": 15.84,
+      "end": 15.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "mengusulkan",
+      "start": 16,
+      "end": 16.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ikon",
+      "start": 16.68,
+      "end": 16.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "permata",
+      "start": 17.02,
+      "end": 17.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 17.54,
+      "end": 17.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bawah",
+      "start": 17.64,
+      "end": 17.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "layar,",
+      "start": 17.86,
+      "end": 18.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "namanya",
+      "start": 18.4,
+      "end": 18.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Light",
+      "start": 18.96,
+      "end": 19.22,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Gem.",
+      "start": 19.3,
+      "end": 19.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Terang",
+      "start": 19.96,
+      "end": 20.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "atau",
+      "start": 20.44,
+      "end": 20.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "redupnya",
+      "start": 20.62,
+      "end": 21.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tergantung",
+      "start": 21.1,
+      "end": 21.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "seberapa",
+      "start": 21.6,
+      "end": 21.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kelihatan",
+      "start": 21.92,
+      "end": 22.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kamu.",
+      "start": 22.3,
+      "end": 22.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Kata",
+      "start": 23.1,
+      "end": 23.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Neurath,",
+      "start": 23.34,
+      "end": 23.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ikon",
+      "start": 23.84,
+      "end": 24.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini",
+      "start": 24.14,
+      "end": 24.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sangat",
+      "start": 24.4,
+      "end": 24.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "membantu.",
+      "start": 24.8,
+      "end": 25.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Tinggal",
+      "start": 25.64,
+      "end": 25.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lirik",
+      "start": 25.94,
+      "end": 26.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "langsung",
+      "start": 26.38,
+      "end": 26.66,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tahu",
+      "start": 26.7,
+      "end": 26.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "udah",
+      "start": 26.96,
+      "end": 27.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sembunyi",
+      "start": 27.1,
+      "end": 27.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dengan",
+      "start": 27.44,
+      "end": 27.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "baik.",
+      "start": 27.66,
+      "end": 27.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Bikin",
+      "start": 28.32,
+      "end": 28.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "game",
+      "start": 28.6,
+      "end": 28.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "stealth?",
+      "start": 28.8,
+      "end": 29.1,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Coba",
+      "start": 29.48,
+      "end": 29.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tampilkan",
+      "start": 29.82,
+      "end": 30.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "seberapa",
+      "start": 30.28,
+      "end": 30.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kelihatan",
+      "start": 30.64,
+      "end": 31,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pemainmu",
+      "start": 31.02,
+      "end": 31.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lewat",
+      "start": 31.54,
+      "end": 31.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "satu",
+      "start": 31.78,
+      "end": 31.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ikon.",
+      "start": 31.98,
+      "end": 32.259,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Ini",
+      "start": 32.68,
+      "end": 32.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "saran",
+      "start": 32.86,
+      "end": 33.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kami,",
+      "start": 33.12,
+      "end": 33.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bukan",
+      "start": 33.54,
+      "end": 33.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dari",
+      "start": 33.76,
+      "end": 33.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "artikelnya.",
+      "start": 33.96,
+      "end": 34.52,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Simpan",
+      "start": 34.9,
+      "end": 35.18,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "video",
+      "start": 35.24,
+      "end": 35.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini",
+      "start": 35.48,
+      "end": 35.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "buat",
+      "start": 35.64,
+      "end": 35.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "nanti.",
+      "start": 35.82,
+      "end": 36.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Follow",
+      "start": 36.56,
+      "end": 36.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "atau",
+      "start": 37,
+      "end": 37.12,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "repost",
+      "start": 37.14,
+      "end": 37.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "postingan",
+      "start": 37.42,
+      "end": 37.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini",
+      "start": 37.82,
+      "end": 38.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "biar",
+      "start": 38.18,
+      "end": 38.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 38.38,
+      "end": 38.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lain",
+      "start": 38.5,
+      "end": 38.64,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tahu",
+      "start": 38.68,
+      "end": 38.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "juga",
+      "start": 38.88,
+      "end": 39.18,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    }
+  ],
+  "kalimat": [
+    {
+      "kalimat": "Satu ikon bikin pemain Thief tahu dirinya kelihatan.",
+      "mulai": 0.4,
+      "akhir": 3.88
+    },
+    {
+      "kalimat": "Setahun setengah dikerjain, sistem stealth Thief belum juga beres.",
+      "mulai": 4.28,
+      "akhir": 8.4
+    },
+    {
+      "kalimat": "\"Dulu pemain nggak selalu tahu seberapa bagus mereka sembunyi,\" kata Paul Neurath.",
+      "mulai": 8.4,
+      "akhir": 13.22
+    },
+    {
+      "kalimat": "Solusinya sederhana.",
+      "mulai": 13.62,
+      "akhir": 14.6
+    },
+    {
+      "kalimat": "Salah satu anggota tim mengusulkan ikon permata di bawah layar, namanya Light Gem.",
+      "mulai": 14.98,
+      "akhir": 19.58
+    },
+    {
+      "kalimat": "Terang atau redupnya tergantung seberapa kelihatan kamu.",
+      "mulai": 19.96,
+      "akhir": 22.7
+    },
+    {
+      "kalimat": "Kata Neurath, ikon ini sangat membantu.",
+      "mulai": 23.1,
+      "akhir": 25.26
+    },
+    {
+      "kalimat": "Tinggal lirik langsung tahu udah sembunyi dengan baik.",
+      "mulai": 25.64,
+      "akhir": 27.92
+    },
+    {
+      "kalimat": "Bikin game stealth?",
+      "mulai": 28.32,
+      "akhir": 29.1
+    },
+    {
+      "kalimat": "Coba tampilkan seberapa kelihatan pemainmu lewat satu ikon.",
+      "mulai": 29.48,
+      "akhir": 32.259
+    },
+    {
+      "kalimat": "Ini saran kami, bukan dari artikelnya.",
+      "mulai": 32.68,
+      "akhir": 34.52
+    },
+    {
+      "kalimat": "Simpan video ini buat nanti.",
+      "mulai": 34.9,
+      "akhir": 36.16
+    },
+    {
+      "kalimat": "Follow atau repost postingan ini biar yang lain tahu juga",
+      "mulai": 36.56,
+      "akhir": 39.18
+    }
+  ]
+}

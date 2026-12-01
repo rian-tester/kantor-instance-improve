@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><title>late30_studio T-54 3/12/2026: 4 gambar mandiri</title>
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL (sistem: brand/sistem-desain-late30.md, "Graph"; kerangka CSS/token/lockup dari T-52 late30 v2).
+BUKAN carousel: tiap section.slide = satu postingan mandiri di jam berbeda. Tanpa nomor slide, tanpa ajakan geser.
+Pemersatu hari ini: "apa yang sebenarnya terjadi di balik layar game". Tiap gambar membuka satu hal yang biasanya
+gak kelihatan pemain: frame per detik, ukuran texture, mesh di bawah cat material, isi file sebelum export.
+Semua ilustrasi digambar sendiri (SVG/CSS), tanpa teks di dalam ilustrasi, tanpa logo pihak lain.
+Tiap gambar membawa wordmark tertulis (teks[0]) DAN lockup asli (hasil/logo-late30-svg-v4 sebagai <img>, maks 560 px).
+
+Skala huruf: 96 (judul) / 40 (sub: penutup, pengantar cek) / 32 (isi, butir cek) / 28 (label mono: wordmark, sumber).
+Font: Liberation Sans + DejaVu Sans Mono lokal (local()), tanpa URL luar. Semua sumber hari ini mono (muat satu baris).
+
+Peran per gambar (tipe sistem | jangkar | motif | latar | lockup):
+1 fakta/definisi (+banding 30 vs 60) | "30 atau 60 fps, bedanya di mana?" ("30" blok krem, "60 fps" blok pink = label warna
+  dua strip) | dua strip frame sepanjang satu detik: 8 sel krem vs 16 sel pink, bola melompat di tiap sel; kurung
+  "satu detik yang sama" di bawah | bidang kuning penuh | terang 240 px kanan atas
+2 poin dengan visual (kesalahan) | "Baut kecil pakai texture 4096 piksel?" ("4096 piksel?" kuning) | texture raksasa
+  berpiksel, berkas proyeksi menyempit ke baut kecil; texture kecil berbingkai kuning di samping baut = ukuran yang
+  cukup | gelap + titik, visual di atas, judul di bawah | gelap 240 px kanan bawah
+3 poin (analogi) | "Model sama, kok tampilannya beda?" ("beda?" kuning) | bidak yang sama tiga kali: tanah liat
+  berkawat mesh -> kuas -> dua cat material (pink polos, kotak-kotak texture) | gelap + titik | gelap 240 px kanan atas
+4 penutup/checklist | "Rapi di Blender, berantakan di engine?" ("berantakan" kuning) | kursi rapi -> panah export ->
+  kursi berantakan (pivot nyasar, sisi terbalik, kamera/lampu ikut, bagian abu tanpa material); daftar 4 kotak cek
+  kosong di bidang krem | gelap atas / krem bawah terbelah | terang 300 px kanan bawah di krem
+
+Motif: strip frame 1; texture+proyeksi 1; bidak mesh/material 1; kursi export 1; kotak cek 1; bidang kuning 1;
+bidang krem 1; lockup 4 (wajib, mandiri). Kisi titik = alas, bukan motif.
+Gerak: tidak ada (statis). Teks persis hasil/naskah-T-54-20261203-late30-final.json
+(sha256 477d0bdce06ec8a4e78d6fd83cdaaa266578dc83a087158fe9ad1f9c611bebc9).
+Ilustrasi buatan sendiri; tidak ada logo Unity/Unreal/Blender, tangkapan layar, foto, angka karangan.
+-->
+<style>
+@font-face{font-family:'Liberation Sans';font-weight:400;src:local('Liberation Sans'),local('LiberationSans')}
+@font-face{font-family:'Liberation Sans';font-weight:700;src:local('Liberation Sans Bold'),local('LiberationSans-Bold')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:400;src:local('DejaVu Sans Mono'),local('DejaVuSansMono')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:700;src:local('DejaVu Sans Mono Bold'),local('DejaVuSansMono-Bold')}
+:root{--g:#11131A;--k:#F5F2EA;--p:#FF3B5C;--y:#FFC93C;--n:#1A1D27;--l:#3A4054;--t:#B9B6AD;--m:#C41835}
+.slide{background-color:var(--g);color:var(--k);font-family:'Liberation Sans',sans-serif}
+.dots{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:radial-gradient(circle,#2B2F3D 2.5px,transparent 3px);background-size:54px 54px;background-position:27px 27px}
+.abs{position:absolute}
+.wm{position:absolute;left:72px;top:68px;margin:0;font:700 28px/36px 'DejaVu Sans Mono',monospace;display:flex;align-items:center;gap:14px}
+.wm i{width:18px;height:18px;background:var(--y);display:block}
+.src{position:absolute;left:72px;bottom:72px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;color:var(--t);white-space:nowrap}
+h1{margin:0;font-weight:700;letter-spacing:-.5px}
+.j{font-size:96px;line-height:104px}
+.isi{margin:0;font:400 32px/46px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.tutup{margin:0;font:700 40px/52px 'Liberation Sans',sans-serif;text-wrap:balance}
+.y{color:var(--y)}
+.lock{position:absolute;display:block}
+.blok{padding:0 16px;border-radius:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* gambar 4 */
+.cek{position:absolute;left:72px;margin:0;padding-left:60px;font:400 32px/46px 'Liberation Sans',sans-serif;color:var(--g);white-space:nowrap}
+.cek::before{content:"";position:absolute;left:0;top:7px;width:26px;height:26px;border:4px solid var(--g);border-radius:6px}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <marker id="ujungG" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#11131A"/></marker>
+ <marker id="ujungK" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#F5F2EA"/></marker>
+ <!-- texture logam berpiksel (gambar 2) -->
+ <pattern id="tex" width="90" height="90" patternUnits="userSpaceOnUse">
+  <rect width="90" height="90" fill="#3A4054"/>
+  <rect width="30" height="30" fill="#565D75"/><rect x="60" width="30" height="30" fill="#2E3342"/>
+  <rect x="30" y="30" width="30" height="30" fill="#4A5068"/><rect y="60" width="30" height="30" fill="#2E3342"/>
+  <rect x="60" y="60" width="30" height="30" fill="#565D75"/><rect x="30" y="60" width="30" height="30" fill="#6B7186"/>
+  <rect x="60" y="30" width="15" height="15" fill="#FF3B5C" fill-opacity=".55"/><rect x="15" y="45" width="15" height="15" fill="#8A6A52"/>
+ </pattern>
+ <!-- texture yang sama, diperkecil utuh (bukan dipotong): 360 -> 76 px -->
+ <pattern id="texKecil" href="#tex" patternTransform="scale(.2111)"/>
+ <pattern id="kisi"width="15" height="15" patternUnits="userSpaceOnUse"><path d="M15 0V15H0" fill="none" stroke="#11131A" stroke-opacity=".35" stroke-width="1.5"/></pattern>
+ <!-- texture uji kotak-kotak (gambar 3) -->
+ <pattern id="uv" width="44" height="44" patternUnits="userSpaceOnUse"><rect width="44" height="44" fill="#F5F2EA"/><rect width="22" height="22" fill="#FFC93C"/><rect x="22" y="22" width="22" height="22" fill="#FFC93C"/></pattern>
+ <!-- bidak: kepala segi delapan, kerah, badan, alas. Titik (0,0) = puncak tengah -->
+ <g id="pion">
+  <polygon points="19.9,14 48,42.1 48,81.9 19.9,110 -19.9,110 -48,81.9 -48,42.1 -19.9,14"/>
+  <polygon points="-60,110 60,110 60,134 -60,134"/>
+  <polygon points="-34,134 34,134 84,280 -84,280"/>
+  <polygon points="-96,280 96,280 108,300 108,326 -108,326 -108,300"/>
+ </g>
+ <!-- kursi tampak samping, titik (0,0) = lantai tengah -->
+ <g id="dudukan"><rect x="-64" y="-84" width="128" height="18" rx="3"/></g>
+ <g id="sandaran"><rect x="46" y="-170" width="18" height="86" rx="3"/></g>
+ <g id="kaki"><rect x="-60" y="-66" width="14" height="66"/><rect x="46" y="-66" width="14" height="66"/></g>
+ <g id="pivot" fill="none" stroke="#FFC93C" stroke-width="5"><circle r="11"/><path d="M-20 0H20M0 -20V20"/></g>
+</defs></svg>
+
+<!-- ============ GAMBAR 1: FAKTA (30 vs 60 fps) ============ -->
+<section class="slide" id="s1" style="background-color:#FFC93C;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-terang.svg" alt="" style="right:60px;top:52px;width:240px;height:64px">
+ <h1 class="j abs" style="left:72px;top:160px;width:936px"><span class="blok" style="background:#F5F2EA;margin-left:-16px">30</span> atau <span class="blok" style="background:#FF3B5C">60 fps</span>,<br>bedanya di mana?</h1>
+ <p class="isi abs" style="left:72px;top:408px;width:880px">Fps (frames per second) itu jumlah gambar yang tampil tiap detik. Di 60 fps, jumlahnya dua kali lipat dari 30 fps, jadi gerakan biasanya lebih mulus.</p>
+ <!-- Ilustrasi: dua strip sepanjang satu detik. Atas 8 sel krem (= "30"), bawah 16 sel pink (= "60 fps").
+      Bola melompat; tiap sel satu gambar. Kurung bawah = detik yang sama. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:640px" width="936" height="360" viewBox="0 0 936 360" aria-hidden="true">
+  <g stroke="#11131A" stroke-width="4">
+   <rect x="2" y="2" width="932" height="136" rx="14" fill="#F5F2EA"/>
+   <path d="M119 2V138M236 2V138M353 2V138M470 2V138M587 2V138M704 2V138M821 2V138"/>
+   <rect x="2" y="177" width="932" height="136" rx="14" fill="#FF3B5C"/>
+   <path d="M60.5 177V313M119 177V313M177.5 177V313M236 177V313M294.5 177V313M353 177V313M411.5 177V313M470 177V313M528.5 177V313M587 177V313M645.5 177V313M704 177V313M762.5 177V313M821 177V313M879.5 177V313"/>
+  </g>
+  <g fill="#11131A">
+   <circle cx="58.5" cy="95" r="15"/><circle cx="175.5" cy="65" r="15"/><circle cx="292.5" cy="45" r="15"/><circle cx="409.5" cy="35" r="15"/>
+   <circle cx="526.5" cy="35" r="15"/><circle cx="643.5" cy="45" r="15"/><circle cx="760.5" cy="65" r="15"/><circle cx="877.5" cy="95" r="15"/>
+  </g>
+  <g fill="#11131A" transform="translate(0 175)">
+   <circle cx="29.25" cy="104" r="11"/><circle cx="87.75" cy="87" r="11"/><circle cx="146.25" cy="72" r="11"/><circle cx="204.75" cy="59" r="11"/>
+   <circle cx="263.25" cy="49" r="11"/><circle cx="321.75" cy="42" r="11"/><circle cx="380.25" cy="37" r="11"/><circle cx="438.75" cy="34" r="11"/>
+   <circle cx="497.25" cy="34" r="11"/><circle cx="555.75" cy="37" r="11"/><circle cx="614.25" cy="42" r="11"/><circle cx="672.75" cy="49" r="11"/>
+   <circle cx="731.25" cy="59" r="11"/><circle cx="789.75" cy="72" r="11"/><circle cx="848.25" cy="87" r="11"/><circle cx="906.75" cy="104" r="11"/>
+  </g>
+  <path d="M4 330V346H932V330" fill="none" stroke="#11131A" stroke-width="5" stroke-linejoin="round"/>
+ </svg>
+ <p class="tutup abs" style="left:72px;top:1040px;width:900px">Pernah bandingin <span style="white-space:nowrap">dua-duanya</span> di game yang sama?</p>
+ <p class="src" style="color:#11131A" data-sumber data-kecil>Sumber: Wikipedia, Frame rate</p>
+</section>
+
+<!-- ============ GAMBAR 2: KESALAHAN (texture kegedean) ============ -->
+<section class="slide" id="s2">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <!-- Ilustrasi: texture besar berpiksel -> berkas menyempit ke baut kecil; texture kecil berbingkai kuning = cukup. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:140px" width="936" height="360" viewBox="0 0 936 360" aria-hidden="true">
+  <path d="M360 0L742 170V214L360 360Z" fill="#F5F2EA" fill-opacity=".07"/>
+  <path d="M360 2L742 170M360 358L742 214" stroke="#F5F2EA" stroke-opacity=".45" stroke-width="3" stroke-dasharray="10 9"/>
+  <rect x="0" y="0" width="360" height="360" fill="url(#tex)"/>
+  <rect x="0" y="0" width="360" height="360" fill="url(#kisi)"/>
+  <path d="M40 300L150 250M210 80L320 40M60 120L120 96" stroke="#F5F2EA" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"/>
+  <rect x="1.5" y="1.5" width="357" height="357" fill="none" stroke="#F5F2EA" stroke-width="3"/>
+  <!-- baut kecil -->
+  <g>
+   <rect x="744" y="160" width="40" height="22" rx="3" fill="#F5F2EA"/>
+   <path d="M757 160V182M771 160V182" stroke="#11131A" stroke-width="3"/>
+   <rect x="740" y="182" width="48" height="6" fill="#B9B6AD"/>
+   <rect x="755" y="188" width="18" height="58" fill="#B9B6AD"/>
+   <path d="M755 198L773 192M755 208L773 202M755 218L773 212M755 228L773 222M755 238L773 232" stroke="#11131A" stroke-width="2.5"/>
+   <path d="M755 246L764 256L773 246Z" fill="#B9B6AD"/>
+  </g>
+  <circle cx="764" cy="206" r="72" fill="none" stroke="#FF3B5C" stroke-width="4"/>
+  <!-- texture kecil yang cukup -->
+  <path d="M836 206H852" stroke="#FFC93C" stroke-width="5" stroke-dasharray="6 6"/>
+  <g transform="translate(856 168)">
+   <rect width="76" height="76" fill="url(#texKecil)"/>
+   <rect x="2.5" y="2.5" width="71" height="71" fill="none" stroke="#FFC93C" stroke-width="5"/>
+  </g>
+ </svg>
+ <h1 class="j abs" style="left:72px;top:540px;width:936px">Baut kecil<br>pakai texture<br><span class="y">4096 piksel?</span></h1>
+ <p class="isi abs" style="left:72px;top:888px;width:936px">Texture itu gambar yang ditempel ke permukaan model. Di objek sekecil itu, detailnya belum tentu kelihatan, jadi ukurannya mungkin gak perlu segede itu.</p>
+ <p class="tutup abs" style="left:72px;top:1062px;width:900px;font-weight:400">Coba turunin Max Size (batas ukuran texture) di pengaturan import Unity.</p>
+ <p class="src" data-sumber data-kecil>Sumber: Unity Manual, Max Size texture</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:60px;bottom:66px;width:240px;height:64px">
+</section>
+
+<!-- ============ GAMBAR 3: ANALOGI (mesh = patung, material = cat) ============ -->
+<section class="slide" id="s3">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:60px;top:52px;width:240px;height:64px">
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Model sama, kok<br>tampilannya <span class="y">beda?</span></h1>
+ <!-- Ilustrasi: bidak tanah liat berkawat mesh -> kuas -> bidak yang sama dengan cat pink polos dan cat kotak-kotak (texture). Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:400px" width="936" height="370" viewBox="0 0 936 370" aria-hidden="true">
+  <g fill="#0A0B10"><ellipse cx="150" cy="350" rx="118" ry="12"/><ellipse cx="575" cy="350" rx="118" ry="12"/><ellipse cx="818" cy="350" rx="118" ry="12"/></g>
+  <!-- bidak 1: tanah liat + kawat mesh -->
+  <g transform="translate(150 18)">
+   <use href="#pion" fill="#B9B6AD" stroke="#11131A" stroke-width="4" stroke-linejoin="round"/>
+   <g stroke="#11131A" stroke-width="2.5" fill="none" opacity=".75">
+    <path d="M0 62L19.9 14M0 62L48 42.1M0 62L48 81.9M0 62L19.9 110M0 62L-19.9 110M0 62L-48 81.9M0 62L-48 42.1M0 62L-19.9 14"/>
+    <path d="M-46.3 170H46.3M-60 210H60M-72 245H72M0 134V280M-17 134L-42 280M17 134L42 280M-104 300H104M-54 300V326M0 300V326M54 300V326M-30 110V134M30 110V134"/>
+   </g>
+  </g>
+  <!-- kuas -->
+  <g transform="translate(372 150) rotate(-40)">
+   <rect x="-9" y="-70" width="18" height="70" rx="6" fill="#F5F2EA"/>
+   <rect x="-12" y="0" width="24" height="18" fill="#B9B6AD"/>
+   <path d="M-12 18H12L8 52Q0 62 -8 52Z" fill="#FF3B5C"/>
+  </g>
+  <path d="M296 230H412" stroke="#F5F2EA" stroke-width="7" marker-end="url(#ujungK)"/>
+  <!-- bidak 2: cat pink polos -->
+  <g transform="translate(575 18)">
+   <use href="#pion" fill="#FF3B5C" stroke="#11131A" stroke-width="4" stroke-linejoin="round"/>
+   <path d="M-30 30L-40 46V78L-30 92Z M-22 146L-8 146L-30 268L-60 268Z" fill="#F5F2EA" fill-opacity=".45"/>
+  </g>
+  <!-- bidak 3: cat texture kotak-kotak -->
+  <g transform="translate(818 18)">
+   <use href="#pion" fill="url(#uv)" stroke="#11131A" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+ </svg>
+ <p class="isi abs" style="left:72px;top:828px;width:880px">Mesh itu bentuknya, kayak patung tanah liat. Material itu catnya, yang ngatur tampilan permukaan, misalnya warna dan texture (gambar yang ditempel).</p>
+ <p class="tutup abs" style="left:72px;top:1030px;width:880px">Coba pasang dua material beda ke satu model yang sama.</p>
+ <p class="src" data-sumber data-kecil>Sumber: Unity Manual, Introduction to materials</p>
+</section>
+
+<!-- ============ GAMBAR 4: CHECKLIST / PENUTUP ============ -->
+<section class="slide" id="s4">
+ <div class="dots" style="height:720px"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:140px;width:936px">Rapi di Blender,<br><span class="y">berantakan</span><br>di engine?</h1>
+ <!-- Ilustrasi: kursi rapi (pivot di lantai) -> export -> kursi berantakan: pivot nyasar, sandaran terbalik (bolong),
+      dudukan abu tanpa material, kamera dan lampu bantu ikut. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:478px" width="936" height="210" viewBox="0 0 936 210" aria-hidden="true">
+  <path d="M40 192H290M590 192H900" stroke="#3A4054" stroke-width="4"/>
+  <g transform="translate(160 192)" fill="#FF3B5C"><use href="#dudukan"/><use href="#sandaran"/><use href="#kaki"/><use href="#pivot"/></g>
+  <path d="M340 110H520" stroke="#F5F2EA" stroke-width="8" marker-end="url(#ujungK)"/>
+  <g transform="translate(740 192)">
+   <use href="#dudukan" fill="#6B7186"/>
+   <use href="#sandaran" fill="#11131A" stroke="#F5F2EA" stroke-width="3" stroke-dasharray="7 6"/>
+   <use href="#kaki" fill="#FF3B5C"/>
+  </g>
+  <g transform="translate(620 40)"><use href="#pivot"/></g>
+  <path d="M634 54L728 180" stroke="#FFC93C" stroke-width="3" stroke-dasharray="6 7"/>
+  <!-- kamera bantu -->
+  <g transform="translate(846 22)" fill="none" stroke="#F5F2EA" stroke-width="4" stroke-linejoin="round">
+   <rect x="0" y="0" width="44" height="30" rx="4"/><path d="M44 8L64 0V30L44 22"/>
+  </g>
+  <!-- lampu bantu -->
+  <g transform="translate(870 112)" fill="none" stroke="#F5F2EA" stroke-width="4" stroke-linecap="round">
+   <circle r="13"/><path d="M0 -22V-30M0 22V30M-22 0H-30M22 0H30M-16 -16L-21 -21M16 16L21 21M16 -16L21 -21M-16 16L-21 21"/>
+  </g>
+ </svg>
+ <div class="abs" style="left:0;top:720px;width:1080px;height:630px;background-color:#F5F2EA;color:#11131A">
+  <p class="tutup abs" style="left:72px;top:42px;width:936px;color:#11131A">Cek sebelum export ke Unity/Unreal:</p>
+  <p class="cek" style="top:126px">Titik pusat (pivot) objek ada di tempat yang pas</p>
+  <p class="cek" style="top:190px">Gak ada permukaan yang kebalik ke dalam</p>
+  <p class="cek" style="top:254px">Kamera dan lampu bantu gak ikut ke-export</p>
+  <p class="cek" style="top:318px">Tiap bagian model udah dapat material</p>
+  <p class="tutup abs" style="left:72px;top:402px;width:936px;color:#C41835">Poin mana yang paling sering kamu lewatin?</p>
+  <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-terang.svg" alt="" style="right:60px;bottom:72px;width:300px;height:80px">
+ </div>
+</section>
+</html>

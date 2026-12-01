@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><title>late30_studio T-54 4/12/2026: 4 gambar mandiri (eksperimen jam posting)</title>
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL (sistem: brand/sistem-desain-late30.md, "Graph"; seri sama dengan T-52 hari 1).
+Ini BUKAN carousel: tiap section.slide = satu postingan mandiri yang tayang sendirian di jam berbeda.
+Tidak ada nomor slide, tidak ada ajakan geser. Tiap gambar membawa wordmark tertulis (teks[0]) DAN lockup asli
+(hasil/logo-late30-svg-v4 sebagai <img>, tidak digambar ulang, maksimal 560 px).
+Pemersatu: "meja kerja 3D pemula", lanjutan hari 1. Tiap gambar memperlihatkan benda kerja yang dibahas isinya,
+digambar sendiri dengan bidang/garis palet late30, tanpa teks di ilustrasi.
+
+Skala huruf: 96 (judul) / 40 (penutup) / 32 (isi) / 28 (wordmark, sumber). Judul dipatah manual (<br>), baris terakhir
+tidak pernah satu kata. Font: Liberation Sans + DejaVu Sans Mono lokal (local()), tanpa URL luar.
+
+Peran per gambar (tipe | jangkar | motif | susunan):
+1 tips          | "Level udah / detail, terus / layout-nya berubah?" ("berubah?" kuning) | greybox aksonometri: lantai, dinding,
+                  sekat, kotak abu polos + jalur jalan kuning putus-putus dari kapsul pemain (pink) ke bendera | judul atas,
+                  isi lebar, ilustrasi lebar tengah, penutup kiri bawah, lockup kanan bawah
+2 definisi      | "Polygon-nya dikit, / kok permukaannya / penuh lekukan?" ("lekukan?" di blok gelap) | bidang kuning penuh +
+                  dua ubin pink dengan rangka 2 segitiga yang SAMA: saklar mati = ubin datar, saklar nyala = tonjolan
+                  dan lekukan (gradasi terang-gelap) | kaki gelap berisi penutup kuning, sumber mono, lockup
+3 pertanyaan    | "Game apa yang / bikin kamu pengin / bikin game?" ("game?" kuning) | layar piksel: level (platform, lubang)
+                  dan satu karakter piksel sedang lompat + bidang krem bawah | layar besar di atas, judul di bawah layar,
+                  penutup gelap di bidang krem, lockup terang kanan
+4 kesalahan     | "Model bagus, / kok hasil / render-nya datar?" ("datar?" pink) | sinar cahaya: lampu utama kuning dengan
+                  sinar tebal, lampu pengisi redup dengan sinar tipis + penggeser redup turun (panah pink), bola
+                  berbayang tegas | lockup kecil kanan atas, judul, adegan lebar langsung di bawah judul, lalu dua kolom:
+                  kiri isi (kesalahan, garis pink), kanan penutup (perbaikan, garis kuning), sumber di kaki
+
+Motif: greybox 1; ubin+saklar 1; piksel 1; sinar/lampu 1; bidang kuning 1; bidang krem 1; lockup 4 (wajib, mandiri).
+Kisi titik = alas, bukan motif. Label sumber: mono 28, satu baris (gambar 2 dan 4), elemen teks terakhir.
+Gerak: tidak ada (statis). Teks persis hasil/naskah-T-54-20261204-late30-final.json (sha256 a6849c06...718d).
+Ilustrasi buatan sendiri; tidak ada logo Blender/Unity/Unreal, tangkapan layar, foto, angka, atau teks tambahan.
+-->
+<style>
+@font-face{font-family:'Liberation Sans';font-weight:400;src:local('Liberation Sans'),local('LiberationSans')}
+@font-face{font-family:'Liberation Sans';font-weight:700;src:local('Liberation Sans Bold'),local('LiberationSans-Bold')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:400;src:local('DejaVu Sans Mono'),local('DejaVuSansMono')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:700;src:local('DejaVu Sans Mono Bold'),local('DejaVuSansMono-Bold')}
+:root{--g:#11131A;--k:#F5F2EA;--p:#FF3B5C;--y:#FFC93C;--n:#1A1D27;--l:#3A4054;--t:#B9B6AD;--m:#C41835}
+.slide{background-color:var(--g);color:var(--k);font-family:'Liberation Sans',sans-serif}
+.dots{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:radial-gradient(circle,#2B2F3D 2.5px,transparent 3px);background-size:54px 54px;background-position:27px 27px}
+.abs{position:absolute}
+.wm{position:absolute;left:72px;top:68px;margin:0;font:700 28px/36px 'DejaVu Sans Mono',monospace;display:flex;align-items:center;gap:14px}
+.wm i{width:18px;height:18px;background:var(--y);display:block}
+.src{position:absolute;left:72px;bottom:72px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;color:var(--t);white-space:nowrap}
+h1{margin:0;font-weight:700;letter-spacing:-1.5px}
+.j{font-size:96px;line-height:104px;text-wrap:balance}
+.isi{margin:0;font:400 32px/46px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.tutup{margin:0;font:700 40px/52px 'Liberation Sans',sans-serif;text-wrap:balance}
+.y{color:var(--y)}
+.lock{position:absolute;display:block}
+.iso rect,.iso polygon{vector-effect:non-scaling-stroke}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <!-- gambar 2: tonjolan (terang kiri atas) dan lekukan (gelap kiri atas), cahaya dari kiri atas -->
+ <linearGradient id="tonjol" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD3DB"/><stop offset=".45" stop-color="#FF3B5C"/><stop offset="1" stop-color="#7A0F22"/></linearGradient>
+ <linearGradient id="lekuk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7A0F22"/><stop offset=".55" stop-color="#FF3B5C"/><stop offset="1" stop-color="#FFD3DB"/></linearGradient>
+ <clipPath id="ubin"><rect x="0" y="0" width="440" height="248"/></clipPath>
+ <!-- gambar 4: bola dengan lampu utama dari kiri atas, sisi kanan tetap gelap -->
+ <radialGradient id="bola" cx=".32" cy=".34" r=".82"><stop offset="0" stop-color="#FFE3E8"/><stop offset=".3" stop-color="#FF3B5C"/><stop offset=".72" stop-color="#7A0F22"/><stop offset="1" stop-color="#2A0A12"/></radialGradient>
+ <marker id="ujungP" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#FF3B5C"/></marker>
+</defs></svg>
+
+<!-- ============ GAMBAR 1: TIPS (greybox) ============ -->
+<section class="slide" id="s1">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Level udah<br>detail, terus<br>layout-nya <span class="y">berubah?</span></h1>
+ <p class="isi abs" style="left:72px;top:496px;width:936px">Coba bikin <b>greybox</b> dulu: level disusun dari kotak abu-abu polos, lalu kamu tes jalan di dalamnya.</p>
+ <!-- Ilustrasi: level greybox aksonometri (sumbu 20 derajat). Lantai, dua dinding belakang, dua sekat, dua kotak rendah;
+      jalur jalan kuning putus-putus dari kapsul pemain ke bendera. Jalur dihitung supaya tidak tertutup kotak. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:640px" width="936" height="420" viewBox="0 0 936 420" aria-hidden="true">
+  <g class="iso" transform="translate(344 85) scale(.94)" stroke="#11131A" stroke-width="2.5" stroke-linejoin="round">
+   <!-- lantai -->
+   <rect x="0" y="0" width="640" height="360" fill="#2A2F3D" transform="matrix(.94 .342 -.94 .342 0 0)"/>
+   <rect x="0" y="-14" width="640" height="14" fill="#1F232E" transform="matrix(.94 .342 0 -1 -338.4 123.12)"/>
+   <rect x="0" y="-14" width="360" height="14" fill="#1A1D27" transform="matrix(-.94 .342 0 -1 601.6 218.88)"/>
+   <!-- jalur jalan (di lantai) -->
+   <polyline points="95,320 95,77 300,77 300,305 510,305 510,90" fill="none" stroke="#FFC93C" stroke-width="7" stroke-dasharray="16 12" stroke-linecap="round" transform="matrix(.94 .342 -.94 .342 0 0)"/>
+   <!-- W1 dinding belakang -->
+   <rect x="0" y="0" width="640" height="24" fill="#B9B6AD" transform="translate(0 -90) matrix(.94 .342 -.94 .342 0 0)"/>
+   <rect x="0" y="0" width="640" height="90" fill="#8A8F9C" transform="matrix(.94 .342 0 -1 -22.56 8.208)"/>
+   <rect x="0" y="0" width="24" height="90" fill="#5F6577" transform="matrix(-.94 .342 0 -1 601.6 218.88)"/>
+   <!-- W2 dinding kiri -->
+   <rect x="0" y="24" width="24" height="336" fill="#B9B6AD" transform="translate(0 -90) matrix(.94 .342 -.94 .342 0 0)"/>
+   <rect x="0" y="0" width="24" height="90" fill="#8A8F9C" transform="matrix(.94 .342 0 -1 -338.4 123.12)"/>
+   <rect x="24" y="0" width="336" height="90" fill="#5F6577" transform="matrix(-.94 .342 0 -1 22.56 8.208)"/>
+   <!-- D kotak rendah kiri -->
+   <rect x="30" y="110" width="60" height="60" fill="#B9B6AD" transform="translate(0 -50) matrix(.94 .342 -.94 .342 0 0)"/>
+   <rect x="30" y="0" width="60" height="50" fill="#8A8F9C" transform="matrix(.94 .342 0 -1 -159.8 58.14)"/>
+   <rect x="110" y="0" width="60" height="50" fill="#5F6577" transform="matrix(-.94 .342 0 -1 84.6 30.78)"/>
+   <!-- C sekat belakang -->
+   <rect x="400" y="24" width="50" height="226" fill="#B9B6AD" transform="translate(0 -60) matrix(.94 .342 -.94 .342 0 0)"/>
+   <rect x="400" y="0" width="50" height="60" fill="#8A8F9C" transform="matrix(.94 .342 0 -1 -235 85.5)"/>
+   <rect x="24" y="0" width="226" height="60" fill="#5F6577" transform="matrix(-.94 .342 0 -1 423 153.9)"/>
+   <!-- E pijakan rendah kanan -->
+   <rect x="560" y="150" width="80" height="110" fill="#B9B6AD" transform="translate(0 -30) matrix(.94 .342 -.94 .342 0 0)"/>
+   <rect x="560" y="0" width="80" height="30" fill="#8A8F9C" transform="matrix(.94 .342 0 -1 -244.4 88.92)"/>
+   <rect x="150" y="0" width="110" height="30" fill="#5F6577" transform="matrix(-.94 .342 0 -1 601.6 218.88)"/>
+   <!-- B sekat depan -->
+   <rect x="190" y="170" width="50" height="190" fill="#B9B6AD" transform="translate(0 -60) matrix(.94 .342 -.94 .342 0 0)"/>
+   <rect x="190" y="0" width="50" height="60" fill="#8A8F9C" transform="matrix(.94 .342 0 -1 -338.4 123.12)"/>
+   <rect x="170" y="0" width="190" height="60" fill="#5F6577" transform="matrix(-.94 .342 0 -1 225.6 82.08)"/>
+  </g>
+  <g transform="translate(344 85) scale(.94)">
+   <!-- bendera tujuan di (510,90) -->
+   <ellipse cx="394.8" cy="205.2" rx="16" ry="6" fill="#11131A" opacity=".6"/>
+   <path d="M394.8 205V112" stroke="#F5F2EA" stroke-width="6" stroke-linecap="round"/>
+   <path d="M397 114L446 130L397 146Z" fill="#FF3B5C" stroke="#11131A" stroke-width="3" stroke-linejoin="round"/>
+   <!-- kapsul pemain di (95,320) -->
+   <ellipse cx="-211.5" cy="142" rx="28" ry="9" fill="#11131A" opacity=".6"/>
+   <rect x="-230" y="70" width="37" height="72" rx="18.5" fill="#FF3B5C" stroke="#11131A" stroke-width="3"/>
+   <rect x="-215" y="84" width="16" height="10" rx="5" fill="#11131A"/>
+  </g>
+ </svg>
+ <p class="tutup abs" style="left:72px;top:1098px;width:600px">Kalau alurnya udah enak, baru kotaknya diganti model detail.</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:72px;bottom:72px;width:300px;height:80px">
+</section>
+
+<!-- ============ GAMBAR 2: DEFINISI (normal map, bidang kuning) ============ -->
+<section class="slide" id="s2" style="background-color:#FFC93C;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Polygon-nya dikit,<br>kok permukaannya<br>penuh <span style="background:#11131A;color:#FFC93C;padding:0 16px;border-radius:10px">lekukan?</span></h1>
+ <p class="isi abs" style="left:72px;top:496px;width:936px">Itu kerjaan <b>normal map</b>: gambar yang bikin cahaya seolah kena tonjolan dan lekukan. Jumlah polygon (bidang datar penyusun model) gak perlu ditambah.</p>
+ <!-- Ilustrasi: dua ubin pink dengan rangka yang SAMA (2 segitiga, 4 titik). Kiri: saklar mati, ubin datar.
+      Kanan: saklar nyala, tonjolan dan lekukan dari gradasi cahaya kiri atas. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:672px;overflow:visible" width="936" height="340" viewBox="0 0 936 340" aria-hidden="true">
+  <!-- kiri: mati -->
+  <rect x="2.5" y="2.5" width="115" height="55" rx="27.5" fill="none" stroke="#11131A" stroke-width="5"/>
+  <circle cx="32" cy="30" r="18" fill="#11131A"/>
+  <g transform="translate(0 92)">
+   <rect x="0" y="0" width="440" height="248" fill="#FF3B5C"/>
+   <path d="M0 0L440 248" stroke="#11131A" stroke-width="3" stroke-dasharray="12 10"/>
+   <rect x="0" y="0" width="440" height="248" fill="none" stroke="#11131A" stroke-width="6"/>
+   <g fill="#F5F2EA" stroke="#11131A" stroke-width="3"><rect x="-8" y="-8" width="16" height="16"/><rect x="432" y="-8" width="16" height="16"/><rect x="432" y="240" width="16" height="16"/><rect x="-8" y="240" width="16" height="16"/></g>
+  </g>
+  <!-- kanan: nyala -->
+  <rect x="496" y="0" width="120" height="60" rx="30" fill="#11131A"/>
+  <circle cx="586" cy="30" r="18" fill="#FFC93C"/>
+  <g transform="translate(496 92)">
+   <g clip-path="url(#ubin)">
+    <rect x="0" y="0" width="440" height="248" fill="#FF3B5C"/>
+    <circle cx="78" cy="64" r="44" fill="url(#tonjol)"/>
+    <circle cx="220" cy="64" r="44" fill="url(#lekuk)"/>
+    <circle cx="362" cy="64" r="44" fill="url(#tonjol)"/>
+    <circle cx="78" cy="184" r="44" fill="url(#lekuk)"/>
+    <circle cx="220" cy="184" r="44" fill="url(#tonjol)"/>
+    <circle cx="362" cy="184" r="44" fill="url(#lekuk)"/>
+   </g>
+   <path d="M0 0L440 248" stroke="#11131A" stroke-width="3" stroke-dasharray="12 10"/>
+   <rect x="0" y="0" width="440" height="248" fill="none" stroke="#11131A" stroke-width="6"/>
+   <g fill="#F5F2EA" stroke="#11131A" stroke-width="3"><rect x="-8" y="-8" width="16" height="16"/><rect x="432" y="-8" width="16" height="16"/><rect x="432" y="240" width="16" height="16"/><rect x="-8" y="240" width="16" height="16"/></g>
+  </g>
+ </svg>
+ <div class="abs" style="left:0;top:1046px;width:1080px;height:304px;background:#11131A">
+  <p class="tutup abs" style="left:72px;top:34px;width:936px;color:#FFC93C">Coba matiin normal map di satu model, lalu bandingin hasilnya.</p>
+  <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:72px;bottom:72px;width:300px;height:80px">
+  <p class="src" data-sumber data-kecil>Sumber: Wikipedia, Normal mapping</p>
+ </div>
+</section>
+
+<!-- ============ GAMBAR 3: PERTANYAAN (layar piksel) ============ -->
+<section class="slide" id="s3">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <!-- Layar piksel: sel 28 px, 32 kolom x 14 baris. Level (tanah, lubang, tiga platform, koin, bendera) dan satu
+      karakter piksel sedang lompat dengan jejak kuning. Karakter karangan sendiri, bukan tiruan game mana pun. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:128px" width="936" height="432" viewBox="0 0 936 432" aria-hidden="true">
+  <rect x="1.5" y="1.5" width="933" height="429" rx="22" fill="#1A1D27" stroke="#3A4054" stroke-width="3"/>
+  <rect x="20" y="20" width="896" height="392" rx="6" fill="#0C0E14"/>
+  <g transform="translate(20 20)">
+   <!-- bintang latar -->
+   <g fill="#3A4054"><rect x="56" y="56" width="8" height="8"/><rect x="456" y="196" width="8" height="8"/><rect x="532" y="84" width="8" height="8"/><rect x="812" y="40" width="8" height="8"/><rect x="700" y="140" width="8" height="8"/><rect x="168" y="140" width="8" height="8"/></g>
+   <!-- tanah: baris 12-13, lubang kolom 14-16 -->
+   <rect x="0" y="336" width="392" height="28" fill="#B9B6AD"/><rect x="476" y="336" width="420" height="28" fill="#B9B6AD"/>
+   <rect x="0" y="364" width="392" height="28" fill="#6B7186"/><rect x="476" y="364" width="420" height="28" fill="#6B7186"/>
+   <g stroke="#0C0E14" stroke-width="3"><path d="M56 336V392M112 336V392M168 336V392M224 336V392M280 336V392M336 336V392M532 336V392M588 336V392M644 336V392M700 336V392M756 336V392M812 336V392M868 336V392M0 364H392M476 364H896"/></g>
+   <!-- platform -->
+   <rect x="140" y="224" width="140" height="28" fill="#B9B6AD"/>
+   <rect x="504" y="140" width="168" height="28" fill="#B9B6AD"/>
+   <rect x="728" y="252" width="112" height="28" fill="#B9B6AD"/>
+   <g stroke="#0C0E14" stroke-width="3"><path d="M168 224V252M196 224V252M224 224V252M252 224V252M532 140V168M560 140V168M588 140V168M616 140V168M644 140V168M756 252V280M784 252V280M812 252V280"/></g>
+   <!-- koin -->
+   <g fill="#FFC93C"><rect x="546" y="84" width="20" height="28"/><rect x="610" y="84" width="20" height="28"/></g>
+   <!-- bendera di platform kanan -->
+   <rect x="816" y="168" width="8" height="84" fill="#F5F2EA"/>
+   <rect x="768" y="168" width="48" height="28" fill="#FF3B5C"/>
+   <!-- jejak lompatan dari platform kiri -->
+   <g fill="#FFC93C"><rect x="246" y="200" width="12" height="12"/><rect x="270" y="170" width="12" height="12"/><rect x="292" y="144" width="12" height="12"/></g>
+   <!-- karakter piksel (orang kecil lompat): kepala 2x2, satu lengan naik, badan, kaki terbuka; kolom 11-14, baris 1-6 -->
+   <g fill="#FF3B5C">
+    <rect x="336" y="28" width="42" height="42"/>
+    <rect x="406" y="28" width="14" height="28"/><rect x="392" y="56" width="14" height="28"/>
+    <rect x="336" y="70" width="56" height="42"/>
+    <rect x="322" y="84" width="14" height="14"/><rect x="308" y="98" width="14" height="14"/>
+    <rect x="336" y="112" width="14" height="14"/><rect x="378" y="112" width="14" height="14"/>
+    <rect x="322" y="126" width="14" height="14"/><rect x="392" y="126" width="14" height="14"/>
+    <rect x="308" y="140" width="14" height="14"/><rect x="406" y="140" width="14" height="14"/>
+   </g>
+   <rect x="364" y="42" width="14" height="14" fill="#F5F2EA"/>
+  </g>
+ </svg>
+ <h1 class="j abs" style="left:72px;top:604px;width:936px">Game apa yang<br>bikin kamu pengin<br>bikin <span class="y">game?</span></h1>
+ <p class="isi abs" style="left:72px;top:948px;width:936px">Bisa satu level yang nempel di kepala, atau satu karakter yang sampai sekarang gak kelupaan.</p>
+ <div class="abs" style="left:0;top:1072px;width:1080px;height:278px;background:#F5F2EA">
+  <p class="tutup abs" style="left:72px;top:36px;width:580px;color:#11131A">Sebut judul game-nya dan momen yang bikin kamu pengin mulai.</p>
+  <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-terang.svg" alt="" style="right:72px;top:86px;width:300px;height:80px">
+ </div>
+</section>
+
+<!-- ============ GAMBAR 4: KESALAHAN (lampu utama vs pengisi) ============ -->
+<section class="slide" id="s4">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:72px;top:52px;width:240px;height:64px">
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Model bagus,<br>kok hasil<br>render-nya <span style="color:#FF3B5C">datar?</span></h1>
+ <!-- Ilustrasi: satu adegan. Lampu utama (kuning, kiri) sinar tebal; lampu pengisi (krem redup, kanan) sinar tipis;
+      penggeser redup di kanan dengan kenop turun dan panah pink ke bawah. Bola: sisi kiri terang, sisi kanan tetap gelap. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:500px" width="936" height="390" viewBox="0 0 936 390" aria-hidden="true">
+  <!-- sinar lampu utama -->
+  <g stroke="#FFC93C" stroke-width="7" stroke-dasharray="18 12" stroke-linecap="round" fill="none">
+   <path d="M178 120L352 150"/><path d="M170 150L338 222"/><path d="M158 176L356 292"/>
+  </g>
+  <!-- sinar lampu pengisi (redup) -->
+  <g stroke="#B9B6AD" stroke-width="3" stroke-dasharray="6 14" stroke-linecap="round" fill="none" opacity=".7">
+   <path d="M712 136L590 178"/><path d="M716 164L600 250"/>
+  </g>
+  <!-- bayangan lantai + bola -->
+  <ellipse cx="480" cy="362" rx="170" ry="20" fill="#0A0B10"/>
+  <circle cx="470" cy="214" r="140" fill="url(#bola)"/>
+  <!-- lampu utama: badan + lensa, menghadap kanan bawah -->
+  <g transform="translate(110 120) rotate(22)">
+   <rect x="-86" y="-40" width="100" height="80" rx="12" fill="#FFC93C" stroke="#11131A" stroke-width="4"/>
+   <path d="M14 -40L58 -58V58L14 40Z" fill="#FFC93C" stroke="#11131A" stroke-width="4" stroke-linejoin="round"/>
+   <rect x="-70" y="-24" width="40" height="8" rx="4" fill="#11131A"/><rect x="-70" y="-4" width="40" height="8" rx="4" fill="#11131A"/><rect x="-70" y="16" width="40" height="8" rx="4" fill="#11131A"/>
+  </g>
+  <path d="M110 160V380M70 380H150" stroke="#3A4054" stroke-width="8" stroke-linecap="round"/>
+  <!-- lampu pengisi: lebih kecil, redup, menghadap kiri bawah -->
+  <g transform="translate(770 130) rotate(158)">
+   <rect x="-60" y="-28" width="70" height="56" rx="10" fill="#6B7186" stroke="#11131A" stroke-width="4"/>
+   <path d="M10 -28L40 -40V40L10 28Z" fill="#B9B6AD" stroke="#11131A" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <path d="M790 160V380M754 380H826" stroke="#3A4054" stroke-width="8" stroke-linecap="round"/>
+  <!-- penggeser redup: kenop di bawah, panah pink turun -->
+  <rect x="884" y="60" width="20" height="300" rx="10" fill="#1A1D27" stroke="#3A4054" stroke-width="3"/>
+  <rect x="884" y="300" width="20" height="60" rx="10" fill="#B9B6AD"/>
+  <rect x="866" y="286" width="56" height="30" rx="8" fill="#F5F2EA" stroke="#11131A" stroke-width="3"/>
+  <path d="M894 90V240" stroke="#FF3B5C" stroke-width="8" stroke-linecap="round" marker-end="url(#ujungP)"/>
+ </svg>
+ <!-- dua kolom: kiri = kesalahannya (garis pink), kanan = perbaikannya (garis kuning) -->
+ <div class="abs" style="left:72px;top:928px;width:440px;height:6px;background:#FF3B5C"></div>
+ <div class="abs" style="left:560px;top:928px;width:448px;height:6px;background:#FFC93C"></div>
+ <p class="isi abs" style="left:72px;top:958px;width:440px">Bisa jadi lampu pengisi <span style="white-space:nowrap">(fill light)</span> kelewat terang. Bagian yang harusnya gelap ikut terang, hasilnya datar dan kontrasnya rendah.</p>
+ <p class="tutup abs" style="left:560px;top:954px;width:448px;text-wrap:pretty">Coba redupin fill light, biar <span class="y">lampu utama (key light)</span> tetap yang paling terang.</p>
+ <p class="src" data-sumber data-kecil>Sumber: Wikipedia, Three-point lighting</p>
+</section>
+</html>

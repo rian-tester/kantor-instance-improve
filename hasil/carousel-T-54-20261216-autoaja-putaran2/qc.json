@@ -1,0 +1,123 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 48,
+      "teks_render": "autoaja.agency\nAda pembeli\nyang gak bisa\nlihat fotomu?\n\nAlt text itu teks pengganti gambar yang dibacakan aplikasi pembaca layar untuk pengguna tunanetra. Instagram juga punya alt text untuk foto yang kamu unggah.\n\nCoba isi alt text foto berikutnya: produk apa, warnanya apa.\n\nSumber: Wikipedia, Alt attribute dan Instagram",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Alt attribute dan Instagram",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 33,
+      "teks_render": "autoaja.agency\nPembeli chat\ntengah malam,\nnunggu balasan?\n\nCoba tulis jam buka di bio, misalnya “Buka 08.00 sampai 17.00, Minggu libur”. Pembeli jadi tahu kapan chatnya dibalas.\n\nJam buka tokomu udah ada di bio?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 34,
+      "teks_render": "autoaja.agency\n“Akun baru\ngak bakal\ndilihat orang”\n\nPengikut pertama gak harus orang asing. Pelanggan yang tiap hari mampir ke tokomu bisa jadi yang pertama lihat.\n\nNama akunmu udah ada di nota atau kantong belanja?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 39,
+      "teks_render": "autoaja.agency\nFoto makanan\nkelihatan kurang\nmenggugah selera?\n\nSebelum jepret, coba cek dulu:\n\nMakanannya baru selesai dimasak\n\nPinggir piring udah bersih\n\nLatar polos tanpa barang lain\n\nSendok atau tangan ikut masuk foto\n\nMenu apa yang mau kamu foto ulang besok?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "c85ecc174af50e6fd854a2f3c30811cea00c1cc966f3d4ae1b27c3da0192c400",
+    "hp-01.png": "47cc418868a35277ae7b3804d5e0a2d72c723248d00639210859f32774bd0d10",
+    "hp-02.png": "a7d53ad421d95a62f4965a40ce226e58d5a5c8f565e24e3715b3282aa3f111ae",
+    "hp-03.png": "03713053c14fab5da4e7dabd1255ae5dc40ced1268553ea885d97173717fa95e",
+    "hp-04.png": "06ba2b3630ac9cca61ae299d1dcc5656852e845bbded8da4e97b39fe528ed211",
+    "kontak.png": "19a9768416d75d8853a84dc334d806d2e6c87c2688e50a4324c532c5a8e64d0e",
+    "slide-01.png": "b4ca882a3830b383c108deec7b484687492d6499b09ac915f50b39d0fd832b75",
+    "slide-02.png": "0d11d70b05ba710c402ef31f29a13e9062820e5880baea5bf0d2a699c477a9ca",
+    "slide-03.png": "bb36439377e32ca29ddf53be2a3e08c596cba3f72fe0de34ea585465279c489f",
+    "slide-04.png": "aea4f723cbbc503aba6fcd19aa6f833659a4e6c1207ba799beffb1c4e7ca9e47",
+    "strip-01.png": "e55f46f8cb1563f36ade0a0f121f94b81678e2337bacff305598a10068cad51c",
+    "strip-02.png": "d4ce47ce33e5f59a7ba606de112ce5676cdcb08065023894abd9737e1f42c0da",
+    "strip-03.png": "71410e60fa9623baf6b5d9a95e948cc5c7a1aade29e37d2a0c0d0d19e10fb4d4",
+    "strip-04.png": "b67a3d79f6a8aa9259429b8444cf10d5e01875d6d37670cd1d21b21f85e8bfba"
+  },
+  "total_temuan": 0
+}

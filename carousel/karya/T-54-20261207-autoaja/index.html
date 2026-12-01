@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL T-54 autoaja 7/12/2026 (4 gambar MANDIRI, bukan carousel): "jalan dari postingan ke pesanan".
+Hari ini tiap gambar menggambar satu potong jalan pembeli: konten rutin yang direncanakan (bukan nunggu viral), jalan dari
+postingan ke chat (link), bukti pujian yang dipajang dengan izin, dan pintu masuk pesanan ke toko.
+Ikon garis putih di atas navy, emas hanya menandai inti (rencana rutin, masalah di judul, bagian yang ditutup, atau panel ajakan).
+Tiap gambar berdiri sendiri: pelat logo asli (horizontal-trans-crop-logo.png, pelat 320x96 radius 24, logo 268) kiri atas,
+wordmark teks[0] span transparan di atas pelat, judul jangkar 96, isi redup #C9CBEF, penutup. Tanpa nomor, tanpa "geser",
+tanpa maskot, tanpa foto/fal/gambar AI, tanpa jaringan, tanpa logo pihak lain (WhatsApp/Instagram cukup kata), tanpa teks di ilustrasi.
+Teks persis hasil/naskah-T-54-20261207-autoaja-final.json (SHA256 8bc76b37cf4df7872b81613b6e62b14f0e90d01b962b89bdff57ac76b0a42463, Satpam putaran 2).
+Font Liberation Sans lokal. Skala: 96 (judul) / 48 (isi, penutup, kalimat pilihan) / 36 (wordmark transparan) / 28 (label sumber, data-kecil).
+Palet sistem (perkiraan): navy #14155E, navy2 #2B2C8C, emas #E8A33D, putih, redup #C9CBEF.
+Peta (tipe | jangkar | motif | komposisi):
+1 mitos      | "“Konten harus viral biar jualan jalan”" 96, kutip emas gantung | empat kartu barang baru masuk (kardus) berdiri di garis rencana emas berketuk; bintang viral putus-putus redup melayang di ujung (bonus, tak terjadwal) | judul kutipan atas, isi, pita rutin, kotak navy2 pertanyaan
+2 kesalahan  | "Pembeli tertarik, / tapi gak tau / cara pesan" 96, emas "gak tau cara pesan" | kartu postingan disukai -> mata rantai link -> gelembung chat (jalan pesan yang disambung) | ilustrasi kanan atas sejajar pelat, judul tiga baris, isi, penutup berbilah, label sumber satu baris
+3 tips       | "Mau pajang chat / pujian pembeli? / Udah minta izin?" 96, emas "Udah minta izin?" | tangkapan chat pujian: nama dan nomor ditutup bilah emas (solusi yang digambar) | judul atas, dua kolom isi kiri | kartu chat kanan, panel emas
+4 pertanyaan | "Pembeli paling sering / pesan lewat mana?" 96, emas "lewat mana?" | tiga jalur setara (pesawat kertas = DM, ponsel = WhatsApp, baris komentar = komentar) menuju satu toko; tanpa emas di ilustrasi supaya tak ada jalur yang ditonjolkan | ilustrasi atas (cakram kolom kanan sejajar pelat, toko di tengah), judul tiga baris di bawahnya, isi, kalimat pilihan utuh (dua baris, satu kalimat, bukan tombol), panel emas
+Motif (maks 2 gambar): kartu postingan = 1 (kartu kardus) dan 2; gelembung chat = 2 dan 3; panel emas = 3 dan 4; kotak navy2 = 1; bilah emas = 2;
+kardus/garis rencana = 1; rantai link = 2; bilah sensor = 3; jalur ke toko = 4. Garis emas 140x8 = elemen tetap.
+Gerak: tidak ada; hasil diam, tidak mengaku lolos aspek gerak.
+-->
+<style>
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; }
+.pelat { position:absolute; left:72px; top:72px; width:320px; height:96px; border-radius:24px; background:#FFFFFF; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.pelat img { width:268px; height:auto; display:block; clip-path:inset(0 0 1px 0); }
+.sr { position:absolute; left:96px; top:102px; font-size:36px; line-height:36px; font-weight:700; opacity:0; white-space:nowrap; }
+h1 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; text-wrap:balance; flex:none; }
+h1 b { color:var(--emas); }
+.atas { margin-top:136px; }
+.garis { width:140px; height:8px; background:var(--emas); margin:36px 0; flex:none; }
+.isi { font-size:48px; line-height:1.3; margin:0; color:var(--redup); text-wrap:pretty; flex:none; }
+.tutup { font-size:48px; line-height:1.2; margin:0; font-weight:700; text-wrap:balance; flex:none; }
+.bilah { border-left:8px solid var(--emas); padding-left:32px; color:var(--putih); }
+.panel { background:var(--emas); border-radius:24px; padding:36px 40px; flex:none; }
+.panel p { color:var(--navy); }
+.kotak { background:var(--navy2); border-radius:24px; padding:36px 40px; flex:none; }
+.spasi { flex:1; }
+.kalimat { font-size:48px; line-height:1.2; font-weight:700; letter-spacing:-1px; margin:0; color:var(--putih); text-wrap:balance; flex:none; }
+.kutip { color:#FFFFFF; font-weight:700; white-space:nowrap; }
+.src { font-size:28px; line-height:36px; margin:20px 0 0; padding:0; color:var(--redup); white-space:nowrap; flex:none; }
+svg { display:block; }
+.w { fill:none; stroke:#FFFFFF; stroke-linecap:round; stroke-linejoin:round; }
+.e { fill:none; stroke:#E8A33D; stroke-linecap:round; stroke-linejoin:round; }
+.r { fill:none; stroke:#C9CBEF; stroke-linecap:round; stroke-linejoin:round; }
+</style>
+</head>
+<body>
+
+<!-- ============ GAMBAR 1: MITOS (judul kutipan gantung atas, isi, pita konten rutin di garis rencana emas, kotak pertanyaan) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas" style="text-wrap:wrap"><b>“</b>Konten harus viral<br>biar jualan jalan<b>”</b></h1>
+  <div class="garis"></div>
+  <p class="isi">Viral itu susah ditebak kapan datangnya, jadi anggap aja bonus. Yang bisa kamu rencanakan itu konten rutin, misalnya foto barang yang baru masuk.</p>
+  <div class="spasi"></div>
+  <svg width="936" height="196" viewBox="0 0 936 196" aria-hidden="true" style="flex:none">
+    <!-- empat kartu: barang baru masuk, difoto rutin -->
+    <g fill="#2B2C8C" stroke="#FFFFFF" stroke-width="5">
+      <rect x="6" y="34" width="132" height="132" rx="18"/>
+      <rect x="190" y="34" width="132" height="132" rx="18"/>
+      <rect x="374" y="34" width="132" height="132" rx="18"/>
+      <rect x="558" y="34" width="132" height="132" rx="18"/>
+    </g>
+    <g class="w" stroke-width="6">
+      <path transform="translate(72 112)" d="M-34 -12 H34 V32 H-34 Z M-34 -12 L-50 -34 M34 -12 L50 -34 M-12 -12 V4 H12 V-12"/>
+      <path transform="translate(256 112)" d="M-34 -12 H34 V32 H-34 Z M-34 -12 L-50 -34 M34 -12 L50 -34 M-12 -12 V4 H12 V-12"/>
+      <path transform="translate(440 112)" d="M-34 -12 H34 V32 H-34 Z M-34 -12 L-50 -34 M34 -12 L50 -34 M-12 -12 V4 H12 V-12"/>
+      <path transform="translate(624 112)" d="M-34 -12 H34 V32 H-34 Z M-34 -12 L-50 -34 M34 -12 L50 -34 M-12 -12 V4 H12 V-12"/>
+    </g>
+    <!-- garis rencana emas: yang bisa dijadwalkan -->
+    <path class="e" d="M6 184 H690 M72 166 V184 M256 166 V184 M440 166 V184 M624 166 V184" stroke-width="7"/>
+    <!-- lanjutan yang belum terjadi -->
+    <path class="r" d="M714 184 H930" stroke-width="5" stroke-dasharray="4 16"/>
+    <!-- viral: bintang putus-putus melayang, tak terjadwal -->
+    <path class="r" transform="translate(842 70)" d="M0 -58 C6 -18 18 -6 58 0 C18 6 6 18 0 58 C-6 18 -18 6 -58 0 C-18 -6 -6 -18 0 -58 Z" stroke-width="5" stroke-dasharray="10 10"/>
+  </svg>
+  <div class="spasi"></div>
+  <div class="kotak"><p class="tutup">Konten rutin apa yang cocok buat tokomu?</p></div>
+</section>
+
+<!-- ============ GAMBAR 2: KESALAHAN (alur postingan -> link -> chat kanan atas, judul tiga baris, isi, penutup berbilah, sumber) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <svg style="position:absolute; left:468px; top:72px" width="540" height="164" viewBox="0 0 540 164" aria-hidden="true">
+    <!-- postingan yang disukai -->
+    <rect x="4" y="4" width="132" height="156" rx="20" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="5"/>
+    <rect x="18" y="18" width="104" height="72" rx="10" fill="#14155E"/>
+    <path class="w" d="M52 38 H88 L94 78 H46 Z M60 38 V32 A10 10 0 0 1 80 32 V38" stroke-width="5"/>
+    <path d="M38 142 C24 132 18 124 18 116 C18 109 24 104 30 104 C34 104 37 106 38 109 C39 106 42 104 46 104 C52 104 58 109 58 116 C58 124 52 132 38 142 Z" fill="#FFFFFF"/>
+    <path class="r" d="M72 122 H120" stroke-width="7"/>
+    <!-- jalan ke chat disambung link -->
+    <path class="w" d="M150 82 H200 M300 82 H346 M332 68 L348 82 L332 96" stroke-width="7"/>
+    <g transform="translate(250 82) rotate(-35)" class="w" stroke-width="7">
+      <rect x="-40" y="-14" width="48" height="28" rx="14"/>
+      <rect x="-8" y="-14" width="48" height="28" rx="14"/>
+    </g>
+    <!-- gelembung chat -->
+    <path d="M376 24 H520 Q534 24 534 38 V112 Q534 126 520 126 H414 L390 150 V126 H376 Q362 126 362 112 V38 Q362 24 376 24 Z" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/>
+    <path class="r" d="M386 60 H506 M386 92 H466" stroke-width="8"/>
+  </svg>
+  <h1 style="text-wrap:wrap; margin-top:200px">Pembeli tertarik,<br>tapi <b>gak tau<br>cara pesan</b></h1>
+  <div class="garis"></div>
+  <p class="isi" style="max-width:900px">Tulis cara pesan di tiap postingan, misalnya <span class="kutip">“Pesan lewat WA, link di bio”.</span> Dengan link wa.me <span style="white-space:nowrap">(link chat WhatsApp),</span> pembeli bisa mulai chat tanpa nyimpen nomormu dulu.</p>
+  <div class="spasi"></div>
+  <p class="tutup bilah">Postingan terakhirmu udah nyebut cara pesan?</p>
+  <p class="src" data-sumber data-kecil>Sumber: WhatsApp Help, Click to chat</p>
+</section>
+
+<!-- ============ GAMBAR 3: TIPS (judul atas, isi kiri | kartu chat pujian dengan nama/nomor ditutup emas kanan, panel emas) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas" style="text-wrap:wrap">Mau pajang chat<br>pujian pembeli?<br><b>Udah minta izin?</b></h1>
+  <div class="garis"></div>
+  <div style="display:flex; gap:44px; align-items:flex-start; flex:none">
+    <p class="isi" style="flex:1">Tanya pembelinya dulu, boleh diposting atau gak. Kalau dia belum mau kelihatan, tutup nama dan nomornya di gambar.</p>
+    <svg width="320" height="420" viewBox="0 0 320 420" aria-hidden="true" style="flex:none; margin-top:6px">
+      <rect x="4" y="4" width="312" height="412" rx="30" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="6"/>
+      <!-- kepala chat: foto profil, nama dan nomor ditutup -->
+      <circle cx="52" cy="58" r="24" fill="#14155E" stroke="#FFFFFF" stroke-width="5"/>
+      <rect x="92" y="38" width="176" height="20" rx="10" fill="#E8A33D"/>
+      <rect x="92" y="68" width="120" height="16" rx="8" fill="#E8A33D"/>
+      <path class="r" d="M24 108 H296" stroke-width="4"/>
+      <!-- pesan pujian -->
+      <path d="M44 134 H236 Q252 134 252 150 V226 Q252 242 236 242 H44 Q28 242 28 226 V150 Q28 134 44 134 Z" fill="#14155E" stroke="#FFFFFF" stroke-width="5"/>
+      <path d="M64 206 C50 196 44 188 44 180 C44 173 50 168 56 168 C60 168 63 170 64 173 C65 170 68 168 72 168 C78 168 84 173 84 180 C84 188 78 196 64 206 Z" fill="#FFFFFF"/>
+      <path class="r" d="M104 172 H228 M104 204 H196" stroke-width="8"/>
+      <!-- balasan toko -->
+      <path d="M132 272 H276 Q292 272 292 288 V330 Q292 346 276 346 H132 Q116 346 116 330 V288 Q116 272 132 272 Z" fill="none" stroke="#C9CBEF" stroke-width="5"/>
+      <path class="r" d="M140 309 H262" stroke-width="8"/>
+      <path class="r" d="M28 386 H120" stroke-width="8"/>
+    </svg>
+  </div>
+  <div class="spasi"></div>
+  <div class="panel"><p class="tutup">Minggu ini, coba minta izin ke satu pembeli langgananmu.</p></div>
+</section>
+
+<!-- ============ GAMBAR 4: PERTANYAAN (tiga jalur setara ke satu toko di atas, judul rendah-kiri, isi, kalimat pilihan utuh, panel emas) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <svg style="position:absolute; left:72px; top:72px" width="936" height="316" viewBox="0 0 936 316" aria-hidden="true">
+    <!-- tiga jalur sama tebal, sama warna, dari kanan ke satu toko -->
+    <path class="r" d="M826 50 C700 50 640 206 540 210 M826 158 C700 158 640 210 540 210 M826 266 C700 266 640 214 540 210" stroke-width="6"/>
+    <path class="w" d="M546 192 L522 210 L546 228" stroke-width="7"/>
+    <!-- tiga cakram setara -->
+    <g fill="#2B2C8C" stroke="#FFFFFF" stroke-width="5">
+      <circle cx="878" cy="50" r="46"/>
+      <circle cx="878" cy="158" r="46"/>
+      <circle cx="878" cy="266" r="46"/>
+    </g>
+    <!-- DM: pesawat kertas -->
+    <path class="w" transform="translate(876 52) scale(1.1)" d="M-24 -2 L26 -22 L12 24 L2 6 Z M2 6 L26 -22" stroke-width="5"/>
+    <!-- WhatsApp: ponsel -->
+    <g class="w" transform="translate(878 158) scale(1.1)" stroke-width="5">
+      <rect x="-16" y="-27" width="32" height="54" rx="7"/>
+      <path d="M-7 -10 H7 M-7 2 H3 M-4 17 H4"/>
+    </g>
+    <!-- kolom komentar: tiga baris -->
+    <g class="w" transform="translate(880 266) scale(1.1)" stroke-width="5">
+      <circle cx="-16" cy="-15" r="6"/><path d="M-4 -15 H22"/>
+      <circle cx="-16" cy="1" r="6"/><path d="M-4 1 H16"/>
+      <circle cx="-16" cy="17" r="6"/><path d="M-4 17 H22"/>
+    </g>
+    <!-- satu toko: pesanan masuk -->
+    <g transform="translate(-143 86) scale(0.7)" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="690" y="96" width="226" height="196" fill="#2B2C8C"/>
+      <path d="M676 48 H930 V96 H676 Z" fill="#14155E"/>
+      <path d="M676 96 Q692 124 708 96 Q724 124 740 96 Q756 124 772 96 Q788 124 804 96 Q820 124 836 96 Q852 124 868 96 Q884 124 900 96 Q916 124 930 96" fill="none"/>
+      <rect x="774" y="186" width="58" height="106" fill="#14155E"/>
+      <rect x="708" y="146" width="48" height="44" rx="6" fill="none"/>
+      <rect x="852" y="146" width="48" height="44" rx="6" fill="none"/>
+    </g>
+  </svg>
+  <h1 style="text-wrap:wrap; margin-top:324px">Pembeli paling<br>sering pesan<br><b>lewat mana?</b></h1>
+  <div class="garis" style="margin:28px 0"></div>
+  <p class="isi" style="text-wrap:balance">Coba ingat pesanan yang masuk minggu ini.</p>
+  <p class="kalimat" style="margin-top:20px">Lewat DM (pesan langsung) Instagram, WhatsApp, atau kolom komentar?</p>
+  <div class="spasi"></div>
+  <div class="panel" style="margin-top:36px; padding:28px 40px"><p class="tutup">Jawab di komentar, ya. Kalau jawabannya WhatsApp, link chat-nya udah ada di bio?</p></div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,128 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 44,
+      "teks_render": "late30_studio\n\nUbah satu pintu,\nsemua pintu\nikut berubah?\n\nPrefab di Unity itu mirip master slide di PowerPoint. Satu objek disimpan jadi prefab, lalu dipakai berkali-kali di scene. Prefab-nya diedit, semua salinannya ikut berubah.\n\nObjek apa yang cocok kamu jadiin prefab?\n\nSumber: Unity Manual, Prefabs",
+      "sumber": [
+        {
+          "teks": "Sumber: Unity Manual, Prefabs",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 38,
+      "teks_render": "late30_studio\n\nBikin game\ndari nol dalam\ndua hari?\n\nItu namanya game jam, acara bikin game dari nol yang bisa punya tema. Durasinya macam-macam, dari 24 jam sampai sebulan.\n\nKamu berani ikut yang 48 jam?\n\nSumber: Wikipedia, Game jam",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Game jam",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 40,
+      "teks_render": "late30_studio\n\nKarakter melayang\natau tenggelam\ndi lantai?\n\nPivot itu titik acuan objek waktu digeser dan diputar. Coba taruh pivot karakter di telapak kaki, biar gampang diletakkan pas di lantai.\n\nCek pivot karakter kamu sekarang, ada di kaki atau di perut?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 40,
+      "teks_render": "late30_studio\n\n“Gak bisa\ngambar, gak bisa\nbikin game”\n\nGak juga.\nKamu bisa mulai dari bentuk sederhana kayak kubus dan kapsul, terus fokus ke cara mainnya dulu.\n\nKalau semua karakter di game kamu harus kubus, game apa yang bakal kamu bikin?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "a13da1609bbdc86b8239fcd921359c851fed829e9d0a7b8ffefd8dcdc32d0d5a",
+    "hp-01.png": "a8636b62d366b40518f424d2951de454d09f5a749d67db5235f3ad7871b42eb8",
+    "hp-02.png": "c10fd50478de1e391a35fdfdc5b8dddb1a2deaa2d7a95895ff1df03e09ea8d40",
+    "hp-03.png": "8e5780900bb91b70f621f99d2fe2917b5ec7ea8e4ecbd0dad2379b1556d146ef",
+    "hp-04.png": "862ebb8c4664710451d6a081f45932368aff187d8b9380b1822199e5339c5071",
+    "kontak.png": "4410e97ca444aad303804663b9f4cae8b4cde70477dc4cf2893f2e2de46d386f",
+    "slide-01.png": "4a0e0e1bee58d8ee767b5c4fea4ff61f4e8e8ff7447f0296ea82923ebdabe4ac",
+    "slide-02.png": "3b508171b30bd7d4644bc6e6508116ca2bef2d12d0547f1592a6b3c34661ff35",
+    "slide-03.png": "93e25abbfddac758aec46e42cd56ca86ff1661ed02d0f613c29af71ae924cc95",
+    "slide-04.png": "dd3b13124f8245cf07d0e7dc0fa6c6eb74836e1eb42618ff83d3c83e09feb7b2",
+    "strip-01.png": "3cdc8af703aa4b4404a7f4b71d0d6cc124d1eacf21d3643b62ad8ae6d7ff5b6b",
+    "strip-02.png": "746ec038cf85447c4036d7215fd8bbd150790f3672d919dc504d5936f949a2c0",
+    "strip-03.png": "4a0c0b8dcff3d53155202214894d9990062379c9f33cc5574c7951f417d1efff",
+    "strip-04.png": "d3eb4b175f462914597f9a4906419009155c1ea57bef812dba8ba5d07bff3bd6"
+  },
+  "total_temuan": 0
+}

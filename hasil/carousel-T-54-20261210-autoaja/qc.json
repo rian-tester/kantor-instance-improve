@@ -1,0 +1,123 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 34,
+      "teks_render": "autoaja.agency\nCaption-mu\nkedengaran\nkayak pengumuman?\n\nCoba tulis caption (teks di bawah postingan) seolah lagi chat sama satu pembeli langganan. Pakai “kamu”, bukan “para pelanggan yang terhormat”.\n\nCoba bacakan caption terakhirmu. Udah kayak ngobrol belum?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 33,
+      "teks_render": "autoaja.agency\n“Jualan online\nharus punya\nkamera bagus”\n\nGak harus. Kamera HP yang kamu pakai sekarang udah bisa buat mulai, asal lensanya bersih dan produknya kelihatan jelas.\n\nLap dulu lensa HP-mu sebelum foto berikutnya.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 34,
+      "teks_render": "autoaja.agency\nPembeli komplain?\nCek ini sebelum balas\nBaca pesannya sampai habis\nCek lagi data pesanannya\nMinta maaf dulu, baru jelasin\nTawarkan langkah yang jelas\n\nTempel daftar ini di dekat tempat kamu biasa balas chat.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 40,
+      "teks_render": "autoaja.agency\nInsight Instagram\nitu apa, sih?\n\nInsight itu data performa akun dan postinganmu, misalnya jumlah interaksi yang masuk. Dari situ kamu bisa lihat konten mana yang paling direspons orang.\n\nUdah pernah buka insight postingan terakhirmu?\n\nSumber: Meta for Business, Instagram",
+      "sumber": [
+        {
+          "teks": "Sumber: Meta for Business, Instagram",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "74941bbae6b0e370d0675abedf694f97250b779dc6f823a0db5e3dce9330e9ea",
+    "hp-01.png": "a145f00f03f7a16d9dbd8ffa89a1928ac438cd96147e06bd255572849c4c8358",
+    "hp-02.png": "543bd49e83554bb96903ff0830e903ff70771a10d66ac62f87c316bfac27fbf4",
+    "hp-03.png": "8122e95d33bd950c8a2dddb42fb39b48ffd4eb9acd03efab45cdb7624be77da6",
+    "hp-04.png": "bb14226aeeec95e8a7883f5b4e4f8a4809cf7640e2715cafd84b1f8b61cbda8c",
+    "kontak.png": "c073fdcb695e661db7800117d62faf5d444e84cc3272cbde78076e8724d4e857",
+    "slide-01.png": "31721ba91dce83c0e7cb66b4a950522678d906222ab2fb938925cd877afc0691",
+    "slide-02.png": "528b8d49507a7d8e7119063c187cf3d8614ab03950ba29f5ee781cda0db40b85",
+    "slide-03.png": "ff2074e8505ea2f378e5eefe89134951b295a37424f7b7c527af63d5e51c83e4",
+    "slide-04.png": "5546b591bbd57319f7ca69a11c05ee5ff333ceac6d6ec00570d3e759b60d9aba",
+    "strip-01.png": "1ebc0e3555d6fd7438df49b8a88c69aa13b45fa61a0ab8dcbac7a1d8d735147a",
+    "strip-02.png": "ea1072ee0cdf6c8a324b748eb45808de813f7e0cc3686e5a932aee2b029ac828",
+    "strip-03.png": "f80139716f0f8aea17241f78216dfa5dda59a3839e1a2bf33fc23ac2ff38cae8",
+    "strip-04.png": "88ad12a8640c751920a915dc3d6a9c195b4d7eaeafdaeb5ba8dc610e51cecd68"
+  },
+  "total_temuan": 0
+}

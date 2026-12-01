@@ -1,0 +1,133 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 45,
+      "teks_render": "late30_studio\n\n30 atau 60 fps,\nbedanya di mana?\n\nFps (frames per second) itu jumlah gambar yang tampil tiap detik. Di 60 fps, jumlahnya dua kali lipat dari 30 fps, jadi gerakan biasanya lebih mulus.\n\nPernah bandingin dua-duanya di game yang sama?\n\nSumber: Wikipedia, Frame rate",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Frame rate",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 47,
+      "teks_render": "late30_studio\n\nBaut kecil\npakai texture\n4096 piksel?\n\nTexture itu gambar yang ditempel ke permukaan model. Di objek sekecil itu, detailnya belum tentu kelihatan, jadi ukurannya mungkin gak perlu segede itu.\n\nCoba turunin Max Size (batas ukuran texture) di pengaturan import Unity.\n\nSumber: Unity Manual, Max Size texture",
+      "sumber": [
+        {
+          "teks": "Sumber: Unity Manual, Max Size texture",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 43,
+      "teks_render": "late30_studio\n\nModel sama, kok\ntampilannya beda?\n\nMesh itu bentuknya, kayak patung tanah liat. Material itu catnya, yang ngatur tampilan permukaan, misalnya warna dan texture (gambar yang ditempel).\n\nCoba pasang dua material beda ke satu model yang sama.\n\nSumber: Unity Manual, Introduction to materials",
+      "sumber": [
+        {
+          "teks": "Sumber: Unity Manual, Introduction to materials",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 48,
+      "teks_render": "late30_studio\n\nRapi di Blender,\nberantakan\ndi engine?\n\nCek sebelum export ke Unity/Unreal:\n\nTitik pusat (pivot) objek ada di tempat yang pas\n\nGak ada permukaan yang kebalik ke dalam\n\nKamera dan lampu bantu gak ikut ke-export\n\nTiap bagian model udah dapat material\n\nPoin mana yang paling sering kamu lewatin?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "6e7b909c68cfd6f40c3eb89c71258273ebc5482b114cd6afc20b179f68fdb8a6",
+    "hp-01.png": "e54b03faa34f10fb0619dddca28832526e41dd922a1a0bf3890679b277690a7d",
+    "hp-02.png": "a240cc7ec5a91237f293be7fa20c08f8d84d42c3cba65ea5bc05c1dd878f6a91",
+    "hp-03.png": "7af1c119c6c57afe920708102a5956e92d5f07a87dbebdc07412aed4ce43d450",
+    "hp-04.png": "a5d2b2552bc40af27d024985ddcd52f2c9d60eb28fa5a9d28b6c4a55a6d95997",
+    "kontak.png": "bf1bf81b333ca16223a6f3c9bc2c95d3595cc30a600dee6df8f9791b7519cb0e",
+    "slide-01.png": "a6196ab2b2627bc7914655f14946f5edd85691c3dbd7dccfea17430a8dfa0b8a",
+    "slide-02.png": "d9ee7e9d772b84ba9bbd11d1ec8109f724003e3804142cd861b1d16da105f16a",
+    "slide-03.png": "6b7a1dc86b8453515064dfc792f43fdce597a28bb7df0dc07d94538bff95b559",
+    "slide-04.png": "e7a2436e032cc2206d7cc371d8789777b966a5d3bf2574a894fe22aaec0dec7e",
+    "strip-01.png": "8617cd0e58f4f7d25a8ee1bce0c58784478e79ec732d4d8493c1e3edcf2fbeea",
+    "strip-02.png": "53807b2126f2f96ab845d781e262cc1815a31ce0e986da86a5a75f17d8408597",
+    "strip-03.png": "9616f310909bd41652b92e8f74a32339052eb9cb954bf16f33e534ac1542e0ef",
+    "strip-04.png": "791cfa8707cb210d979b43ea107e595a51b73327b0f85aac7804882e5fb7fe99"
+  },
+  "total_temuan": 0
+}

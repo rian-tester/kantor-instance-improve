@@ -1,0 +1,128 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 46,
+      "teks_render": "late30_studio\n\n“Low poly\ncuma biar cepat\nkelar”, katanya\n\nLow poly memang lebih cepat dibikin. Tapi dengan polygon sedikit, bentuk, cahaya, dan tekstur jadi sorotan, dan tiap pilihanmu ikut kelihatan.\n\nCoba bikin satu pohon low poly. Bagian mana yang paling lama kamu atur?\n\nSumber: Wikipedia, Low poly",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Low poly",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 42,
+      "teks_render": "late30_studio\n\nObjek di\nbalik tembok\ntetap digambar?\n\nOcclusion culling bikin Unity gak ngitung render objek yang ketutup penuh, jadi kerja prosesor dan kartu grafis bisa lebih hemat.\n\nPaling cocok buat\nruangan yang\ndisambung lorong.\nLevel kamu begitu?\n\nSumber: Unity Manual, Occlusion culling",
+      "sumber": [
+        {
+          "teks": "Sumber: Unity Manual, Occlusion culling",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 23,
+      "teks_render": "late30_studio\n\nBagian paling\nsusah bikin\ngame, menurutmu?\n\nIde, coding, aset 3D, atau nyelesain?\n\nPilih satu, lalu ceritain kapan terakhir kamu mentok di situ.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 37,
+      "teks_render": "late30_studio\n\nIde game kamu\nsusah dijelasin?\n\nCoba tulis dalam satu kalimat: pemainnya jadi siapa, ngapain, dan apa yang menghalangi.\n\nContoh: kamu tikus kurir yang harus antar keju sebelum lampu dapur nyala.\n\nKalimat ide game kamu bunyinya gimana?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "989c37af0d78a12c8f003b2137c1fe75144988da02e0db86f9fd808cd4e500a5",
+    "hp-01.png": "a706d1851b1b54071d3f9e3f4057fb0c170b69e2e1da3155924a9632734f9d10",
+    "hp-02.png": "c5c2741300855150dc78e647573aba7167c614e58abcae21bd669f93e5bcb849",
+    "hp-03.png": "ad07afd1940c01940773b149dd840b16e17d0f630fa24c2b0a59d249c9776408",
+    "hp-04.png": "6029220abc4126b32c7ce2324e3b98e46e3378301d74a88046dd8c279dad1099",
+    "kontak.png": "9ed0a8eb75b7b9b2d711ca43428c5127e33911fa86a41a42876a4c4762fac223",
+    "slide-01.png": "4a42344e8a3918cfcaf518ec7b9d663619ac13810d57483d92676299b090eeee",
+    "slide-02.png": "b2dda044fa093976c70a50550c2537c3329d431600b25d2d5f6237a2794d7d7a",
+    "slide-03.png": "fc57b897edb38dafbec36df2752e5977addafb93afde368563d5bcb45eb9b428",
+    "slide-04.png": "f69b41c2c7092cb4b562fcfe0bc0fd5e04dc627a688e4bd99e8861d3ea16c4a4",
+    "strip-01.png": "28f12bc141b51868833487ad6af7cff33d030bebd5fd0625447743a6fea353ef",
+    "strip-02.png": "a203421e417732eee7b5bf6c14c04c979ee5011909e672cb76549a1ebb0f918e",
+    "strip-03.png": "8acb52024bed5f171833d6b781a1d05dcce623344284b2e22676f204e2bac483",
+    "strip-04.png": "5a03eeebd5018b6d96e1dbda63760095f2272d2bb9f8e26be58a91dd7347eeb5"
+  },
+  "total_temuan": 0
+}

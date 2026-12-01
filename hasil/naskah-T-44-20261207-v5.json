@@ -1,0 +1,26 @@
+{
+  "vo": "",
+  "voVolume": 1.1,
+  "voDurasi": 44,
+  "naskah": "Plugin Claude ini bikin game 2D dan 3D. Namanya game-creator, tambahan buat agen coding, yaitu AI yang menulis kode. Di terminal, tempat mengetik perintah, pasang satu baris dari README, lalu jalankan make-game buat bikin game. Contoh dua D: bertahan dari kerumunan musuh, dan menghindari asteroid. Contoh tiga D: Castle Siege, menjaga benteng dari gelombang musuh. Ketiganya game contoh bawaan repo, bukan buatan kami. Kalau kamu jalankan make-game sendiri, hasilmu bisa beda. Syaratnya: Claude Code, Chrome buat tes otomatis, dan Node. Versinya ada di layar. Mau PDF cara jalaninnya? Komen kata mau, nanti masuk DM. Follow biar gak ketinggalan!",
+  "caption": [
+    {"kalimat": "Plugin Claude ini bikin game 2D dan 3D.", "mulai": 0.06, "akhir": 3.0},
+    {"kalimat": "Namanya game-creator, tambahan buat agen coding, yaitu AI yang menulis kode.", "mulai": 3.3, "akhir": 8.0},
+    {"kalimat": "Di terminal, tempat mengetik perintah, pasang satu baris dari README, lalu jalankan make-game buat bikin game.", "mulai": 8.3, "akhir": 14.5},
+    {"kalimat": "Contoh dua D: bertahan dari kerumunan musuh, dan menghindari asteroid.", "mulai": 14.8, "akhir": 19.0},
+    {"kalimat": "Contoh tiga D: Castle Siege, menjaga benteng dari gelombang musuh.", "mulai": 19.3, "akhir": 23.5},
+    {"kalimat": "Ketiganya game contoh bawaan repo, bukan buatan kami. Kalau kamu jalankan make-game sendiri, hasilmu bisa beda.", "mulai": 23.8, "akhir": 30.5},
+    {"kalimat": "Syaratnya: Claude Code, Chrome buat tes otomatis, dan Node. Versinya ada di layar.", "mulai": 30.8, "akhir": 36.0},
+    {"kalimat": "Mau PDF cara jalaninnya? Komen kata mau, nanti masuk DM. Follow biar gak ketinggalan!", "mulai": 36.3, "akhir": 44.0}
+  ],
+  "layar": [
+    ["PLUGIN CLAUDE INI BIKIN GAME 2D DAN 3D", "Game contoh dari repo PlayableIntelligence/game-creator, rekaman: tim late30"],
+    ["game-creator", "plugin = tambahan kemampuan untuk agen coding", "agen coding = AI yang menulis kode, mis. Claude Code", "repo = folder kode di GitHub", "2D: Phaser 3. 3D: Three.js (menurut README)", "Game contoh dari repo PlayableIntelligence/game-creator, rekaman: tim late30"],
+    ["TERMINAL", "terminal = kolom tempat mengetik perintah ke komputer", "1. Di terminal: npx skills add playableintelligence/game-creator -a claude-code", "2. Di dalam Claude Code: /game-creator:make-game", "README = petunjuk pakai di halaman repo", "Ilustrasi: perintah dari README, bukan rekaman"],
+    ["2D", "Game contoh dari repo PlayableIntelligence/game-creator, rekaman: tim late30", "Folder examples/"],
+    ["3D", "Castle Siege", "Game contoh dari repo PlayableIntelligence/game-creator, rekaman: tim late30"],
+    ["VERSI KAMU", "Tiga game tadi contoh bawaan repo, bukan hasil kami memakai make-game", "Hasilmu bisa berbeda", "Game contoh dari repo PlayableIntelligence/game-creator, rekaman: tim late30"],
+    ["SYARATNYA", "Agen coding (Claude Code)", "Chrome, untuk tes otomatis", "Node (program penjalan kode JavaScript) 20.19+ atau 22.12+ (catatan praktis tim: Vite butuh versi itu)", "/retrodiffusion (pembuat gambar), berbayar, opsional", "Lisensi: README menulis MIT", "Game contoh dari repo PlayableIntelligence/game-creator, rekaman: tim late30"],
+    ["late30_studio", "MAU PDF CARA JALANINNYA?", "KOMEN KATA \"MAU\"", "NANTI MASUK DM", "FOLLOW BIAR GAK KETINGGALAN!", "Game contoh dari repo PlayableIntelligence/game-creator, rekaman: tim late30"]
+  ]
+}

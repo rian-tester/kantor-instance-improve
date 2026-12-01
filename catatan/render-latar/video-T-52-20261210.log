@@ -1,0 +1,29 @@
+Bundling 6%
+Bundling 28%
+Bundling 39%
+Bundling 65%
+Bundling 71%
+Bundling 76%
+Bundling 81%
+Bundling 87%
+Bundling 92%
+Bundling 98%
+Bundling 100%
+Getting composition
+Composition          ReelsT52
+Codec                h264
+Output               /home/kantor/kantor/hasil/video-T-52-20261210.mp4
+Concurrency          3x
+Rendered 0/1182
+Rendered 1/1182, time remaining: 29m 27s
+Rendered 2/1182, time remaining: 14m 59s
+
+Error: Error while downloading http://localhost:3000/public/konten/fal/2026-12-01/suara-1796081484924-0eee067b565e-olah.mp3: Error: Received a status code of 404 while downloading file http://localhost:3000/public/konten/fal/2026-12-01/suara-1796081484924-0eee067b565e-olah.mp3.
+The response body was:
+---
+{"statusCode":404,"message":"The requested path (/tmp/remotion-webpack-bundle-8W0yyb/public/konten/fal/2026-12-01/suara-1796081484924-0eee067b565e-olah.mp3) could not be found"}
+---
+    at readFile (/home/kantor/kantor/video/node_modules/@remotion/renderer/dist/assets/read-file.js:59:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at /home/kantor/kantor/video/node_modules/@remotion/renderer/dist/render-frame-with-option-to-reject.js:137:21
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)

@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL T-54 15/12/2026 autoaja (4 gambar MANDIRI, bukan carousel): "tempat barang dilihat".
+Seri sama dengan hari 1 (T-52): navy, judul putih tebal, garis emas 140x8 di x72, ikon garis putih, pelat logo asli 320x96.
+Hari ini tiap gambar menggambar di mana mata pembeli jatuh: satu bingkai postingan untuk satu produk (sisanya antre),
+rak toko dengan pita sejajar mata + satu bingkai foto produk (tengah vs pojok bawah), HP yang dipegang sejauh satu lengan,
+dan kipas empat kartu jenis konten.
+Emas hanya menandai inti (masalah/solusi), tidak ikut tanda baca. Tanpa nomor slide, tanpa "geser", tanpa maskot,
+tanpa foto/fal/gambar AI/jaringan, tanpa logo pihak lain (Instagram cuma kata). Ilustrasi tanpa teks.
+Pelat logo asli (horizontal-trans-crop-logo.png) kiri atas + wordmark teks[0] sebagai span transparan di atas pelat.
+v2 (sesudah kritik putaran 1): teks persis hasil/naskah-T-54-20261215-autoaja-final.json
+(SHA256 18bdd4e39b956a2f0253b13168b1a14358f95f8398b9ccc6a7d677d44d0d0283, lolos Satpam putaran 3). Tidak ada kata yang diubah.
+v2 gambar 2: tanpa profil/feed. Kiri = fakta (rak, pita emas transparan setinggi satu rak sejajar mata, pouch putih di rak bawah
+dengan panah naik ke pita); kanan = padanan (satu bingkai foto bersudut jendela bidik, bidang emas transparan di tengah berisi
+pouch yang sama, bekas pouch putus-putus redup di pojok bawah dengan panah ke tengah). Emas = satu makna: tempat yang dilirik;
+emas judul pindah ke "paling dicari". Tanpa slot putus-putus emas, tanpa toples.
+v2 gambar 1: bingkai antre 118 px, celah 24 px. v2 gambar 3: lengan + tangan turun ke kaki HP, baris tulisan bebas.
+Palet PERKIRAAN sistem: navy #14155E, navy2 #2B2C8C, emas #E8A33D (aksen tunggal), putih, redup #C9CBEF (isi).
+Font Liberation Sans lokal (satu keluarga). Skala: 96 (judul 2-4) / 88 (judul 1, dua baris utuh; 96 memaksa "sekaligus?"
+jadi baris satu kata) / 48 (isi, penutup, kalimat pilihan) / 36 (wordmark transparan); 28 hanya label sumber gambar 2.
+Peta (tipe | jangkar | motif):
+1 tips       | "Satu postingan bahas / lima produk sekaligus?" 88, emas "lima produk sekaligus" | judul atas; bingkai postingan bertepi emas berisi SATU toples, empat produk lain (botol, kaos, cangkir, kardus) antre di bingkai putus-putus dengan panah ke kanan (besok); isi lebar; penutup di kotak navy2
+2 analogi    | "Barang paling dicari / ditaruh di rak bawah?" 96, emas "paling dicari" | adegan atas: kiri rak + pembeli + pita emas sejajar mata, pouch putih di rak bawah panah naik; kanan bingkai foto produk, pouch di tengah (bidang emas transparan) vs bekas di pojok bawah; judul di bawah adegan; penutup berbilah; label sumber di kaki
+3 kesalahan  | "Tulisan di gambar / harus di-zoom dulu?" 96, emas "di-zoom dulu" | adegan kanan atas: kepala, lengan lurus, tangan memegang HP dengan tulisan tebal besar; ukuran emas satu lengan dari mata ke HP; penutup di panel emas
+4 pertanyaan | "Konten apa yang / paling susah / kamu bikin?" 96, emas "paling susah" | judul atas; isi; kipas empat kartu sama besar tanpa emas (putar/video, kamera/foto produk, pensil+baris/caption, cincin story) sesuai urutan kalimat pilihan; kalimat pilihan satu baris utuh 48 tebal putih; penutup di panel emas
+Pembagian motif (maks 2 gambar): produk barang = 1 dan 2; panel emas = 3 dan 4; kotak navy2 = 1; bilah = 2; orang/kepala = 2 dan 3; bingkai postingan = 1; rak = 2; HP = 3; kipas kartu = 4.
+Kerangka "judul di bawah pelat + ilustrasi" hanya gambar 1 dan 4. Gambar 2 dan 3 ilustrasi di atas, judul di bawahnya.
+Gerak: tidak ada. Hasil diam; tidak mengaku lolos aspek gerak.
+-->
+<style>
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; }
+.pelat { position:absolute; left:72px; top:72px; width:320px; height:96px; border-radius:24px; background:#FFFFFF; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.pelat img { width:268px; height:auto; display:block; clip-path:inset(0 0 1px 0); }
+.sr { position:absolute; left:96px; top:102px; font-size:36px; line-height:36px; font-weight:700; opacity:0; white-space:nowrap; }
+h1 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; text-wrap:balance; flex:none; }
+h1.sedang { font-size:88px; letter-spacing:-3px; }
+h1 b { color:var(--emas); }
+h1.pas { text-wrap:wrap; white-space:nowrap; }
+.atas { margin-top:136px; }
+.garis { width:140px; height:8px; background:var(--emas); margin:36px 0; flex:none; }
+.isi { font-size:48px; line-height:1.3; margin:0; color:var(--redup); text-wrap:pretty; flex:none; }
+.tutup { font-size:48px; line-height:1.2; margin:0; font-weight:700; text-wrap:balance; flex:none; }
+.pilihan { font-size:48px; line-height:1.2; margin:0; font-weight:700; white-space:nowrap; flex:none; }
+.bilah { border-left:8px solid var(--emas); padding-left:32px; }
+.panel { background:var(--emas); border-radius:24px; padding:36px 40px; flex:none; }
+.panel p { color:var(--navy); }
+.kotak { background:var(--navy2); border-radius:24px; padding:36px 40px; flex:none; }
+.spasi { flex:1; }
+.abs { position:absolute; display:block; }
+.src { font-size:28px; line-height:36px; margin:20px 0 0; padding:0; color:var(--redup); white-space:nowrap; flex:none; }
+svg { display:block; }
+.w { fill:none; stroke:#FFFFFF; stroke-linecap:round; stroke-linejoin:round; }
+.e { fill:none; stroke:#E8A33D; stroke-linecap:round; stroke-linejoin:round; }
+.r { fill:none; stroke:#C9CBEF; stroke-linecap:round; stroke-linejoin:round; }
+</style>
+</head>
+<body>
+
+<!-- ============ GAMBAR 1: TIPS (judul atas, satu bingkai satu produk + empat produk antre, isi, kotak penutup) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="sedang atas pas">Satu postingan bahas<br> <b>lima produk sekaligus</b>?</h1>
+  <div class="garis" style="margin:32px 0"></div>
+  <svg width="936" height="300" viewBox="0 0 936 300" aria-hidden="true" style="flex:none">
+    <defs>
+      <marker id="antre" viewBox="0 0 10 10" refX="4" refY="5" markerWidth="30" markerHeight="30" markerUnits="userSpaceOnUse" orient="auto">
+        <path d="M0 0 L10 5 L0 10 Z" fill="#C9CBEF"/>
+      </marker>
+    </defs>
+    <!-- postingan hari ini: satu bingkai, satu produk -->
+    <rect x="4" y="4" width="292" height="292" rx="28" fill="#2B2C8C" stroke="#E8A33D" stroke-width="8"/>
+    <rect x="106" y="76" width="88" height="28" rx="8" fill="#14155E" stroke="#FFFFFF" stroke-width="8"/>
+    <rect x="90" y="104" width="120" height="150" rx="26" fill="#14155E" stroke="#FFFFFF" stroke-width="8"/>
+    <rect x="114" y="150" width="72" height="48" rx="8" fill="none" stroke="#C9CBEF" stroke-width="6"/>
+    <!-- sisanya antre buat besok -->
+    <path class="r" d="M380 96 H896" stroke-width="6" stroke-dasharray="4 18" marker-end="url(#antre)"/>
+    <!-- v2: bingkai 118 px, celah 24 px supaya tiap bingkai terbaca terpisah -->
+    <g fill="none" stroke="#C9CBEF" stroke-width="5" stroke-dasharray="12 10">
+      <rect x="370" y="178" width="118" height="118" rx="18"/>
+      <rect x="512" y="178" width="118" height="118" rx="18"/>
+      <rect x="654" y="178" width="118" height="118" rx="18"/>
+      <rect x="796" y="178" width="118" height="118" rx="18"/>
+    </g>
+    <g class="r" stroke-width="6">
+      <!-- botol -->
+      <path transform="translate(429 237)" d="M-9 -42 H9 V-28 Q24 -20 24 -4 V36 Q24 42 18 42 H-18 Q-24 42 -24 36 V-4 Q-24 -20 -9 -28 Z"/>
+      <!-- kaos -->
+      <path transform="translate(571 239)" d="M-14 -36 Q0 -26 14 -36 L40 -24 L32 -4 L22 -8 V38 H-22 V-8 L-32 -4 L-40 -24 Z"/>
+      <!-- cangkir -->
+      <path transform="translate(711 240)" d="M-30 -30 H18 V28 Q18 36 10 36 H-22 Q-30 36 -30 28 Z M18 -16 H26 Q36 -16 36 -4 V8 Q36 20 26 20 H18"/>
+      <!-- kardus -->
+      <path transform="translate(855 245)" d="M-36 -22 H36 V36 H-36 Z M-36 -22 L-26 -38 H26 L36 -22 M-10 -22 V0 H10 V-22"/>
+    </g>
+  </svg>
+  <p class="isi" style="margin-top:36px">Pembeli bisa bingung, produk mana yang mau dilihat duluan. Coba pilih satu produk atau satu kabar per postingan, sisanya buat besok.</p>
+  <div class="spasi"></div>
+  <div class="kotak"><p class="tutup">Kabar apa yang mau kamu bahas di postingan besok?</p></div>
+</section>
+
+<!-- ============ GAMBAR 2: ANALOGI (adegan rak di atas, judul di bawah adegan, isi, penutup berbilah, sumber) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <svg class="abs" style="left:72px; top:72px" width="936" height="432" viewBox="0 0 936 432" aria-hidden="true">
+    <defs>
+      <marker id="naik" viewBox="0 0 10 10" refX="4" refY="5" markerWidth="34" markerHeight="34" markerUnits="userSpaceOnUse" orient="auto">
+        <path d="M0 0 L10 5 L0 10 Z" fill="#FFFFFF"/>
+      </marker>
+      <marker id="geser" viewBox="0 0 10 10" refX="4" refY="5" markerWidth="28" markerHeight="28" markerUnits="userSpaceOnUse" orient="auto">
+        <path d="M0 0 L10 5 L0 10 Z" fill="#C9CBEF"/>
+      </marker>
+    </defs>
+    <!-- FAKTA (kiri): toko. Emas = satu makna saja: tempat yang paling dilirik. -->
+    <!-- pita emas transparan setinggi satu rak, sejajar mata -->
+    <rect x="96" y="146" width="356" height="92" fill="#E8A33D" fill-opacity="0.34"/>
+    <path class="e" d="M96 146 H452 M96 238 H452" stroke-width="4" stroke-linecap="butt"/>
+    <path class="e" d="M100 192 H212" stroke-width="7" stroke-dasharray="4 16"/>
+    <!-- lantai -->
+    <path class="r" d="M0 424 H470" stroke-width="5"/>
+    <!-- pembeli berdiri -->
+    <circle cx="56" cy="196" r="38" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="8"/>
+    <circle cx="78" cy="190" r="7" fill="#FFFFFF"/>
+    <path d="M6 424 V312 Q6 264 56 264 Q106 264 106 312 V424" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+    <!-- rak tiga susun -->
+    <path class="w" d="M228 140 V424 M440 140 V424" stroke-width="10"/>
+    <path class="w" d="M228 140 H440 M228 242 H440 M228 334 H440 M228 420 H440" stroke-width="8"/>
+    <g class="r" stroke-width="6">
+      <!-- rak sejajar mata: kaleng + kotak susu (barang biasa) -->
+      <path d="M262 182 H306 V234 H262 Z M262 190 H306 M262 226 H306"/>
+      <path d="M338 176 L352 160 H380 L394 176 V234 H338 Z M338 176 H394"/>
+      <!-- rak tengah: botol + kardus -->
+      <path transform="translate(276 290)" d="M-7 -36 H7 V-24 Q20 -17 20 -3 V38 H-20 V-3 Q-20 -17 -7 -24 Z"/>
+      <path d="M330 286 H410 V326 H330 Z M330 286 L340 272 H400 L410 286"/>
+      <!-- rak bawah: kaleng -->
+      <path d="M262 368 H306 V412 H262 Z M262 376 H306"/>
+    </g>
+    <!-- rak bawah: barang paling dicari (kemasan pouch putih) -->
+    <path d="M338 354 H394 L400 404 Q400 412 392 412 H340 Q332 412 332 404 Z" fill="#14155E" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round"/>
+    <path class="w" d="M340 368 H392" stroke-width="6"/>
+    <!-- naik ke pita sejajar mata, lewat luar rak -->
+    <path class="w" d="M410 384 Q472 384 472 344 V222 Q472 192 446 192" stroke-width="7" marker-end="url(#naik)"/>
+
+    <!-- PADANAN (kanan): satu bingkai foto produk. Tengah foto = tempat yang dilirik (emas transparan sama). -->
+    <rect x="548" y="40" width="384" height="384" rx="28" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="8"/>
+    <!-- sudut jendela bidik kamera -->
+    <path class="w" d="M584 104 V76 H612 M868 76 H896 V104 M896 360 V388 H868 M612 388 H584 V360" stroke-width="7"/>
+    <!-- bidang tengah foto -->
+    <rect x="660" y="152" width="160" height="160" rx="20" fill="#E8A33D" fill-opacity="0.34" stroke="#E8A33D" stroke-width="4"/>
+    <!-- produk di tengah (pouch putih yang sama) -->
+    <path d="M708 186 H772 L780 270 Q780 280 770 280 H710 Q700 280 700 270 Z" fill="#14155E" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+    <path class="w" d="M712 204 H768" stroke-width="7"/>
+    <!-- bekas posisi pojok bawah (redup putus-putus) -->
+    <path d="M614 308 H659 L664 368 Q664 374 658 374 H614 Q608 374 608 368 Z M616 320 H657" fill="none" stroke="#C9CBEF" stroke-width="5" stroke-dasharray="8 7" stroke-linejoin="round"/>
+    <!-- geser dari pojok ke tengah -->
+    <path class="r" d="M672 306 L688 290" stroke-width="7" marker-end="url(#geser)"/>
+  </svg>
+  <div class="spasi" style="flex:none; height:448px"></div>
+  <h1 class="pas">Barang <b>paling dicari</b><br> ditaruh di rak bawah?</h1>
+  <div class="garis"></div>
+  <p class="isi">Di toko, barang yang sejajar mata pembeli lebih banyak dilirik. Di foto produk, posisi itu kira-kira bagian tengah foto, bukan pojok bawah.</p>
+  <div class="spasi"></div>
+  <p class="tutup bilah">Produk di foto terakhirmu ada di bagian mana?</p>
+  <p class="src" data-sumber data-kecil>Sumber: Wikipedia, Visual merchandising</p>
+</section>
+
+<!-- ============ GAMBAR 3: KESALAHAN (adegan satu lengan kanan atas, judul, isi, panel emas) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <svg class="abs" style="left:440px; top:72px" width="568" height="400" viewBox="0 0 568 400" aria-hidden="true">
+    <!-- ukuran satu lengan: dari mata ke HP -->
+    <path class="e" d="M90 30 V70 M410 30 V70 M90 50 H410" stroke-width="7"/>
+    <path d="M90 50 L114 38 V62 Z M410 50 L386 38 V62 Z" fill="#E8A33D"/>
+    <!-- kepala dan badan -->
+    <circle cx="70" cy="200" r="46" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="8"/>
+    <circle cx="94" cy="194" r="7" fill="#FFFFFF"/>
+    <path d="M8 392 V312 Q8 262 70 262 Q118 262 128 300 V392 Z" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+    <!-- lengan lurus (v2: turun, tangan memegang kaki HP, tidak menutup tulisan) -->
+    <path class="w" d="M110 340 L412 340" stroke-width="22"/>
+    <!-- HP -->
+    <rect x="410" y="96" width="146" height="270" rx="24" fill="#14155E" stroke="#FFFFFF" stroke-width="8"/>
+    <path class="r" d="M468 116 H498" stroke-width="6"/>
+    <rect x="428" y="138" width="110" height="86" rx="10" fill="#2B2C8C"/>
+    <path class="w" d="M446 206 L470 178 L490 196 L504 182 L522 206" stroke-width="6"/>
+    <!-- tulisan besar tebal, kebaca tanpa zoom -->
+    <path class="w" d="M434 254 H530" stroke-width="18"/>
+    <path class="w" d="M434 290 H500" stroke-width="18"/>
+    <!-- tangan -->
+    <rect x="392" y="318" width="44" height="64" rx="20" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="8"/>
+  </svg>
+  <div class="spasi" style="flex:none; height:428px"></div>
+  <h1 class="pas">Tulisan di gambar<br> harus <b>di-zoom dulu</b>?</h1>
+  <div class="garis"></div>
+  <p class="isi">Kalau pembeli harus memperbesar layar buat baca nama produk atau alamat, pesannya bisa kelewat.</p>
+  <div class="spasi"></div>
+  <div class="panel"><p class="tutup">Sebelum unggah, coba lihat gambarnya dari HP yang dipegang sejauh satu lengan.</p></div>
+</section>
+
+<!-- ============ GAMBAR 4: PERTANYAAN (judul atas, isi, kipas empat kartu sama, kalimat pilihan satu baris, panel emas) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas" style="text-wrap:wrap">Konten apa yang<br> <b>paling susah</b><br> kamu bikin?</h1>
+  <div class="garis"></div>
+  <p class="isi">Pilih satu yang paling sering bikin kamu nunda posting.</p>
+  <div class="spasi"></div>
+  <svg width="936" height="250" viewBox="0 0 936 250" aria-hidden="true" style="flex:none">
+    <g fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round">
+      <rect x="-72" y="-96" width="144" height="192" rx="20" transform="translate(206 140) rotate(-10)"/>
+      <rect x="-72" y="-96" width="144" height="192" rx="20" transform="translate(380 118) rotate(-3.5)"/>
+      <rect x="-72" y="-96" width="144" height="192" rx="20" transform="translate(556 118) rotate(3.5)"/>
+      <rect x="-72" y="-96" width="144" height="192" rx="20" transform="translate(730 140) rotate(10)"/>
+    </g>
+    <!-- video: tombol putar -->
+    <g transform="translate(206 140) rotate(-10)">
+      <circle r="42" fill="none" stroke="#FFFFFF" stroke-width="7"/>
+      <path d="M-12 -20 L22 0 L-12 20 Z" fill="#FFFFFF"/>
+    </g>
+    <!-- foto produk: kamera -->
+    <g transform="translate(380 118) rotate(-3.5)">
+      <path class="w" d="M-48 -22 H-26 L-16 -38 H16 L26 -22 H48 V36 H-48 Z" stroke-width="7"/>
+      <circle cy="7" r="18" fill="none" stroke="#FFFFFF" stroke-width="7"/>
+    </g>
+    <!-- caption: baris tulisan + pensil -->
+    <g transform="translate(556 118) rotate(3.5)">
+      <path class="w" d="M-46 -30 H30 M-46 -4 H30 M-46 22 H0" stroke-width="8"/>
+      <path class="w" d="M20 46 L48 18 L58 28 L30 56 L16 60 Z" stroke-width="6"/>
+    </g>
+    <!-- story: cincin bersegmen + avatar -->
+    <g transform="translate(730 140) rotate(10)">
+      <circle r="46" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-dasharray="54 18.3"/>
+      <circle cy="-10" r="13" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+      <path class="w" d="M-22 26 Q-22 8 0 8 Q22 8 22 26" stroke-width="6"/>
+    </g>
+  </svg>
+  <p class="pilihan" style="margin-top:28px">Video, foto produk, caption, atau story?</p>
+  <div class="panel" style="margin-top:40px"><p class="tutup">Tulis pilihanmu di komentar,<br> plus alasannya.</p></div>
+</section>
+
+</body>
+</html>

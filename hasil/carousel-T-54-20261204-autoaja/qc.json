@@ -1,0 +1,123 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 45,
+      "teks_render": "autoaja.agency\nCaption kamu satu\nparagraf rapat\ntanpa enter?\n\nCaption panjang masih enak dibaca kalau ada jeda baris. Satu blok rapat tanpa enter biasanya bikin orang males baca. Coba pisah tiap ide: produk, stok, lalu cara pesan.\n\nBuka caption terakhirmu, lalu tambah enter tiap ganti ide.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 40,
+      "teks_render": "autoaja.agency\nBingung\nbikin konten?\nPembeli udah\nkasih pertanyaannya.\n\nTiap ada chat atau komentar yang nanya, salin pertanyaannya ke satu catatan di HP. Lama-lama catatan itu jadi daftar bahan konten.\n\nHari ini, pertanyaan apa yang paling sering masuk ke chat tokomu?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 44,
+      "teks_render": "autoaja.agency\nKonten evergreen\nitu apa, sih?\n\nEvergreen artinya konten yang gak terikat waktu atau berita terbaru. Isinya masih nyambung walau dibaca lain waktu, misalnya cara merawat produk atau cara pesan.\n\nKonten apa di tokomu yang masih berguna sampai tahun depan?\n\nSumber: Wikipedia, Evergreen (media)",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Evergreen (media)",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 39,
+      "teks_render": "autoaja.agency\n“Followers banyak,\njualan pasti laris”\n\nGak pasti. Followers itu orang yang mengikuti akunmu, dan gak semuanya datang buat beli. Pembeli tetap perlu tahu barangnya apa dan cara pesannya gimana.\n\nPembeli pertamamu dulu datang dari mana, followers atau kenalan?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "ff81fb35f8dd31b872ffb54178ac455f052cf2ddcebe95da50dbcb1141a73748",
+    "hp-01.png": "508fbb9803f3c48073324715e5e42c847de50265d9c7f40dbd6ab7e9b256e6e1",
+    "hp-02.png": "6f386a74c46111f7c2976bb58380e384fb4cb90045d258990ab436575cb7a918",
+    "hp-03.png": "debe48eaff71844997a31b13e72a8e2773dd904b6a7192293ab12004a3df4de2",
+    "hp-04.png": "6e3605f3efff14495975668ae83ff07e11dcf2779849dbd5c172899834a207a5",
+    "kontak.png": "4988c3b07906209f9e6e32e9af829198f75b7a9dfa8c72b862d679fc8b7bac05",
+    "slide-01.png": "2ad34bf7348fc6ae585e7af2d302a2120d75c078c6756383b6dae11dc1b71e5d",
+    "slide-02.png": "2f548a0e75d86eead68b09ddcbbb5621ff4bc22407a6736bb71a1f3470109a41",
+    "slide-03.png": "85bc96bb65516a316a7351aaa0830b193c3413aa080cd22e3884c28d1ef06136",
+    "slide-04.png": "5773b37e421e45064f347f20356e8b4d91172afbcbd9f66d8e94c611cfa117bd",
+    "strip-01.png": "a6657287da2fdfc9701efb3d87bb110c1cb1e4578111be8d7db4fcb3dddc08fe",
+    "strip-02.png": "5d7f72d95cdc8ec64f92b56dce2f5527204380191b8d959b0f71480770f5e777",
+    "strip-03.png": "125721cad8667660a65ffbbd56fb46c003a5c5cbf9595c22631c78c3b5fd1b1e",
+    "strip-04.png": "ae6624e8295b107ee4c0a9f5937d18cfb1e5be896cd2f8ba2293e51898d5528d"
+  },
+  "total_temuan": 0
+}

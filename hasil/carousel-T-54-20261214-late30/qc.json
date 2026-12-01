@@ -1,0 +1,133 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 45,
+      "teks_render": "late30_studio\n\nTiap objek punya\nmaterial sendiri?\n\nDi Unity, static batching menggabungkan mesh (bentuk 3D) diam yang materialnya sama, jadi render-nya lebih jarang ganti setting.\n\nUnity sendiri nyaranin satu material dipakai bareng di sebanyak mungkin objek. Ada material kembar di scene-mu?\n\nSumber: Unity Manual, Static batching",
+      "sumber": [
+        {
+          "teks": "Sumber: Unity Manual, Static batching",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 44,
+      "teks_render": "late30_studio\n\nKamu diam,\nkok game-nya\ntetap jalan?\n\nGame loop itu detak jantung game. Tiap putaran, game baca input (tombol yang kamu tekan), update keadaan dunia, lalu gambar layar.\n\nCoba diam sebentar di game favoritmu. Apa yang masih bergerak?\n\nSumber: Game Programming Patterns, Game Loop",
+      "sumber": [
+        {
+          "teks": "Sumber: Game Programming Patterns, Game Loop",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 35,
+      "teks_render": "late30_studio\n\nBeton juga\nmemantulkan cahaya?\n\nMenurut PBR (physically based rendering), iya, sedikit. PBR menghitung cahaya dan permukaan dengan meniru optik dunia nyata.\n\nCoba lihat tembok di dekatmu. Kelihatan pantulan tipisnya?\n\nSumber: Wikipedia, Physically based rendering",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Physically based rendering",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 43,
+      "teks_render": "late30_studio\n\nBuild pertama\nmau di-upload,\nudah dicek?\n\nBuild itu versi game yang bisa dimainin tanpa buka engine. Sebelum di-upload, coba cek daftar ini:\n\nBisa jalan di laptop lain\n\nAda cara keluar dari game\n\nKontrol game udah ditulis jelas\n\nMana yang hampir kamu lupa?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "22e4e0a650a7a06d7190a82dae6eff751e1756b40e0339ecd025bb8312646967",
+    "hp-01.png": "c9f2b14f18770eac26832c79cfb987d28d23f6d740e0a44203354975ef5084ce",
+    "hp-02.png": "659f02c53f653516f4d091567c58486e2bc3f0f6db467d0afe50d9a80488bd6e",
+    "hp-03.png": "99cf1b57930ae0cc8938b5a5e6b5ef2a2c23254c37d0fcbe8dc1776d00508704",
+    "hp-04.png": "8e070f8f093117287b1abab93222ba648d5c589d00bd3bb465b02bdbee008e24",
+    "kontak.png": "65a41f11e5785d2d252c311377ba60fc22562ac933d4637adf04e9f23fc65f0c",
+    "slide-01.png": "b6e62d3800e3811a21ecd7830e1e404190caf0bfdab1691fe55b310a869cad6b",
+    "slide-02.png": "7a86b4718c51c537e7b7ad73da83d73e684cd94a14f5ebe0720c6da4f14afc1b",
+    "slide-03.png": "3eb096d2bcf0e729db70538b0dc0203c3dc444508d8d42ffb714c1267857511a",
+    "slide-04.png": "823a6a3179d56503358a9a53013d47f4bc302e3e72e6aa5b7bf054f75b97c5f4",
+    "strip-01.png": "0a3d44c4fdbe241c949a4ee30b2ee35afe333a10ddb79e8cc7f0acd467b12d5b",
+    "strip-02.png": "e5510769c5df673c162fe16ccd08fb48b85e2d44692dfbbce905bcd304637139",
+    "strip-03.png": "f55293e5a774dc25ab989f31cf7e067479ecd93bc88283d70f193e6c63ad9d9d",
+    "strip-04.png": "a6440eb0cb414c988b6f4eafa2370eed8e29a7736342641e1baf78ef895a329a"
+  },
+  "total_temuan": 0
+}

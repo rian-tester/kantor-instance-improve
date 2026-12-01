@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL T-54 autoaja 6/12/2026 (4 gambar MANDIRI, bukan carousel): "kartu kerja meja konten toko".
+Seri yang sama dengan T-52 dan T-54 3/12 (pelat logo asli, navy + garis emas 140x8, ikon garis putih). Hari ini temanya
+alat kecil di balik satu postingan toko: hashtag, cerita proses, kata ajakan, cek foto. Tiap ilustrasi menggambar isi
+gambar itu sendiri, tanpa teks di dalam ilustrasi. Emas hanya menandai inti: analogi papan, proses, tindakan menekan
+ajakan, empat hal yang dicek.
+Tiap gambar berdiri sendiri: pelat logo 320x96 radius 24 (horizontal-trans-crop-logo.png, 268 px) kiri atas,
+wordmark teks[0] span transparan di atas pelat, judul jangkar 96, isi redup #C9CBEF 48, penutup 48 tebal.
+Tanpa nomor slide, tanpa "geser", tanpa maskot, tanpa foto/fal/gambar AI, tanpa jaringan, tanpa logo pihak lain.
+Teks persis hasil/naskah-T-54-20261206-autoaja-final.json (SHA256 220edbb104901a02547c329c08cad75f50af89e94f760c68a9468fcd0499040c,
+lolos Satpam putaran 2), tidak diubah.
+Palet PERKIRAAN sistem: navy #14155E, navy2 #2B2C8C, emas #E8A33D (aksen tunggal), putih, redup #C9CBEF.
+Font Liberation Sans lokal. Tingkat ukuran: 96 (judul) / 48 (isi, penutup, butir) / 36 (wordmark transparan) / 28 (label sumber data-kecil).
+Peta (tipe | jangkar | motif):
+1 analogi   | "Hashtag buat apa? Anggap papan petunjuk jalan" 96 atas, "papan petunjuk jalan" emas | pita adegan jalan: tiang papan petunjuk,
+              papan emas bertanda # menunjuk lewat jejak titik ke tiga postingan kue yang sama (topik sama); isi; penutup berbilah; sumber di kaki
+2 tips      | "Cuma posting barang jadi? Coba tunjukin proses bikinnya" 96 empat baris di tengah, "proses bikinnya" emas | pita film kanan atas
+              sejajar pelat (584x232) dengan tiga bingkai proses: adonan digilas, kain dijahit, paket diikat; judul rendah; isi; penutup berbilah
+3 definisi  | "Kalimat ajakan biasanya pakai kata apa?" 96 kolom kiri 600, "kata apa?" emas | ilustrasi kolom kanan sejajar judul:
+              jari menekan tombol emas, gelembung chat muncul (tindakan langsung); isi; kotak navy2; sumber di kaki
+4 checklist | "Foto udah siap posting? Cek empat hal dulu" 96 atas, "empat hal" emas | grid 2x2 tanpa kartu: tiap butir punya ikon
+              pemeriksaan sendiri (lensa tajam, alas bersih, garis datar, sudut bingkai utuh) + lencana centang emas; panel emas
+Pembagian motif (maks 2 gambar): penutup berbilah = 1 dan 2; panel emas = 4; kotak navy2 = 3; papan petunjuk = 1; pita film = 2;
+jari + tombol = 3; ikon cek 2x2 = 4; toples/kue = 1 dan 4.
+Putaran: p1 (6 temuan mesin: G1/G3 sumber keluar kanvas, G1/G2 penutup lewat area aman), p2-p4 di scratchpad, final p5 nol temuan.
+Garis emas 140x8 = elemen tetap. Gerak: tidak ada; hasil diam, tidak mengaku lolos aspek gerak.
+-->
+<style>
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; }
+.pelat { position:absolute; left:72px; top:72px; width:320px; height:96px; border-radius:24px; background:#FFFFFF; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.pelat img { width:268px; height:auto; display:block; clip-path:inset(0 0 1px 0); }
+.sr { position:absolute; left:96px; top:102px; font-size:36px; line-height:36px; font-weight:700; opacity:0; white-space:nowrap; }
+h1 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; text-wrap:balance; flex:none; }
+h1 b { color:var(--emas); }
+.atas { margin-top:136px; }
+.garis { width:140px; height:8px; background:var(--emas); margin:32px 0; flex:none; }
+.isi { font-size:48px; line-height:1.3; margin:0; color:var(--redup); text-wrap:pretty; flex:none; }
+.isi strong { color:var(--putih); }
+.tutup { font-size:48px; line-height:1.2; margin:0; font-weight:700; text-wrap:balance; flex:none; }
+.bilah { border-left:8px solid var(--emas); padding-left:32px; color:var(--putih); }
+.panel { background:var(--emas); border-radius:24px; padding:36px 40px; display:flex; align-items:center; justify-content:space-between; gap:32px; flex:none; }
+.panel p { color:var(--navy); flex:1 1 auto; min-width:0; }
+.kotak { background:var(--navy2); border-radius:24px; padding:36px 40px; flex:none; }
+.spasi { flex:1; }
+.abs { position:absolute; display:block; }
+.src { font-size:28px; line-height:36px; margin:20px 0 0; padding:0; color:var(--redup); white-space:nowrap; flex:none; }
+.cek { display:grid; grid-template-columns:1fr 1fr; column-gap:48px; row-gap:28px; flex:none; }
+.butir { display:flex; flex-direction:column; gap:12px; }
+.butir .ikon { display:flex; align-items:flex-end; gap:0; }
+.butir p { margin:0; font-size:48px; line-height:1.15; font-weight:700; color:var(--putih); text-wrap:balance; }
+svg { display:block; }
+.w { fill:none; stroke:#FFFFFF; stroke-linecap:round; stroke-linejoin:round; }
+.e { fill:none; stroke:#E8A33D; stroke-linecap:round; stroke-linejoin:round; }
+.r { fill:none; stroke:#C9CBEF; stroke-linecap:round; stroke-linejoin:round; }
+</style>
+</head>
+<body>
+
+<!-- ============ GAMBAR 1: ANALOGI (judul atas, pita adegan papan petunjuk -> postingan kue, isi, panel emas, sumber) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas" style="text-wrap:wrap">Hashtag buat apa?<br>Anggap <b>papan petunjuk jalan</b></h1>
+  <div class="garis" style="margin:28px 0"></div>
+  <div class="spasi"></div>
+  <svg width="796" height="170" viewBox="0 26 936 200" aria-hidden="true" style="flex:none">
+    <!-- tiang papan petunjuk -->
+    <path class="w" d="M96 34 V222" stroke-width="12"/>
+    <!-- papan emas bertanda #, menunjuk ke kanan -->
+    <path d="M24 44 H196 L236 82 L196 120 H24 Z" fill="#E8A33D"/>
+    <path d="M86 60 L76 106 M122 60 L112 106 M66 74 H134 M62 94 H130" stroke="#14155E" stroke-width="8" stroke-linecap="round"/>
+    <!-- papan kedua kosong, menunjuk ke kiri (arah lain) -->
+    <path d="M168 136 H6 L-10 160 L6 184 H168 Z" fill="none" stroke="#C9CBEF" stroke-width="5" stroke-linejoin="round" transform="translate(16 0)"/>
+    <!-- jejak titik dari papan ke postingan -->
+    <path class="e" d="M256 82 H312" stroke-width="8" stroke-dasharray="2 18"/>
+    <!-- tiga postingan dengan kue yang sama: topiknya sama -->
+    <g>
+      <rect x="336" y="28" width="184" height="184" rx="24" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="6"/>
+      <path class="w" d="M372 152 H484 M372 152 V118 H484 V152 M384 118 V96 H472 V118" stroke-width="7"/>
+      <path class="e" d="M372 135 H484" stroke-width="7"/>
+      <rect x="548" y="28" width="184" height="184" rx="24" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="6"/>
+      <path class="w" d="M584 152 H696 M584 152 V118 H696 V152 M596 118 V96 H684 V118" stroke-width="7"/>
+      <path class="e" d="M584 135 H696" stroke-width="7"/>
+      <rect x="760" y="28" width="176" height="184" rx="24" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="6"/>
+      <path class="w" d="M792 152 H904 M792 152 V118 H904 V152 M804 118 V96 H892 V118" stroke-width="7"/>
+      <path class="e" d="M792 135 H904" stroke-width="7"/>
+    </g>
+    <!-- garis jalan -->
+    <path class="r" d="M6 222 H300" stroke-width="8"/>
+  </svg>
+  <div class="spasi"></div>
+  <p class="isi">Hashtag (kata berawalan tanda #) bantu orang nemu postingan yang topiknya sama. Kalau orang cari <strong>#kuebasah</strong> di Instagram, postingan yang pakai <strong>#kuebasah</strong> bisa ikut muncul.</p>
+  <p class="tutup bilah" style="margin-top:32px">Pilih papan yang beneran nunjuk ke jualanmu.</p>
+  <p class="src" data-sumber data-kecil>Sumber: Wikipedia, Hashtag</p>
+</section>
+
+<!-- ============ GAMBAR 2: TIPS (pita film tiga bingkai proses di atas, judul di bawahnya, isi, penutup berbilah) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <svg class="abs" style="left:424px; top:72px" width="584" height="232" viewBox="0 0 584 232" aria-hidden="true">
+    <!-- pita film -->
+    <rect x="0" y="0" width="584" height="232" rx="18" fill="#2B2C8C"/>
+    <g fill="#14155E">
+      <rect x="16" y="9" width="26" height="16" rx="5"/><rect x="64" y="9" width="26" height="16" rx="5"/><rect x="112" y="9" width="26" height="16" rx="5"/><rect x="160" y="9" width="26" height="16" rx="5"/><rect x="208" y="9" width="26" height="16" rx="5"/><rect x="256" y="9" width="26" height="16" rx="5"/><rect x="304" y="9" width="26" height="16" rx="5"/><rect x="352" y="9" width="26" height="16" rx="5"/><rect x="400" y="9" width="26" height="16" rx="5"/><rect x="448" y="9" width="26" height="16" rx="5"/><rect x="496" y="9" width="26" height="16" rx="5"/><rect x="544" y="9" width="26" height="16" rx="5"/>
+      <rect x="16" y="207" width="26" height="16" rx="5"/><rect x="64" y="207" width="26" height="16" rx="5"/><rect x="112" y="207" width="26" height="16" rx="5"/><rect x="160" y="207" width="26" height="16" rx="5"/><rect x="208" y="207" width="26" height="16" rx="5"/><rect x="256" y="207" width="26" height="16" rx="5"/><rect x="304" y="207" width="26" height="16" rx="5"/><rect x="352" y="207" width="26" height="16" rx="5"/><rect x="400" y="207" width="26" height="16" rx="5"/><rect x="448" y="207" width="26" height="16" rx="5"/><rect x="496" y="207" width="26" height="16" rx="5"/><rect x="544" y="207" width="26" height="16" rx="5"/>
+    </g>
+    <!-- tiga bingkai -->
+    <rect x="12" y="34" width="180" height="164" rx="10" fill="#14155E"/>
+    <rect x="202" y="34" width="180" height="164" rx="10" fill="#14155E"/>
+    <rect x="392" y="34" width="180" height="164" rx="10" fill="#14155E"/>
+    <!-- 1: adonan diuleni, penggilas di atas adonan, di talenan -->
+    <path class="r" d="M30 176 H174" stroke-width="5"/>
+    <path class="w" d="M36 172 C36 150 64 144 102 144 C140 144 168 150 168 172 Z" stroke-width="6"/>
+    <rect x="58" y="120" width="88" height="26" rx="13" fill="#14155E" stroke="#FFFFFF" stroke-width="6"/>
+    <path class="w" d="M38 133 H58 M146 133 H166" stroke-width="6"/>
+    <circle cx="58" cy="76" r="4" fill="#C9CBEF"/><circle cx="84" cy="66" r="4" fill="#C9CBEF"/><circle cx="128" cy="72" r="4" fill="#C9CBEF"/><circle cx="148" cy="88" r="4" fill="#C9CBEF"/>
+    <!-- 2: kain dengan jahitan, jarum dan benang -->
+    <rect x="222" y="112" width="140" height="64" rx="6" fill="none" stroke="#C9CBEF" stroke-width="5"/>
+    <path class="w" d="M236 144 H300" stroke-width="5" stroke-dasharray="10 8"/>
+    <path class="w" d="M300 144 C318 140 326 116 330 96" stroke-width="4"/>
+    <path class="w" d="M322 106 L352 58" stroke-width="7"/>
+    <circle cx="348" cy="64" r="3.5" fill="#14155E"/>
+    <!-- 3: paket dibungkus dan diikat -->
+    <path class="r" d="M410 176 H554" stroke-width="5"/>
+    <rect x="430" y="100" width="104" height="76" rx="6" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+    <path class="w" d="M482 100 V176 M430 136 H534" stroke-width="5"/>
+    <path class="w" d="M482 100 C462 74 446 86 460 100 M482 100 C502 74 518 86 504 100" stroke-width="5"/>
+  </svg>
+  <div class="spasi"></div>
+  <h1 style="text-wrap:wrap; margin-top:272px">Cuma posting<br>barang jadi?<br>Coba tunjukin<br><b>proses bikinnya</b></h1>
+  <div class="garis"></div>
+  <p class="isi">Misalnya adonan yang lagi kamu uleni, jahitan yang lagi dirapiin, atau paket yang lagi dibungkus. Pembeli jadi bisa lihat kerja di balik produkmu.</p>
+  <div class="spasi"></div>
+  <p class="tutup bilah">Besok, foto satu langkah kerja sebelum produknya jadi.</p>
+</section>
+
+<!-- ============ GAMBAR 3: DEFINISI (judul kolom kiri + ilustrasi jari menekan tombol di kanan, isi, kotak navy2, sumber) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <div style="display:flex; align-items:flex-end; justify-content:space-between; margin-top:136px; flex:none">
+    <h1 style="width:680px; text-wrap:wrap">Kalimat ajakan<br>biasanya pakai<br><b>kata apa?</b></h1>
+    <svg width="240" height="240" viewBox="0 0 300 300" aria-hidden="true" style="flex:none">
+      <!-- gelembung chat muncul: orang langsung bertindak -->
+      <path d="M150 6 H262 A26 26 0 0 1 288 32 V78 A26 26 0 0 1 262 104 H214 L188 128 L190 104 H150 A26 26 0 0 1 124 78 V32 A26 26 0 0 1 150 6 Z" fill="#FFFFFF"/>
+      <circle cx="170" cy="55" r="9" fill="#14155E"/><circle cx="206" cy="55" r="9" fill="#14155E"/><circle cx="242" cy="55" r="9" fill="#14155E"/>
+      <!-- tombol ajakan emas -->
+      <rect x="20" y="226" width="260" height="70" rx="35" fill="#E8A33D"/>
+      <!-- jari menekan -->
+      <path d="M62 236 V128 A20 20 0 0 1 102 128 V180 L102 172 A18 18 0 0 1 138 172 V186 A18 18 0 0 1 172 190 V246 Z" fill="#14155E" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+      <!-- garis tekan -->
+      <path class="w" d="M28 150 L44 164 M20 196 H40" stroke-width="7"/>
+    </svg>
+  </div>
+  <div class="garis"></div>
+  <div class="spasi"></div>
+  <p class="isi">Dalam pemasaran, kalimat ajakan disebut <strong>CTA (call to action)</strong>, tujuannya bikin orang langsung bertindak. Biasanya CTA pakai kata kerja perintah, misalnya <strong style="white-space:nowrap">“telepon sekarang”</strong>.</p>
+  <div class="spasi"></div>
+  <div class="kotak"><p class="tutup">Ajakan di postinganmu udah pakai kata kerja kayak “chat” atau “pesan”?</p></div>
+  <p class="src" data-sumber data-kecil>Sumber: Wikipedia, Call to action (marketing)</p>
+</section>
+
+<!-- ============ GAMBAR 4: CHECKLIST (judul atas, grid 2x2 ikon pemeriksaan + butir, panel emas) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas" style="text-wrap:wrap">Foto udah<br>siap posting?<br>Cek <b>empat hal</b> dulu</h1>
+  <div class="garis"></div>
+  <div class="spasi"></div>
+  <div class="cek">
+    <div class="butir">
+      <div class="ikon">
+        <svg width="96" height="96" viewBox="0 0 112 112" aria-hidden="true" style="flex:none">
+          <!-- lensa fokus: toples tajam di dalam lingkaran -->
+          <circle cx="56" cy="56" r="50" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="6"/>
+          <path class="w" d="M42 34 H70 M38 42 H74 V80 H38 Z" stroke-width="6"/>
+          <path class="w" d="M14 56 H22 M90 56 H98 M56 14 V22" stroke-width="5"/>
+        </svg>
+        <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true" style="flex:none; margin-left:-22px"><circle cx="22" cy="22" r="22" fill="#E8A33D"/><path d="M11 23 L19 31 L33 14" fill="none" stroke="#14155E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <p>Produk tajam, gak buram</p>
+    </div>
+    <div class="butir">
+      <div class="ikon">
+        <svg width="96" height="96" viewBox="0 0 112 112" aria-hidden="true" style="flex:none">
+          <!-- alas polos bersih: satu produk di latar kosong -->
+          <path d="M6 14 H106 V100 H6 Z" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+          <path class="r" d="M6 78 Q40 70 106 72" stroke-width="5"/>
+          <path class="w" d="M44 44 H68 M40 52 H72 V84 H40 Z" stroke-width="6"/>
+        </svg>
+        <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true" style="flex:none; margin-left:-22px"><circle cx="22" cy="22" r="22" fill="#E8A33D"/><path d="M11 23 L19 31 L33 14" fill="none" stroke="#14155E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <p>Latar bersih dari barang pribadi</p>
+    </div>
+    <div class="butir">
+      <div class="ikon">
+        <svg width="96" height="96" viewBox="0 0 112 112" aria-hidden="true" style="flex:none">
+          <!-- produk berdiri lurus di garis datar, garis tegak jadi acuan -->
+          <path class="r" d="M56 6 V24" stroke-width="5" stroke-dasharray="6 8"/>
+          <path class="w" d="M42 30 H70 M36 40 H76 V92 H36 Z" stroke-width="6"/>
+          <path class="w" d="M6 98 H106" stroke-width="7"/>
+        </svg>
+        <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true" style="flex:none; margin-left:-22px"><circle cx="22" cy="22" r="22" fill="#E8A33D"/><path d="M11 23 L19 31 L33 14" fill="none" stroke="#14155E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <p>Posisi produk gak miring</p>
+    </div>
+    <div class="butir">
+      <div class="ikon">
+        <svg width="96" height="96" viewBox="0 0 112 112" aria-hidden="true" style="flex:none">
+          <!-- sudut bingkai kamera: produk utuh di dalam -->
+          <path class="w" d="M6 30 V6 H30 M82 6 H106 V30 M106 82 V106 H82 M30 106 H6 V82" stroke-width="7"/>
+          <path class="w" d="M44 32 H68 M38 40 H74 V80 H38 Z" stroke-width="6"/>
+        </svg>
+        <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true" style="flex:none; margin-left:-22px"><circle cx="22" cy="22" r="22" fill="#E8A33D"/><path d="M11 23 L19 31 L33 14" fill="none" stroke="#14155E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <p>Gak ada bagian yang kepotong</p>
+    </div>
+  </div>
+  <div class="spasi"></div>
+  <div class="panel" style="padding:28px 40px"><p class="tutup">Dari empat ini, mana yang paling sering kelewat?</p></div>
+</section>
+
+</body>
+</html>

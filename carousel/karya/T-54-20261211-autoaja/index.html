@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL T-54 11/12/2026 autoaja (4 gambar MANDIRI, bukan carousel): "etalase profil toko dari mata pembeli".
+Seri sama dengan hari 1 (T-52 v3) dan T-54 lain: navy, judul putih tebal, garis emas 140x8, ikon garis putih, pelat logo asli
+320x96 (horizontal-trans-crop-logo.png) kiri atas + wordmark teks[0] sebagai span transparan di atas pelat.
+Hari ini tiap gambar menggambar satu bagian profil yang dilihat pembeli: papan nama = bio, petak feed dengan satu postingan
+tersemat, produk yang ditanya tapi absen dari feed, kartu kontak yang buntu. Emas hanya menandai inti (masalah/solusi).
+Tanpa nomor slide, tanpa "geser", tanpa maskot, tanpa foto/fal/gambar AI/jaringan, tanpa logo pihak lain (Instagram, WA cuma kata).
+Ilustrasi tanpa teks dan tanpa angka; gambar 2 hanya SATU petak bertanda pin, tidak ada jumlah.
+Teks persis hasil/naskah-T-54-20261211-autoaja-final.json (SHA256 e661e987b7d8e0e741a535a9f53068466c3d192df6bc08e1b2fa3f740ce2b286,
+lolos Satpam putaran 2).
+Palet PERKIRAAN sistem: navy #14155E, navy2 #2B2C8C, emas #E8A33D (aksen tunggal), putih, redup #C9CBEF (isi).
+Font Liberation Sans lokal (satu keluarga). Skala: 112 (judul 4) / 96 (judul 1-3) / 48 (isi, penutup) / 36 (wordmark transparan);
+28 hanya label sumber gambar 2 (data-sumber data-kecil).
+Peta (tipe | jangkar | motif):
+1 analogi    | "Bio Instagram itu / papan nama tokomu" 96, "papan nama" emas | judul atas; pita analogi: papan nama gantung = kartu profil (baris bio putih), tanda sama emas, panah lewat putus-putus di kaki; isi; penutup berbilah
+2 tips       | "Postingan pentingmu / udah tenggelam / di profil?" 96, "tenggelam" emas | judul atas; dua kolom: isi kiri | petak feed kanan, satu petak bertepi emas + pin emas di kiri atas, petak asal putus-putus di bawah dengan panah naik; panel emas penutup; label sumber
+3 pertanyaan | "Produk paling / sering ditanya, / jarang diposting?" 96, "jarang diposting?" emas | ilustrasi atas: toples produk dikelilingi tanda tanya -> petak feed berisi produk lain, satu petak kosong putus-putus emas; judul di bawahnya; isi; kotak navy2 penutup
+4 kesalahan  | "Nomor WA / di profil udah / gak aktif?" 112, "gak aktif?" emas | judul atas besar; isi; alur: pembeli -> kartu kontak (telepon dicoret emas, rantai putus emas, baris cara pesan kosong putus-putus emas) -> panah mentok ke dinding; penutup berbilah
+Pembagian motif (maks 2 gambar): bilah penutup = 1 dan 4; panel emas = 2; kotak navy2 = 3; petak feed = 2 dan 3; kartu profil/kontak = 1 dan 4;
+papan nama = 1; pin = 2; tanda tanya + toples = 3; pembeli + dinding = 4.
+Gerak: tidak ada. Hasil diam; tidak mengaku lolos aspek gerak.
+-->
+<style>
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; }
+.pelat { position:absolute; left:72px; top:72px; width:320px; height:96px; border-radius:24px; background:#FFFFFF; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.pelat img { width:268px; height:auto; display:block; clip-path:inset(0 0 1px 0); }
+.sr { position:absolute; left:96px; top:102px; font-size:36px; line-height:36px; font-weight:700; opacity:0; white-space:nowrap; }
+h1 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; text-wrap:wrap; flex:none; }
+h1.besar { font-size:112px; letter-spacing:-4px; }
+h1 b { color:var(--emas); }
+.garis { width:140px; height:8px; background:var(--emas); margin:36px 0; flex:none; }
+.isi { font-size:48px; line-height:1.3; margin:0; color:var(--redup); text-wrap:pretty; flex:none; }
+.tutup { font-size:48px; line-height:1.2; margin:0; font-weight:700; text-wrap:balance; flex:none; }
+.bilah { border-left:8px solid var(--emas); padding-left:32px; }
+.panel { background:var(--emas); border-radius:24px; padding:36px 40px; flex:none; }
+.panel p { color:var(--navy); }
+.kotak { background:var(--navy2); border-radius:24px; padding:36px 40px; flex:none; }
+.spasi { flex:1; }
+.src { font-size:28px; line-height:36px; margin:20px 0 0; padding:0; color:var(--redup); white-space:nowrap; flex:none; }
+svg { display:block; flex:none; }
+.w { fill:none; stroke:#FFFFFF; stroke-linecap:round; stroke-linejoin:round; }
+.e { fill:none; stroke:#E8A33D; stroke-linecap:round; stroke-linejoin:round; }
+.r { fill:none; stroke:#C9CBEF; stroke-linecap:round; stroke-linejoin:round; }
+</style>
+</head>
+<body>
+
+<!-- ============ GAMBAR 1: ANALOGI (judul atas, pita papan nama = kartu profil, isi, penutup berbilah) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 style="margin-top:136px">Bio Instagram itu<br> <b>papan nama</b> tokomu</h1>
+  <div class="garis"></div>
+  <svg width="936" height="270" viewBox="0 0 936 270" aria-hidden="true">
+    <defs>
+      <marker id="lewat" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="26" markerHeight="26" markerUnits="userSpaceOnUse" orient="auto">
+        <path d="M0 0 L10 5 L0 10 Z" fill="#C9CBEF"/>
+      </marker>
+    </defs>
+    <!-- PAPAN NAMA: penyangga dari dinding, dua rantai, papan -->
+    <path class="w" d="M24 6 V58 M24 18 H352" stroke-width="8"/>
+    <path class="w" d="M104 18 V62 M292 18 V62" stroke-width="5" stroke-dasharray="8 7"/>
+    <rect x="56" y="62" width="288" height="148" rx="18" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7"/>
+    <path class="w" d="M96 116 H304" stroke-width="16"/>
+    <path class="r" d="M128 160 H272" stroke-width="9"/>
+    <!-- tanda sama: inti analogi -->
+    <path class="e" d="M408 112 H488 M408 148 H488" stroke-width="12"/>
+    <!-- KARTU PROFIL: avatar, nama, baris bio -->
+    <rect x="548" y="28" width="380" height="182" rx="24" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7"/>
+    <circle cx="616" cy="90" r="36" fill="#14155E" stroke="#FFFFFF" stroke-width="6"/>
+    <path class="r" d="M676 78 H860" stroke-width="9"/>
+    <path class="r" d="M676 106 H800" stroke-width="7"/>
+    <path class="w" d="M584 152 H890 M584 182 H800" stroke-width="10"/>
+    <!-- orang lewat: baca sekilas -->
+    <path class="r" d="M24 250 H900" stroke-width="5" stroke-dasharray="4 16" marker-end="url(#lewat)"/>
+  </svg>
+  <p class="isi" style="margin-top:36px">Papan nama toko biasanya dibaca sekilas sambil lewat. Bio (teks pendek di profil) juga gitu, jadi harus kebaca dalam sekali lirik.</p>
+  <div class="spasi"></div>
+  <p class="tutup bilah">Coba minta teman melirik <span style="white-space:nowrap">bio-mu</span> sebentar. Dia langsung nangkep maksudnya?</p>
+</section>
+
+<!-- ============ GAMBAR 2: TIPS (judul atas, isi kiri | petak feed tersemat kanan, panel emas, sumber) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 style="margin-top:120px">Postingan pentingmu<br> udah <b>tenggelam</b><br> di profil?</h1>
+  <div class="garis"></div>
+  <div style="display:flex; gap:48px; align-items:flex-start; flex:none">
+    <p class="isi" style="flex:1">Di Instagram, kamu bisa menyematkan (pin) postingan pilihan di bagian atas profil. Coba pilih produk andalan atau testimoni pembeli.</p>
+    <svg width="372" height="440" viewBox="0 0 372 440" aria-hidden="true">
+      <defs>
+        <marker id="naik" viewBox="0 0 10 10" refX="4" refY="5" markerWidth="28" markerHeight="28" markerUnits="userSpaceOnUse" orient="auto">
+          <path d="M0 0 L10 5 L0 10 Z" fill="#E8A33D"/>
+        </marker>
+      </defs>
+      <!-- petak feed biasa: makin ke bawah makin redup (tenggelam) -->
+      <g fill="none" stroke="#C9CBEF" stroke-width="5">
+        <rect x="160" y="4" width="96" height="96" rx="12"/>
+        <rect x="268" y="4" width="96" height="96" rx="12"/>
+        <rect x="52" y="112" width="96" height="96" rx="12"/>
+        <rect x="160" y="112" width="96" height="96" rx="12"/>
+        <rect x="268" y="112" width="96" height="96" rx="12"/>
+        <g opacity="0.7">
+          <rect x="52" y="220" width="96" height="96" rx="12"/>
+          <rect x="160" y="220" width="96" height="96" rx="12"/>
+          <rect x="268" y="220" width="96" height="96" rx="12"/>
+        </g>
+        <g opacity="0.45">
+          <rect x="160" y="328" width="96" height="96" rx="12"/>
+          <rect x="268" y="328" width="96" height="96" rx="12"/>
+        </g>
+      </g>
+      <!-- asal postingan penting: tadinya di bawah -->
+      <rect x="52" y="328" width="96" height="96" rx="12" fill="none" stroke="#E8A33D" stroke-width="5" stroke-dasharray="10 10"/>
+      <path class="e" d="M48 376 H22 Q12 376 12 366 V62 Q12 52 22 52 H34" stroke-width="6" marker-end="url(#naik)"/>
+      <!-- postingan tersemat: satu petak di atas, bertepi emas -->
+      <rect x="52" y="4" width="96" height="96" rx="12" fill="#2B2C8C" stroke="#E8A33D" stroke-width="7"/>
+      <path d="M100 30 L107 45 L123 47 L111 58 L114 74 L100 66 L86 74 L89 58 L77 47 L93 45 Z" fill="#FFFFFF" transform="translate(-10 8)"/>
+      <!-- pin -->
+      <g transform="translate(136 36) rotate(35) scale(1.2)">
+        <path d="M0 10 V34" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+        <rect x="-9" y="-12" width="18" height="18" fill="#E8A33D" stroke="#14155E" stroke-width="3"/>
+        <rect x="-18" y="2" width="36" height="10" rx="5" fill="#E8A33D" stroke="#14155E" stroke-width="3"/>
+        <circle cx="0" cy="-18" r="14" fill="#E8A33D" stroke="#14155E" stroke-width="3"/>
+      </g>
+    </svg>
+  </div>
+  <div class="spasi"></div>
+  <div class="panel"><p class="tutup">Postingan mana yang paling pantas kamu sematkan duluan?</p></div>
+  <p class="src" data-sumber data-kecil>Sumber: Engadget, 7 Juni 2022</p>
+</section>
+
+<!-- ============ GAMBAR 3: PERTANYAAN (ilustrasi atas, judul, isi, kotak navy2) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <svg width="936" height="236" viewBox="0 0 936 236" aria-hidden="true" style="margin-top:132px">
+    <defs>
+      <g id="tanya"><path d="M-13 -16 A14 14 0 1 1 4 -2 Q0 2 0 10" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="24" r="3"/></g>
+      <marker id="ke" viewBox="0 0 10 10" refX="4" refY="5" markerWidth="28" markerHeight="28" markerUnits="userSpaceOnUse" orient="auto">
+        <path d="M0 0 L10 5 L0 10 Z" fill="#FFFFFF"/>
+      </marker>
+    </defs>
+    <!-- produk: toples di alas -->
+    <path class="r" d="M40 222 H300" stroke-width="5"/>
+    <rect x="124" y="90" width="92" height="22" rx="6" fill="#FFFFFF"/>
+    <rect x="112" y="112" width="116" height="110" rx="20" fill="#14155E" stroke="#FFFFFF" stroke-width="7"/>
+    <rect x="112" y="146" width="116" height="40" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="5"/>
+    <!-- ditanya terus -->
+    <g stroke="#FFFFFF" fill="#FFFFFF" stroke-width="7">
+      <use href="#tanya" transform="translate(70 70) rotate(-14)"/>
+      <use href="#tanya" transform="translate(170 34)"/>
+      <use href="#tanya" transform="translate(268 72) rotate(14)"/>
+      <use href="#tanya" transform="translate(52 160) rotate(-8) scale(0.8)"/>
+      <use href="#tanya" transform="translate(288 160) rotate(8) scale(0.8)"/>
+    </g>
+    <!-- ke feed -->
+    <path class="w" d="M342 128 H408" stroke-width="7" marker-end="url(#ke)"/>
+    <!-- feed: produk lain ada, toplesnya absen -->
+    <g fill="none" stroke="#C9CBEF" stroke-width="5">
+      <rect x="460" y="12" width="140" height="100" rx="14"/>
+      <rect x="618" y="12" width="140" height="100" rx="14"/>
+      <rect x="460" y="128" width="140" height="100" rx="14"/>
+      <rect x="776" y="128" width="140" height="100" rx="14"/>
+      <rect x="618" y="128" width="140" height="100" rx="14"/>
+      <!-- isi petak: produk lain -->
+      <path d="M512 42 L530 34 L548 42 L548 84 H512 Z"/>
+      <path d="M670 44 H706 L700 84 H676 Z M706 52 Q720 52 718 66 Q716 76 702 74"/>
+      <circle cx="530" cy="178" r="24"/>
+      <path d="M666 196 H710 L688 156 Z"/>
+      <path d="M822 160 H870 V200 H822 Z M834 160 V150 H858 V160"/>
+    </g>
+    <!-- petak kosong: produk yang ditanya belum pernah tampil -->
+    <rect x="776" y="12" width="140" height="100" rx="14" fill="none" stroke="#E8A33D" stroke-width="6" stroke-dasharray="12 10"/>
+  </svg>
+  <div class="spasi"></div>
+  <h1>Produk paling<br> sering ditanya,<br> <b>jarang diposting?</b></h1>
+  <div class="garis"></div>
+  <p class="isi">Kadang pembeli nanya terus soal satu produk, tapi produknya jarang muncul di postinganmu.</p>
+  <div class="kotak" style="margin-top:40px"><p class="tutup">Produk apa itu di tokomu? Tulis namanya di komentar.</p></div>
+</section>
+
+<!-- ============ GAMBAR 4: KESALAHAN (judul 112 atas, isi, alur kontak buntu, penutup berbilah) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="besar" style="margin-top:136px">Nomor WA<br> di profil udah<br> <b>gak aktif?</b></h1>
+  <div class="garis"></div>
+  <p class="isi">Pembeli yang udah niat pesan jadi mentok. Sama juga kalau link di bio rusak atau cara pesannya gak ditulis.</p>
+  <div class="spasi"></div>
+  <svg width="936" height="236" viewBox="0 0 936 236" aria-hidden="true">
+    <defs>
+      <marker id="maju" viewBox="0 0 10 10" refX="4" refY="5" markerWidth="28" markerHeight="28" markerUnits="userSpaceOnUse" orient="auto">
+        <path d="M0 0 L10 5 L0 10 Z" fill="#FFFFFF"/>
+      </marker>
+    </defs>
+    <!-- pembeli yang niat pesan -->
+    <circle cx="64" cy="80" r="32" fill="none" stroke="#FFFFFF" stroke-width="7"/>
+    <path class="w" d="M12 196 Q12 128 64 128 Q116 128 116 196" stroke-width="7"/>
+    <path class="w" d="M150 118 H214" stroke-width="7" marker-end="url(#maju)"/>
+    <!-- kartu kontak di profil -->
+    <rect x="252" y="8" width="440" height="220" rx="24" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7"/>
+    <!-- baris 1: telepon, dicoret -->
+    <path class="w" d="M8 2 L16 2 L20 12 L14 16 Q18 26 28 30 L32 24 L42 28 L42 36 Q42 42 36 42 Q4 40 2 8 Q2 2 8 2 Z" stroke-width="5" transform="translate(286 38)"/>
+    <path class="e" d="M280 90 L340 34" stroke-width="7"/>
+    <path class="r" d="M372 64 H640" stroke-width="10"/>
+    <!-- baris 2: tautan, putus -->
+    <g transform="translate(312 122) rotate(-45) scale(0.72)">
+      <rect x="-48" y="-11" width="40" height="22" rx="11" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+      <rect x="8" y="-11" width="40" height="22" rx="11" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+      <path class="e" d="M-4 -24 L-1 -14 M4 24 L1 14" stroke-width="5"/>
+    </g>
+    <path class="r" d="M372 122 H600" stroke-width="10"/>
+    <!-- baris 3: cara pesan, kosong -->
+    <path class="w" d="M290 166 H330 M290 182 H330 M290 198 H316" stroke-width="5"/>
+    <path class="e" d="M372 182 H640" stroke-width="8" stroke-dasharray="10 14"/>
+    <!-- buntu -->
+    <path class="w" d="M720 118 H836" stroke-width="7" stroke-dasharray="10 12" marker-end="url(#maju)"/>
+    <path class="w" d="M880 40 V196" stroke-width="14"/>
+    <path class="w" d="M860 96 L848 86 M860 140 L848 150" stroke-width="5"/>
+  </svg>
+  <p class="tutup bilah" style="margin-top:44px">Malam ini, coba ketuk sendiri link dan nomor di profilmu.</p>
+</section>
+
+</body>
+</html>

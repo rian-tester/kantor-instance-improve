@@ -1,0 +1,118 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 39,
+      "teks_render": "autoaja.agency\nFoto produk pakai cahaya jendela\n\nCoba taruh produk dekat jendela dan matikan lampu kuning di ruangan. Warna produk di foto jadi lebih mirip aslinya. Pakai alas polos dan satu produk per foto.\n\nBesok pagi, tes di jendela rumahmu.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 27,
+      "teks_render": "autoaja.agency\nJangan posting tanpa ajakan\n\nOrang udah suka fotonya, lalu bingung harus ngapain. Coba tambahkan satu ajakan: “chat buat pesan” atau “simpan dulu”.\n\nSatu postingan, satu ajakan.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 32,
+      "teks_render": "autoaja.agency\n“Konten harus selalu baru”\n\nGak harus baru terus. Pertanyaan pembeli yang sama bisa kamu jawab lagi dari sisi lain atau pakai contoh lain.\n\nKonten lama mana yang pengin kamu ceritain ulang?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 19,
+      "teks_render": "autoaja.agency\nKendala terbesar\nkelola sosmed toko?\nWaktu,\nide,\natau foto?\n\nKamu paling mentok di mana?\n\nCeritain di komentar ya.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "719ad74eba303c0fc5c6837e7a6761358794d879aeeb010f8a9168e3e39daa98",
+    "hp-01.png": "5d4dd2f3a3d2bb465c8e28c7c15d4362173b2f4b6b979c01a9d6958052f2e500",
+    "hp-02.png": "656546977273910464f4682d89bc726e83404b100b72ebfa6eeda85f2fde3eda",
+    "hp-03.png": "6dafe0de8b691b16947890d114ae077fe78f9264fc17868897c7c7e90d8a78d4",
+    "hp-04.png": "4b20bec43f95da72552afffeb0c2ec6fe7ea3f2c04869cb02a2040d90bcdc460",
+    "kontak.png": "d50e2293b0fe5c10aa252001ec47e1391ae1a2e6c41926712ffaad8c1b56b95b",
+    "slide-01.png": "2b2833dbd5e7fb3538d5c62fa66922fc9ba365e1dd4f76f62a8b454079d73264",
+    "slide-02.png": "eff63d91e1a09c0a8d898b2434abf0eabd444ea6d9379221b37c76f93d81fa15",
+    "slide-03.png": "b7caf292db50320f71c18d714d1cd251a8883eca6a96d629502b5b6a0d696b90",
+    "slide-04.png": "6b73fecb3167b46d5bbef30d088be7ddf454c85446dc2b4c3111808cfe65e007",
+    "strip-01.png": "9d1198fbadc1c8d54c974793459b9c97ce398a0323f2f385672a664254d5de69",
+    "strip-02.png": "d2a6a061d87b664ab891b7f2f41deff0c28b795deff1e609ffcf4ef00798d9cc",
+    "strip-03.png": "6aa41d79a8f512ff1a22de5d48175b1fb386d8b8ad6f99658496c64a90b12795",
+    "strip-04.png": "b94704fa73d9ee544d69a071454a69ea29847dea61cdd7b62c3430f9bd13ad1a"
+  },
+  "total_temuan": 0
+}

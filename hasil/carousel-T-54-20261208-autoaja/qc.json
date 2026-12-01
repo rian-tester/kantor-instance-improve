@@ -1,0 +1,123 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 44,
+      "teks_render": "autoaja.agency\nReach dan impresi,\nbedanya apa?\nReach (jangkauan) itu jumlah orang yang lihat postinganmu. Impresi itu berapa kali postinganmu tampil.\n\nKalau satu orang lihat tiga kali, hitungannya satu reach dan tiga impresi.\n\nKamu biasanya lebih sering ngecek reach atau impresi?\n\nSumber: Wikipedia, Reach (advertising)",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Reach (advertising)",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 34,
+      "teks_render": "autoaja.agency\nTiap posting,\nbingung nulis\ncaption dari nol?\n\nBikin satu pola tetap (template): pembuka soal produk, satu detail, lalu cara pesan. Tiap posting tinggal ganti isinya.\n\nSimpan polanya di catatan HP\nbiar gampang disalin.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 35,
+      "teks_render": "autoaja.agency\nAkunmu kayak toko\nyang bukanya\ngak tentu?\n\nToko yang bukanya tetap gampang diingat pelanggan. Jadwal posting juga gitu: pilih hari dan jam yang sanggup kamu jaga tiap minggu.\n\nJadwal tetapmu mau di hari apa?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 37,
+      "teks_render": "autoaja.agency\nSosmed tokomu\ndicek tiap\nakhir bulan?\nPostingan yang paling banyak disimpan\nPostingan yang bikin orang chat\nPostingan yang sepi respons\nSatu hal yang mau diubah bulan depan\n\nTulis hasilnya di satu halaman, lalu bandingkan bulan depan.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "292123c9fd1412024bb5c150370b5e79ca0a5548f8e13348c3d7a87e91ad6002",
+    "hp-01.png": "5ff695179b90d9bb2675b15274fbbd77881ecf93427bdebdba1f499ddf32bf09",
+    "hp-02.png": "433e718b15dcb9e35b4f0029d09e78de057e07dc4ba6c5930e9e8ca466ccca37",
+    "hp-03.png": "c0db88066778fbdc0db61cfdc495a501519fc42e4f5b7f726a30562662f1d73d",
+    "hp-04.png": "48259747447bec1cba4d140c9d1f33c5d02f6fb5247cadf5df101569dae351b3",
+    "kontak.png": "ec542bd3366ba8f5b8b5e81eb99b8ab90bca6ce1d025a374a3ae9ab19bd99fe6",
+    "slide-01.png": "f3dddd4eb01906dff5b19c3d4550531352767f017cdc4871a6f6de9ac368d247",
+    "slide-02.png": "0d5b923a184aedb5bafb889a5d6be439850c623fe7fe276a19b8178e5ec6b01f",
+    "slide-03.png": "844a35d7d6d547bf80fa278698344bac16dc4eff8c39af1eef5b85fbbc6d9837",
+    "slide-04.png": "c43435bf887e528d944cb601c68b7985b5df8b4f826b3bf03474fdbe5ee13845",
+    "strip-01.png": "692a04de0bdf3f8b7aa04f01ebe620aaa8d4ad335a0ce5b61f13dcd53e5fd0eb",
+    "strip-02.png": "8a90118de0d330463c7bffd408239f4af2495959a2761300389a5f16d1927bb9",
+    "strip-03.png": "9e8bfb69c976b5e27d319ef48f7eac772c2c93f6533b8d7d8ed144ea06fe139d",
+    "strip-04.png": "be8d091fe5d1f9e70e2af6688969114d4e449f48290514937bf33d8b49afeade"
+  },
+  "total_temuan": 0
+}

@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL T-54 autoaja 3/12/2026 (4 gambar MANDIRI, bukan carousel): "kartu kerja profil toko".
+Seri yang sama dengan T-52 (pelat logo asli, navy + garis emas 140x8, ikon garis putih), tapi hari ini temanya
+bagian-bagian akun Instagram toko: interaksi (engagement), bio, feed, komentar. Tiap ilustrasi menggambar
+bagian akun itu sendiri, tanpa teks di dalam ilustrasi. Emas hanya menandai inti: istilah yang didefinisikan,
+pertanyaan inti, kotak terdepan etalase, panah balas.
+Tiap gambar berdiri sendiri: pelat logo 320x96 radius 24 (horizontal-trans-crop-logo.png, 268 px) kiri atas,
+wordmark teks[0] span transparan di atas pelat, judul jangkar 96, isi redup #C9CBEF 48, penutup 48 tebal.
+Tanpa nomor slide, tanpa "geser", tanpa maskot, tanpa foto/fal/gambar AI, tanpa jaringan, tanpa logo pihak lain.
+Teks persis hasil/naskah-T-54-20261203-autoaja-final.json (SHA256 cc7772cbab4d9bdfcdf872aca16dcc0dc5c141c39f2bfaaf9bbd7660f724ce79,
+lolos Satpam putaran 2), tidak diubah.
+Palet PERKIRAAN sistem: navy #14155E, navy2 #2B2C8C, emas #E8A33D (aksen tunggal), putih, redup #C9CBEF.
+Font Liberation Sans lokal. Tingkat ukuran: 96 (judul) / 48 (isi, penutup, butir) / 36 (wordmark transparan) / 28 (label sumber data-kecil).
+Peta (tipe | jangkar | motif):
+1 definisi | "Engagement itu sebenarnya apa, sih?" 96, "Engagement" emas, judul atas | banding ikon: mata redup di lingkaran putus-putus (cuma lihat) | pemisah | tiga ubin interaksi (hati, komentar, bagikan) dirangkul kurung emas; penutup berbilah; label sumber di kaki
+2 checklist | "Orang buka profilmu, langsung tahu kamu jual apa?" 96, "jual apa?" emas | kartu bio navy2 berisi empat baris utuh, tiap baris ikon garis (tas, pin, ponsel, jam) + pertanyaan + kotak centang kosong emas; penutup berbilah
+3 analogi | "Kalau feed-mu etalase, pembeli lihat apa?" 96 rendah-kiri, "etalase" emas | adegan atas kanan: etalase toko berkanopi yang kacanya berisi grid 3x3 postingan, ubin kiri atas (paling depan) berbingkai emas, garis trotoar selebar kolom; penutup kotak navy2
+4 tips | "Komentar pembeli kemarin udah kamu balas?" 96, "kamu balas?" emas | ilustrasi pita atas kanan sejajar pelat: bulan sabit (malam), gelembung komentar pembeli redup -> panah balas emas -> gelembung balasan putih; panel ajakan emas
+Pembagian motif (maks 2 gambar): gelembung komentar = 1 (ikon) dan 4; penutup berbilah = 1 dan 2; panel emas = 4; kotak navy2 = 3; etalase/grid = 3; kartu bio = 2; mata = 1; bulan = 4.
+Garis emas 140x8 = elemen tetap. Gerak: tidak ada; hasil diam, tidak mengaku lolos aspek gerak.
+-->
+<style>
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; }
+.pelat { position:absolute; left:72px; top:72px; width:320px; height:96px; border-radius:24px; background:#FFFFFF; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.pelat img { width:268px; height:auto; display:block; clip-path:inset(0 0 1px 0); }
+.sr { position:absolute; left:96px; top:102px; font-size:36px; line-height:36px; font-weight:700; opacity:0; white-space:nowrap; }
+h1 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; text-wrap:balance; flex:none; }
+h1 b { color:var(--emas); }
+.atas { margin-top:136px; }
+.garis { width:140px; height:8px; background:var(--emas); margin:32px 0; flex:none; }
+.isi { font-size:48px; line-height:1.3; margin:0; color:var(--redup); text-wrap:pretty; flex:none; }
+.tutup { font-size:48px; line-height:1.2; margin:0; font-weight:700; text-wrap:balance; flex:none; }
+.bilah { border-left:8px solid var(--emas); padding-left:32px; color:var(--putih); }
+.panel { background:var(--emas); border-radius:24px; padding:36px 40px; display:flex; align-items:center; justify-content:space-between; gap:32px; flex:none; }
+.panel p { color:var(--navy); flex:1 1 auto; min-width:0; }
+.kotak { background:var(--navy2); border-radius:24px; padding:36px 40px; flex:none; }
+.spasi { flex:1; }
+.abs { position:absolute; display:block; }
+.src { font-size:28px; line-height:36px; margin:20px 0 0; padding:0; color:var(--redup); white-space:nowrap; flex:none; }
+.bio { background:var(--navy2); border-radius:32px; padding:16px 32px; flex:none; display:flex; flex-direction:column; gap:0; margin-top:32px; }
+.butir { display:flex; align-items:center; gap:28px; height:84px; padding:0 20px 0 8px; border-top:3px solid rgba(201,203,239,0.28); }
+.butir.awal { border-top:none; }
+.butir p { margin:0; font-size:48px; line-height:1; font-weight:700; color:var(--putih); flex:1; white-space:nowrap; }
+svg { display:block; }
+.w { fill:none; stroke:#FFFFFF; stroke-linecap:round; stroke-linejoin:round; }
+.e { fill:none; stroke:#E8A33D; stroke-linecap:round; stroke-linejoin:round; }
+.r { fill:none; stroke:#C9CBEF; stroke-linecap:round; stroke-linejoin:round; }
+</style>
+</head>
+<body>
+
+<!-- ============ GAMBAR 1: DEFINISI (judul atas, banding ikon: cuma lihat | interaksi, isi, penutup berbilah, sumber) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas"><b>Engagement</b> itu sebenarnya apa, sih?</h1>
+  <div class="garis"></div>
+  <div class="spasi"></div>
+  <svg width="936" height="200" viewBox="0 0 936 200" aria-hidden="true" style="flex:none">
+    <!-- cuma lihat: mata redup dalam lingkaran putus-putus -->
+    <circle cx="96" cy="92" r="84" fill="none" stroke="#C9CBEF" stroke-width="5" stroke-dasharray="12 12"/>
+    <path class="r" d="M40 92 Q96 40 152 92 Q96 144 40 92 Z" stroke-width="7"/>
+    <circle cx="96" cy="92" r="16" fill="#C9CBEF"/>
+    <!-- pemisah -->
+    <path class="r" d="M252 20 V164" stroke-width="5"/>
+    <!-- tiga ubin interaksi -->
+    <rect x="320" y="12" width="168" height="160" rx="28" fill="#2B2C8C"/>
+    <path d="M404 132 C366 106 350 86 350 66 C350 50 362 40 376 40 C388 40 398 46 404 56 C410 46 420 40 432 40 C446 40 458 50 458 66 C458 86 442 106 404 132 Z" fill="#FFFFFF"/>
+    <rect x="544" y="12" width="168" height="160" rx="28" fill="#2B2C8C"/>
+    <path class="w" d="M628 46 C666 46 692 66 692 90 C692 114 666 134 628 134 C618 134 608 132 600 130 L572 144 L578 118 C568 110 564 100 564 90 C564 66 590 46 628 46 Z" stroke-width="8"/>
+    <rect x="768" y="12" width="168" height="160" rx="28" fill="#2B2C8C"/>
+    <path class="w" d="M816 100 V136 H896 V100" stroke-width="8"/>
+    <path class="w" d="M856 116 V44 M828 72 L856 44 L884 72" stroke-width="8"/>
+    <!-- kurung emas merangkul tiga interaksi -->
+    <path class="e" d="M320 192 H936 M320 192 V178 M936 192 V178" stroke-width="7"/>
+  </svg>
+  <div class="spasi"></div>
+  <p class="isi">Engagement itu cara orang berinteraksi sama postinganmu setelah melihatnya, misalnya like, komentar, atau share. Jadi beda sama jumlah orang yang cuma lihat.</p>
+  <p class="tutup bilah" style="margin-top:32px">Cek postingan terakhirmu: ada komentar apa aja di situ?</p>
+  <p class="src" data-sumber data-kecil>Sumber: Wikipedia, Social media reach</p>
+</section>
+
+<!-- ============ GAMBAR 2: CHECKLIST (judul atas, isi, kartu bio berisi empat baris utuh, penutup berbilah) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas">Orang buka profilmu, langsung tahu kamu <b>jual apa?</b></h1>
+  <div class="garis"></div>
+  <p class="isi">Bio itu teks pendek di bawah nama akun. Coba cek, empat isi ini udah ada di bio kamu belum?</p>
+  <div class="spasi"></div>
+  <div class="bio">
+    <div class="butir awal">
+      <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true" style="flex:none"><path class="w" d="M14 22 H50 L54 58 H10 Z M22 22 V16 A10 10 0 0 1 42 16 V22" stroke-width="6"/></svg>
+      <p>Kamu jualan apa?</p>
+      <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true" style="flex:none"><rect x="4" y="4" width="40" height="40" rx="10" fill="none" stroke="#E8A33D" stroke-width="5"/></svg>
+    </div>
+    <div class="butir">
+      <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true" style="flex:none"><path class="w" d="M32 60 C16 42 10 32 10 24 A22 22 0 0 1 54 24 C54 32 48 42 32 60 Z" stroke-width="6"/><circle cx="32" cy="24" r="8" fill="none" stroke="#FFFFFF" stroke-width="6"/></svg>
+      <p>Tokomu ada di kota mana?</p>
+      <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true" style="flex:none"><rect x="4" y="4" width="40" height="40" rx="10" fill="none" stroke="#E8A33D" stroke-width="5"/></svg>
+    </div>
+    <div class="butir">
+      <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true" style="flex:none"><rect x="16" y="4" width="32" height="56" rx="7" fill="none" stroke="#FFFFFF" stroke-width="6"/><path class="w" d="M28 50 H36" stroke-width="6"/></svg>
+      <p>Cara pesannya gimana?</p>
+      <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true" style="flex:none"><rect x="4" y="4" width="40" height="40" rx="10" fill="none" stroke="#E8A33D" stroke-width="5"/></svg>
+    </div>
+    <div class="butir">
+      <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true" style="flex:none"><circle cx="32" cy="34" r="24" fill="none" stroke="#FFFFFF" stroke-width="6"/><path class="w" d="M32 34 V20 M32 34 L42 40 M24 6 H40" stroke-width="6"/></svg>
+      <p>Jam bukanya kapan?</p>
+      <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true" style="flex:none"><rect x="4" y="4" width="40" height="40" rx="10" fill="none" stroke="#E8A33D" stroke-width="5"/></svg>
+    </div>
+  </div>
+  <p class="tutup bilah" style="margin-top:40px">Mana yang belum ada di bio tokomu?</p>
+</section>
+
+<!-- ============ GAMBAR 3: ANALOGI (etalase berisi grid feed di atas, judul rendah-kiri, isi, kotak pertanyaan) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <svg class="abs" style="left:528px; top:72px" width="480" height="350" viewBox="0 0 576 420" aria-hidden="true">
+    <!-- kanopi bergelombang -->
+    <path d="M8 24 H568 V92 H8 Z" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round"/>
+    <path class="w" d="M8 92 Q43 128 78 92 Q113 128 148 92 Q183 128 218 92 Q253 128 288 92 Q323 128 358 92 Q393 128 428 92 Q463 128 498 92 Q533 128 568 92" stroke-width="7"/>
+    <path class="r" d="M78 24 V92 M148 24 V92 M218 24 V92 M288 24 V92 M358 24 V92 M428 24 V92 M498 24 V92" stroke-width="5"/>
+    <!-- bingkai kaca etalase -->
+    <rect x="40" y="132" width="496" height="276" rx="16" fill="none" stroke="#FFFFFF" stroke-width="8"/>
+    <!-- grid 3x3 postingan di balik kaca -->
+    <g fill="#2B2C8C">
+      <rect x="64" y="148" width="144" height="76" rx="10"/>
+      <rect x="216" y="148" width="144" height="76" rx="10"/>
+      <rect x="368" y="148" width="144" height="76" rx="10"/>
+      <rect x="64" y="232" width="144" height="76" rx="10"/>
+      <rect x="216" y="232" width="144" height="76" rx="10"/>
+      <rect x="368" y="232" width="144" height="76" rx="10"/>
+      <rect x="64" y="316" width="144" height="76" rx="10"/>
+      <rect x="216" y="316" width="144" height="76" rx="10"/>
+      <rect x="368" y="316" width="144" height="76" rx="10"/>
+    </g>
+    <!-- ubin terdepan: bingkai emas + toples -->
+    <rect x="64" y="148" width="144" height="76" rx="10" fill="none" stroke="#E8A33D" stroke-width="7"/>
+    <path class="w" d="M122 166 H150 M118 174 H154 V210 H118 Z" stroke-width="5"/>
+    <!-- isi ubin lain: bentuk barang sederhana -->
+    <path class="r" d="M270 176 H306 L310 210 H266 Z M278 176 V170 A10 10 0 0 1 298 170 V176" stroke-width="5"/>
+    <circle cx="440" cy="186" r="20" fill="none" stroke="#C9CBEF" stroke-width="5"/>
+    <path class="r" d="M116 254 L136 248 L156 254 V290 H116 Z" stroke-width="5"/>
+    <path class="r" d="M272 290 L288 262 L304 280 L314 268 L324 290 Z" stroke-width="5"/>
+    <path class="r" d="M424 252 H456 V290 H424 Z M424 266 H456" stroke-width="5"/>
+    <circle cx="136" cy="354" r="18" fill="none" stroke="#C9CBEF" stroke-width="5"/>
+    <path class="r" d="M268 336 H308 V374 H268 Z" stroke-width="5"/>
+    <path class="r" d="M420 374 L440 336 L460 374 Z" stroke-width="5"/>
+  </svg>
+  <!-- garis trotoar: etalase berdiri di jalan yang sama dengan pelat toko -->
+  <svg class="abs" style="left:72px; top:414px" width="936" height="12" viewBox="0 0 936 12" aria-hidden="true"><path class="r" d="M6 6 H930" stroke-width="8"/></svg>
+  <div class="spasi"></div>
+  <h1>Kalau feed-mu <b>etalase</b>, pembeli lihat apa?</h1>
+  <div class="garis"></div>
+  <p class="isi">Feed itu deretan postingan di profilmu. Orang yang mampir kayak lagi lihat etalase toko: barangnya apa, rapi atau berantakan.</p>
+  <div class="kotak" style="margin-top:36px"><p class="tutup">Coba buka profilmu sekarang. Postingan mana yang pengin kamu taruh paling depan?</p></div>
+</section>
+
+<!-- ============ GAMBAR 4: TIPS (pita ilustrasi atas kanan: bulan, komentar -> balas, judul, isi, panel emas) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <svg class="abs" style="left:456px; top:72px" width="552" height="232" viewBox="0 0 552 232" aria-hidden="true">
+    <!-- bulan sabit: malam -->
+    <path d="M524 8 A44 44 0 1 0 548 84 A36 36 0 1 1 524 8 Z" fill="#C9CBEF"/>
+    <!-- komentar pembeli -->
+    <path d="M32 40 H232 A24 24 0 0 1 256 64 V132 A24 24 0 0 1 232 156 H72 L36 184 L40 156 H32 A24 24 0 0 1 8 132 V64 A24 24 0 0 1 32 40 Z" fill="none" stroke="#C9CBEF" stroke-width="6" stroke-linejoin="round"/>
+    <path class="r" d="M44 84 H220 M44 116 H164" stroke-width="10"/>
+    <!-- panah balas -->
+    <path class="e" d="M140 194 Q200 228 284 196" stroke-width="12"/>
+    <path class="e" d="M262 176 L290 194 L268 220" stroke-width="12"/>
+    <!-- balasan -->
+    <path d="M316 120 H508 A24 24 0 0 1 532 144 V186 A24 24 0 0 1 508 210 H496 L500 230 L470 210 H340 A24 24 0 0 1 316 186 V144 A24 24 0 0 1 340 120 Z" fill="#FFFFFF"/>
+    <path d="M344 154 H500 M344 182 H440" stroke="#14155E" stroke-width="10" stroke-linecap="round"/>
+  </svg>
+  <h1 style="margin-top:300px">Komentar pembeli kemarin udah <b>kamu balas?</b></h1>
+  <div class="garis"></div>
+  <p class="isi">Komentar yang nanya stok atau cara pesan itu dari calon pembeli yang lagi nunggu jawaban. Coba balas sebelum hari berganti, misalnya tiap malam sebelum tutup toko.</p>
+  <div class="spasi"></div>
+  <div class="panel"><p class="tutup">Malam ini, komentar mana yang mau kamu balas duluan?</p></div>
+</section>
+
+</body>
+</html>

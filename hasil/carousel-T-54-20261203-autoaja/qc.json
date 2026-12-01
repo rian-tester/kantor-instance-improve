@@ -1,0 +1,123 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 42,
+      "teks_render": "autoaja.agency\nEngagement itu sebenarnya apa, sih?\n\nEngagement itu cara orang berinteraksi sama postinganmu setelah melihatnya, misalnya like, komentar, atau share. Jadi beda sama jumlah orang yang cuma lihat.\n\nCek postingan terakhirmu: ada komentar apa aja di situ?\n\nSumber: Wikipedia, Social media reach",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Social media reach",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 49,
+      "teks_render": "autoaja.agency\nOrang buka profilmu, langsung tahu kamu jual apa?\n\nBio itu teks pendek di bawah nama akun. Coba cek, empat isi ini udah ada di bio kamu belum?\n\nKamu jualan apa?\n\nTokomu ada di kota mana?\n\nCara pesannya gimana?\n\nJam bukanya kapan?\n\nMana yang belum ada di bio tokomu?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 38,
+      "teks_render": "autoaja.agency\nKalau feed-mu etalase, pembeli lihat apa?\n\nFeed itu deretan postingan di profilmu. Orang yang mampir kayak lagi lihat etalase toko: barangnya apa, rapi atau berantakan.\n\nCoba buka profilmu sekarang. Postingan mana yang pengin kamu taruh paling depan?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 42,
+      "teks_render": "autoaja.agency\nKomentar pembeli kemarin udah kamu balas?\n\nKomentar yang nanya stok atau cara pesan itu dari calon pembeli yang lagi nunggu jawaban. Coba balas sebelum hari berganti, misalnya tiap malam sebelum tutup toko.\n\nMalam ini, komentar mana yang mau kamu balas duluan?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "a286ec6d71367135a447bd869b3e1a79a6d1973510977ea96678734cd2bfadd3",
+    "hp-01.png": "60df1534f2ab063bb18b9d25a7fe5db9a29f122fe258c18289337d22e98afa69",
+    "hp-02.png": "a9fd23874ad6229d8d410ff22470be10a50cf3b9bdcb60da0748753ddc567b96",
+    "hp-03.png": "5b98a6a5c70f8de972f94cbde6b884fce40785a42deed25346668c0180201f6d",
+    "hp-04.png": "52e984dfa8b70bb051625f07a4eb3fd3b04e1feb1ea6d9aefc046382f703c033",
+    "kontak.png": "0484b6bbd283c1ea621c6023dcf650fd2435c278f2f3f553535824b33f35c3fa",
+    "slide-01.png": "d777d6cc24a247f4d340b198e8b7d5c9498640ea97b16cab7a572b661458e28e",
+    "slide-02.png": "f60978353a869e688b7d11dd4feff29bb07652f052b57118ac72de243ca72dd2",
+    "slide-03.png": "0eea4ad9b38e93c3c8d68704a5109dbf0cba3829bbd16a0eec47c5e301f2a661",
+    "slide-04.png": "22cb3ce3a78c9d2c755cb72891b1f303c073970296f3e93160bc6632a326df58",
+    "strip-01.png": "5776aef4bca08661c10371fffa26c534c40beaae1e21e8f26c7b9b8c0df357fb",
+    "strip-02.png": "a60142611ad6bc3939ec25551515a90c235d6c28133ba11b73467a499e613164",
+    "strip-03.png": "b68478a6b35016027557fab53f7307ab3a07dc7a745d031b5962045118293890",
+    "strip-04.png": "03eb1a3fd1e97289b08f8f9ea8d1956a2346eea2bb5b069107437933bc58693e"
+  },
+  "total_temuan": 0
+}
