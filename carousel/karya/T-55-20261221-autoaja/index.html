@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL T-55 21/12 autoaja (4 gambar MANDIRI, bukan carousel): "yang kecil di profil, kerjanya besar".
+Tiap gambar menggambar satu bagian kecil dari akun toko yang ternyata menentukan: satu baris link yang diketuk,
+lingkaran foto profil kecil di samping komentar, icip-icip di nampan (kuas cat di antara kue), satu pertanyaan sesudah pujian.
+Putaran kritik diri: 1 (hasil/carousel-T-55-20261221-autoaja-putaran1), 2 (-putaran2), final (hasil/carousel-T-55-20261221-autoaja).
+V2 (sesudah Kritikus putaran 1): G1 panel navy2 + bilah link DIGANTI papan penunjuk jalan garis putih (lima papan panah,
+teratas emas bercincin ketuk) di kanan judul, tiangnya turun sampai tanah di samping penutup; isi 790 px.
+G2 satu garis per baris, logo renik pudar 55%, lingkaran 80 px, jarak 40 px, garis kedua balasan sama panjang.
+G3 kuas miring 28 derajat, bulu bergerigi. G4 alur 1,1x. Render: hasil/carousel-T-55-20261221-autoaja-v2-putaran1/-putaran2, final -v2.
+Peta v2 gambar 1: definisi | jangkar sama | papan penunjuk jalan lima panah (bukan wireframe, tanpa bilah/pil/panel) | judul kiri + papan kanan, isi, penutup polos di kaki tiang, label sumber.
+Emas cuma menandai inti masalah di judul dan solusinya di ilustrasi.
+Seri sama dengan T-52/T-54/T-55: navy, judul putih tebal, garis emas 140x8, ikon garis putih, pelat logo asli
+(horizontal-trans-crop-logo.png) 320x96 radius 24 kiri atas + wordmark teks[0] span transparan.
+Tanpa nomor slide, tanpa "geser", tanpa maskot, tanpa gelembung chat, tanpa mockup DM/layar HP, tanpa kaca pembesar/zoom,
+tanpa logo Instagram/WhatsApp/TechCrunch (cukup kata), tanpa foto produk, tanpa coretan, tanpa foto/fal/jaringan.
+Teks persis hasil/naskah-T-55-20261221-autoaja-final.json
+(SHA256 3a8d5a7c58e5d904ea86215c4466a43a4ceee03de7cca4bff9b84f5218719a50, Satpam putaran 2 LOLOS DENGAN CATATAN, catatan A dan B sudah dipasang Sari).
+Font Liberation Sans lokal, satu keluarga. Skala 96 (judul) / 48 (isi, penutup) / 36 (wordmark transparan) / 28 (label sumber gambar 1).
+Peta (tipe | jangkar | motif | susunan):
+1 definisi | "Link di bio / itu buat apa?" 96, emas "Link di bio" | panel navy2 berisi lima baris link (ikon tautan keluar + bilah), baris pertama emas dengan titik ketuk bercincin | judul atas, isi, panel lebar, penutup polos tebal, label sumber
+2 kesalahan| "Logo tokomu / masih kebaca di / foto profil?" 96, emas "masih kebaca" | daftar komentar polos tanpa kotak: lingkaran foto profil kecil + bilah teks; balasan toko dengan logo penuh garis renik (masalah) lalu logo bentuk sederhana emas (solusi) | ilustrasi lebar di atas, judul, isi, penutup berbilah
+3 analogi  | "Pedagang kue / kasih icip-icip, / kamu kasih apa?" 96, emas "kamu kasih apa" | pita meja navy2 tembus tepi kiri-kanan, nampan dengan tiga potongan kue lapis bertusuk gigi + satu kuas cat berujung emas di antaranya (ilmu kecil toko bangunan ikut disajikan) | judul atas, pita meja di tengah, isi, panel emas
+4 tips     | "Pembeli muji / produkmu, terus / obrolannya berhenti?" 96, emas "obrolannya berhenti" | alur lurus di kaki gambar: hati garis putih, garis lurus, lingkaran emas bertanda tanya, titik-titik lanjut tembus tepi kanan | judul atas, isi, penutup berbilah, alur lebar di bawah
+Motif (maks 2 gambar): bidang navy2 = 1 (panel link) dan 3 (pita meja); bilah emas = 2 dan 4 (penutup); panel emas = 3; lingkaran foto profil = 2.
+Tanpa busur emas putus-putus, tanpa dua kolom benda+isi, tanpa kipas kartu, tas belanja, rak, kardus kiriman.
+Garis emas 140x8 = elemen tetap. Gerak: tidak ada; hasil diam, tidak mengaku lolos aspek gerak.
+-->
+<style>
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; }
+.pelat { position:absolute; left:72px; top:72px; width:320px; height:96px; border-radius:24px; background:#FFFFFF; display:flex; align-items:center; justify-content:center; overflow:hidden; z-index:2; }
+.pelat img { width:268px; height:auto; display:block; clip-path:inset(0 0 1px 0); }
+.sr { position:absolute; left:96px; top:102px; font-size:36px; line-height:36px; font-weight:700; opacity:0; white-space:nowrap; }
+h1 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; flex:none; }
+h1 b { color:var(--emas); }
+.atas { margin-top:128px; }
+.garis { width:140px; height:8px; background:var(--emas); margin:36px 0; flex:none; }
+.isi { font-size:48px; line-height:1.3; margin:0; color:var(--redup); text-wrap:pretty; flex:none; }
+.isi strong { color:var(--putih); }
+.tutup { font-size:48px; line-height:1.2; margin:0; font-weight:700; text-wrap:balance; flex:none; }
+.bilah { border-left:8px solid var(--emas); padding-left:32px; }
+.panel { background:var(--emas); border-radius:24px; padding:28px 40px; flex:none; }
+.panel p { color:var(--navy); }
+.spasi { flex:1; }
+.nw { white-space:nowrap; }
+.src { font-size:28px; line-height:36px; margin:20px 0 0; padding:0; color:var(--redup); white-space:nowrap; flex:none; }
+svg { display:block; }
+.w { fill:none; stroke:#FFFFFF; stroke-linecap:round; stroke-linejoin:round; }
+.e { fill:none; stroke:#E8A33D; stroke-linecap:round; stroke-linejoin:round; }
+.r { fill:none; stroke:#C9CBEF; stroke-linecap:round; stroke-linejoin:round; }
+
+/* gambar 1: papan penunjuk jalan di kanan judul, tiang turun sampai tanah */
+section.slide { position:relative; }
+.tiang { position:absolute; left:700px; top:176px; }
+
+/* gambar 3: pita meja tembus tepi */
+.meja { margin:16px -72px 0; height:250px; background:var(--navy2); flex:none; position:relative; }
+.meja svg { position:absolute; left:0; top:0; }
+</style>
+</head>
+<body>
+
+<!-- ============ GAMBAR 1: DEFINISI (judul atas, isi, panel lima link dengan baris pertama diketuk, penutup polos, label sumber) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas"><b>Link di bio</b><br>itu buat apa?</h1>
+  <div class="garis"></div>
+  <!-- papan penunjuk jalan: lima papan panah di satu tiang, papan teratas emas dengan cincin ketuk; tiang turun ke tanah di kanan -->
+  <svg class="tiang" width="308" height="1088" viewBox="0 0 308 1088" aria-hidden="true">
+    <!-- tiang + kepala tiang -->
+    <path class="w" d="M244 14 V1072" stroke-width="10"/>
+    <circle cx="244" cy="10" r="9" fill="#FFFFFF"/>
+    <!-- tanah -->
+    <path class="w" d="M184 1076 H304" stroke-width="8"/>
+    <path class="r" d="M206 1076 L196 1056 M226 1076 L222 1052 M266 1076 L272 1054 M284 1076 L294 1060" stroke-width="5"/>
+    <!-- papan 1 (emas, menunjuk kiri) -->
+    <path d="M40 30 H296 V82 H40 L12 56 Z" fill="#E8A33D" stroke="#E8A33D" stroke-width="6" stroke-linejoin="round"/>
+    <circle cx="88" cy="56" r="40" fill="none" stroke="#FFFFFF" stroke-width="4" opacity="0.5"/>
+    <circle cx="88" cy="56" r="24" fill="none" stroke="#14155E" stroke-width="5"/>
+    <circle cx="88" cy="56" r="10" fill="#14155E"/>
+    <!-- papan 2-5 (garis putih, arah bergantian, sedikit miring) -->
+    <g transform="rotate(-2 170 130)"><path class="w" d="M64 112 H276 L298 130 L276 148 H64 Z" stroke-width="6"/></g>
+    <g transform="rotate(1.5 160 186)"><path class="w" d="M60 168 H290 V204 H60 L40 186 Z" stroke-width="6"/></g>
+    <g transform="rotate(-1.5 175 242)"><path class="w" d="M84 224 H278 L300 242 L278 260 H84 Z" stroke-width="6"/></g>
+    <g transform="rotate(2 160 298)"><path class="w" d="M74 280 H288 V316 H74 L54 298 Z" stroke-width="6"/></g>
+  </svg>
+  <p class="isi" style="max-width:790px">Link di bio itu tautan di profil Instagram yang bisa diketuk pembeli, misalnya ke WhatsApp toko. Pas diumumkan <span class="nw">April 2023,</span> satu bio bisa diisi sampai <span class="nw">lima link.</span></p>
+  <div class="spasi" style="min-height:36px"></div>
+  <p class="tutup">Link di biomu ngarah ke mana?</p>
+  <p class="src" data-sumber data-kecil>Sumber: TechCrunch, 18 Apr 2023</p>
+</section>
+
+<!-- ============ GAMBAR 2: KESALAHAN (daftar komentar polos di atas, judul, isi, penutup berbilah) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <svg width="936" height="304" viewBox="0 0 936 304" aria-hidden="true" style="flex:none; margin-top:128px">
+    <!-- komentar pembeli: satu garis komentar saja -->
+    <circle cx="32" cy="32" r="30" fill="#2B2C8C" stroke="#C9CBEF" stroke-width="5"/>
+    <circle cx="32" cy="24" r="10" fill="#C9CBEF"/>
+    <path d="M14 50 Q32 32 50 50" fill="#C9CBEF"/>
+    <path class="r" d="M92 32 H640" stroke-width="12" opacity="0.7"/>
+    <!-- balasan toko: logo penuh tulisan renik, pudar (masalah) -->
+    <g transform="translate(92 104)" opacity="0.55">
+      <circle cx="40" cy="40" r="40" fill="#FFFFFF"/>
+      <g stroke="#14155E" stroke-width="2.2" stroke-linecap="round">
+        <path d="M24 14 H56 M16 19 H64 M12 24 H68 M8 29 H34 M38 29 H72 M6 34 H74 M6 39 H44 M48 39 H74 M6 44 H74 M7 49 H30 M34 49 H73 M9 54 H71 M12 59 H50 M54 59 H68 M16 64 H64 M22 69 H58"/>
+      </g>
+      <path class="w" d="M116 40 H560" stroke-width="12"/>
+    </g>
+    <!-- balasan toko: logo bentuk sederhana emas (solusi) -->
+    <g transform="translate(92 224)">
+      <circle cx="40" cy="40" r="40" fill="#E8A33D"/>
+      <path d="M40 14 L64 40 L40 66 L16 40 Z" fill="#14155E" stroke="#14155E" stroke-width="4" stroke-linejoin="round"/>
+      <path class="w" d="M116 40 H560" stroke-width="12"/>
+    </g>
+  </svg>
+  <h1 style="margin-top:28px">Logo tokomu<br><b>masih kebaca</b> di<br>foto profil?</h1>
+  <div class="garis" style="margin:28px 0"></div>
+  <p class="isi">Foto profil tampil kecil di samping komentar dan story. Kalau logonya penuh tulisan, nama toko jadi susah dibaca. Coba pakai inisial atau gambar sederhana.</p>
+  <div class="spasi" style="min-height:32px"></div>
+  <p class="tutup bilah">Udah lihat foto profil tokomu dari kolom komentar?</p>
+</section>
+
+<!-- ============ GAMBAR 3: ANALOGI (judul atas, pita meja tembus tepi dengan nampan icip-icip, isi, panel emas) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas">Pedagang kue<br>kasih icip-icip,<br><b>kamu kasih apa</b>?</h1>
+  <div class="garis" style="margin:28px 0 0"></div>
+  <div class="meja">
+    <svg width="1080" height="250" viewBox="0 0 1080 250" aria-hidden="true">
+     <g transform="translate(-108 8) scale(1.2)">
+      <!-- nampan -->
+      <path d="M200 150 H880 L840 178 H240 Z" fill="#14155E" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+      <!-- kue lapis 1 -->
+      <g>
+        <path class="w" d="M330 120 V30" stroke-width="6"/>
+        <rect x="290" y="88" width="80" height="60" rx="8" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7"/>
+        <path class="r" d="M294 108 H366 M294 128 H366" stroke-width="6"/>
+      </g>
+      <!-- kue lapis 2 -->
+      <g>
+        <path class="w" d="M480 120 V22" stroke-width="6"/>
+        <rect x="440" y="88" width="80" height="60" rx="8" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7"/>
+        <path class="r" d="M444 108 H516 M444 128 H516" stroke-width="6"/>
+      </g>
+      <!-- kuas cat berujung emas: ilmu kecil dari toko bangunan, ikut disajikan di nampan -->
+      <g transform="rotate(-28 630 92)">
+        <rect x="620" y="4" width="20" height="64" rx="10" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="6"/>
+        <rect x="606" y="66" width="48" height="24" rx="4" fill="#FFFFFF"/>
+        <path d="M608 90 H652 L658 120 L651 132 L644 122 L637 136 L630 124 L623 136 L616 122 L609 132 L602 120 Z" fill="#E8A33D" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M616 98 V116 M630 98 V120 M644 98 V116" stroke="#14155E" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+      </g>
+      <!-- kue lapis 3 -->
+      <g>
+        <path class="w" d="M780 120 V28" stroke-width="6"/>
+        <rect x="740" y="88" width="80" height="60" rx="8" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7"/>
+        <path class="r" d="M744 108 H816 M744 128 H816" stroke-width="6"/>
+      </g>
+     </g>
+    </svg>
+  </div>
+  <p class="isi" style="margin-top:32px">Postingan edukasi mirip icip-icip itu. Orang dapat ilmu kecil dulu, misalnya toko bangunan ngajarin cara milih cat tembok, sekalian kenal tokonya.</p>
+  <div class="spasi" style="min-height:28px"></div>
+  <div class="panel"><p class="tutup">Ilmu kecil apa dari usahamu yang bisa kamu bagi?</p></div>
+</section>
+
+<!-- ============ GAMBAR 4: TIPS (judul atas, isi, penutup berbilah, alur hati ke tanda tanya di kaki gambar) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas">Pembeli muji<br>produkmu, terus<br><b>obrolannya berhenti</b>?</h1>
+  <div class="garis"></div>
+  <p class="isi">Habis balas makasih di komentar, coba nanya balik satu hal ringan, misalnya buat dipakai sendiri atau kado. Dari jawabannya, kamu tahu kebutuhan pembeli.</p>
+  <p class="tutup bilah" style="margin-top:44px">Pujian berikutnya mau kamu balas pakai pertanyaan apa?</p>
+  <div class="spasi" style="min-height:40px"></div>
+  <svg width="1008" height="236" viewBox="0 0 1008 236" aria-hidden="true" style="flex:none; margin:0 -72px 0 0">
+   <g transform="translate(4 0) scale(1.32)">
+    <!-- hati: pujian -->
+    <path d="M80 160 C 20 118, 4 84, 4 58 C 4 30, 26 10, 52 10 C 66 10, 76 18, 80 28 C 84 18, 94 10, 108 10 C 134 10, 156 30, 156 58 C 156 84, 140 118, 80 160 Z" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round"/>
+    <!-- garis lurus ke pertanyaan -->
+    <path class="w" d="M186 86 H350" stroke-width="9"/>
+    <!-- pertanyaan balik (emas) -->
+    <circle cx="440" cy="86" r="80" fill="#E8A33D"/>
+    <path d="M412 66 Q412 38 440 38 Q468 38 468 64 Q468 82 450 92 Q440 98 440 112" fill="none" stroke="#14155E" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="440" cy="136" r="8" fill="#14155E"/>
+    <!-- obrolan lanjut: titik lurus sampai tepi -->
+    <path class="w" d="M550 86 H640" stroke-width="9"/>
+    <circle cx="686" cy="86" r="15" fill="#FFFFFF"/>
+    <circle cx="756" cy="86" r="15" fill="#FFFFFF" opacity="0.7"/>
+    <circle cx="826" cy="86" r="15" fill="#FFFFFF" opacity="0.45"/>
+   </g>
+  </svg>
+</section>
+
+</body>
+</html>

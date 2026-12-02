@@ -1,0 +1,134 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 38,
+      "teks_render": "autoaja.agency\nUrusan ribet,\npembelimu pilih\nchat atau telepon?\n\nBuat tanya stok, chat mungkin udah cukup.\n\nKalau barangnya rusak atau pesanannya\npakai ukuran khusus, pembelimu lebih\nsering ngetik panjang atau\n\nlangsung nelpon?\n\nUrusan apa yang bikin pembelimu langsung nelpon?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": [
+        {
+          "jenis": "luar_area_aman",
+          "teks": "Urusan apa yang bikin pembelimu langsung",
+          "nilai": "kiri 112 atas 1012 kanan -232 bawah 285 px"
+        },
+        {
+          "jenis": "kepotong",
+          "teks": "Urusan apa yang bikin pembelimu langsung",
+          "nilai": "keluar dari <section.slide>"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "kata": 40,
+      "teks_render": "autoaja.agency\nBarang kecil\nkatanya gak cocok\nbuat sosmed?\n\nPeniti atau kancing memang gak mencolok di layar, tapi kamu bisa ceritain masalah yang diberesin barang itu. Misalnya kancing seragam copot pas mau berangkat sekolah.\n\nBarang terkecil di tokomu beresin masalah apa?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 43,
+      "teks_render": "autoaja.agency\nBisa bikin\nstory khusus\npelanggan setia?\n\nClose Friends (teman dekat) itu daftar orang pilihanmu di Instagram. Story bisa kamu bagikan ke daftar itu aja, jadi pengikut lain gak ikut lihat.\n\nSiapa pelanggan pertama yang mau kamu masukin?\n\nSumber: Instagram, 30 Nov 2018",
+      "sumber": [
+        {
+          "teks": "Sumber: Instagram, 30 Nov 2018",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 38,
+      "teks_render": "autoaja.agency\nGanti nama akun,\npelanggan lama\nmasih bisa nemu?\n\nNama barunya gampang diketik orang yang cuma dengar sekali?\n\nPengikut udah dikabari sebelum namanya diganti?\n\nStiker paket bernama lama udah disiapin gantinya?\n\nNama baru apa yang lagi kamu timbang?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "4dd412f96b17dfd16a7672922bd9500e53d0d31345ec2f438913b3ee87bacb89",
+    "hp-01.png": "3e19e772847117cfaa7e340078ea84840e6894898e3a5fb7f97a38090e0b4544",
+    "hp-02.png": "8e95409616e28af2e50af66cf5b86603e7b1fa1b1a6e855148970b8f40ddd999",
+    "hp-03.png": "dd2e2d6104f92522360f7cb238c02d5ce0eab1544a4512dc15450e3ef8f090e4",
+    "hp-04.png": "698551264724f6e16b4faf8951369a7e6fdfe64e9737a61566ebf75a9846eb70",
+    "kontak.png": "129ca252d63c952a80dff2ee83d38d39cdfb823c732d52fe9a99fe45f0931986",
+    "slide-01.png": "e64619563efa8b3825f537afad67b4deb7179639d2cf7d90267fed7dafa0570e",
+    "slide-02.png": "966499d16cff94668232b602689124a99a06587fef7af773997bcb5f014444b3",
+    "slide-03.png": "8e56665b16edb959fb02b1a4be3670e41c10879c1b1f7838059e5beec1b83317",
+    "slide-04.png": "c61776000f96166ad2c9a1946824f6b37843787af20fca6f31d16e139fde419b",
+    "strip-01.png": "a9403c1ac9a41b2f9cdace482d1feca6246e058586c5bfca7bb7da9c6843e614",
+    "strip-02.png": "68ff8d3fcc8a9cce70a3d4199093c3bc7a93c0cc91d206db840af8b158a980af",
+    "strip-03.png": "ae671399c25b6fe652510e61b0cec604fa8541ffc8eeace40d93384fb49ea707",
+    "strip-04.png": "e3c884916089ae9b1d5906e919690dc5ad2a75c0a1803be8e3bf6474230bb6ad"
+  },
+  "total_temuan": 2
+}

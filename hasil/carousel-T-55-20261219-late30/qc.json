@@ -1,0 +1,128 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 43,
+      "teks_render": "late30_studio\n\nKarakter kamu\nlompat dan\nnunduk barengan?\n\nState machine itu kayak lampu lalu lintas: cuma satu keadaan (state) yang aktif, dan pindahnya ikut aturan.\n\nCoba tulis state karakter kamu,\nmisalnya diam, lari, lompat.\nDari lompat, boleh pindah ke mana?\n\nSumber: Wikipedia, Finite-state machine",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Finite-state machine",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 37,
+      "teks_render": "late30_studio\n\nBaru main, udah\ndisuruh hafal\nsemua tombol?\n\nPemain baru belum kenal game kamu. Kalau semua kontrol dijelasin sekaligus, yang nempel bisa cuma sedikit.\n\nCoba kenalin satu tombol dulu, terus kasih tempat latihan sebelum tombol berikutnya muncul.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 42,
+      "teks_render": "late30_studio\n\nLevel 2D\ndigambar utuh,\nkapan kelarnya?\n\nTilemap itu grid kotak-kotak, kayak buku petak, yang diisi tile: potongan gambar kecil, misalnya rumput atau dinding. Kumpulan tile-nya disebut tileset.\n\nCoba bikin satu tile rumput, lalu pasang berkali-kali.\n\nSumber: Godot Docs, TileMaps dan TileSets",
+      "sumber": [
+        {
+          "teks": "Sumber: Godot Docs, TileMaps dan TileSets",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 33,
+      "teks_render": "late30_studio\n\nNiatnya satu ronde\nlagi, kok udah\ntengah malam?\n\nJam di pojok layar terus jalan, tapi mulut masih bilang “bentar lagi”, apalagi pas hampir menang.\n\nBiasanya apa yang akhirnya bikin kamu berhenti main?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "f89d08e388d2be31cb3c9e61bf1092e6aab00afbb55820d14ab178d3c3a25e97",
+    "hp-01.png": "b956b190f561f293996a645e9742e400981090c7c2524ee8a6ee3c1844218b1f",
+    "hp-02.png": "f2f925b2c7ae501109158ac48852a1a66a607f84bd13f077fdc8af55521ab994",
+    "hp-03.png": "0a89f407b6cab12d4f33097f8d0daa8ae2040f088691a861baa673ee20001e08",
+    "hp-04.png": "79232c8288b9bef1930a9c3ee3af2130e6c9ed2f9421148158d93a91d62c111a",
+    "kontak.png": "ca166b75f6cc950ac2bac937070705215c55cd786d84185c04ae912a8b323ebc",
+    "slide-01.png": "6dc3c9a44db82bf9e0d3e9c709a53e76d93d1c0bfaa1bc1efe38c75dcbad1132",
+    "slide-02.png": "3351838d27d0051993c01537c3efa13ab8b28c3c34c72f07ef2525e7997d86b4",
+    "slide-03.png": "9ca4e313de2706cf8fadc6005e2593ec72f4f71a47f376af69e6910d3781fe85",
+    "slide-04.png": "afe010afd0dea72150108d16c588522e320cbb11487f6c0f48b4092b9e7ad2b0",
+    "strip-01.png": "95cbc0ed4f315205804de53fa4c0d4e1d74cfc33fd4c8c9b554e6e361311ea2c",
+    "strip-02.png": "ca2796836b3d1a884fd8e17df359a463e7273e43b0cc67227d1f1ba8fd296130",
+    "strip-03.png": "c349aa05a1319dd0fb8c42ca8c133f2666a877cfa9d6dde103645058e0ec55b2",
+    "strip-04.png": "dd4dad8e58d7acd7ecf18b376a1fd0641760f98d93cbeddb00222f49e33ef8e1"
+  },
+  "total_temuan": 0
+}

@@ -1,0 +1,123 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 36,
+      "teks_render": "autoaja.agency\nPostinganmu dilihat,\nsiapa yang\njelasin barangnya?\n\nDi toko, penjaga toko yang jelasin bahan dan ukurannya. Di Instagram, yang jelasin itu caption.\n\nKalau kamu pembeli yang gak sempat nanya, apa yang belum dijelasin caption barang andalanmu?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 41,
+      "teks_render": "autoaja.agency\nNama akunmu\nbeda di Instagram\ndan TikTok?\n\nPembeli yang kenal tokomu di Instagram bisa bingung waktu nyari di TikTok. Kalau namanya belum dipakai orang, pakai nama yang sama di semua platform.\n\nCoba ketik nama tokomu di kolom cari tiap aplikasi.",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 41,
+      "teks_render": "autoaja.agency\nPembeli bikin\nkonten soal\ntokomu,\nnamanya apa?\n\nNamanya UGC (user-generated content): konten buatan pengguna biasa, misalnya pembeli, bukan buatan tokonya. Bentuknya bisa video, tulisan, atau testimoni.\n\nPernah ada pembeli yang bikin konten soal tokomu? Isinya apa?\n\nSumber: Wikipedia, User-generated content",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, User-generated content",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 36,
+      "teks_render": "autoaja.agency\nAplikasi\nfavoritmu juga\nyang paling banyak\nbawa pembeli?\n\nInstagram, TikTok, atau Facebook, mana yang paling banyak bawa pembeli ke tokomu?\n\nSekarang bandingin sama aplikasi favoritmu, yang paling sering kamu buka tiap hari. Sama atau beda?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "8a37a796499808aa60fad9bf8289c6aae5b0992ababdb3699cfea1be188ab27a",
+    "hp-01.png": "413f05f8f6e1073607c7df3183dd4c577956af61cd7a2e7abcafd963b7e0ea7f",
+    "hp-02.png": "a9372d061f211323d12f2321724cb6a6b75d48d365f70fb9c4ce84ff6c0e0a68",
+    "hp-03.png": "73ede19356ec1c2911f13d3d4e3f9a6a3f775effc1479e9ba23c2721e175dccb",
+    "hp-04.png": "7d75068f0346ac859bcaf79c977a74c8738264f83d3783771e999a5b59e8005d",
+    "kontak.png": "cd9895a55c9857ea56bdc556fd8bd6524fba022825c898a773a12b887cde4f1a",
+    "slide-01.png": "a6890891a1a6dd55b5909c201110384bacc93a53a28a11c8ce3388f3e6638537",
+    "slide-02.png": "9c650251a9eae95e95efd219062618f9140c17cd72057d4bfd17d96cc3c3f4ec",
+    "slide-03.png": "4a481a8db19a7c906ee910c12be6d344f91fe19768614e2f67e4629ebc4b8c5c",
+    "slide-04.png": "af3301700cc30cef4786af7f89f2c2a9227a32f2e5e98f0a56d9b87e74191aba",
+    "strip-01.png": "b86991216341c557910d95b326339aed2bc5ce857a1057a25b98cb9540b80243",
+    "strip-02.png": "fb09d5eed91a4f835ac2320c7ba15df3154f23a9fec422a0b31f5acdabe691d7",
+    "strip-03.png": "137467bcaa8c879c50c3754f3cf55e08c61977f8bfc3b57a61ef338334f7612f",
+    "strip-04.png": "4c7d387b47f4a3dd3b6879b328fdffdf7f7aee7fc6dc9acfb5af424373fc4bfd"
+  },
+  "total_temuan": 0
+}

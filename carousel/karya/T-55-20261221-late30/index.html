@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><title>late30_studio T-55 21/12/2026: 4 gambar mandiri</title>
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL (sistem: brand/sistem-desain-late30.md, "Graph"; kerangka CSS/token/lockup dari seri T-52 v2, T-54, T-55 20/12).
+BUKAN carousel: tiap section.slide = satu postingan mandiri di jam berbeda (hari 21 eksperimen). Tanpa nomor slide, tanpa
+ajakan geser. Pemersatu hari ini: "rahasia kecil di balik yang kamu lihat di game". Langit yang ternyata kubus dilipat,
+warna yang ternyata dijatah, peluru yang ternyata piring dicuci, dan toko yang ternyata nunggu musuh. Tiap ilustrasi
+membuka "mesin" di balik layar dalam bentuk skema sederhana, digambar sendiri (SVG), tanpa teks, tanpa logo pihak lain
+(Unity, NES cukup kata). Tiap gambar membawa wordmark tertulis (teks[0]) DAN lockup asli hasil/logo-late30-svg-v4 (<img>,
+maks 320 px). Di alas pink/kuning lockup gelap duduk di pelat gelap supaya kubus kuning dan huruf krem tetap kontras.
+
+Skala huruf: 96 (judul) / 40 (penutup) / 32 (isi) / 28 (label mono: wordmark, sumber).
+Font: Liberation Sans + DejaVu Sans Mono lokal (local()), tanpa URL luar.
+Aksen: pink utama (kata kunci judul G1-G2, titik "kamu" G1); kuning satu penekanan per gambar (G1 matahari, G2 angka 25/50,
+G3 kubus logo saja, G4 alas). Di kuning, kata kunci judul merah tua #C41835 (huruf besar, 3,9:1).
+
+Peran per gambar (tipe | jangkar | motif | alas | lockup):
+1 definisi | "Langit di game itu / ternyata kubus?" ("kubus?" pink) | JARING KUBUS (salib 6 sisi) terbentang datar: sisi atas
+             langit berbintang, empat sisi samping langit + siluet gunung/gedung jauh di kaki sisi (tekstur skybox),
+             sisi bawah lantai berkisi; garis lipat putus-putus. Panah dari jaring ke kubus kawat kecil yang sudah
+             terlipat, depan terbuka, sprite piksel pink 5x7 petak "kamu" (v2, ganti titik) berdiri di lantai di dalamnya. Bukan lanskap bukit, bukan objek
+             jauh/dekat | gelap + titik | lockup gelap 240 kanan atas
+2 tips     | "Warna game / kamu rame, tapi / gak nyatu?" ("gak nyatu?" pink) | skala warna tiga tingkat: delapan petak besar
+             (palet terbatas, pahlawan) di bawah judul; lalu kalimat NES dipecah dua di koma (kata tidak berubah):
+             "...25 warna di satu layar," menempel di atas bilah layar berbingkai berisi 25 petak (1 latar + 8 grup 3),
+             "padahal pilihannya lebih dari 50." menempel di atas bilah palet penuh 54 petak kecil (2 baris). Tiap warna bilah 25
+             diambil dari 54 petak; petak gelap berkontur 2 px #3A3E50 (v2). Angka
+             25/50 tebal kuning di kalimatnya, tidak ada angka lepas | gelap polos tanpa titik | lockup gelap 240
+             kanan bawah, sumber kiri bawah
+3 analogi  | "Tiap peluru / ditembak, game / bikin objek baru?" ("objek baru?" krem) | KERANGKA BINGKAI (v2): sabuk
+             berjalan jadi bingkai besar x 72-1008, y 530-1120; isi dan penutup duduk DI DALAM lintasan (x 168, lebar 752).
+             Tumpukan piring (pool) tepat di sisi kiri lintasan: lintasan masuk dari bawah (kepala panah naik) dan keluar dari
+             atas; peluru piksel kuning keluar dari pool, piring kotor (noda organik cokelat/merah tua) di lajur atas,
+             piring + dua gelembung di sisi kanan (dicuci), piring bersih kembali di lajur bawah | bidang pink penuh, teks
+             gelap | pelat gelap + lockup 240 kanan atas, sumber kiri bawah di bawah bingkai
+4 kesalahan| "Toko udah jadi, / musuhnya belum / bisa dilawan?" ("bisa dilawan?" #C41835) | KERANGKA ILUSTRASI DULUAN (v2):
+             jalur urutan kerja di atas (y 130-510), garis tanah selebar kanvas x 0-1080; judul turun ke y 540, isi,
+             penutup, pelat lockup kiri bawah. Slot depan kosong (kontur putus-putus), toko beratap belang dan
+             landasan+palu padat dengan centang di bawah tanah, slime pipih 140x60 alas bergelombang + satu tetes masih
+             kontur putus-putus dengan lingkaran kosong; panah merah tua padat dari musuh, ujungnya berhenti di atas slot.
+             Bukan kapsul putih, bukan busur putus-putus, bukan bata level, bukan alas krem | bidang kuning penuh | pelat
+             gelap + lockup 280 kiri bawah (tanpa sumber)
+
+Motif: jaring/kubus kawat 1; petak warna 1; sabuk stadion + piring 1; jalur urutan + ikon fitur 1; pelat gelap lockup 2
+(G3, G4); gelap 2 (G1 titik, G2 polos); pink penuh 1; kuning penuh 1; lockup 4 (wajib, mandiri). Tidak memakai kapsul
+putih, panel gelap + karakter kecil, robot pink, ruangan isometrik, rak, kerangka dua kolom ilustrasi+isi.
+Gerak: tidak ada (statis). Teks persis hasil/naskah-T-55-20261221-late30-final.json
+(sha256 e05f6e0565a64e99e3c2721c98ad82790c3a8edb74ed0caa0d482bfcfbc765a3).
+-->
+<style>
+@font-face{font-family:'Liberation Sans';font-weight:400;src:local('Liberation Sans'),local('LiberationSans')}
+@font-face{font-family:'Liberation Sans';font-weight:700;src:local('Liberation Sans Bold'),local('LiberationSans-Bold')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:400;src:local('DejaVu Sans Mono'),local('DejaVuSansMono')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:700;src:local('DejaVu Sans Mono Bold'),local('DejaVuSansMono-Bold')}
+:root{--g:#11131A;--k:#F5F2EA;--p:#FF3B5C;--y:#FFC93C;--n:#1A1D27;--l:#3A4054;--t:#B9B6AD;--m:#C41835}
+.slide{background-color:var(--g);color:var(--k);font-family:'Liberation Sans',sans-serif}
+.dots{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:radial-gradient(circle,#2B2F3D 2.5px,transparent 3px);background-size:54px 54px;background-position:27px 27px}
+.abs{position:absolute}
+.wm{position:absolute;left:72px;top:68px;margin:0;font:700 28px/36px 'DejaVu Sans Mono',monospace;display:flex;align-items:center;gap:14px}
+.wm i{width:18px;height:18px;background:var(--y);display:block}
+.src{position:absolute;bottom:72px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;white-space:nowrap}
+h1{margin:0;font-weight:700;letter-spacing:-.5px}
+.j{font-size:96px;line-height:104px;white-space:nowrap}
+.isi{margin:0;font:400 32px/46px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.tutup{margin:0;font:700 40px/52px 'Liberation Sans',sans-serif;text-wrap:balance}
+.lock{position:absolute;display:block}
+.pelat{position:absolute;background:#11131A;border-radius:18px}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <marker id="ujungK" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#F5F2EA"/></marker>
+ <marker id="ujungM" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="3.4" markerHeight="3.4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#C41835"/></marker>
+</defs></svg>
+
+<!-- ============ GAMBAR 1: DEFINISI (jaring kubus skybox + kubus terlipat) ============ -->
+<section class="slide" id="s1">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:66px;top:52px;width:240px;height:64px">
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Langit di game itu<br>ternyata <span style="color:#FF3B5C">kubus?</span></h1>
+ <!-- Ilustrasi: jaring kubus (salib) = enam sisi skybox dibentangkan. Kanan: kubus yang sudah dilipat, depan terbuka,
+      titik pink = kamu di dalam. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:404px" width="936" height="450" viewBox="0 0 936 450" aria-hidden="true">
+  <!-- isi sisi: langit -->
+  <path d="M150 0H300V150H600V300H300V450H150V300H0V150H150Z" fill="#1F2333"/>
+  <!-- sisi bawah: lantai berkisi -->
+  <rect x="150" y="300" width="150" height="150" fill="#2B2F3D"/>
+  <g stroke="#3A4054" stroke-width="2.5"><path d="M180 300V450M210 300V450M240 300V450M270 300V450M150 330H300M150 360H300M150 390H300M150 420H300"/></g>
+  <!-- sisi atas: bintang -->
+  <g fill="#F5F2EA"><circle cx="186" cy="36" r="3"/><circle cx="252" cy="28" r="2.5"/><circle cx="214" cy="78" r="3.5"/><circle cx="276" cy="104" r="2.5"/><circle cx="172" cy="120" r="2.5"/><circle cx="240" cy="132" r="2"/></g>
+  <g fill="#F5F2EA" opacity=".6"><circle cx="40" cy="186" r="2.5"/><circle cx="110" cy="200" r="2"/><circle cx="196" cy="180" r="2.5"/><circle cx="520" cy="182" r="2.5"/><circle cx="580" cy="204" r="2"/></g>
+  <!-- sisi kiri: gunung jauh -->
+  <path d="M0 300V262L30 238L52 256L86 214L118 252L150 232V300Z" fill="#3A4054"/>
+  <!-- sisi depan: gedung jauh -->
+  <g fill="#3A4054"><rect x="160" y="250" width="26" height="50"/><rect x="192" y="222" width="30" height="78"/><rect x="228" y="262" width="22" height="38"/><rect x="256" y="236" width="34" height="64"/></g>
+  <g fill="#6B7186"><rect x="200" y="234" width="6" height="6"/><rect x="210" y="250" width="6" height="6"/><rect x="264" y="248" width="6" height="6"/><rect x="276" y="264" width="6" height="6"/><rect x="166" y="262" width="6" height="6"/></g>
+  <!-- sisi kanan: gunung + matahari -->
+  <circle cx="410" cy="196" r="17" fill="#FFC93C"/>
+  <path d="M300 300V252L334 222L360 246L392 204L428 248L450 230V300Z" fill="#3A4054"/>
+  <!-- sisi belakang: gedung jauh -->
+  <g fill="#3A4054"><rect x="458" y="244" width="34" height="56"/><rect x="498" y="262" width="20" height="38"/><rect x="524" y="216" width="28" height="84"/><rect x="558" y="252" width="34" height="48"/></g>
+  <g fill="#6B7186"><rect x="532" y="228" width="6" height="6"/><rect x="540" y="246" width="6" height="6"/><rect x="466" y="256" width="6" height="6"/><rect x="568" y="264" width="6" height="6"/></g>
+  <!-- garis lipat -->
+  <g stroke="#B9B6AD" stroke-width="3" stroke-dasharray="10 8"><path d="M150 150H300M150 150V300M300 150V300M450 150V300M150 300H300"/></g>
+  <!-- kontur jaring -->
+  <path d="M150 0H300V150H600V300H300V450H150V300H0V150H150Z" fill="none" stroke="#F5F2EA" stroke-width="5" stroke-linejoin="round"/>
+  <!-- panah lipat ke kubus -->
+  <path d="M330 72Q560 20 708 150" fill="none" stroke="#F5F2EA" stroke-width="5" marker-end="url(#ujungK)"/>
+  <!-- kubus terlipat, depan dan kanan terbuka -->
+  <path d="M750 150H910V310H750Z" fill="#1F2333"/>
+  <path d="M760 310V272L786 252L806 268L834 236L862 266L890 250L910 262V310Z" fill="#3A4054"/>
+  <path d="M700 200L750 150V310L700 360Z" fill="#1A1D27"/>
+  <path d="M700 200L750 150H910L860 200Z" fill="#2B2F3D"/>
+  <path d="M700 360L750 310H910L860 360Z" fill="#2B2F3D"/>
+  <g fill="#F5F2EA" opacity=".7"><circle cx="786" cy="180" r="2.5"/><circle cx="872" cy="196" r="2.5"/><circle cx="826" cy="214" r="2"/></g>
+  <ellipse cx="806" cy="346" rx="24" ry="6" fill="#07080C" opacity=".8"/>
+  <!-- sprite piksel pink 5x7 petak (7 px) = kamu, berdiri di lantai kubus -->
+  <g fill="#FF3B5C" transform="translate(788.5 296)">
+   <rect x="7" y="0" width="21" height="14"/>
+   <rect x="0" y="14" width="35" height="7"/>
+   <rect x="7" y="21" width="21" height="14"/>
+   <rect x="7" y="35" width="7" height="14"/><rect x="21" y="35" width="7" height="14"/>
+  </g>
+  <rect x="802.5" y="301" width="5" height="5" fill="#11131A"/><rect x="809.5" y="301" width="5" height="5" fill="#11131A"/>
+  <g fill="none" stroke="#F5F2EA" stroke-width="4" stroke-linejoin="round">
+   <path d="M700 200H860V360H700Z"/><path d="M750 150H910V310H750Z"/>
+   <path d="M700 200L750 150M860 200L910 150M860 360L910 310M700 360L750 310"/>
+  </g>
+ </svg>
+ <p class="isi abs" style="left:72px;top:892px;width:936px">Biasanya iya, namanya <b>skybox</b>: kubus pembungkus level yang tiap sisinya ditempeli gambar langit, gunung, atau gedung jauh.</p>
+ <p class="tutup abs" style="left:72px;top:1052px;width:936px">Pas main nanti, coba lihat langitnya. Kebayang kamu lagi di dalam kubus?</p>
+ <p class="src" style="left:72px;color:#B9B6AD" data-sumber data-kecil>Sumber: Unity Manual dan Wikipedia, Skybox</p>
+</section>
+
+<!-- ============ GAMBAR 2: TIPS (palet terbatas; 25 di layar vs 50+ palet penuh) ============ -->
+<section class="slide" id="s2">
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Warna game<br>kamu rame, tapi<br><span style="color:#FF3B5C">gak nyatu?</span></h1>
+ <!-- delapan petak besar: palet terbatas. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:494px" width="936" height="96" viewBox="0 0 936 96" aria-hidden="true">
+  <g>
+   <rect x="0" y="0" width="104" height="96" rx="12" fill="#F5F2EA"/>
+   <rect x="118" y="0" width="104" height="96" rx="12" fill="#FFC93C"/>
+   <rect x="236" y="0" width="104" height="96" rx="12" fill="#FF8F4A"/>
+   <rect x="354" y="0" width="104" height="96" rx="12" fill="#FF3B5C"/>
+   <rect x="472" y="0" width="104" height="96" rx="12" fill="#C41835"/>
+   <rect x="590" y="0" width="104" height="96" rx="12" fill="#7A3E6E"/>
+   <rect x="708" y="0" width="104" height="96" rx="12" fill="#6B7186"/>
+   <rect x="826" y="0" width="104" height="96" rx="12" fill="#3A4054"/>
+  </g>
+ </svg>
+ <p class="isi abs" style="left:72px;top:614px;width:936px">Coba batasi palet, alias daftar warna yang boleh dipakai, misalnya delapan warna aja.</p>
+ <p class="isi abs" style="left:72px;top:738px;width:936px">Konsol NES dulu cuma bisa nampilin <b style="color:#FFC93C">25 warna</b> di satu layar,</p>
+ <!-- bilah layar: 1 latar + 8 grup tiga warna = 25 petak. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:802px" width="936" height="66" viewBox="0 0 936 66" aria-hidden="true">
+  <rect x="1.5" y="1.5" width="933" height="63" rx="14" fill="#1A1D27" stroke="#3A4054" stroke-width="3"/>
+  <rect x="24" y="18" width="30" height="30" rx="4" fill="hsl(230,65%,62%)"/>
+  <g transform="translate(78 18)"><rect width="30" height="30" rx="4" fill="hsl(110,65%,28%)"/><rect x="33" width="30" height="30" rx="4" fill="hsl(110,65%,45%)"/><rect x="66" width="30" height="30" rx="4" fill="hsl(75,65%,62%)"/></g>
+  <g transform="translate(184 18)"><rect width="30" height="30" rx="4" fill="hsl(30,65%,28%)"/><rect x="33" width="30" height="30" rx="4" fill="hsl(30,65%,45%)"/><rect x="66" width="30" height="30" rx="4" fill="hsl(30,65%,62%)"/></g>
+  <g transform="translate(290 18)"><rect width="30" height="30" rx="4" fill="hsl(250,65%,28%)"/><rect x="33" width="30" height="30" rx="4" fill="hsl(230,65%,45%)"/><rect x="66" width="30" height="30" rx="4" fill="#FCFCFC"/></g>
+  <g transform="translate(396 18)"><rect width="30" height="30" rx="4" fill="#5A5A5A"/><rect x="33" width="30" height="30" rx="4" fill="#8A8A8A"/><rect x="66" width="30" height="30" rx="4" fill="#DCDCDC"/></g>
+  <g transform="translate(502 18)"><rect width="30" height="30" rx="4" fill="hsl(350,65%,45%)"/><rect x="33" width="30" height="30" rx="4" fill="hsl(10,65%,62%)"/><rect x="66" width="30" height="30" rx="4" fill="hsl(10,65%,80%)"/></g>
+  <g transform="translate(608 18)"><rect width="30" height="30" rx="4" fill="hsl(50,65%,45%)"/><rect x="33" width="30" height="30" rx="4" fill="hsl(50,65%,80%)"/><rect x="66" width="30" height="30" rx="4" fill="hsl(50,65%,28%)"/></g>
+  <g transform="translate(714 18)"><rect width="30" height="30" rx="4" fill="hsl(300,65%,45%)"/><rect x="33" width="30" height="30" rx="4" fill="hsl(325,65%,62%)"/><rect x="66" width="30" height="30" rx="4" fill="hsl(275,65%,80%)"/></g>
+  <g transform="translate(820 18)"><rect width="30" height="30" rx="4" fill="hsl(160,65%,45%)"/><rect x="33" width="30" height="30" rx="4" fill="hsl(160,65%,80%)"/><rect x="67" y="1" width="28" height="28" rx="4" fill="#2A2A2A" stroke="#3A3E50" stroke-width="2"/></g>
+ </svg>
+ <p class="isi abs" style="left:72px;top:908px;width:936px">padahal pilihannya <b style="color:#FFC93C">lebih dari 50.</b></p>
+ <!-- bilah palet penuh: 54 petak kecil, 2 baris x 27. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:970px" width="936" height="64" viewBox="0 0 936 64" aria-hidden="true">
+  <g>
+   <rect x="0" y="0" width="30" height="30" rx="3" fill="hsl(230,65%,28%)"/><rect x="34.85" y="0" width="30" height="30" rx="3" fill="hsl(250,65%,28%)"/><rect x="69.69" y="0" width="30" height="30" rx="3" fill="hsl(275,65%,28%)"/><rect x="104.54" y="0" width="30" height="30" rx="3" fill="hsl(300,65%,28%)"/><rect x="139.38" y="0" width="30" height="30" rx="3" fill="hsl(325,65%,28%)"/><rect x="174.23" y="0" width="30" height="30" rx="3" fill="hsl(350,65%,28%)"/><rect x="209.08" y="0" width="30" height="30" rx="3" fill="hsl(10,65%,28%)"/><rect x="243.92" y="0" width="30" height="30" rx="3" fill="hsl(30,65%,28%)"/><rect x="278.77" y="0" width="30" height="30" rx="3" fill="hsl(50,65%,28%)"/><rect x="313.62" y="0" width="30" height="30" rx="3" fill="hsl(75,65%,28%)"/><rect x="348.46" y="0" width="30" height="30" rx="3" fill="hsl(110,65%,28%)"/><rect x="383.31" y="0" width="30" height="30" rx="3" fill="hsl(160,65%,28%)"/>
+   <rect x="418.15" y="0" width="30" height="30" rx="3" fill="hsl(230,65%,45%)"/><rect x="453" y="0" width="30" height="30" rx="3" fill="hsl(250,65%,45%)"/><rect x="487.85" y="0" width="30" height="30" rx="3" fill="hsl(275,65%,45%)"/><rect x="522.69" y="0" width="30" height="30" rx="3" fill="hsl(300,65%,45%)"/><rect x="557.54" y="0" width="30" height="30" rx="3" fill="hsl(325,65%,45%)"/><rect x="592.38" y="0" width="30" height="30" rx="3" fill="hsl(350,65%,45%)"/><rect x="627.23" y="0" width="30" height="30" rx="3" fill="hsl(10,65%,45%)"/><rect x="662.08" y="0" width="30" height="30" rx="3" fill="hsl(30,65%,45%)"/><rect x="696.92" y="0" width="30" height="30" rx="3" fill="hsl(50,65%,45%)"/><rect x="731.77" y="0" width="30" height="30" rx="3" fill="hsl(75,65%,45%)"/><rect x="766.62" y="0" width="30" height="30" rx="3" fill="hsl(110,65%,45%)"/><rect x="801.46" y="0" width="30" height="30" rx="3" fill="hsl(160,65%,45%)"/>
+   <rect x="836.31" y="0" width="30" height="30" rx="3" fill="#2A2A2A" stroke="#3A3E50" stroke-width="2"/><rect x="871.15" y="0" width="30" height="30" rx="3" fill="#5A5A5A"/><rect x="906" y="0" width="30" height="30" rx="3" fill="#8A8A8A"/>
+  </g>
+  <g transform="translate(0 34)">
+   <rect x="0" y="0" width="30" height="30" rx="3" fill="hsl(230,65%,62%)"/><rect x="34.85" y="0" width="30" height="30" rx="3" fill="hsl(250,65%,62%)"/><rect x="69.69" y="0" width="30" height="30" rx="3" fill="hsl(275,65%,62%)"/><rect x="104.54" y="0" width="30" height="30" rx="3" fill="hsl(300,65%,62%)"/><rect x="139.38" y="0" width="30" height="30" rx="3" fill="hsl(325,65%,62%)"/><rect x="174.23" y="0" width="30" height="30" rx="3" fill="hsl(350,65%,62%)"/><rect x="209.08" y="0" width="30" height="30" rx="3" fill="hsl(10,65%,62%)"/><rect x="243.92" y="0" width="30" height="30" rx="3" fill="hsl(30,65%,62%)"/><rect x="278.77" y="0" width="30" height="30" rx="3" fill="hsl(50,65%,62%)"/><rect x="313.62" y="0" width="30" height="30" rx="3" fill="hsl(75,65%,62%)"/><rect x="348.46" y="0" width="30" height="30" rx="3" fill="hsl(110,65%,62%)"/><rect x="383.31" y="0" width="30" height="30" rx="3" fill="hsl(160,65%,62%)"/>
+   <rect x="418.15" y="0" width="30" height="30" rx="3" fill="hsl(230,65%,80%)"/><rect x="453" y="0" width="30" height="30" rx="3" fill="hsl(250,65%,80%)"/><rect x="487.85" y="0" width="30" height="30" rx="3" fill="hsl(275,65%,80%)"/><rect x="522.69" y="0" width="30" height="30" rx="3" fill="hsl(300,65%,80%)"/><rect x="557.54" y="0" width="30" height="30" rx="3" fill="hsl(325,65%,80%)"/><rect x="592.38" y="0" width="30" height="30" rx="3" fill="hsl(350,65%,80%)"/><rect x="627.23" y="0" width="30" height="30" rx="3" fill="hsl(10,65%,80%)"/><rect x="662.08" y="0" width="30" height="30" rx="3" fill="hsl(30,65%,80%)"/><rect x="696.92" y="0" width="30" height="30" rx="3" fill="hsl(50,65%,80%)"/><rect x="731.77" y="0" width="30" height="30" rx="3" fill="hsl(75,65%,80%)"/><rect x="766.62" y="0" width="30" height="30" rx="3" fill="hsl(110,65%,80%)"/><rect x="801.46" y="0" width="30" height="30" rx="3" fill="hsl(160,65%,80%)"/>
+   <rect x="836.31" y="0" width="30" height="30" rx="3" fill="#B8B8B8"/><rect x="871.15" y="0" width="30" height="30" rx="3" fill="#DCDCDC"/><rect x="906" y="0" width="30" height="30" rx="3" fill="#FCFCFC"/>
+  </g>
+ </svg>
+ <p class="tutup abs" style="left:72px;top:1080px;width:936px">Kalau cuma boleh delapan warna, mana yang kamu kasih ke karakter utama?</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:66px;bottom:66px;width:240px;height:64px">
+ <p class="src" style="left:72px;color:#B9B6AD" data-sumber data-kecil>Sumber: Wikipedia, Console palettes</p>
+</section>
+
+<!-- ============ GAMBAR 3: ANALOGI (sabuk stadion: piring dipakai, dicuci, kembali ke tumpukan) ============ -->
+<section class="slide" id="s3" style="background-color:#FF3B5C;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <div class="pelat" style="right:72px;top:44px;width:268px;height:88px">
+  <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="left:14px;top:12px;width:240px;height:64px">
+ </div>
+ <h1 class="j abs" style="left:72px;top:140px;width:936px">Tiap peluru<br>ditembak, game<br>bikin <span style="color:#F5F2EA">objek baru?</span></h1>
+ <!-- Ilustrasi = BINGKAI: sabuk berputar searah jarum jam mengelilingi isi dan penutup (abs x 72-1008, y 530-1120).
+      Kiri: tumpukan piring (pool) TEPAT di sisi kiri lintasan, lintasan masuk dari bawah (kepala panah ke atas) dan keluar
+      dari atas. Atas: peluru piksel kuning keluar dari pool, lalu piring kotor (dipakai) jalan ke kanan. Kanan: piring
+      dicuci (dua gelembung). Bawah: piring bersih kembali ke kiri. Tanpa teks. -->
+ <svg class="abs" style="left:0;top:470px" width="1080" height="720" viewBox="0 0 1080 720" aria-hidden="true">
+  <rect x="72" y="60" width="936" height="590" rx="120" fill="none" stroke="#11131A" stroke-width="10"/>
+  <!-- arah: atas ke kanan, bawah ke kiri, kiri naik masuk pool -->
+  <path d="M554 44L586 60L554 76Z" fill="#11131A"/>
+  <path d="M586 634L554 650L586 666Z" fill="#11131A"/>
+  <path d="M54 480L72 446L90 480Z" fill="#11131A"/>
+  <!-- pool: tumpukan piring di sisi kiri lintasan -->
+  <g fill="#F5F2EA" stroke="#11131A" stroke-width="4">
+   <ellipse cx="72" cy="404" rx="54" ry="14"/>
+   <ellipse cx="72" cy="386" rx="54" ry="14"/>
+   <ellipse cx="72" cy="368" rx="54" ry="14"/>
+   <ellipse cx="72" cy="350" rx="54" ry="14"/>
+   <ellipse cx="72" cy="332" rx="54" ry="14"/>
+  </g>
+  <ellipse cx="72" cy="332" rx="30" ry="6" fill="none" stroke="#11131A" stroke-width="3"/>
+  <!-- peluru piksel kuning 3x1 petak keluar dari pool -->
+  <g fill="#FFC93C" stroke="#11131A" stroke-width="4"><rect x="226" y="50" width="20" height="20"/><rect x="246" y="50" width="20" height="20"/><rect x="266" y="50" width="20" height="20"/></g>  <!-- lajur atas: piring dipakai (noda organik) -->
+  <g transform="translate(420 60)">
+   <circle r="38" fill="#F5F2EA" stroke="#11131A" stroke-width="5"/><circle r="23" fill="none" stroke="#11131A" stroke-width="3"/>
+   <path d="M-24 -10C-22 -19 -10 -24 -1 -19C5 -15 2 -9 -5 -9C-10 -8 -11 -3 -17 -4C-23 -5 -25 -7 -24 -10Z" fill="#7A4A2A"/>
+   <path d="M4 9C8 4 18 5 21 11C23 17 15 22 9 19C4 23 -3 19 -1 15C1 13 1 11 4 9Z" fill="#C41835"/>
+  </g>
+  <g transform="translate(720 60)">
+   <circle r="38" fill="#F5F2EA" stroke="#11131A" stroke-width="5"/><circle r="23" fill="none" stroke="#11131A" stroke-width="3"/>
+   <path d="M2 -24C11 -24 20 -16 18 -9C16 -4 10 -7 7 -11C3 -10 -2 -12 -3 -16C-4 -21 -2 -24 2 -24Z" fill="#C41835"/>
+   <path d="M-22 6C-17 2 -8 4 -6 10C-4 15 -11 18 -15 16C-20 19 -25 15 -23 11C-24 9 -24 7 -22 6Z" fill="#7A4A2A"/>
+  </g>
+  <!-- sisi kanan: dicuci, dua gelembung -->
+  <g transform="translate(1008 360)">
+   <circle r="38" fill="#F5F2EA" stroke="#11131A" stroke-width="5"/><circle r="23" fill="none" stroke="#11131A" stroke-width="3"/>
+  </g>
+  <g transform="translate(992 274)"><circle r="20" fill="#FFD6DE" stroke="#11131A" stroke-width="4"/><path d="M-11 -4A12 12 0 0 1 -3 -12" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/></g>
+  <g transform="translate(1020 228)"><circle r="14" fill="#FFD6DE" stroke="#11131A" stroke-width="4"/><path d="M-7 -2A8 8 0 0 1 -2 -8" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/></g>
+  <!-- lajur bawah: piring bersih kembali -->
+  <g transform="translate(720 650)">
+   <circle r="38" fill="#F5F2EA" stroke="#11131A" stroke-width="5"/><circle r="23" fill="none" stroke="#11131A" stroke-width="3"/>
+   <path d="M-14 -12A18 18 0 0 1 4 -18" fill="none" stroke="#11131A" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(420 650)">
+   <circle r="38" fill="#F5F2EA" stroke="#11131A" stroke-width="5"/><circle r="23" fill="none" stroke="#11131A" stroke-width="3"/>
+   <path d="M-14 -12A18 18 0 0 1 4 -18" fill="none" stroke="#11131A" stroke-width="3" stroke-linecap="round"/>
+  </g>
+ </svg>
+ <p class="isi abs" style="left:168px;top:636px;width:752px"><b>Object pooling</b> itu kayak cuci piring: abis dipakai, dicuci lalu dipakai lagi, gak dibuang.</p>
+ <p class="isi abs" style="left:168px;top:766px;width:752px">Peluru yang kelar dibalikin ke pool, alias tumpukan objek siap pakai.</p>
+ <p class="tutup abs" style="left:168px;top:910px;width:752px">Objek apa di game kamu yang paling sering muncul dan hilang?</p>
+ <p class="src" style="left:72px;color:#11131A" data-sumber data-kecil>Sumber: Unity Scripting API, ObjectPool</p>
+</section>
+
+<!-- ============ GAMBAR 4: KESALAHAN (urutan fitur: toko dan crafting jadi, musuh belum; pindahkan ke depan) ============ -->
+<section class="slide" id="s4" style="background-color:#FFC93C;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <!-- Ilustrasi DULUAN (abs y 130-510): jalur urutan kerja di atas judul, garis tanah selebar kanvas. Slot depan kosong;
+      toko dan landasan+palu sudah jadi (centang di bawah tanah); musuh slime pipih alas bergelombang masih kontur
+      putus-putus (lingkaran kosong). Panah merah tua padat dari musuh, ujungnya berhenti di atas slot. Tanpa teks. -->
+ <svg class="abs" style="left:0;top:130px" width="1080" height="380" viewBox="0 0 1080 380" aria-hidden="true">
+  <!-- panah pindah ke depan, berhenti di atas slot -->
+  <path d="M900 236Q872 52 560 52Q236 52 180 170" fill="none" stroke="#C41835" stroke-width="9" stroke-linecap="round" marker-end="url(#ujungM)"/>
+  <!-- garis tanah selebar kanvas -->
+  <path d="M0 310H1080" stroke="#11131A" stroke-width="8"/>
+  <!-- slot depan kosong -->
+  <rect x="100" y="208" width="150" height="94" rx="14" fill="none" stroke="#11131A" stroke-width="5" stroke-dasharray="14 10"/>
+  <!-- toko -->
+  <g transform="translate(86 78)">
+   <rect x="276" y="140" width="136" height="88" fill="#11131A"/>
+   <rect x="322" y="170" width="44" height="58" fill="#F5F2EA"/>
+   <path d="M262 104H426V140H262Z" fill="#F5F2EA" stroke="#11131A" stroke-width="5"/>
+   <g fill="#11131A"><rect x="262" y="104" width="27" height="36"/><rect x="316" y="104" width="27" height="36"/><rect x="371" y="104" width="27" height="36"/></g>
+   <path d="M262 140Q275 156 289 140Q302 156 316 140Q329 156 343 140Q357 156 371 140Q384 156 398 140Q412 156 426 140" fill="#F5F2EA" stroke="#11131A" stroke-width="5" stroke-linejoin="round"/>
+   <path d="M256 104H432" stroke="#11131A" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <!-- crafting: landasan + palu -->
+  <g fill="#11131A" transform="translate(110 78)">
+   <path d="M494 150H646Q646 176 612 180V196H636V228H504V196H528V180Q508 178 494 166Z"/>
+   <rect x="548" y="72" width="64" height="30" rx="5" transform="rotate(-28 580 87)"/>
+   <rect x="596" y="94" width="12" height="62" rx="5" transform="rotate(-28 602 125)"/>
+  </g>
+  <!-- musuh belum dibuat: slime pipih 140x60, alas bergelombang, satu tetes, kontur putus-putus -->
+  <g fill="none" stroke="#11131A" stroke-width="5" stroke-dasharray="12 9" stroke-linejoin="round">
+   <path d="M830 300Q830 246 900 242Q970 246 970 300Q947 286 923 300Q900 286 877 300Q853 286 830 300Z"/>
+   <path d="M996 304Q984 304 986 292Q990 282 996 274Q1002 282 1006 292Q1008 304 996 304Z"/>
+  </g>
+  <g fill="none" stroke="#11131A" stroke-width="4"><circle cx="882" cy="274" r="6"/><circle cx="918" cy="274" r="6"/></g>
+  <!-- status di bawah tanah: centang = jadi, kosong = belum -->
+  <g fill="#11131A"><circle cx="430" cy="352" r="22"/><circle cx="680" cy="352" r="22"/></g>
+  <g fill="none" stroke="#FFC93C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M420 352L427 360L441 344"/><path d="M670 352L677 360L691 344"/></g>
+  <circle cx="900" cy="352" r="20" fill="none" stroke="#11131A" stroke-width="5"/>
+ </svg>
+ <h1 class="j abs" style="left:72px;top:540px;width:936px">Toko udah jadi,<br>musuhnya belum<br><span style="color:#C41835">bisa dilawan?</span></h1>
+ <p class="isi abs" style="left:72px;top:876px;width:936px">Toko dan crafting (bikin barang dari bahan) itu fitur pendukung. Belanja baru kerasa gunanya kalau ada yang mau dihadapi, misalnya musuh.</p>
+ <p class="tutup abs" style="left:72px;top:1044px;width:936px">Coba urutin fitur game kamu. Mana yang harus bisa dimainin paling dulu?</p>
+ <div class="pelat" style="left:72px;bottom:72px;width:308px;height:100px;border-radius:20px">
+  <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="left:14px;top:12px;width:280px;height:76px">
+ </div>
+</section>
+</html>

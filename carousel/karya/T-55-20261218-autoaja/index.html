@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL T-55 18/12 autoaja (4 gambar MANDIRI, bukan carousel): "waktu sedikit, pakai yang pas".
+Tiap gambar menggambar satu cara kecil memakai waktu atau tempat yang sudah ada: jam pasir yang hampir habis lalu balik
+ke balasan, jam alarm dengan irisan 10 menit di samping cangkir kopi, satu postingan yang muncul di dua profil sekaligus,
+kartu kecil yang diselipkan di kardus kiriman. Emas cuma menandai inti: kata kunci judul dan solusi di ilustrasi.
+Seri sama dengan T-52/T-54: navy, judul putih tebal, garis emas 140x8, ikon garis putih, pelat logo asli
+(horizontal-trans-crop-logo.png) 320x96 radius 24 kiri atas + wordmark teks[0] span transparan.
+Tanpa nomor slide, tanpa "geser", tanpa maskot, tanpa gelembung chat, tanpa foto produk, tanpa ikon "@", tanpa layar tag,
+tanpa kantong/nota/struk, tanpa buku catatan, tanpa logo Meta/Instagram, tanpa coretan, tanpa foto/fal/jaringan.
+Teks persis hasil/naskah-T-55-20261218-autoaja-final.json
+(SHA256 4cbbb97f1503c1e20b4c47a17d7b8fb41d62877d57933917f04c9711e08e0eb0; Satpam putaran 2 LOLOS DENGAN CATATAN, caption 3 lalu dibetulkan Sari).
+Font Liberation Sans lokal, satu keluarga. Skala 96 (judul) / 48 (isi, penutup) / 36 (butir urutan, wordmark transparan) / 28 (label sumber gambar 3).
+Peta (tipe | jangkar | motif | susunan):
+1 mitos     | "“Harus posting / tiap hari”" 96, kutip emas gantung | pita navy2 tembus tepi bawah (data-bleed): jam pasir dengan pasir atas tinggal sedikit + panah balas emas | teks semua di atas (judul, isi, penutup berbilah), adegan penuh lebar di kaki
+2 checklist | "Pagi cuma punya / 10 menit buat / sosmed toko?" 96, emas "10 menit" | jam alarm dengan irisan emas 10 menit + cangkir kopi beruap; urutan = titik bertaut garis | judul atas, pengantar, dua kolom: urutan bertitik kiri | jam + kopi kanan, penutup berbilah
+3 fakta     | "Satu postingan bisa / tampil di dua akun?" 96, emas "dua akun?" | dua profil berdampingan (avatar beda), kotak postingan emas di posisi sama di keduanya, busur emas menautkan | judul atas, isi lebar, baris bawah: dua profil kiri | kotak navy2 penutup kanan, label sumber di kaki
+4 tips      | "Pembeli posting / barangmu, / tapi tokomu / gak ditandai?" 96, emas "gak ditandai?" | kardus kiriman terbuka, kartu kecil bergaris tepi emas menyembul dari dalam (tanpa teks) | kardus mengisi celah kanan judul yang bergerigi, isi lebar, panel emas penutup
+Motif (maks 2 gambar): bilah emas = 1 dan 2; bidang navy2 = 1 (pita) dan 3 (kotak); panel emas = 4; titik bertaut = 2; busur emas = 3.
+Benda tidak berulang antargambar. Garis emas 140x8 = elemen tetap. Gerak: tidak ada; hasil diam, tidak mengaku lolos aspek gerak.
+-->
+<style>
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; }
+.pelat { position:absolute; left:72px; top:72px; width:320px; height:96px; border-radius:24px; background:#FFFFFF; display:flex; align-items:center; justify-content:center; overflow:hidden; z-index:2; }
+.pelat img { width:268px; height:auto; display:block; clip-path:inset(0 0 1px 0); }
+.sr { position:absolute; left:96px; top:102px; font-size:36px; line-height:36px; font-weight:700; opacity:0; white-space:nowrap; }
+h1 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; text-wrap:wrap; flex:none; position:relative; z-index:1; }
+h1 b { color:var(--emas); }
+.atas { margin-top:128px; }
+.garis { width:140px; height:8px; background:var(--emas); margin:36px 0; flex:none; }
+.isi { font-size:48px; line-height:1.3; margin:0; color:var(--redup); text-wrap:pretty; flex:none; }
+.isi strong { color:var(--putih); }
+.tutup { font-size:48px; line-height:1.2; margin:0; font-weight:700; text-wrap:balance; flex:none; }
+.bilah { border-left:8px solid var(--emas); padding-left:32px; }
+.panel { background:var(--emas); border-radius:24px; padding:36px 40px; flex:none; }
+.panel p { color:var(--navy); }
+.kotak { background:var(--navy2); border-radius:24px; padding:32px 36px; flex:none; }
+.spasi { flex:1; }
+.abs { position:absolute; display:block; }
+.nw { white-space:nowrap; }
+.src { font-size:28px; line-height:36px; margin:24px 0 0; padding:0; color:var(--redup); white-space:nowrap; flex:none; }
+svg { display:block; }
+.w { fill:none; stroke:#FFFFFF; stroke-linecap:round; stroke-linejoin:round; }
+.e { fill:none; stroke:#E8A33D; stroke-linecap:round; stroke-linejoin:round; }
+.r { fill:none; stroke:#C9CBEF; stroke-linecap:round; stroke-linejoin:round; }
+
+/* gambar 1: kutip gantung + pita kaki */
+h1.gantung { margin-left:46px; text-indent:-46px; }
+.pita { position:absolute; left:0; right:0; bottom:0; height:330px; background:var(--navy2); }
+
+/* gambar 2: urutan bertitik */
+.duakol { display:flex; gap:40px; align-items:center; flex:none; margin-top:28px; }
+.urut { list-style:none; margin:0; padding:0; flex:1; display:flex; flex-direction:column; gap:32px; }
+.urut li { position:relative; padding-left:72px; font-size:36px; line-height:44px; font-weight:700; color:var(--putih); text-wrap:balance; }
+.urut li::before { content:""; position:absolute; left:0; top:4px; width:36px; height:36px; border-radius:50%; border:6px solid var(--putih); box-sizing:border-box; background:var(--navy); }
+.urut li::after { content:""; position:absolute; left:16px; top:44px; bottom:-32px; width:4px; background:var(--redup); }
+.urut li:last-child::after { display:none; }
+
+/* gambar 3: baris bawah */
+.bawah { display:flex; gap:40px; align-items:flex-end; flex:none; }
+</style>
+</head>
+<body>
+
+<!-- ============ GAMBAR 1: MITOS (kutipan + isi + penutup berbilah di atas, pita adegan jam pasir tembus tepi bawah) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas gantung"><b>“</b>Harus posting<br>tiap hari<b>”</b></h1>
+  <div class="garis" style="margin-left:46px"></div>
+  <p class="isi" style="margin-left:46px"><strong>Gak harus kok.</strong> Kalau hari ini waktunya cuma sedikit, pakai buat balas komentar dan chat yang masih nunggu. Itu juga bagian dari ngurus sosmed toko.</p>
+  <p class="tutup bilah" style="margin:40px 0 0 46px">Hari ini kamu lebih sempat posting atau balas chat?</p>
+  <div class="pita" data-bleed>
+    <svg class="abs" style="left:0; top:0" width="1080" height="330" viewBox="0 0 1080 330" aria-hidden="true">
+      <!-- jam pasir: pasir atas tinggal sedikit -->
+      <g transform="translate(330 40)">
+        <path class="w" d="M-110 0 H110 M-110 250 H110" stroke-width="14"/>
+        <path class="w" d="M-84 0 C-84 70 -14 104 -14 125 C-14 146 -84 180 -84 250 M84 0 C84 70 14 104 14 125 C14 146 84 180 84 250" stroke-width="10"/>
+        <path d="M-30 92 Q0 104 30 92 Q14 112 0 120 Q-14 112 -30 92 Z" fill="#C9CBEF"/>
+        <path class="r" d="M0 122 V206" stroke-width="5" stroke-dasharray="4 10"/>
+        <path d="M-74 244 Q-60 196 0 190 Q60 196 74 244 Z" fill="#C9CBEF"/>
+      </g>
+      <!-- panah balas: sisa waktu dipakai buat membalas -->
+      <g transform="translate(560 60)">
+        <path class="e" d="M300 200 C300 110 240 70 150 70 H40" stroke-width="22"/>
+        <path class="e" d="M100 10 L36 70 L100 130" stroke-width="22"/>
+      </g>
+      <!-- garis tanah adegan -->
+      <path class="r" d="M150 296 H930" stroke-width="6"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ============ GAMBAR 2: CHECKLIST (judul atas, pengantar, urutan bertitik kiri | jam alarm + kopi kanan, penutup berbilah) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas">Pagi cuma punya<br><b>10 menit</b> buat<br>sosmed toko?</h1>
+  <div class="garis"></div>
+  <p class="isi">Sambil ngopi, coba urutan ini:</p>
+  <div class="duakol">
+    <ol class="urut">
+      <li>Setel alarm 10 menit dulu</li>
+      <li>Lihat siapa aja pengikut barumu</li>
+      <li>Catat satu ide buat posting</li>
+      <li>Tutup aplikasi begitu alarm bunyi</li>
+    </ol>
+    <svg width="320" height="420" viewBox="0 0 320 420" aria-hidden="true" style="flex:none">
+      <!-- jam alarm -->
+      <path class="w" d="M70 64 A40 40 0 0 1 124 40 M250 64 A40 40 0 0 0 196 40" stroke-width="12"/>
+      <path class="w" d="M160 52 V36" stroke-width="10"/>
+      <path class="w" d="M92 262 L72 290 M228 262 L248 290" stroke-width="12"/>
+      <circle cx="160" cy="170" r="112" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="12"/>
+      <path d="M160 170 L160 74 A96 96 0 0 1 243.1 122 Z" fill="#E8A33D"/>
+      <path class="w" d="M160 170 V92 M160 170 L134 214" stroke-width="10"/>
+      <circle cx="160" cy="170" r="10" fill="#FFFFFF"/>
+      <!-- cangkir kopi -->
+      <path class="r" d="M120 330 C110 318 130 310 120 298 M160 330 C150 318 170 310 160 298" stroke-width="6"/>
+      <path class="w" d="M92 344 H228 V372 A40 40 0 0 1 188 412 H132 A40 40 0 0 1 92 372 Z" stroke-width="8"/>
+      <path class="w" d="M228 352 H244 A18 18 0 0 1 244 388 H226" stroke-width="8"/>
+    </svg>
+  </div>
+  <div class="spasi"></div>
+  <p class="tutup bilah">Langkah apa yang mau kamu tambah ke urutan ini?</p>
+</section>
+
+<!-- ============ GAMBAR 3: FAKTA (judul atas, isi lebar, dua profil bertaut kiri | kotak penutup kanan, label sumber) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas">Satu postingan bisa<br>tampil di <b>dua akun?</b></h1>
+  <div class="garis"></div>
+  <p class="isi">Bisa, namanya postingan kolaborasi (collab). Caranya, undang akun lain waktu menandai orang. Kalau diterima, postingan tampil di profil kalian berdua, like dan komentarnya juga digabung.</p>
+  <div class="spasi"></div>
+  <div class="bawah">
+    <svg width="400" height="330" viewBox="0 0 400 330" aria-hidden="true" style="flex:none">
+      <!-- busur penaut postingan yang sama -->
+      <path class="e" d="M70 120 C70 40 270 40 270 120" stroke-width="8" stroke-dasharray="2 18"/>
+      <!-- profil A: toko beratap -->
+      <rect x="4" y="96" width="176" height="230" rx="22" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="6"/>
+      <circle cx="44" cy="130" r="22" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+      <path class="w" d="M30 126 H58 L54 118 H34 Z M34 128 V142 H54 V128" stroke-width="4"/>
+      <path class="r" d="M76 124 H160 M76 140 H130" stroke-width="7"/>
+      <rect x="24" y="170" width="64" height="64" rx="10" fill="#E8A33D"/>
+      <rect x="96" y="170" width="64" height="64" rx="10" fill="none" stroke="#C9CBEF" stroke-width="5"/>
+      <rect x="24" y="242" width="64" height="64" rx="10" fill="none" stroke="#C9CBEF" stroke-width="5"/>
+      <rect x="96" y="242" width="64" height="64" rx="10" fill="none" stroke="#C9CBEF" stroke-width="5"/>
+      <!-- profil B: usaha lain -->
+      <rect x="220" y="96" width="176" height="230" rx="22" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="6"/>
+      <circle cx="260" cy="130" r="22" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+      <path class="w" d="M250 122 L260 140 L270 122 Z" stroke-width="4"/>
+      <path class="r" d="M292 124 H376 M292 140 H346" stroke-width="7"/>
+      <rect x="240" y="170" width="64" height="64" rx="10" fill="#E8A33D"/>
+      <rect x="312" y="170" width="64" height="64" rx="10" fill="none" stroke="#C9CBEF" stroke-width="5"/>
+      <rect x="240" y="242" width="64" height="64" rx="10" fill="none" stroke="#C9CBEF" stroke-width="5"/>
+      <rect x="312" y="242" width="64" height="64" rx="10" fill="none" stroke="#C9CBEF" stroke-width="5"/>
+      <!-- kotak emas = postingan yang sama di dua profil -->
+      <path d="M34 224 L50 200 L62 214 L70 206 L80 224" fill="none" stroke="#14155E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M250 224 L266 200 L278 214 L286 206 L296 224" fill="none" stroke="#14155E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div class="kotak" style="flex:1"><p class="tutup">Usaha mana di dekatmu yang cocok diajak posting bareng?</p></div>
+  </div>
+  <p class="src" data-sumber data-kecil>Sumber: TechCrunch 2021, Meta Developers</p>
+</section>
+
+<!-- ============ GAMBAR 4: TIPS (judul bergerigi kiri + kardus kiriman di celah kanan, isi lebar, panel emas) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <svg class="abs" style="left:692px; top:296px" width="316" height="300" viewBox="0 0 316 300" aria-hidden="true">
+    <!-- kartu kecil menyembul dari kardus -->
+    <g transform="rotate(-10 158 110)">
+      <rect x="78" y="14" width="160" height="200" rx="14" fill="#14155E" stroke="#E8A33D" stroke-width="8"/>
+      <path class="r" d="M104 56 H212 M104 88 H196 M104 120 H180" stroke-width="8"/>
+    </g>
+    <!-- tutup belakang kardus -->
+    <path d="M40 132 L84 86 H232 L276 132 Z" fill="#14155E" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round"/>
+    <!-- badan kardus -->
+    <rect x="40" y="132" width="236" height="160" rx="6" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7"/>
+    <path class="r" d="M158 132 V196" stroke-width="10"/>
+    <!-- tutup samping terbuka -->
+    <path d="M40 132 L4 196 L22 204 L40 170 Z" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M276 132 L312 196 L294 204 L276 170 Z" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round"/>
+  </svg>
+  <h1 class="atas">Pembeli posting<br>barangmu,<br>tapi tokomu<br><b>gak ditandai?</b></h1>
+  <div class="garis"></div>
+  <p class="isi">Coba selipkan kartu kecil di paket, isinya <strong>“Kalau sempat foto, tandai <span class="nw">@tokomu ya.”</span></strong> Dengan tag (menandai akun), orang yang lihat jadi tahu barangnya dari mana.</p>
+  <div class="spasi"></div>
+  <div class="panel"><p class="tutup">Kalimat ajakan tag versi tokomu bakal kayak gimana?</p></div>
+</section>
+
+</body>
+</html>

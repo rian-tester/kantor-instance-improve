@@ -1,0 +1,10 @@
+{
+  "judul": "Tiap peluru ditembak, game bikin objek baru? (gambar 3, late30 sore)",
+  "caption": "Object pooling itu cara nyiapin kumpulan objek yang dipakai ulang, jadi game gak perlu terus-terusan bikin dan hapus objek. Di Unity, Get ngambil objek dari pool dan Release balikin objek ke sana. Objek apa di game kamu yang paling sering muncul lalu hilang? #Unity #ObjectPooling #GameProgramming #PemulaGameDev #late30studio",
+  "media": ["hasil/carousel-T-55-20261221-late30-v2/slide-03.png"],
+  "akun": ["instagram:@late30_studio"],
+  "waktu": "2026-12-21 15:47",
+  "task": "T-55",
+  "labelAI": false,
+  "catatan": "Eksperimen jam posting T-52, hari 20, slot sore. Jam diacak dari jendela sore 15.30-17.59 (jadwal di hasil/eksperimen-jam-posting-batch3-20261201.md). Jangan ubah jamnya, itu variabel eksperimen. Gambar desain HTML brand (bukan fal). Naskah lolos Satpam putaran 3 (hasil/satpam-T-55-20261221-late30-putaran3.md, LOLOS DENGAN CATATAN; tiga caption diganti Sari sesudahnya sesuai kalimat Satpam, cek-bahasa bersih). Kritikus putaran 2 (render v2) LOLOS CAKUPAN DIAM, bukan setara standar Ale penuh (hasil/kritik-T-55-20261221-late30-putaran-2.md). Sumber: Unity Scripting API, ObjectPool."
+}

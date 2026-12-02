@@ -1,0 +1,123 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 37,
+      "teks_render": "autoaja.agency\nInfo penting\nmalah nyelip di\nujung caption?\n\nCoba taruh info terpenting di kalimat pertama, misalnya\n\n“Sambal cumi ready hari ini, pesan lewat chat.”\n\nCerita soal produknya bisa nyusul di bawah.\n\nKalimat pertama caption terakhirmu isinya apa?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 49,
+      "teks_render": "autoaja.agency\nBolak-balik\nbuka Facebook\ndan Instagram\ntiap hari?\n\nMeta Business Suite itu alat dari Meta buat ngurus Facebook, Instagram, dan Messenger dari satu tempat. Di situ kamu bisa bikin atau jadwalin postingan, juga balas pesan.\n\nUdah pernah coba jadwalin satu postingan dari situ?\n\nSumber: Meta for Business, Business Suite",
+      "sumber": [
+        {
+          "teks": "Sumber: Meta for Business, Business Suite",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 35,
+      "teks_render": "autoaja.agency\n“Tiap ada\ntren, toko\nharus ikut”\n\nGak semua tren cocok buat tiap toko. Tren joget belum tentu pas buat toko bangunan. Pilih yang nyambung sama barang jualanmu.\n\nTren apa yang lagi pas buat tokomu?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 42,
+      "teks_render": "autoaja.agency\nUdah tag\nakun, ternyata\nsalah orang?\n\nSebelum tag akun orang, coba cek dulu:\n\nEjaan nama akunnya udah persis benar\nAkunnya asli, bukan akun tiruan\nPemilik akun udah oke di-tag\nPostingannya memang ada hubungannya dengan dia\n\nKamu pernah salah tag akun orang?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "d4f714cc9441ec8b1326398714cf3aaf916ecd95d5c7ffb4093da5fb227b95d9",
+    "hp-01.png": "f8a4b9522af019cd49639b977b278a3fd06fe17b415edcf20924e00430bbab9b",
+    "hp-02.png": "89b0f26297aeef2f3d2d191ddbfabe6f38717c35e7e4cad1d211f756fd46b32c",
+    "hp-03.png": "157a59b982175204e4f7a687356e4aa382ae00b0d60d4cdc61ce36deaa44fadd",
+    "hp-04.png": "6b09bc2e68ff6c9c32ae1aaa0149120f9154ec77250e97521f30b38d0f40ca37",
+    "kontak.png": "2bff18b16bf6234fbd10c2a162ded3ce02435f395822ca16ff310aff41dfe4c1",
+    "slide-01.png": "9d6e578b6fb0d1ff2b02a672a5907a1d4576fb706e68d0495bf32e4366fa0ce3",
+    "slide-02.png": "0fb1f568da158bf3191d63aa7a8ed1b7bfab6e88df9741140d2054cdf60a3c05",
+    "slide-03.png": "24aa2e4c08a3720cd4fdac8d243c1bbf57056504d25dfe4a75ca0a7aa3502e0f",
+    "slide-04.png": "0ca1a0cd8b17739531e53293dcd77735d06ace2c9bf24cbeba78982967603fdd",
+    "strip-01.png": "e0223c8756ecd7ba154256bd3ceebb035edba9b52548af3eb120dcdb1a2e8c5e",
+    "strip-02.png": "9c73bcdf8caf65087ac221459bcf4b5e06365ddb7a877fd0c2673270938ac7c4",
+    "strip-03.png": "50bb621de057bceb7a4db2bf99c02d8d066ea8774985451c5b1b0ea572d63da4",
+    "strip-04.png": "c0867f4a2a6ec4c1a94f48ee2cb6422dfb4a58b8a132ff64b6cf0fd14a7a4d46"
+  },
+  "total_temuan": 0
+}

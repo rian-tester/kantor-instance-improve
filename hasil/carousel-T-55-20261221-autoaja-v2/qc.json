@@ -1,0 +1,123 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 45,
+      "teks_render": "autoaja.agency\nLink di bio\nitu buat apa?\n\nLink di bio itu tautan di profil Instagram yang bisa diketuk pembeli, misalnya ke WhatsApp toko. Pas diumumkan April 2023, satu bio bisa diisi sampai lima link.\n\nLink di biomu ngarah ke mana?\n\nSumber: TechCrunch, 18 Apr 2023",
+      "sumber": [
+        {
+          "teks": "Sumber: TechCrunch, 18 Apr 2023",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 40,
+      "teks_render": "autoaja.agency\nLogo tokomu\nmasih kebaca di\nfoto profil?\n\nFoto profil tampil kecil di samping komentar dan story. Kalau logonya penuh tulisan, nama toko jadi susah dibaca. Coba pakai inisial atau gambar sederhana.\n\nUdah lihat foto profil tokomu dari kolom komentar?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 38,
+      "teks_render": "autoaja.agency\nPedagang kue\nkasih icip-icip,\nkamu kasih apa?\n\nPostingan edukasi mirip icip-icip itu. Orang dapat ilmu kecil dulu, misalnya toko bangunan ngajarin cara milih cat tembok, sekalian kenal tokonya.\n\nIlmu kecil apa dari usahamu yang bisa kamu bagi?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 38,
+      "teks_render": "autoaja.agency\nPembeli muji\nprodukmu, terus\nobrolannya berhenti?\n\nHabis balas makasih di komentar, coba nanya balik satu hal ringan, misalnya buat dipakai sendiri atau kado. Dari jawabannya, kamu tahu kebutuhan pembeli.\n\nPujian berikutnya mau kamu balas pakai pertanyaan apa?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "2cd34c050f1f0cc474c00047ee413af52967becc75c8e7ac95870402833de4fa",
+    "hp-01.png": "1468534d55c3967c64d1d39ffd8fd728aa37f5a6f0e0aa4d09e6cced5e4eaee4",
+    "hp-02.png": "f7081010a6cbe211b3cd4621d2dbb6bfcc3d84bdce80b161bae99c08fffce637",
+    "hp-03.png": "f720f3caac183a5f180fffbc3d36adb239d455ab6e73d165d61723964753f47c",
+    "hp-04.png": "31fdc4561a88da1676cce24e108187dab3c81b7290d2404cee24a0cfca2afc27",
+    "kontak.png": "9228f45d8bf53fc922dd3b85c4cc2c660aa1cabb7a255d59be1617c93537d85d",
+    "slide-01.png": "9d9a0735ad5284a561e1d00cdd777d70e7b882ed742e7bd207531e0b21085de0",
+    "slide-02.png": "e8b2134b648db6317b4620bbe4de437755f28aa9cadb6541faabe852fb8a3abe",
+    "slide-03.png": "970546fabf547ee3944f5fab2b211775510fa2bdf92ccf5e138af1dcdb963ece",
+    "slide-04.png": "f75ff4f03da8200b5c6ead3fffba1f6bb41e2eb6296641250e67ea490d8ec97c",
+    "strip-01.png": "2ef1834b7d84622e577ffc19248ae84c4ecf1c4d15ffa10433c327dccbb6e22b",
+    "strip-02.png": "8c64179900353fab41cc7840a5a3108506646809c4935fa58792aa61f01cd20f",
+    "strip-03.png": "a46d95d5a4624166b43fc3ab81a089b399ef6d57bc6bc8d29f13fe6e3489630d",
+    "strip-04.png": "dcc94ed3261be0788bd4be5a7fb0e0a4c1478abe3f0f7f4913f48e7a83c0c4cb"
+  },
+  "total_temuan": 0
+}

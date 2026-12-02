@@ -1,0 +1,10 @@
+{
+  "judul": "Pixel art kamu buram pas diperbesar? (gambar 2, late30 siang)",
+  "caption": "Pixel art buram pas diperbesar bisa jadi karena warnanya dirata-ratain dengan piksel tetangga, kayak cara bilinear. Nearest neighbor, atau Point di Unity, cuma ambil warna piksel terdekat, jadi tepinya tetap tegas. Sprite kamu sekarang pakai Filter Mode apa? #PixelArt #Unity #GameDev #TipsUnity #late30studio",
+  "media": ["hasil/carousel-T-55-20261220-late30/slide-02.png"],
+  "akun": ["instagram:@late30_studio"],
+  "waktu": "2026-12-20 11:44",
+  "task": "T-55",
+  "labelAI": false,
+  "catatan": "Eksperimen jam posting T-52, hari 19, slot siang. Jam diacak dari jendela 11.00-13.59 (jadwal di hasil/eksperimen-jam-posting-batch3-20261201.md). Jangan ubah jamnya, itu variabel eksperimen. Gambar desain HTML brand (bukan fal). Naskah lolos Satpam putaran 2 (hasil/satpam-T-55-20261220-late30-putaran2.md, LOLOS DENGAN CATATAN). Kritikus putaran 1 LOLOS CAKUPAN DIAM, bukan setara standar Ale penuh (hasil/kritik-T-55-20261220-late30-putaran-1.md). Sumber: Wikipedia Image scaling, Unity Docs."
+}

@@ -1,0 +1,128 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 44,
+      "teks_render": "late30_studio\n\nBukit di game\ndibentuk satu\nper satu?\n\nPerlin noise sering dipakai buat bikin terrain, alias permukaan tanah, secara otomatis.\n\nAngka dari Perlin noise naik-turun pelan kayak gelombang, lalu jadi tinggi tanah.\n\nCoba perhatiin bukitnya. Mirip gelombang, gak?\n\nSumber: Wikipedia & Unity Docs, Perlin noise",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia & Unity Docs, Perlin noise",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 43,
+      "teks_render": "late30_studio\n\n“Game bagus\nharus punya\ncerita rumit”\n\nGak harus.\nDi Tetris, kamu cuma nyusun balok yang jatuh. Begitu satu baris penuh, baris itu hilang.\n\nGame kamu juga bisa mulai dari satu aturan main. Aturan apa yang mau kamu coba duluan?\n\nSumber: Wikipedia, Tetris",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Tetris",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 47,
+      "teks_render": "late30_studio\n\nPemain mau mulai,\nmalah kepencet\ntombol keluar?\n\nTombol mulai paling gampang ketemu?\n\nTiap layar punya tombol kembali?\n\nTulisannya kebaca dari jarak kamu biasa main?\n\nTombol keluar gak nempel sama tombol mulai?\n\nCoba jalanin menumu tanpa mouse, cuma pakai keyboard atau gamepad. Semua tombol masih bisa dipilih?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 36,
+      "teks_render": "late30_studio\n\nAbis main game\norang, apa yang\nkamu ingat?\n\nPas main, siapin catatan di HP. Tiap ada momen yang bikin kamu senyum, tulis momennya dan kenapa kamu suka.\n\nMalam ini, momen apa yang mau kamu catat?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "37baa9454add04451cf73ccb64de6d2b00830f25d8d7c16f449e1f5633d71373",
+    "hp-01.png": "7b946ac5b5c2e0e4a9578e4aa78a82180903a8f261a8a71f32846a70c835bc33",
+    "hp-02.png": "13e004b76d7028f993eeaabb7bbe98b8814e72664ee90e6c7aaaf171124ad027",
+    "hp-03.png": "41b8fd54733ff192f5e596e930ffa304d509ed07e0d07d28573e860f3114b7c9",
+    "hp-04.png": "f4c8e344b6d72f239b848edff94284d5f1af286dfdff27d1f67ac08428a9be87",
+    "kontak.png": "50cb603aa3a18b6b8ca6aaa39bb587b4940e0b209cedd14c55721b3867ac220a",
+    "slide-01.png": "116608ff1c9bf8103d72fabb5826b058b71040e603d6c326435724637d557619",
+    "slide-02.png": "e6e33da6c5bb87ea2744ddb361d7f8fcbc27cc12be6513b2e3e848bc1d8fbc36",
+    "slide-03.png": "e0cccc56d67e8f8a7b5a1c8865fb4147050ff98105f0247066eb7f247d226173",
+    "slide-04.png": "45e9b028caef1d64f111d905a73964feefd13e5be8b469b2265468e3cf675854",
+    "strip-01.png": "e1c24c1d10d900378488d0b84f504fe1875dfdf4540f4e3e41e0fbd1ce75fb3d",
+    "strip-02.png": "3b2612217976276a195c9bcc6691633c8d8fbef75a64bdcf03ff6025ccde8e6c",
+    "strip-03.png": "182c04bd71d2abde599df1d1d67b6088b69772c07e8a81c82d4a915a12cb7d1b",
+    "strip-04.png": "165a5c0af41fdc453ceb027f185034afcb6767ecf1aaede3706ec6ad0a86e966"
+  },
+  "total_temuan": 0
+}

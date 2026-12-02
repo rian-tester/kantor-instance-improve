@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL T-55 22/12 autoaja (4 gambar MANDIRI, bukan carousel): "benda kecil di meja toko".
+Tiap gambar memakai satu benda kecil sehari-hari sebagai alat bantu baca: papan ketik dan gagang telepon (dua jalan
+pembeli menghubungi), satu kancing seragam raksasa dengan benang lepas dan peniti (barang kecil, masalahnya besar),
+kerumunan lingkaran dengan satu kelompok dilingkari emas (daftar pilihan), label lama pudar dengan panah ke label baru emas.
+Seri sama dengan T-52/T-54/T-55: navy, judul putih tebal 96, garis emas 140x8, ikon garis putih, pelat logo asli
+(horizontal-trans-crop-logo.png) 320x96 radius 24 kiri atas + wordmark teks[0] span transparan.
+Pemecah kerangka (bukan "ilustrasi duluan, judul di tengah"): G2 kancing raksasa tembus pojok kanan bawah dengan
+penutup di sampingnya; G3 kartu definisi putih (warna dibalik, teks navy) berisi kerumunan + isi.
+Tanpa nomor slide, tanpa "geser", tanpa maskot, tanpa gelembung chat, tanpa mockup chat/DM/layar HP, tanpa kaca pembesar,
+tanpa logo Instagram/WhatsApp, tanpa foto produk, tanpa coretan, tanpa busur emas putus-putus, tanpa hati, tanpa tanda
+tanya emas, tanpa garis pengganti teks, tanpa dua kolom benda+isi, tanpa pita navy2 tembus tepi, tanpa foto/fal/jaringan.
+Teks persis hasil/naskah-T-55-20261222-autoaja-final.json
+(SHA256 88969c840867ef648dde094073cef1a789fc410aeb1963a05cc05502e0df05f3; Satpam putaran 1 BELUM LOLOS, pengganti Satpam
+dipasang persis oleh Sari, cek-bahasa []).
+Font Liberation Sans lokal, satu keluarga. Skala 96 (judul) / 48 (isi, penutup) / 36 (wordmark transparan) / 28 (label sumber G3).
+Peta (tipe | jangkar | motif | susunan):
+1 pertanyaan | "Urusan ribet, / pembelimu pilih / chat atau telepon?" 96, emas "Urusan ribet" | v2: ikon DITEMPEL ke kata pilihannya: papan ketik padat putih di ujung baris "sering ngetik panjang atau", gagang telepon padat putih (busur pipih, bantalan besar, kabel 5 lingkaran) di ujung "langsung nelpon?"; bobot keduanya sama; garis meja dihapus; kalimat pilihan reguler putih, hanya dua kata pilihan tebal; panel emas besar (min 232 px) sebagai blok berat kedua | judul atas, isi, kalimat pilihan berikon sebaris, panel emas besar
+2 mitos      | "Barang kecil / katanya gak cocok / buat sosmed?" 96, emas "Barang kecil" | kancing emas raksasa tembus pojok kanan bawah (data-bleed), benang putih lepas, peniti klasik putih (pegas, dua kaki, tudung) | judul atas, isi lebar, penutup kiri (naik) di samping kancing
+3 definisi   | "Bisa bikin / story khusus / pelanggan setia?" 96, emas "pelanggan setia" | kartu putih: kerumunan sosok orang navy pudar, tiga sosok tegas dilingkari emas (bukan titik bulat: putaran 1 terbaca indikator mengetik, putaran 2 mirip kancing G2) | judul atas, kartu putih (ilustrasi + isi navy), penutup polos, label sumber 28 px
+4 checklist  | "Ganti nama akun, / pelanggan lama / masih bisa nemu?" 96, emas "masih bisa nemu" | label lama garis putih pudar -> panah -> label baru emas; butir berpenanda label kecil emas | judul atas, deret label, tiga butir, penutup polos
+Motif dalam set (maks 2): panel emas = 1; kartu putih = 3; label/tag = 4 (ilustrasi + penanda butir); kancing = 2; kerumunan sosok orang = 3.
+Putaran kritik diri: 1 (hasil/carousel-T-55-20261222-autoaja-putaran1), 2 (-putaran2), 3 (-putaran3), final (hasil/carousel-T-55-20261222-autoaja).
+v2 (sesudah Kritikus putaran 1): G1 dirombak (opsi a), G2 peniti klasik + penutup naik + isi line-height 1,4, G3 kerumunan 4+4 kolom (bingkai di tengah).
+Putaran v2: -v2-putaran1, -v2-putaran2, -v2-putaran3, final hasil/carousel-T-55-20261222-autoaja-v2. Label gantung G4 juga dipakai 17/12 G3 (dicatat).
+Garis emas 140x8 = elemen tetap. Gerak: tidak ada; hasil diam, tidak mengaku lolos aspek gerak.
+-->
+<style>
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; position:relative; }
+.pelat { position:absolute; left:72px; top:72px; width:320px; height:96px; border-radius:24px; background:#FFFFFF; display:flex; align-items:center; justify-content:center; overflow:hidden; z-index:2; }
+.pelat img { width:268px; height:auto; display:block; clip-path:inset(0 0 1px 0); }
+.sr { position:absolute; left:96px; top:102px; font-size:36px; line-height:36px; font-weight:700; opacity:0; white-space:nowrap; }
+h1 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; flex:none; text-wrap:balance; }
+h1 b { color:var(--emas); }
+.atas { margin-top:128px; }
+.garis { width:140px; height:8px; background:var(--emas); margin:32px 0; flex:none; }
+.isi { font-size:48px; line-height:1.25; margin:0; color:var(--redup); text-wrap:pretty; flex:none; }
+.isi strong { color:var(--putih); }
+.pilih { color:var(--putih); font-weight:400; line-height:1.5; }
+.pilih b { font-weight:700; }
+.tempel { position:relative; display:inline-block; width:0; height:0; }
+.tempel svg { position:absolute; }
+.ik-ketik { left:26px; top:-50px; }
+.ik-telp { left:22px; top:-62px; }
+.panel.panel-besar { flex:none; min-height:232px; box-sizing:border-box; display:flex; align-items:center; padding:40px 48px; }
+.panel.panel-besar p { flex:1; }
+.tutup { font-size:48px; line-height:1.2; margin:0; font-weight:700; text-wrap:balance; flex:none; }
+.panel { background:var(--emas); border-radius:24px; padding:26px 40px; flex:none; }
+.panel p { color:var(--navy); }
+.spasi { flex:1; }
+.nw { white-space:nowrap; }
+.src { font-size:28px; line-height:36px; margin:16px 0 0; padding:0; color:var(--redup); white-space:nowrap; flex:none; }
+svg { display:block; }
+
+/* gambar 2: kancing raksasa tembus pojok kanan bawah */
+.kancing { position:absolute; left:640px; top:900px; }
+
+/* gambar 3: kartu definisi putih */
+.kartu { background:#FFFFFF; border-radius:28px; padding:32px 40px 36px; flex:none; }
+.kartu .isi { color:var(--navy); }
+.kartu .isi strong { color:var(--navy); }
+
+/* gambar 4: butir berpenanda label kecil */
+.butir { font-size:48px; line-height:1.2; margin:0; color:var(--redup); text-wrap:pretty; flex:none; padding-left:64px; position:relative; }
+.butir::before { content:""; position:absolute; left:0; top:14px; width:40px; height:30px; background:var(--emas);
+  clip-path:polygon(34% 0, 100% 0, 100% 100%, 34% 100%, 0 50%); }
+.butir::after { content:""; position:absolute; left:14px; top:25px; width:8px; height:8px; border-radius:50%; background:var(--navy); }
+.butir + .butir { margin-top:20px; }
+</style>
+</head>
+<body>
+
+<!-- ============ GAMBAR 1: PERTANYAAN (judul atas, isi, kalimat pilihan utuh, papan ketik + gagang telepon, panel emas) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas"><b>Urusan ribet,</b><br>pembelimu pilih<br>chat atau telepon?</h1>
+  <div class="garis"></div>
+  <p class="isi">Buat tanya stok, chat mungkin udah cukup.</p>
+  <!-- kalimat pilihan utuh; ikon ditempel tepat di ujung kata pilihannya (papan ketik di ujung "ngetik panjang atau", gagang di ujung "langsung nelpon?") -->
+  <p class="isi pilih" style="margin-top:20px">Kalau barangnya rusak atau pesanannya <br>pakai ukuran khusus, pembelimu lebih <br>sering <b>ngetik panjang</b> atau<span class="tempel"><svg class="ik-ketik" width="150" height="64" viewBox="0 0 150 64" aria-hidden="true">
+      <rect x="0" y="0" width="150" height="64" rx="12" fill="#FFFFFF"/>
+      <g fill="#14155E">
+        <rect x="12" y="10" width="16" height="12" rx="3"/><rect x="34" y="10" width="16" height="12" rx="3"/><rect x="56" y="10" width="16" height="12" rx="3"/><rect x="78" y="10" width="16" height="12" rx="3"/><rect x="100" y="10" width="16" height="12" rx="3"/><rect x="122" y="10" width="16" height="12" rx="3"/>
+        <rect x="12" y="27" width="24" height="12" rx="3"/><rect x="42" y="27" width="16" height="12" rx="3"/><rect x="64" y="27" width="16" height="12" rx="3"/><rect x="86" y="27" width="16" height="12" rx="3"/><rect x="108" y="27" width="30" height="12" rx="3"/>
+        <rect x="12" y="44" width="24" height="11" rx="3"/><rect x="42" y="44" width="66" height="11" rx="3"/><rect x="114" y="44" width="24" height="11" rx="3"/>
+      </g>
+    </svg></span> <br><b>langsung nelpon?</b><span class="tempel"><svg class="ik-telp" width="250" height="96" viewBox="0 0 250 96" aria-hidden="true">
+      <!-- gagang telepon padat: busur pipih, bantalan besar menghadap bawah, kabel spiral 5 lingkaran rapat -->
+      <path d="M46 50 Q100 4 154 50" fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round"/>
+      <rect x="2" y="44" width="80" height="36" rx="16" fill="#FFFFFF" transform="rotate(-18 42 62)"/>
+      <rect x="118" y="44" width="80" height="36" rx="16" fill="#FFFFFF" transform="rotate(18 158 62)"/>
+      <path d="M196 70 H202" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+      <g fill="none" stroke="#FFFFFF" stroke-width="4">
+        <ellipse cx="210" cy="70" rx="7" ry="11"/><ellipse cx="217" cy="70" rx="7" ry="11"/><ellipse cx="224" cy="70" rx="7" ry="11"/><ellipse cx="231" cy="70" rx="7" ry="11"/><ellipse cx="238" cy="70" rx="7" ry="11"/>
+      </g>
+    </svg></span></p>
+  <div class="spasi" style="min-height:56px"></div>
+  <div class="panel panel-besar"><p class="tutup">Urusan apa yang bikin pembelimu langsung nelpon?</p></div>
+</section>
+
+<!-- ============ GAMBAR 2: MITOS (judul atas, isi lebar, penutup kiri bawah, kancing raksasa tembus pojok kanan bawah) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas"><b>Barang kecil</b><br>katanya gak cocok<br>buat sosmed?</h1>
+  <div class="garis"></div>
+  <p class="isi" style="line-height:1.4">Peniti atau kancing memang gak mencolok di layar, tapi kamu bisa ceritain masalah yang diberesin barang itu. Misalnya kancing seragam copot pas mau berangkat sekolah.</p>
+  <div class="spasi" style="flex:none; height:80px"></div>
+  <p class="tutup" style="max-width:540px">Barang terkecil di tokomu beresin masalah apa?</p>
+  <!-- kancing emas raksasa, benang lepas, peniti; sengaja tembus tepi kanan dan bawah -->
+  <svg class="kancing" data-bleed width="440" height="450" viewBox="0 0 440 450" aria-hidden="true">
+    <circle cx="300" cy="300" r="250" fill="#E8A33D"/>
+    <circle cx="300" cy="300" r="196" fill="none" stroke="#14155E" stroke-width="10" opacity="0.3"/>
+    <circle cx="250" cy="250" r="30" fill="#14155E"/>
+    <circle cx="350" cy="250" r="30" fill="#14155E"/>
+    <circle cx="250" cy="350" r="30" fill="#14155E"/>
+    <circle cx="350" cy="350" r="30" fill="#14155E"/>
+    <!-- jahitan yang masih ada -->
+    <path d="M350 250 L350 350" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+    <!-- benang lepas dari lubang kiri bawah -->
+    <path d="M250 350 C 200 330, 170 250, 120 268 C 76 284, 96 340, 56 352" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+    <!-- peniti -->
+    <!-- peniti klasik: gulungan pegas kiri, dua kaki sejajar, tudung pengait kanan, ujung kaki bawah masuk tudung -->
+    <g transform="rotate(-22 150 80)">
+      <path d="M34 54 A26 26 0 1 0 34 106" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="36" cy="80" r="15" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+      <path d="M34 54 L256 64" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+      <path d="M34 106 L262 96" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+      <path d="M244 50 H276 Q302 50 302 80 Q302 110 276 110 H244 Q258 80 244 50 Z" fill="#14155E" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round"/>
+    </g>
+  </svg>
+</section>
+
+<!-- ============ GAMBAR 3: DEFINISI (judul atas, kartu putih berisi kerumunan + isi, penutup polos, label sumber) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas">Bisa bikin<br>story khusus<br><b>pelanggan setia</b>?</h1>
+  <div class="garis"></div>
+  <div class="kartu">
+    <!-- kerumunan pengikut (pudar), empat orang pilihan dilingkari emas -->
+    <svg width="856" height="150" viewBox="0 0 856 150" aria-hidden="true" style="margin-bottom:20px">
+      <defs>
+        <symbol id="org" viewBox="0 0 44 52"><circle cx="22" cy="13" r="12"/><path d="M1 52 Q1 29 22 29 Q43 29 43 52 Z"/></symbol>
+      </defs>
+      <!-- pengikut lain: pudar -->
+      <!-- kerumunan kiri dan kanan sama-sama 4 kolom (cermin), bingkai emas tepat di tengah kartu -->
+      <g transform="translate(29 0)">
+      <g fill="#14155E" opacity="0.2">
+        <use href="#org" x="0" y="10" width="44" height="52"/><use href="#org" x="58" y="10" width="44" height="52"/><use href="#org" x="116" y="10" width="44" height="52"/><use href="#org" x="174" y="10" width="44" height="52"/>
+        <use href="#org" x="29" y="84" width="44" height="52"/><use href="#org" x="87" y="84" width="44" height="52"/><use href="#org" x="145" y="84" width="44" height="52"/><use href="#org" x="203" y="84" width="44" height="52"/>
+        <use href="#org" x="582" y="10" width="44" height="52"/><use href="#org" x="640" y="10" width="44" height="52"/><use href="#org" x="698" y="10" width="44" height="52"/><use href="#org" x="756" y="10" width="44" height="52"/>
+        <use href="#org" x="553" y="84" width="44" height="52"/><use href="#org" x="611" y="84" width="44" height="52"/><use href="#org" x="669" y="84" width="44" height="52"/><use href="#org" x="727" y="84" width="44" height="52"/>
+      </g>
+      <!-- daftar pilihan: tiga orang tegas, dilingkari emas -->
+      <rect x="282" y="20" width="236" height="110" rx="32" fill="none" stroke="#E8A33D" stroke-width="8"/>
+      <g fill="#14155E">
+        <use href="#org" x="304" y="46" width="52" height="62"/><use href="#org" x="374" y="46" width="52" height="62"/><use href="#org" x="444" y="46" width="52" height="62"/>
+      </g>
+      </g>
+    </svg>
+    <p class="isi"><strong>Close Friends</strong> (teman dekat) itu daftar orang pilihanmu di Instagram. Story bisa kamu bagikan ke daftar itu aja, jadi pengikut lain gak ikut lihat.</p>
+  </div>
+  <div class="spasi" style="min-height:28px"></div>
+  <p class="tutup">Siapa pelanggan pertama yang mau kamu masukin?</p>
+  <p class="src" data-sumber data-kecil>Sumber: Instagram, 30 Nov 2018</p>
+</section>
+
+<!-- ============ GAMBAR 4: CHECKLIST (judul atas, label lama -> label baru, tiga butir berpenanda label, penutup polos) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas">Ganti nama akun,<br>pelanggan lama<br><b>masih bisa nemu</b>?</h1>
+  <div class="garis"></div>
+  <!-- label nama lama (garis putih pudar) -> panah -> label nama baru (emas), keduanya tanpa tulisan -->
+  <svg width="936" height="140" viewBox="0 0 936 140" aria-hidden="true" style="flex:none">
+    <g transform="rotate(-5 150 70)" opacity="0.5">
+      <path d="M60 22 H262 Q274 22 274 34 V106 Q274 118 262 118 H60 L18 70 Z" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+      <circle cx="60" cy="70" r="11" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+    </g>
+    <path d="M330 70 H556" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round"/>
+    <path d="M530 46 L560 70 L530 94" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="rotate(3 770 70)">
+      <path d="M660 10 H912 Q926 10 926 24 V116 Q926 130 912 130 H660 L612 70 Z" fill="#E8A33D" stroke="#E8A33D" stroke-width="6" stroke-linejoin="round"/>
+      <circle cx="660" cy="70" r="13" fill="#14155E"/>
+    </g>
+  </svg>
+  <div class="spasi" style="min-height:28px; max-height:40px"></div>
+  <p class="butir">Nama barunya gampang diketik orang yang cuma dengar sekali?</p>
+  <p class="butir">Pengikut udah dikabari sebelum namanya diganti?</p>
+  <p class="butir">Stiker paket bernama lama udah disiapin gantinya?</p>
+  <div class="spasi" style="min-height:28px"></div>
+  <p class="tutup">Nama baru apa yang lagi kamu timbang?</p>
+</section>
+
+</body>
+</html>

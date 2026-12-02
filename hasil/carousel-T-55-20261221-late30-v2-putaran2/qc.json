@@ -1,0 +1,133 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 42,
+      "teks_render": "late30_studio\n\nLangit di game itu\nternyata kubus?\n\nBiasanya iya, namanya skybox: kubus pembungkus level yang tiap sisinya ditempeli gambar langit, gunung, atau gedung jauh.\n\nPas main nanti, coba lihat langitnya. Kebayang kamu lagi di dalam kubus?\n\nSumber: Unity Manual dan Wikipedia, Skybox",
+      "sumber": [
+        {
+          "teks": "Sumber: Unity Manual dan Wikipedia, Skybox",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 53,
+      "teks_render": "late30_studio\n\nWarna game\nkamu rame, tapi\ngak nyatu?\n\nCoba batasi palet, alias daftar warna yang boleh dipakai, misalnya delapan warna aja.\n\nKonsol NES dulu cuma bisa nampilin 25 warna di satu layar,\n\npadahal pilihannya lebih dari 50.\n\nKalau cuma boleh delapan warna, mana yang kamu kasih ke karakter utama?\n\nSumber: Wikipedia, Console palettes",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Console palettes",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 49,
+      "teks_render": "late30_studio\n\nTiap peluru\nditembak, game\nbikin objek baru?\n\nObject pooling itu kayak cuci piring: abis dipakai, dicuci lalu dipakai lagi, gak dibuang.\n\nPeluru yang kelar dibalikin ke pool, alias tumpukan objek siap pakai.\n\nObjek apa di game kamu yang paling sering muncul dan hilang?\n\nSumber: Unity Scripting API, ObjectPool",
+      "sumber": [
+        {
+          "teks": "Sumber: Unity Scripting API, ObjectPool",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 41,
+      "teks_render": "late30_studio\n\nToko udah jadi,\nmusuhnya belum\nbisa dilawan?\n\nToko dan crafting (bikin barang dari bahan) itu fitur pendukung. Belanja baru kerasa gunanya kalau ada yang mau dihadapi, misalnya musuh.\n\nCoba urutin fitur game kamu. Mana yang harus bisa dimainin paling dulu?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "6230ec39a57a130de663506f0a0651688c13e0ec3af12aa95bfced35bcee56c7",
+    "hp-01.png": "72237a03b1086a1dd090c78a5bb599629d1b57a75671d4fafe4fbc195a4fd5ef",
+    "hp-02.png": "45c611902b219d88f2c1d860d560822decfa7b455787d42e05bd927f1645760b",
+    "hp-03.png": "18a8826ce9918797d7b1e30f30eeb7ccc9841aaa1b2101b153a0b78c20164dd0",
+    "hp-04.png": "f5ce0891c02b7c8162fa07dfcdf0ab4b9412f640da4627df475cfde2e511cae4",
+    "kontak.png": "09b4eab1fa0c189249d9f3c73104e1a7228e63151e2baf99a850628d39cb6333",
+    "slide-01.png": "8237b58d0c675d603cc35db12f9f1c2f1930e1b6a3492647a3bd9cec5c4c3953",
+    "slide-02.png": "2a91b07d78c140d1758c898794b68bc95abe9cb5ec6c562fa1965c6de78ac561",
+    "slide-03.png": "263f94f2a27cef1eadfe56f0c851f7e8b321a15b380ad910f3751d2afafb125e",
+    "slide-04.png": "b9c7aeb08a34e0ae9d83cfc03fffc82b7386bda1388d138f14ccd7e865183657",
+    "strip-01.png": "5a9be7298dd50c998408e3d46f3d23c98161f594799ea6cbfc456030d3e45c50",
+    "strip-02.png": "9f473dc6558e1dd005e077d7007de605b61cf88f604060d6a4cdfc7c2456db74",
+    "strip-03.png": "84db344df798956e05635731069ffa4b35aaeed94ae6ca87eb65e7c99b01eebf",
+    "strip-04.png": "8d80a470b2b9dbee8b864c647f72a07da0f0bd32a444f3ea2de151ba5f25629c"
+  },
+  "total_temuan": 0
+}

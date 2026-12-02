@@ -1,0 +1,133 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 47,
+      "teks_render": "late30_studio\n\nAnimasi lari enam\nframe, kok file-nya\ncuma satu?\n\nItu sprite sheet: semua frame animasi berjejer dalam satu gambar. Frame itu satu gambar diam.\n\nDi Godot, kamu tinggal isi jumlah frame mendatar dan menurun.\n\nAnimasi lari karakter kamu butuh berapa frame?\n\nSumber: Godot Docs, 2D sprite animation",
+      "sumber": [
+        {
+          "teks": "Sumber: Godot Docs, 2D sprite animation",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 46,
+      "teks_render": "late30_studio\n\nTiga file namanya\n“Kayu”, teksturnya\nfile mana?\n\nPanduan Unreal nyaranin awalan jenis aset di depan nama: T_ buat tekstur, M_ buat material, SM_ buat static mesh (model 3D penyusun level).\n\nJadi T_Kayu, M_Kayu, dan SM_Kayu. Gak bakal ketuker lagi, kan?\n\nSumber: Unreal Docs, Naming Conventions",
+      "sumber": [
+        {
+          "teks": "Sumber: Unreal Docs, Naming Conventions",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 39,
+      "teks_render": "late30_studio\n\nBelum nyentuh,\nkok karakternya\nudah kena?\n\nBisa jadi hitbox-nya kegedean. Hitbox sering cuma kotak gak kelihatan yang nempel di karakter, bukan bentuk badannya.\n\nCoba cek hitbox karakter kamu di editor. Udah pas sama badannya?\n\nSumber: Wikipedia, Collision detection",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Collision detection",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 30,
+      "teks_render": "late30_studio\n\nLagu game apa\nyang masih nempel\ndi kepala?\n\nKadang cukup denger beberapa detik, kamu langsung kebayang level dan suasananya.\n\nTulis judul game-nya, terus lagu itu muncul di bagian mana?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "1471092de10713d0455fdc81fa832ad8e57fb6cf3897f96ae1326731aca3e418",
+    "hp-01.png": "31ce639163ff1b916baea045a2843915f15c9add660b828045bc2ea1473eed4f",
+    "hp-02.png": "3919861b8415ffde850605f0dbfb2255bdf3c8065d772c665596da053afb100d",
+    "hp-03.png": "3c518b04ee61800ed99b153001e6e5f5585a7cbfac0d5bbaf9367fb1ec3132ef",
+    "hp-04.png": "09e7603745cf5bbb03cf84b1a6886de413ae43774a5267a19fb1d5464e775451",
+    "kontak.png": "6c35bc9d1542e3899b7a70cbb1329da80d16c49deff9b1798f03a9a6d753c868",
+    "slide-01.png": "eb7b4989a21d52b26c1ea64ae0ec60b0753dcce9d4dd86c844067354fedd6548",
+    "slide-02.png": "cf2630c0695b229a07503a85153775d0e7423535561fac59f203d44936d0238c",
+    "slide-03.png": "83451d6ec4b471e6042d9300c2c5e7e3936e4e75a2e4fd11bc6bf0d17c2c3e0a",
+    "slide-04.png": "6c89e1c95bcc88918564ac78ad34b0b8ef27c4410d184094b5ad216e1bdd5239",
+    "strip-01.png": "f8d39363a09ae8efe36b48a69b2a7d3bd41384353c937da87de856e1a0b261d6",
+    "strip-02.png": "49951e6721debe597ec4c3816680dccddfd2c9a52e852dcc5c2a525cc4f61335",
+    "strip-03.png": "f040a3c9b4b72e1cb9f462049a966f43b97bfd86e84f24fd6aac345a9bcc42c1",
+    "strip-04.png": "2840c67f813b4fc4da0a03924e53b7a1b3fffbde2a656aa51fde04c376775fac"
+  },
+  "total_temuan": 0
+}

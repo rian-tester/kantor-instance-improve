@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL T-55 20/12 autoaja (4 gambar MANDIRI, bukan carousel): "taruh di tempat yang pas".
+Tiap gambar menggambar satu hal yang ditaruh di tempat yang benar: info penting naik ke baris pertama caption,
+tiga kunci di satu gantungan, barang di rak toko bangunan (tren yang gak nyambung melayang di luar rak),
+paket yang diantar ke pintu yang tandanya cocok. Emas cuma menandai masalah di judul dan solusi di ilustrasi.
+Seri sama dengan T-52/T-54: navy, judul putih tebal, garis emas 140x8, ikon garis putih, pelat logo asli
+(horizontal-trans-crop-logo.png) 320x96 radius 24 kiri atas + wordmark teks[0] span transparan.
+Tanpa nomor slide, tanpa "geser", tanpa maskot, tanpa gelembung chat, tanpa mockup DM, tanpa ikon "@",
+tanpa layar tag, tanpa logo Meta/Facebook/Instagram (cukup kata), tanpa coretan, tanpa foto/fal/jaringan.
+Teks persis hasil/naskah-T-55-20261220-autoaja-final.json
+(SHA256 375056d31049e1f82607e2a857ea3f3ee8f68f9691bfa44f0cfee338a1dc027c, Satpam putaran 2 LOLOS DENGAN CATATAN).
+Font Liberation Sans lokal, satu keluarga. Skala 96 (judul) / 48 (isi, penutup, contoh kalimat) / 36 (butir cek, wordmark transparan) / 28 (label sumber gambar 2).
+Peta (tipe | jangkar | motif | susunan):
+1 tips      | "Info penting / malah nyelip di / ujung caption?" 96, emas "ujung caption" | blok caption navy2: contoh kalimat putih tebal di baris pertama berbilah emas, sisa caption = bilah redup, panah emas naik dari bawah ke baris pertama | judul atas, isi, blok caption lebar, isi lanjutan, penutup polos tebal
+2 fakta     | "Bolak-balik / buka Facebook / dan Instagram / tiap hari?" 96, emas "Bolak-balik" | gantungan kunci: cincin emas di paku, tiga kunci beda kepala (bulat, kotak, segi enam) | judul kolom kiri + gantungan kanan sejajar judul, isi lebar, panel emas, label sumber
+3 mitos     | "“Tiap ada / tren, toko / harus ikut”" 96, kutip emas gantung | rak toko bangunan setinggi gambar (kaleng cat berisi emas, tumpukan bata, karung semen + palu), not musik redup melayang di luar rak | rak kolom kiri penuh tinggi, teks kolom kanan, kotak navy2 lebar di kaki
+4 checklist | "Udah tag / akun, ternyata / salah orang?" 96, emas "salah orang" | pita adegan: paket berlabel tanda bulat emas, panah putus-putus emas ke pintu bertanda bulat emas di antara dua pintu bertanda lain | adegan lebar di atas, judul, pengantar, empat butir berkotak cek, penutup berbilah
+Motif (maks 2 gambar): bidang navy2 = 1 (blok caption) dan 3 (kotak penutup); panel emas = 2; bilah emas = 1 (baris pertama) dan 4 (penutup); panah emas = 1 dan 4.
+Benda tidak berulang antargambar. Garis emas 140x8 = elemen tetap. Gerak: tidak ada; hasil diam, tidak mengaku lolos aspek gerak.
+-->
+<style>
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; }
+.pelat { position:absolute; left:72px; top:72px; width:320px; height:96px; border-radius:24px; background:#FFFFFF; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.pelat img { width:268px; height:auto; display:block; clip-path:inset(0 0 1px 0); }
+.sr { position:absolute; left:96px; top:102px; font-size:36px; line-height:36px; font-weight:700; opacity:0; white-space:nowrap; }
+h1 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; text-wrap:wrap; flex:none; }
+h1 b { color:var(--emas); }
+.atas { margin-top:128px; }
+.garis { width:140px; height:8px; background:var(--emas); margin:36px 0; flex:none; }
+.isi { font-size:48px; line-height:1.3; margin:0; color:var(--redup); text-wrap:pretty; flex:none; }
+.isi strong { color:var(--putih); }
+.tutup { font-size:48px; line-height:1.2; margin:0; font-weight:700; text-wrap:balance; flex:none; }
+.bilah { border-left:8px solid var(--emas); padding-left:32px; }
+.panel { background:var(--emas); border-radius:24px; padding:36px 40px; flex:none; }
+.panel p { color:var(--navy); }
+.kotak { background:var(--navy2); border-radius:24px; padding:36px 40px; flex:none; }
+.spasi { flex:1; }
+.abs { position:absolute; display:block; }
+.nw { white-space:nowrap; }
+.src { font-size:28px; line-height:36px; margin:20px 0 0; padding:0; color:var(--redup); white-space:nowrap; flex:none; }
+svg { display:block; }
+.w { fill:none; stroke:#FFFFFF; stroke-linecap:round; stroke-linejoin:round; }
+.e { fill:none; stroke:#E8A33D; stroke-linecap:round; stroke-linejoin:round; }
+.r { fill:none; stroke:#C9CBEF; stroke-linecap:round; stroke-linejoin:round; }
+
+/* gambar 1: blok caption */
+.kap { background:var(--navy2); border-radius:24px; padding:32px 32px 32px 40px; display:flex; gap:24px; align-items:stretch; flex:none; margin:24px 0; }
+.kap .badan { flex:1; }
+.kap .baris1 { border-left:8px solid var(--emas); padding-left:24px; font-size:48px; line-height:1.2; font-weight:700; margin:0; color:var(--putih); }
+
+/* gambar 3: dua kolom penuh tinggi */
+.duakol { display:flex; gap:68px; flex:none; margin-top:124px; }
+.kolteks { flex:1; padding-left:0; }
+h1.gantung { text-indent:-46px; }
+
+/* gambar 4: daftar cek */
+.cek { list-style:none; margin:20px 0 0; padding:0; display:flex; flex-direction:column; gap:16px; flex:none; }
+.cek li { display:flex; align-items:flex-start; gap:24px; text-wrap:balance; font-size:36px; line-height:44px; font-weight:700; color:var(--putih); }
+.cek li::before { content:""; flex:none; width:36px; height:36px; margin-top:4px; border:5px solid var(--redup); border-radius:8px; box-sizing:border-box; }
+</style>
+</head>
+<body>
+
+<!-- ============ GAMBAR 1: TIPS (judul atas, blok caption dengan baris pertama berbilah emas + panah naik, penutup polos) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas" style="margin-top:128px">Info penting<br>malah nyelip di<br><b>ujung caption</b>?</h1>
+  <div class="garis" style="margin:28px 0"></div>
+  <p class="isi">Coba taruh info terpenting di kalimat pertama, misalnya</p>
+  <div class="kap">
+    <div class="badan">
+      <p class="baris1"><span class="nw">“Sambal cumi ready hari ini,</span> <span class="nw">pesan lewat chat.”</span></p>
+      <svg width="600" height="72" viewBox="0 0 600 72" aria-hidden="true" style="margin:20px 0 0 32px">
+        <path class="r" d="M6 8 H560 M6 36 H500 M6 64 H380" stroke-width="12" opacity="0.55"/>
+      </svg>
+    </div>
+    <svg width="96" height="204" viewBox="0 0 96 204" aria-hidden="true" style="flex:none; align-self:center">
+      <circle cx="48" cy="184" r="16" fill="#E8A33D"/>
+      <path class="e" d="M48 162 V20" stroke-width="12"/>
+      <path class="e" d="M18 46 L48 10 L78 46" stroke-width="12"/>
+    </svg>
+  </div>
+  <p class="isi">Cerita soal produknya bisa nyusul di bawah.</p>
+  <div class="spasi" style="min-height:36px"></div>
+  <p class="tutup">Kalimat pertama caption terakhirmu isinya apa?</p>
+</section>
+
+<!-- ============ GAMBAR 2: FAKTA (judul kolom kiri + gantungan kunci kanan, isi lebar, panel emas, label sumber) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <svg class="abs" style="left:748px; top:176px" width="260" height="420" viewBox="0 0 260 420" aria-hidden="true">
+    <!-- paku di dinding -->
+    <circle cx="130" cy="14" r="14" fill="#FFFFFF"/>
+    <!-- kunci kiri: kepala bulat -->
+    <g transform="rotate(12 66 148)">
+      <path class="w" d="M66 176 V370 M66 322 H92 M66 348 H86" stroke-width="10"/>
+      <circle cx="66" cy="148" r="30" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="8"/>
+    </g>
+    <!-- kunci kanan: kepala segi enam -->
+    <g transform="rotate(-12 194 148)">
+      <path class="w" d="M194 178 V370 M194 322 H214 M194 348 H210" stroke-width="10"/>
+      <path d="M194 116 L222 132 V164 L194 180 L166 164 V132 Z" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+    </g>
+    <!-- kunci tengah: kepala kotak -->
+    <path class="w" d="M130 190 V412 M130 362 H158 M130 390 H152" stroke-width="10"/>
+    <rect x="102" y="134" width="56" height="56" rx="12" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="8"/>
+    <!-- cincin emas: satu tempat buat ketiganya, melewati lubang tiap kepala -->
+    <circle cx="130" cy="84" r="70" fill="none" stroke="#E8A33D" stroke-width="12"/>
+  </svg>
+  <h1 class="atas"><b>Bolak-balik</b><br>buka Facebook<br>dan Instagram<br>tiap hari?</h1>
+  <div class="garis"></div>
+  <p class="isi">Meta Business Suite itu alat dari Meta buat ngurus Facebook, Instagram, dan Messenger dari satu tempat. Di situ kamu bisa bikin atau jadwalin postingan, juga balas pesan.</p>
+  <div class="spasi"></div>
+  <div class="panel"><p class="tutup">Udah pernah coba jadwalin satu postingan dari situ?</p></div>
+  <p class="src" data-sumber data-kecil>Sumber: Meta for Business, Business Suite</p>
+</section>
+
+<!-- ============ GAMBAR 3: MITOS (rak toko bangunan kolom kiri penuh tinggi, teks kolom kanan, kotak navy2 di kaki) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <div class="duakol">
+    <svg width="280" height="916" viewBox="0 0 280 916" aria-hidden="true" style="flex:none">
+      <!-- tren joget: not musik melayang di luar rak -->
+      <g opacity="0.9">
+        <path class="r" d="M96 104 V24 L170 8 V88" stroke-width="9"/>
+        <ellipse cx="80" cy="106" rx="20" ry="15" fill="#C9CBEF" transform="rotate(-18 80 106)"/>
+        <ellipse cx="154" cy="90" rx="20" ry="15" fill="#C9CBEF" transform="rotate(-18 154 90)"/>
+        <path class="r" d="M210 30 q14 14 0 28 q-14 14 0 28 M238 22 q14 14 0 28 q-14 14 0 28" stroke-width="6"/>
+      </g>
+      <!-- rak -->
+      <path class="w" d="M14 200 V908 M266 200 V908" stroke-width="10"/>
+      <path class="w" d="M14 204 H266 M14 436 H266 M14 668 H266 M14 900 H266" stroke-width="10"/>
+      <!-- rak 1: kaleng cat, isi emas -->
+      <g transform="translate(0 32)">
+        <path class="w" d="M84 274 Q140 226 196 274" stroke-width="7"/>
+        <rect x="74" y="270" width="132" height="122" rx="12" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="8"/>
+        <path d="M78 300 H202 V330 Q186 352 172 330 Q160 314 148 330 V350 Q140 362 132 350 V330 H78 Z" fill="#E8A33D"/>
+        <path class="w" d="M70 274 H210" stroke-width="10"/>
+      </g>
+      <!-- rak 2: tumpukan bata -->
+      <g fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round" transform="translate(0 64)">
+        <rect x="34" y="536" width="100" height="56" rx="6"/>
+        <rect x="140" y="536" width="100" height="56" rx="6"/>
+        <rect x="86" y="474" width="100" height="56" rx="6"/>
+      </g>
+      <!-- rak 3: karung semen + palu -->
+      <g transform="translate(0 96)">
+        <path d="M40 792 L52 668 Q100 650 148 668 L160 792 Z" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+        <path class="r" d="M70 720 H130 M74 748 H126" stroke-width="7"/>
+        <path class="w" d="M214 792 V676" stroke-width="12"/>
+        <rect x="178" y="652" width="76" height="32" rx="8" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="8"/>
+      </g>
+    </svg>
+    <div class="kolteks">
+      <h1 class="gantung"><b>“</b>Tiap ada<br>tren, toko<br>harus ikut<b>”</b></h1>
+      <div class="garis"></div>
+      <p class="isi"><strong>Gak semua tren cocok buat tiap toko.</strong> Tren joget belum tentu pas buat toko bangunan. Pilih yang nyambung sama barang jualanmu.</p>
+    </div>
+  </div>
+  <div class="spasi"></div>
+  <div class="kotak"><p class="tutup">Tren apa yang lagi pas buat tokomu?</p></div>
+</section>
+
+<!-- ============ GAMBAR 4: CHECKLIST (adegan paket ke pintu yang cocok di atas, judul, pengantar, empat butir, penutup berbilah) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <svg width="936" height="250" viewBox="0 0 936 250" aria-hidden="true" style="flex:none; margin-top:112px">
+    <defs>
+      <marker id="ujung4" viewBox="0 0 10 10" refX="4" refY="5" markerWidth="40" markerHeight="40" markerUnits="userSpaceOnUse" orient="auto">
+        <path d="M0 0 L10 5 L0 10 Z" fill="#E8A33D"/>
+      </marker>
+    </defs>
+    <!-- paket berlabel tanda bulat emas -->
+    <rect x="10" y="118" width="170" height="122" rx="10" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="8"/>
+    <path class="w" d="M95 118 V150" stroke-width="8"/>
+    <rect x="40" y="156" width="110" height="64" rx="8" fill="#14155E" stroke="#C9CBEF" stroke-width="5"/>
+    <circle cx="70" cy="188" r="16" fill="#E8A33D"/>
+    <path class="r" d="M96 180 H136 M96 198 H124" stroke-width="6"/>
+    <!-- panah ke pintu yang cocok -->
+    <path class="e" d="M150 100 C 260 0, 520 -10, 600 62" stroke-width="9" stroke-dasharray="4 20" marker-end="url(#ujung4)"/>
+    <!-- pintu kiri: tanda kotak -->
+    <rect x="300" y="96" width="140" height="144" rx="10" fill="none" stroke="#C9CBEF" stroke-width="7"/>
+    <rect x="352" y="60" width="36" height="24" rx="4" fill="none" stroke="#C9CBEF" stroke-width="6"/>
+    <circle cx="414" cy="170" r="7" fill="#C9CBEF"/>
+    <!-- pintu tengah: tanda bulat emas (cocok) -->
+    <rect x="530" y="96" width="140" height="144" rx="10" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="8"/>
+    <circle cx="600" cy="74" r="14" fill="#E8A33D"/>
+    <circle cx="644" cy="170" r="8" fill="#FFFFFF"/>
+    <!-- pintu kanan: tanda segitiga -->
+    <rect x="760" y="96" width="140" height="144" rx="10" fill="none" stroke="#C9CBEF" stroke-width="7"/>
+    <path d="M830 58 L848 86 H812 Z" fill="none" stroke="#C9CBEF" stroke-width="6" stroke-linejoin="round"/>
+    <circle cx="874" cy="170" r="7" fill="#C9CBEF"/>
+    <!-- garis lantai -->
+    <path class="w" d="M0 244 H936" stroke-width="8"/>
+  </svg>
+  <h1 style="margin-top:36px">Udah tag<br>akun, ternyata<br><b>salah orang</b>?</h1>
+  <div class="garis" style="margin:24px 0"></div>
+  <p class="isi">Sebelum tag akun orang, coba cek dulu:</p>
+  <ul class="cek">
+    <li>Ejaan nama akunnya udah persis benar</li>
+    <li>Akunnya asli, bukan akun tiruan</li>
+    <li>Pemilik akun udah oke di-tag</li>
+    <li>Postingannya memang ada hubungannya dengan dia</li>
+  </ul>
+  <div class="spasi" style="min-height:36px"></div>
+  <p class="tutup bilah">Kamu pernah salah tag akun orang?</p>
+</section>
+
+</body>
+</html>

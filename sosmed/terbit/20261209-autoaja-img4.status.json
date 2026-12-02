@@ -1,0 +1,26 @@
+{
+ "status": "terjadwal",
+ "sidik": "fbff8b72ee599ce611c3a9f55dda4ccf9853ee433c2c440599d798ae44f69bb0",
+ "disetujui": "2026-12-01T13:00:44.146Z",
+ "waktuTayang": "2026-12-09T12:44:00.000Z",
+ "dimajuin": false,
+ "token": "ad5ebbb36a81d73f51c217c76f38c52ec621",
+ "media": [
+  {
+   "file": "hasil/carousel-T-54-20261209-autoaja-v2/slide-04.png",
+   "sha": "cf5fd4ef381daf5eca5bf9999e0c02914ed418d0849f2a031b0b3a8072163fdc",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/ad5ebbb36a81d73f51c217c76f38c52ec621/1.png"
+  }
+ ],
+ "jadwal": [
+  {
+   "akunId": "6af02863fc43f81b7867405e",
+   "platform": "instagram",
+   "username": "autoaja.agency",
+   "scheduleId": "6b0ec4fce1c4b4134a61f47a",
+   "status": "terjadwal"
+  }
+ ],
+ "diperbarui": "2026-12-01T13:00:44.384Z"
+}

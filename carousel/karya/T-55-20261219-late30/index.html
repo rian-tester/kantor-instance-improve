@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><title>late30_studio T-55 19/12/2026: 4 gambar mandiri</title>
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL (sistem: brand/sistem-desain-late30.md, "Graph"; kerangka CSS/token/lockup dari seri T-52 v2 dan T-54).
+BUKAN carousel: tiap section.slide = satu postingan mandiri di jam berbeda. Tanpa nomor slide, tanpa ajakan geser.
+Pemersatu hari ini: "yang terjadi di dalam game saat pemain menekan tombol". Tiap gambar memegang satu benda kerja
+game dev yang dibahas isinya: diagram state (satu aktif), gamepad dengan satu tombol yang baru dikenalkan, grid
+tilemap yang diisi tile berulang, dan layar game dengan jam di pojok. Semua ilustrasi digambar sendiri (SVG),
+tanpa teks di dalam ilustrasi, tanpa angka jam, tanpa logo pihak lain (Godot cuma kata di label sumber).
+Tiap gambar membawa wordmark tertulis (teks[0]) DAN lockup asli (hasil/logo-late30-svg-v4 sebagai <img>).
+
+V2 (setelah Kritikus putaran 1): G4 kerangka baru total (close-up pojok kanan atas layar, jam 300 px, bar nyawa bos,
+penanda ronde; susunan judul di atas lalu dua kolom teks kiri + layar kanan yang menembus tepi kanan), G1 lompat jadi
+state aktif + nunduk redup dicoret + panah balik lompat->diam, G3 rumput jadi helai krem membulat, penutup semua 44 bold.
+
+Skala huruf: 96 (judul) / 44 (penutup, v2) / 32 (isi) / 28 (label mono: wordmark, sumber). Empat tingkat.
+Font: Liberation Sans + DejaVu Sans Mono lokal (local()), tanpa URL luar.
+Kuning: satu penekanan per gambar (G1 lampu menyala = state aktif, G2 tombol yang dikenalkan + jalur lompat,
+G3 bidang alas saja (sorotan sel = pink), G4 jam pojok layar + "tengah malam?" (makna sama: waktu)).
+
+Peran per gambar (tipe | jangkar | motif | alas | kaki/lockup):
+1 analogi    | "Karakter kamu / lompat dan / nunduk barengan?" ("barengan?" pink) | SATU-SATUNYA gambar analogi berdampingan:
+               lampu lalu lintas (lampu BAWAH menyala) sejajar baris dengan tiga lingkaran state berpiktogram (diam, lari,
+               lompat); lompat = state aktif kuning; panah aturan diam->lari->lompat + panah balik lompat->diam;
+               nunduk redup dengan sambungan pink putus-putus bertanda silang; lingkaran kosong putus-putus (ke mana?)
+               | gelap + titik | lockup gelap 240 kanan ATAS sejajar wordmark, sumber mono kiri bawah
+2 kesalahan  | "Baru main, udah / disuruh hafal / semua tombol?" | gamepad besar di atas judul: semua tombol redup
+               (belum dikenalkan), satu tombol wajah kuning menyala; di bawahnya lantai latihan dengan satu rintangan dan
+               jalur lompat kuning putus-putus (tempat latihan). Tanpa teman bengong, tanpa checklist, tanpa layar menu
+               | gelap polos (tanpa titik) | lockup gelap 300 kanan bawah, penutup kolom kiri
+3 definisi   | "Level 2D / digambar utuh, / kapan kelarnya?" | grid level buku petak (garis kisi tipis) diisi dua tile
+               berulang (rumput helai krem membulat, dinding bata); pink hanya sel yang diisi + bingkai tile terpilih, satu sel kosong sedang diisi (garis pink putus-putus + kursor); panel
+               tileset kecil di kiri berisi dua tile yang sama. BUKAN analogi berdampingan (tidak ada buku asli)
+               | bidang kuning penuh | kaki gelap: sumber mono kiri, lockup gelap 200 kanan (300 menabrak sumber di putaran 1)
+4 pertanyaan | "Niatnya satu ronde lagi, / kok udah / tengah malam?" ("tengah malam?" kuning) | close-up pojok kanan atas
+               layar game, bingkai terpotong keluar kanan kanvas; jam analog kuning 300 px objek utama (tanpa angka,
+               jarum menit baru lewat 12, jejak putus-putus); bar nyawa bos (mahkota pink) hampir habis di tepi atas;
+               enam penanda ronde krem + kotak terakhir pink putus-putus. Tanpa karakter, tanpa lintasan, tanpa monitor.
+               Susunan: judul penuh di atas, lalu kolom teks kiri (isi atas, penutup 44 bawah) + layar kanan
+               | gelap + titik | lockup gelap 300 kanan bawah
+
+Motif: lampu + diagram state 1; gamepad 1; lantai platform 2 (G2 lantai latihan, G3 level tile); jam close-up 1;
+karakter kotak 1 (G2 saja); kisi titik 2 (G1, G4); bidang kuning 1; lockup 4 (wajib, mandiri).
+Posisi lockup: kanan atas (G1), kanan bawah (G2, G4), kaki gelap kanan (G3).
+Gerak: tidak ada (statis). Teks persis hasil/naskah-T-55-20261219-late30-final.json
+(sha256 bcdd1405ccbb4314b0883d2e436a3e94c66889db8f755157fbf5febb5deb802e).
+-->
+<style>
+@font-face{font-family:'Liberation Sans';font-weight:400;src:local('Liberation Sans'),local('LiberationSans')}
+@font-face{font-family:'Liberation Sans';font-weight:700;src:local('Liberation Sans Bold'),local('LiberationSans-Bold')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:400;src:local('DejaVu Sans Mono'),local('DejaVuSansMono')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:700;src:local('DejaVu Sans Mono Bold'),local('DejaVuSansMono-Bold')}
+:root{--g:#11131A;--k:#F5F2EA;--p:#FF3B5C;--y:#FFC93C;--n:#1A1D27;--l:#3A4054;--t:#B9B6AD;--m:#C41835}
+.slide{background-color:var(--g);color:var(--k);font-family:'Liberation Sans',sans-serif}
+.dots{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:radial-gradient(circle,#2B2F3D 2.5px,transparent 3px);background-size:54px 54px;background-position:27px 27px}
+.abs{position:absolute}
+.wm{position:absolute;left:72px;top:68px;margin:0;font:700 28px/36px 'DejaVu Sans Mono',monospace;display:flex;align-items:center;gap:14px}
+.wm i{width:18px;height:18px;background:var(--y);display:block}
+.src{position:absolute;left:72px;bottom:72px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;color:var(--t);white-space:nowrap}
+h1{margin:0;font-weight:700;letter-spacing:-.5px}
+.j{font-size:96px;line-height:104px;white-space:nowrap}
+.isi{margin:0;font:400 32px/46px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.tutup{margin:0;font:700 44px/56px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.lock{position:absolute;display:block}
+.nw{white-space:nowrap}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <marker id="ujungK" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#F5F2EA"/></marker>
+ <!-- tile rumput 64: tanah gelap, rumput pink di atas -->
+ <g id="rumput">
+  <rect width="64" height="64" fill="#11131A"/>
+  <rect y="22" width="64" height="5" fill="#F5F2EA"/>
+  <g stroke="#F5F2EA" stroke-width="5" stroke-linecap="round" fill="none">
+   <path d="M8 23Q7 15 3 10M16 23V4M24 23Q25 15 29 10"/>
+   <path d="M40 23Q39 16 36 12M47 23V8M54 23Q55 16 59 12"/>
+  </g>
+  <g fill="#3A4054"><rect x="12" y="34" width="8" height="8"/><rect x="40" y="44" width="8" height="8"/><rect x="24" y="52" width="6" height="6"/><rect x="50" y="30" width="6" height="6"/></g>
+ </g>
+ <!-- tile dinding 64: bata krem, nat gelap -->
+ <g id="dinding">
+  <rect width="64" height="64" fill="#F5F2EA"/>
+  <path d="M0 21.5H64M0 42.5H64M32 0V21.5M16 21.5V42.5M48 21.5V42.5M32 42.5V64" stroke="#11131A" stroke-width="3" fill="none"/>
+  <rect x="1.5" y="1.5" width="61" height="61" fill="none" stroke="#11131A" stroke-width="3"/>
+ </g>
+</defs></svg>
+
+<!-- ============ GAMBAR 1: ANALOGI (lampu lalu lintas sejajar diagram state) ============ -->
+<section class="slide" id="s1">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:72px;top:54px;width:240px;height:64px">
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Karakter kamu<br>lompat dan<br>nunduk <span style="color:#FF3B5C">barengan?</span></h1>
+ <p class="isi abs" style="left:72px;top:494px;width:900px">State machine itu kayak lampu lalu lintas: cuma satu keadaan (state) yang aktif, dan pindahnya ikut aturan.</p>
+ <!-- Ilustrasi: lampu lalu lintas, satu lampu menyala; tiap lampu sejajar satu state. State aktif = baris lampu yang menyala.
+      Panah: diam -> lari -> lompat; dari lompat panah putus-putus ke lingkaran kosong. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:612px" width="936" height="420" viewBox="0 0 936 420" aria-hidden="true">
+  <rect x="40" y="2" width="170" height="416" rx="40" fill="#1A1D27" stroke="#3A4054" stroke-width="4"/>
+  <circle cx="125" cy="70" r="44" fill="#2B2F3D"/>
+  <circle cx="125" cy="210" r="44" fill="#2B2F3D"/>
+  <circle cx="125" cy="350" r="58" fill="none" stroke="#FFC93C" stroke-width="4" opacity=".4"/>
+  <circle cx="125" cy="350" r="44" fill="#FFC93C"/>
+  <!-- garis baris lampu -> state (yang menyala: bawah = lompat) -->
+  <g stroke-linecap="round" fill="none">
+   <path d="M226 70H372" stroke="#3A4054" stroke-width="4" stroke-dasharray="2 14"/>
+   <path d="M226 210H372" stroke="#3A4054" stroke-width="4" stroke-dasharray="2 14"/>
+   <path d="M226 350H496" stroke="#FFC93C" stroke-width="5" stroke-dasharray="2 14"/>
+  </g>
+  <!-- state -->
+  <circle cx="560" cy="70" r="50" fill="#1A1D27" stroke="#F5F2EA" stroke-width="4"/>
+  <circle cx="560" cy="210" r="50" fill="#1A1D27" stroke="#F5F2EA" stroke-width="4"/>
+  <circle cx="560" cy="350" r="50" fill="#FFC93C"/>
+  <!-- piktogram: diam -->
+  <g transform="translate(560 70)" stroke="#F5F2EA" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+   <circle cx="0" cy="-25" r="8" fill="#F5F2EA" stroke="none"/>
+   <path d="M0 -14V8M0 -8L-12 6M0 -8L12 6M0 8L-9 28M0 8L9 28"/>
+  </g>
+  <!-- piktogram: lari -->
+  <g transform="translate(560 210)" stroke="#F5F2EA" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+   <circle cx="8" cy="-26" r="8" fill="#F5F2EA" stroke="none"/>
+   <path d="M5 -15L-2 8M3 -9L16 -1M3 -9L-12 -15M-2 8L13 15L9 29M-2 8L-17 26"/>
+  </g>
+  <!-- piktogram: lompat (aktif) -->
+  <g transform="translate(560 350)" stroke="#11131A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+   <circle cx="0" cy="-28" r="8" fill="#11131A" stroke="none"/>
+   <path d="M0 -17V2M0 -12L-17 -20M0 -12L17 -20M0 2L-12 10L-15 23M0 2L12 10L15 23"/>
+  </g>
+  <!-- aturan pindah: diam -> lari -> lompat, lompat -> diam (balik) -->
+  <g fill="none" stroke="#F5F2EA" stroke-width="6" stroke-linecap="round">
+   <path d="M560 124V146" marker-end="url(#ujungK)"/>
+   <path d="M560 264V286" marker-end="url(#ujungK)"/>
+   <path d="M512 334C430 300 430 104 506 88" marker-end="url(#ujungK)"/>
+   <path d="M618 350H736" stroke-dasharray="4 14" marker-end="url(#ujungK)"/>
+  </g>
+  <circle cx="800" cy="350" r="46" fill="none" stroke="#F5F2EA" stroke-width="4" stroke-dasharray="6 12" stroke-linecap="round" opacity=".7"/>
+  <!-- nunduk: redup, sambungan dari lompat dicoret (gak boleh barengan) -->
+  <path d="M600 318L762 222" fill="none" stroke="#FF3B5C" stroke-width="5" stroke-dasharray="6 12" stroke-linecap="round"/>
+  <path d="M667 256L695 284M695 256L667 284" stroke="#FF3B5C" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="800" cy="190" r="50" fill="#1A1D27" stroke="#3A4054" stroke-width="4"/>
+  <g transform="translate(800 190)" stroke="#6B7080" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+   <circle cx="10" cy="-12" r="8" fill="#6B7080" stroke="none"/>
+   <path d="M2 -4L-14 6M-4 0L12 8M-14 6L0 14L-6 28M-14 6L-20 28"/>
+  </g>
+ </svg>
+ <p class="tutup abs" style="left:72px;top:1054px;width:936px">Coba tulis state karakter kamu,<br>misalnya diam, lari, lompat.<br>Dari lompat, boleh pindah ke mana?</p>
+ <p class="src" data-sumber data-kecil>Sumber: Wikipedia, Finite-state machine</p>
+</section>
+
+<!-- ============ GAMBAR 2: KESALAHAN (gamepad, satu tombol dikenalkan) ============ -->
+<section class="slide" id="s2">
+ <p class="wm"><i></i>late30_studio</p>
+ <!-- Ilustrasi: gamepad; semua tombol redup, satu tombol wajah menyala kuning. Lantai latihan dengan satu rintangan,
+      jalur lompat kuning putus-putus (tombol yang sama). Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:140px" width="936" height="420" viewBox="0 0 936 420" aria-hidden="true">
+  <path d="M300 30H636C716 30 752 60 772 116L818 250C834 300 792 326 754 298L676 236H260L182 298C144 326 102 300 118 250L164 116C184 60 220 30 300 30Z" fill="#1A1D27" stroke="#3A4054" stroke-width="5" stroke-linejoin="round"/>
+  <g fill="#2B2F3D">
+   <rect x="252" y="76" width="40" height="108" rx="8"/><rect x="218" y="110" width="108" height="40" rx="8"/>
+   <rect x="432" y="112" width="30" height="14" rx="7"/><rect x="474" y="112" width="30" height="14" rx="7"/>
+  </g>
+  <g fill="#232735" stroke="#3A4054" stroke-width="4">
+   <circle cx="664" cy="84" r="22"/><circle cx="618" cy="130" r="22"/><circle cx="710" cy="130" r="22"/>
+   <circle cx="380" cy="196" r="34"/><circle cx="556" cy="196" r="34"/>
+  </g>
+  <g fill="#2B2F3D"><circle cx="380" cy="196" r="17"/><circle cx="556" cy="196" r="17"/></g>
+  <circle cx="664" cy="176" r="50" fill="none" stroke="#FFC93C" stroke-width="3" opacity=".22"/>
+  <circle cx="664" cy="176" r="36" fill="none" stroke="#FFC93C" stroke-width="4" opacity=".5"/>
+  <circle cx="664" cy="176" r="22" fill="#FFC93C"/>
+  <!-- lantai latihan -->
+  <rect x="120" y="384" width="696" height="34" rx="8" fill="#1A1D27" stroke="#3A4054" stroke-width="3"/>
+  <rect x="500" y="344" width="56" height="40" rx="6" fill="#2B2F3D" stroke="#3A4054" stroke-width="3"/>
+  <path d="M392 380Q528 260 664 380" fill="none" stroke="#FFC93C" stroke-width="5" stroke-dasharray="4 14" stroke-linecap="round"/>
+  <circle cx="392" cy="381" r="6" fill="#3A4054"/>
+  <g transform="translate(528 320) scale(1.5) translate(-528 -306)">
+   <rect x="511" y="264" width="34" height="32" rx="7" fill="#F5F2EA"/>
+   <rect x="515" y="292" width="8" height="14" rx="3" fill="#F5F2EA"/><rect x="533" y="292" width="8" height="14" rx="3" fill="#F5F2EA"/>
+   <rect x="531" y="272" width="6" height="10" rx="2" fill="#11131A"/>
+  </g>
+ </svg>
+ <h1 class="j abs" style="left:72px;top:584px;width:936px">Baru main, udah<br>disuruh hafal<br>semua tombol?</h1>
+ <p class="isi abs" style="left:72px;top:916px;width:936px">Pemain baru belum kenal game kamu. Kalau semua kontrol dijelasin sekaligus, yang nempel bisa cuma sedikit.</p>
+ <p class="tutup abs" style="left:72px;top:1046px;width:620px">Coba kenalin satu tombol dulu, terus kasih tempat latihan sebelum tombol berikutnya muncul.</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:72px;bottom:72px;width:300px;height:80px">
+</section>
+
+<!-- ============ GAMBAR 3: DEFINISI (grid tilemap, bidang kuning) ============ -->
+<section class="slide" id="s3" style="background-color:#FFC93C;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Level 2D<br>digambar utuh,<br>kapan kelarnya?</h1>
+ <p class="isi abs" style="left:72px;top:494px;width:936px">Tilemap itu grid kotak-kotak, kayak buku petak, yang diisi tile: potongan gambar kecil, misalnya rumput atau dinding. Kumpulan tile-nya disebut tileset.</p>
+ <!-- Ilustrasi: panel tileset (dua tile) + grid level 11x5 sel 64 px. Tile rumput dan dinding dipasang berulang.
+      Satu sel kosong sedang diisi (pink putus-putus + kursor). Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:668px" width="936" height="332" viewBox="0 0 936 332" aria-hidden="true">
+  <rect x="0" y="10" width="150" height="248" rx="18" fill="#11131A"/>
+  <use href="#rumput" transform="translate(27 34) scale(1.5)"/>
+  <rect x="21" y="28" width="108" height="108" rx="6" fill="none" stroke="#FF3B5C" stroke-width="5"/>
+  <use href="#dinding" transform="translate(27 148) scale(1.5)"/>
+  <!-- kisi buku petak -->
+  <g stroke="#11131A" stroke-width="2" opacity=".3">
+   <path d="M264 10V330M328 10V330M392 10V330M456 10V330M520 10V330M584 10V330M648 10V330M712 10V330M776 10V330M840 10V330"/>
+   <path d="M200 74H904M200 138H904M200 202H904M200 266H904"/>
+  </g>
+  <rect x="200" y="10" width="704" height="320" fill="none" stroke="#11131A" stroke-width="3" opacity=".55"/>
+  <!-- tile terpasang -->
+  <use href="#rumput" x="200" y="266"/><use href="#rumput" x="264" y="266"/><use href="#rumput" x="328" y="266"/><use href="#rumput" x="392" y="266"/>
+  <use href="#rumput" x="520" y="266"/><use href="#rumput" x="584" y="266"/><use href="#rumput" x="648" y="266"/><use href="#rumput" x="712" y="266"/>
+  <use href="#rumput" x="776" y="266"/><use href="#rumput" x="840" y="266"/>
+  <use href="#rumput" x="392" y="138"/><use href="#rumput" x="456" y="138"/><use href="#rumput" x="520" y="138"/>
+  <use href="#dinding" x="776" y="74"/><use href="#dinding" x="776" y="138"/><use href="#dinding" x="776" y="202"/>
+  <use href="#dinding" x="840" y="138"/><use href="#dinding" x="840" y="202"/>
+  <!-- sel yang sedang diisi -->
+  <rect x="460" y="270" width="56" height="56" fill="none" stroke="#FF3B5C" stroke-width="5" stroke-dasharray="10 8"/>
+  <path d="M492 292L492 330L501 321L508 334L515 330L508 318L520 318Z" fill="#F5F2EA" stroke="#11131A" stroke-width="3" stroke-linejoin="round" transform="translate(0 -14)"/>
+ </svg>
+ <p class="tutup abs" style="left:72px;top:1034px;width:936px;text-wrap:balance">Coba bikin satu tile rumput, lalu pasang berkali-kali.</p>
+ <div class="abs" style="left:0;top:1170px;width:1080px;height:180px;background:#11131A">
+  <p class="src" data-sumber data-kecil>Sumber: Godot Docs, TileMaps dan TileSets</p>
+  <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:72px;top:63px;width:200px;height:54px">
+ </div>
+</section>
+
+<!-- ============ GAMBAR 4: PERTANYAAN (layar game, jam di pojok) ============ -->
+<section class="slide" id="s4">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Niatnya satu ronde<br>lagi, kok udah<br><span style="color:#FFC93C">tengah malam?</span></h1>
+ <!-- Close-up pojok kanan atas layar game: bingkai terpotong keluar kanan kanvas (dekorasi, data-bleed).
+      Bar nyawa bos (mahkota pink) hampir habis di tepi atas bingkai; jam analog kuning ~300 px jadi objek utama,
+      tanpa angka, jarum baru lewat posisi 12, jejak putus-putus; deretan penanda ronde: enam selesai (krem),
+      kotak terakhir garis pink putus-putus = "satu lagi". Tanpa teks. -->
+ <svg class="abs" data-bleed style="left:480px;top:516px" width="600" height="640" viewBox="0 0 600 640" aria-hidden="true">
+  <rect x="3" y="3" width="700" height="634" rx="32" fill="#1A1D27" stroke="#3A4054" stroke-width="6"/>
+  <!-- bar nyawa bos -->
+  <g transform="translate(44 34)">
+   <path d="M2 34V8L12 18L22 2L32 18L42 8V34Z" fill="#FF3B5C" stroke="#FF3B5C" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <rect x="104" y="40" width="440" height="30" rx="15" fill="#11131A" stroke="#3A4054" stroke-width="4"/>
+  <rect x="110" y="46" width="34" height="18" rx="9" fill="#FF3B5C"/>
+  <!-- jam -->
+  <g transform="translate(300 290)">
+   <circle r="176" fill="none" stroke="#FFC93C" stroke-width="3" opacity=".18"/>
+   <circle r="150" fill="#11131A" stroke="#FFC93C" stroke-width="10"/>
+   <g stroke="#FFC93C" stroke-width="10" stroke-linecap="round">
+    <path d="M0 -128V-106M128 0H106M0 128V106M-128 0H-106"/>
+   </g>
+   <g fill="#FFC93C" opacity=".55">
+    <circle cx="58" cy="-100.5" r="5"/><circle cx="100.5" cy="-58" r="5"/><circle cx="100.5" cy="58" r="5"/><circle cx="58" cy="100.5" r="5"/>
+    <circle cx="-58" cy="100.5" r="5"/><circle cx="-100.5" cy="58" r="5"/><circle cx="-100.5" cy="-58" r="5"/><circle cx="-58" cy="-100.5" r="5"/>
+   </g>
+   <!-- jejak jarum menit: dari kiri atas, melewati 12 -->
+   <path d="M-79.7 -46A92 92 0 0 1 36 -84.7" fill="none" stroke="#FFC93C" stroke-width="6" stroke-dasharray="4 14" stroke-linecap="round" opacity=".7"/>
+   <path d="M0 0L3.5 -64" stroke="#FFC93C" stroke-width="16" stroke-linecap="round"/>
+   <path d="M0 0L51 -88" stroke="#FFC93C" stroke-width="10" stroke-linecap="round"/>
+   <circle r="14" fill="#FFC93C"/>
+  </g>
+  <!-- penanda ronde -->
+  <g fill="#F5F2EA">
+   <rect x="104" y="536" width="40" height="40" rx="6"/><rect x="160" y="536" width="40" height="40" rx="6"/>
+   <rect x="216" y="536" width="40" height="40" rx="6"/><rect x="272" y="536" width="40" height="40" rx="6"/>
+   <rect x="328" y="536" width="40" height="40" rx="6"/><rect x="384" y="536" width="40" height="40" rx="6"/>
+  </g>
+  <rect x="442" y="538" width="36" height="36" rx="6" fill="none" stroke="#FF3B5C" stroke-width="4" stroke-dasharray="8 6"/>
+ </svg>
+ <p class="isi abs" style="left:72px;top:530px;width:372px">Jam di pojok layar terus jalan, tapi mulut masih bilang <span class="nw">“bentar lagi”,</span> apalagi pas hampir menang.</p>
+ <p class="tutup abs" style="left:72px;top:922px;width:372px">Biasanya apa yang akhirnya bikin kamu berhenti main?</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:72px;bottom:72px;width:300px;height:80px">
+</section>
+</html>

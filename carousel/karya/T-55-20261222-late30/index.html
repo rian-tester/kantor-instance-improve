@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><title>late30_studio T-55 22/12/2026: 4 gambar mandiri</title>
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL (sistem: brand/sistem-desain-late30.md, "Graph"; kerangka CSS/token/lockup dari seri T-52 v2, T-54, T-55 21/12 v2).
+BUKAN carousel: tiap section.slide = satu postingan mandiri di jam berbeda (hari 21 eksperimen). Tanpa nomor slide, tanpa
+ajakan geser. Pemersatu hari ini: "pilihan kecil yang bikin pengalaman main beda". Mau santai atau ditantang, denah yang
+diacak tiap main, momen ragu yang ketahuan dari rekaman, dan jam di luar kerja. Ilustrasi SVG buatan sendiri, tanpa teks,
+tanpa logo pihak lain (Rogue, Bossa Studios, Thomas Was Alone cukup kata). Tiap gambar membawa wordmark tertulis (teks[0]) DAN
+lockup asli hasil/logo-late30-svg-v4 (<img>, maks 320 px). Di alas pink lockup gelap duduk di pelat gelap.
+
+Skala huruf: 96 (judul) / 40 (penutup) / 32 (isi) / 28 (label mono: wordmark, sumber).
+Font: Liberation Sans + DejaVu Sans Mono lokal (local()), tanpa URL luar.
+Aksen: pink utama; kuning satu penekanan per gambar. Di kuning, kata kunci judul merah tua #C41835 (huruf besar).
+
+KERANGKA: G1 judul-layar-isi-penutup; G2 PECAH: seluruh gambar adalah denah dungeon, tiap blok teks duduk di "ruangan"
+yang disambung koridor; G3 judul-isi-layar-penutup (penutup menempel di bawah ikon putar ulang); G4 PECAH: bidang diagonal
+siang (kuning, kutipan mitos + gedung kantor) turun ke malam (gelap, meja + monitor + isi). Tanpa coretan di kutipan.
+
+Peran per gambar (tipe | jangkar | motif | alas | lockup):
+1 pertanyaan | "Lagi capek, pilih / game santai / atau menantang?" ("santai" kuning, "menantang?" pink) | LAYAR TERBELAH dua
+             pemain: kiri kebun pelan (karakter krem menyiram tunas kuning, matahari kuning), kanan lawan bos (bos piksel
+             bertanduk merah muda tua + bar nyawa hampir habis, karakter kuning kecil, panah lingkar = ngulang). Bukan robot
+             | gelap + titik | lockup gelap 240 kanan bawah
+2 definisi   | "Main ulang, / denah level-nya / ganti lagi?" ("ganti lagi?" pink) | DENAH DUNGEON gaya Rogue: empat ruangan +
+             koridor berpintu; ruangan besar = judul, ruangan kiri = contoh Rogue, ruangan kanan = dadu kuning dalam panah
+             lingkar pink (diacak ulang), ruangan bawah = definisi + penutup. Karakter krem kecil di koridor. Bukan bukit,
+             gelombang, Perlin, bata level | gelap + titik (titik = lantai kisi) | lockup gelap 240 kanan atas, sumber kiri bawah
+3 tips       | "Lupa bagian / mana teman kamu / tadi bingung?" ("tadi bingung?" krem) | LAYAR REKAMAN: panel gelap dengan sudut
+             bidik krem, titik rekam pink, denah atas-bawah, jejak krem muter-muter dua kali mengelilingi blok, karakter kuning
+             berhenti di cabang dengan cincin pink (momen ragu), pintu tujuan kuning belum dicapai, ikon putar ulang pink
+             | pink penuh, teks gelap | pelat gelap + lockup 240 kanan atas
+4 mitos      | "“Kerja seharian, / mana sempat / bikin game”" ("bikin game”" #C41835) | SIANG KE MALAM: bidang diagonal; di
+             kuning matahari kontur gelap + gedung kantor berjendela; di gelap bulan sabit krem + meja + monitor berisi
+             kotak-kotak warna (karakter persegi panjang). Tanpa coretan, beda dari 18/12 (kutipan + kolom Tetris) dan 20/12
+             (panel pink atas + editor) | kuning/gelap diagonal | lockup gelap 240 kanan bawah, sumber kiri bawah
+
+Motif: layar terbelah 1; denah dungeon 1; layar rekaman + jejak 1; diagonal siang-malam 1; panah lingkar 2 (G1 ngulang bos,
+G2 acak ulang); pelat lockup 1 (G3); gelap+titik 2 (G1, G2); pink penuh 1; kuning 1 (G4 separuh). Tidak memakai kapsul putih +
+busur putus-putus, bata level, alas krem, robot pink, ruangan isometrik, rak, sabuk piring, jaring kubus, petak warna.
+Gerak: tidak ada (statis). Teks persis hasil/naskah-T-55-20261222-late30-final.json
+(sha256 b3b40dd477737a476a94e79d296635fc929e0b60c387a340f85a4a5c122f9830).
+-->
+<style>
+@font-face{font-family:'Liberation Sans';font-weight:400;src:local('Liberation Sans'),local('LiberationSans')}
+@font-face{font-family:'Liberation Sans';font-weight:700;src:local('Liberation Sans Bold'),local('LiberationSans-Bold')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:400;src:local('DejaVu Sans Mono'),local('DejaVuSansMono')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:700;src:local('DejaVu Sans Mono Bold'),local('DejaVuSansMono-Bold')}
+:root{--g:#11131A;--k:#F5F2EA;--p:#FF3B5C;--y:#FFC93C;--n:#1A1D27;--l:#3A4054;--t:#B9B6AD;--m:#C41835}
+.slide{background-color:var(--g);color:var(--k);font-family:'Liberation Sans',sans-serif}
+.dots{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:radial-gradient(circle,#2B2F3D 2.5px,transparent 3px);background-size:54px 54px;background-position:27px 27px}
+.abs{position:absolute}
+.wm{position:absolute;left:72px;top:68px;margin:0;font:700 28px/36px 'DejaVu Sans Mono',monospace;display:flex;align-items:center;gap:14px}
+.wm i{width:18px;height:18px;background:var(--y);display:block}
+.src{position:absolute;bottom:72px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;white-space:nowrap}
+h1{margin:0;font-weight:700;letter-spacing:-.5px}
+.j{font-size:96px;line-height:104px;white-space:nowrap}
+.isi{margin:0;font:400 32px/46px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.tutup{margin:0;font:700 40px/52px 'Liberation Sans',sans-serif;text-wrap:balance}
+.lock{position:absolute;display:block}
+.pelat{position:absolute;background:#11131A;border-radius:18px}
+.j span{display:inline-block}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <marker id="ujungK" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#F5F2EA"/></marker>
+ <marker id="ujungP" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="3.6" markerHeight="3.6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#FF3B5C"/></marker>
+ <clipPath id="panelKiri"><rect x="0" y="0" width="458" height="380" rx="22"/></clipPath>
+ <clipPath id="panelKanan"><rect x="0" y="0" width="458" height="380" rx="22"/></clipPath>
+</defs></svg>
+
+<!-- ============ GAMBAR 1: PERTANYAAN (layar terbelah: kebun santai vs lawan bos) ============ -->
+<section class="slide" id="s1">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:146px;width:936px;line-height:112px">Lagi capek, pilih<br>game <span style="color:#FFC93C">santai</span><br>atau <span style="color:#FF3B5C">menantang?</span></h1>
+ <!-- Layar terbelah dua pemain. Kiri: kebun pelan. Kanan: bos yang dilawan berulang. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:508px" width="936" height="380" viewBox="0 0 936 380" aria-hidden="true">
+  <!-- panel kiri: kebun -->
+  <g clip-path="url(#panelKiri)">
+   <rect width="458" height="380" fill="#1A1D27"/>
+   <circle cx="372" cy="86" r="36" fill="#FFC93C"/>
+   <!-- awan piksel pelan -->
+   <g fill="#3A4054"><rect x="60" y="92" width="96" height="24"/><rect x="84" y="68" width="48" height="24"/><rect x="190" y="160" width="80" height="20"/><rect x="210" y="140" width="40" height="20"/></g>
+   <rect x="0" y="300" width="458" height="80" fill="#2B2F3D"/>
+   <g fill="#3A4054"><path d="M150 300Q190 272 230 300Z"/><path d="M250 300Q290 272 330 300Z"/><path d="M350 300Q390 272 430 300Z"/></g>
+   <!-- tunas kuning -->
+   <g fill="#FFC93C">
+    <rect x="186" y="256" width="8" height="32"/><rect x="170" y="252" width="16" height="10"/><rect x="194" y="244" width="16" height="10"/>
+    <rect x="286" y="262" width="8" height="26"/><rect x="270" y="258" width="16" height="10"/><rect x="294" y="252" width="16" height="10"/>
+    <rect x="386" y="268" width="8" height="20"/><rect x="394" y="260" width="14" height="9"/>
+   </g>
+   <!-- karakter krem 5x8 petak (8 px) memegang penyiram -->
+   <g fill="#F5F2EA" transform="translate(40 236)">
+    <rect x="8" y="0" width="24" height="24"/><rect x="0" y="24" width="40" height="24"/><rect x="8" y="48" width="8" height="16"/><rect x="24" y="48" width="8" height="16"/>
+   </g>
+   <rect x="52" y="244" width="6" height="6" fill="#11131A"/><rect x="64" y="244" width="6" height="6" fill="#11131A"/>
+   <!-- penyiram -->
+   <g fill="#F5F2EA"><rect x="84" y="252" width="38" height="30" rx="4"/></g>
+   <path d="M120 262L150 238" stroke="#F5F2EA" stroke-width="8" stroke-linecap="round"/>
+   <path d="M92 252Q103 230 114 252" fill="none" stroke="#F5F2EA" stroke-width="5"/>
+   <g fill="#F5F2EA"><rect x="156" y="246" width="6" height="12" rx="3"/><rect x="164" y="264" width="6" height="12" rx="3"/><rect x="154" y="276" width="6" height="12" rx="3"/></g>
+  </g>
+  <rect x="2" y="2" width="454" height="376" rx="20" fill="none" stroke="#3A4054" stroke-width="4"/>
+  <!-- panel kanan: lawan bos -->
+  <g transform="translate(478 0)">
+   <g clip-path="url(#panelKanan)">
+    <rect width="458" height="380" fill="#1A1D27"/>
+    <rect x="0" y="300" width="458" height="80" fill="#2B2F3D"/>
+    <!-- bar nyawa bos hampir habis -->
+    <rect x="236" y="96" width="180" height="22" rx="4" fill="none" stroke="#F5F2EA" stroke-width="4"/>
+    <rect x="242" y="102" width="26" height="10" fill="#FF3B5C"/>
+    <!-- bos piksel bertanduk, petak 16 px -->
+    <g fill="#FF3B5C" transform="translate(254 140)">
+     <rect x="0" y="0" width="16" height="32"/><rect x="128" y="0" width="16" height="32"/>
+     <rect x="16" y="16" width="16" height="16"/><rect x="112" y="16" width="16" height="16"/>
+     <rect x="16" y="32" width="112" height="96"/>
+     <rect x="16" y="128" width="32" height="32"/><rect x="96" y="128" width="32" height="32"/>
+    </g>
+    <g fill="#11131A" transform="translate(254 140)">
+     <rect x="32" y="56" width="32" height="16"/><rect x="80" y="56" width="32" height="16"/>
+     <rect x="48" y="96" width="48" height="16"/>
+    </g>
+    <g fill="#F5F2EA" transform="translate(254 140)"><rect x="56" y="96" width="8" height="8"/><rect x="80" y="96" width="8" height="8"/></g>
+    <!-- karakter kuning kecil + pedang -->
+    <g fill="#FFC93C" transform="translate(96 252)">
+     <rect x="6" y="0" width="18" height="18"/><rect x="0" y="18" width="30" height="18"/><rect x="6" y="36" width="6" height="12"/><rect x="18" y="36" width="6" height="12"/>
+    </g>
+    <rect x="114" y="258" width="5" height="5" fill="#11131A"/>
+    <path d="M128 276L176 252" stroke="#F5F2EA" stroke-width="6" stroke-linecap="round"/>
+    <!-- panah lingkar: ngulang -->
+    <path d="M120 140A52 52 0 1 1 152 92" fill="none" stroke="#F5F2EA" stroke-width="6" marker-end="url(#ujungK)"/>
+   </g>
+   <rect x="2" y="2" width="454" height="376" rx="20" fill="none" stroke="#3A4054" stroke-width="4"/>
+  </g>
+ </svg>
+ <p class="isi abs" style="left:72px;top:924px;width:936px">Ada yang pengin nyiram kebun virtual pelan-pelan, ada juga yang malah ngulang lawan bos game yang sama sampai tumbang.</p>
+ <p class="tutup abs" style="left:72px;top:1080px;width:936px">Kalau bikin game sendiri, kamu mau nemenin pemain yang capek atau yang pengin ditantang?</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:66px;bottom:66px;width:240px;height:64px">
+</section>
+
+<!-- ============ GAMBAR 2: DEFINISI (seluruh gambar = denah dungeon; teks duduk di ruangan) ============ -->
+<section class="slide" id="s2">
+ <div class="dots"></div>
+ <!-- Denah: koridor dulu, ruangan, lalu pintu (tutup dinding di sambungan). Tanpa teks. -->
+ <svg class="abs" style="left:0;top:0" width="1080" height="1350" viewBox="0 0 1080 1350" aria-hidden="true">
+  <g fill="#1A1D27" stroke="#3A4054" stroke-width="6">
+   <rect x="176" y="505" width="52" height="86"/>
+   <rect x="657" y="662" width="66" height="52"/>
+   <rect x="852" y="837" width="52" height="66"/>
+  </g>
+  <g fill="#1A1D27" stroke="#3A4054" stroke-width="6" stroke-linejoin="round">
+   <rect x="48" y="128" width="984" height="380"/>
+   <rect x="48" y="588" width="612" height="204"/>
+   <rect x="720" y="540" width="312" height="300"/>
+   <rect x="48" y="900" width="984" height="300"/>
+  </g>
+  <!-- pintu -->
+  <g fill="#1A1D27">
+   <rect x="179" y="500" width="46" height="16"/><rect x="179" y="580" width="46" height="16"/>
+   <rect x="652" y="665" width="16" height="46"/><rect x="712" y="665" width="16" height="46"/>
+   <rect x="855" y="832" width="46" height="16"/><rect x="855" y="892" width="46" height="16"/>
+  </g>
+  <!-- karakter krem kecil berjalan di koridor -->
+  <g fill="#F5F2EA" transform="translate(187 524)">
+   <rect x="6" y="0" width="18" height="18"/><rect x="0" y="18" width="30" height="18"/><rect x="6" y="36" width="6" height="12"/><rect x="18" y="36" width="6" height="12"/>
+  </g>
+  <rect x="199" y="530" width="5" height="5" fill="#11131A"/><rect x="208" y="530" width="5" height="5" fill="#11131A"/>
+  <!-- ruangan kanan: dadu kuning dalam panah lingkar pink = diacak ulang -->
+  <path d="M800 742A92 92 0 1 1 952 742" fill="none" stroke="#FF3B5C" stroke-width="8" stroke-linecap="round" marker-end="url(#ujungP)"/>
+  <g transform="translate(876 680) rotate(-10)">
+   <rect x="-54" y="-54" width="108" height="108" rx="18" fill="#FFC93C"/>
+   <g fill="#11131A"><circle cx="-26" cy="-26" r="10"/><circle cx="26" cy="-26" r="10"/><circle cx="0" cy="0" r="10"/><circle cx="-26" cy="26" r="10"/><circle cx="26" cy="26" r="10"/></g>
+  </g>
+ </svg>
+ <p class="wm"><i></i>late30_studio</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:66px;top:52px;width:240px;height:64px">
+ <h1 class="j abs" style="left:96px;top:164px;width:888px">Main ulang,<br>denah level-nya<br><span style="color:#FF3B5C">ganti lagi?</span></h1>
+ <p class="isi abs" style="left:96px;top:624px;width:524px">Di Rogue (1980), denah level-nya diacak ulang tiap kali main.</p>
+ <p class="isi abs" style="left:96px;top:936px;width:888px">Caranya pakai <b>procedural generation</b>: isi game dibikin otomatis dari aturan dan angka acak.</p>
+ <p class="tutup abs" style="left:96px;top:1068px;width:888px">Kalau level kamu diacak, apa yang gak boleh ikut diacak?</p>
+ <p class="src" style="left:72px;color:#B9B6AD" data-sumber data-kecil>Sumber: Wikipedia, Procedural generation, Rogue</p>
+</section>
+
+<!-- ============ GAMBAR 3: TIPS (layar rekaman playtest: jejak muter-muter, momen ragu, putar ulang) ============ -->
+<section class="slide" id="s3" style="background-color:#FF3B5C;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <div class="pelat" style="right:72px;top:44px;width:268px;height:88px">
+  <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="left:14px;top:12px;width:240px;height:64px">
+ </div>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Lupa bagian<br>mana teman kamu<br><span style="color:#F5F2EA">tadi bingung?</span></h1>
+ <p class="isi abs" style="left:72px;top:494px;width:936px">Pas teman playtest (main buat nguji), coba rekam layarnya dan jangan bantu dia. Momen dia muter-muter atau ragu bisa kamu putar ulang nanti.</p>
+ <!-- Layar rekaman. Sudut bidik krem, titik rekam pink, denah atas-bawah, jejak krem mengelilingi blok dua kali,
+      karakter kuning berhenti di cabang dengan cincin pink, pintu tujuan kuning, ikon putar ulang pink. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:676px" width="936" height="420" viewBox="0 0 936 420" aria-hidden="true">
+  <rect width="936" height="420" rx="26" fill="#11131A"/>
+  <g fill="none" stroke="#F5F2EA" stroke-width="6" stroke-linecap="round">
+   <path d="M28 80V28H80"/><path d="M856 28H908V80"/><path d="M908 340V392H856"/><path d="M80 392H28V340"/>
+  </g>
+  <circle cx="72" cy="72" r="14" fill="#FF3B5C"/>
+  <!-- dinding level -->
+  <g fill="#3A4054">
+   <rect x="150" y="56" width="680" height="22"/><rect x="150" y="342" width="680" height="22"/>
+   <rect x="320" y="150" width="210" height="116" rx="6"/>
+   <rect x="660" y="78" width="30" height="150"/>
+  </g>
+  <!-- pintu tujuan -->
+  <rect x="772" y="112" width="40" height="64" rx="4" fill="#FFC93C"/>
+  <!-- jejak muter-muter -->
+  <path d="M176 314H280V136Q280 104 312 104H580Q612 104 612 136V286Q612 316 580 316H330Q296 316 296 284V148Q296 120 324 120H568Q596 120 596 148V272Q596 300 612 300H626" fill="none" stroke="#F5F2EA" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- karakter kuning berhenti, cincin pink = momen ragu -->
+  <circle cx="646" cy="286" r="46" fill="none" stroke="#FF3B5C" stroke-width="7"/>
+  <g fill="#FFC93C" transform="translate(631 262)">
+   <rect x="6" y="0" width="18" height="18"/><rect x="0" y="18" width="30" height="18"/><rect x="6" y="36" width="6" height="12"/><rect x="18" y="36" width="6" height="12"/>
+  </g>
+  <rect x="643" y="268" width="5" height="5" fill="#11131A"/><rect x="652" y="268" width="5" height="5" fill="#11131A"/>
+  <!-- ikon putar ulang -->
+  <g fill="#FF3B5C"><path d="M96 356L124 334V378Z"/><path d="M124 356L152 334V378Z"/></g>
+ </svg>
+ <p class="tutup abs" style="left:72px;top:1130px;width:936px">Pas rekamannya diputar ulang, ada momen yang tadi gak kamu sadari?</p>
+</section>
+
+<!-- ============ GAMBAR 4: MITOS (diagonal siang ke malam: kantor lalu meja malam) ============ -->
+<section class="slide" id="s4" style="background-color:#FFC93C;color:#11131A">
+ <!-- Bidang malam diagonal + gedung kantor (siang) + meja dan monitor (malam). Tanpa teks. -->
+ <svg class="abs" style="left:0;top:0" width="1080" height="1350" viewBox="0 0 1080 1350" aria-hidden="true">
+  <!-- matahari kontur gelap -->
+  <g stroke="#11131A" stroke-width="8" stroke-linecap="round" fill="none">
+   <circle cx="900" cy="372" r="44"/>
+   <path d="M900 296V276M900 448V468M824 372H804M976 372H996M846 318L832 304M954 318L968 304M846 426L832 440M954 426L968 440"/>
+  </g>
+  <!-- gedung kantor -->
+  <rect x="96" y="540" width="236" height="400" fill="#11131A"/>
+  <rect x="150" y="506" width="128" height="34" fill="#11131A"/>
+  <g fill="#F5F2EA">
+   <rect x="124" y="574" width="36" height="30"/><rect x="196" y="574" width="36" height="30"/><rect x="268" y="574" width="36" height="30"/>
+   <rect x="124" y="630" width="36" height="30"/><rect x="196" y="630" width="36" height="30"/><rect x="268" y="630" width="36" height="30"/>
+   <rect x="124" y="686" width="36" height="30"/><rect x="196" y="686" width="36" height="30"/>
+  </g>
+ </svg>
+ <!-- Bidang malam: elemen nyata (clip-path diagonal) supaya teks di atasnya punya alas gelap yang terbaca mesin. -->
+ <div class="abs" style="left:0;top:0;width:1080px;height:1350px;background:#11131A;clip-path:polygon(0 800px,1080px 560px,1080px 1350px,0 1350px)">
+ <svg class="abs" style="left:0;top:0" width="1080" height="1350" viewBox="0 0 1080 1350" aria-hidden="true">
+  <!-- bulan sabit -->
+  <circle cx="976" cy="652" r="36" fill="#F5F2EA"/>
+  <circle cx="993" cy="641" r="32" fill="#11131A"/>
+  <!-- meja + monitor dengan karakter persegi panjang -->
+  <rect x="612" y="678" width="300" height="170" rx="16" fill="#1A1D27" stroke="#F5F2EA" stroke-width="6"/>
+  <!-- level platformer: pijakan melayang beda tinggi, karakter persegi panjang berdiri di atasnya (bukan grafik batang) -->
+  <g fill="#3A4054"><rect x="638" y="808" width="88" height="14" rx="3"/><rect x="742" y="762" width="74" height="14" rx="3"/><rect x="830" y="716" width="62" height="14" rx="3"/></g>
+  <rect x="666" y="762" width="24" height="46" fill="#FF3B5C"/>
+  <rect x="754" y="738" width="50" height="24" fill="#FFC93C"/>
+  <rect x="854" y="692" width="16" height="24" fill="#F5F2EA"/>
+  <rect x="746" y="848" width="32" height="18" fill="#3A4054"/>
+  <path d="M580 870H968" stroke="#3A4054" stroke-width="8" stroke-linecap="round"/>
+ </svg>
+ </div>
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">“Kerja seharian,<br>mana sempat<br><span style="color:#C41835">bikin game”</span></h1>
+ <div class="abs" style="left:0;top:880px;width:1080px;height:470px;background:#11131A">
+  <p class="isi abs" style="left:72px;top:24px;width:936px;color:#F5F2EA">Mike Bithell ngerjain game Thomas Was Alone di luar jam kerja, waktu dia masih kerja jadi desainer game di Bossa Studios.</p>
+  <p class="tutup abs" style="left:72px;top:180px;width:936px;color:#FFC93C">Di luar jam kerja, kapan kamu paling bisa nyicil proyek game?</p>
+  <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:66px;bottom:66px;width:240px;height:64px">
+  <p class="src" style="left:72px;color:#B9B6AD" data-sumber data-kecil>Sumber: Wikipedia, Thomas Was Alone</p>
+ </div>
+</section>
+</html>

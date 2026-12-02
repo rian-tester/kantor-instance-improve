@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><title>late30_studio T-55 25/12/2026: 4 gambar mandiri</title>
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL (sistem: brand/sistem-desain-late30.md, "Graph"; kerangka CSS/token/lockup dari seri T-52 v2 dan T-55 21-24/12).
+BUKAN carousel: tiap section.slide = satu postingan mandiri di jam berbeda (hari 24 eksperimen). Tanpa nomor slide, tanpa
+ajakan geser. Pemersatu hari ini: "yang kelihatan dari luar game kamu": dunia yang dilihat miring, halaman yang dibuka orang
+sebelum main, suara yang kedengaran lewat headset, riwayat yang dibaca waktu proyek dibuka lagi. Semua ilustrasi SVG
+buatan sendiri, TANPA teks (tanpa huruf, angka, label), tanpa logo pihak lain (itch.io dan Git cukup kata), tanpa foto.
+Tiap gambar membawa wordmark tertulis (teks[0]) DAN lockup asli hasil/logo-late30-svg-v4 (<img>, 240 px). Di pink/kuning
+lockup duduk di pelat gelap.
+
+Skala huruf: 96 (judul) / 40 (penutup) / 32 (isi, butir) / 28 (label mono: wordmark, sumber).
+Font: Liberation Sans + DejaVu Sans Mono lokal (local()), tanpa URL luar.
+Aksen: pink utama; kuning satu penekanan per gambar. Di kuning kata kunci merah tua #C41835; di pink kata kunci krem (96 bold).
+
+URUTAN ALAS: pink, gelap+titik, kuning, gelap polos (beda dari 21/12-v2 dan 22/12 gelap-gelap-pink-kuning, 23/12
+gelap-kuning-gelap-pink, 24/12 kuning-gelap-pink-gelap). POSISI LOCKUP: G1 pelat kanan bawah, G2 lockup polos kanan atas,
+G3 pelat kiri bawah, G4 lockup polos kanan atas.
+
+KERANGKA (judul-pita-isi-penutup dipecah di tiga gambar): G1 klasik judul-ilustrasi-isi-penutup. G2 PECAH: anotasi, mockup
+halaman di kiri, empat butir menempel ke bagian halaman lewat penanda + garis. G3 PECAH: ilustrasi duluan, judul di tengah.
+G4 PECAH: dua kolom, grafik riwayat kiri, isi + penutup kanan.
+
+Peran per gambar (tipe | jangkar | motif | alas | lockup):
+1 fakta      | "Peti di ujung peta / gak ikut mengecil?" ("gak ikut mengecil?" krem) | RUANGAN ISOMETRIC MURNI (sudut 30 derajat,
+             garis vektor, BUKAN piksel 2:1, tanpa pintu, tanpa parit, tanpa karakter): lantai gelap berkisi, dua dinding, dua peti
+             kuning SAMA BESAR, satu di pojok belakang, satu di depan; di samping tiap peti kurung tinggi krem yang sama panjang
+             | pink penuh | pelat gelap kanan bawah, sumber kiri bawah
+2 checklist  | "Halaman itch.io / kamu cuma judul / dan file download?" ("file download?" kuning) | MOCKUP HALAMAN GAME (krem) dengan
+             empat bagian: batang judul + tombol unduh pink (panah, tanpa huruf), sampul (bukit + matahari), baris deskripsi,
+             tiga screenshot. Tiap bagian diberi penanda pink + garis ke butirnya di kolom kanan. Bukan daftar centang, tanpa
+             kotak centang, tanpa angka | gelap + titik | lockup polos kanan atas
+3 kesalahan  | "Ledakan di game / kamu bikin pemain / copot headset?" ("copot headset?" #C41835) | ILUSTRASI DULUAN: not musik kecil
+             dengan satu gelombang tipis, ledakan pink besar dengan tiga gelombang tebal, headset terlempar miring dengan garis
+             gerak. Bukan lajur audio, bukan koin, bukan speaker/slider volume | kuning penuh | pelat gelap kiri bawah
+4 tips       | "Riwayat commit / kamu isinya / “update” semua?" ("“update”" pink) | GRAFIK RIWAYAT COMMIT vertikal: enam titik abu
+             dengan batang pesan abu sama pendek (semua sama = "update"), titik teratas pink dengan satu batang krem panjang
+             (satu baris judul yang jelas). Tanpa kotak centang, tanpa kertas catatan | gelap polos | lockup polos kanan atas,
+             sumber kiri bawah
+
+Motif: ruangan isometric 1; mockup halaman + penanda 1; ledakan + gelombang + headset 1; grafik riwayat 1; garis penunjuk
+(G2 penanda, G1 kurung) 2; pelat lockup 2 (G1, G3); gelap 2 (G2 titik, G4 polos); pink 1; kuning 1. Tidak memakai kapsul putih
++ busur putus-putus, bata level, alas krem, robot pink, jam HUD, sabuk piring, panel gelap + karakter kecil, bos bertanduk,
+pola piksel 2:1, koin, lajur audio.
+Gerak: tidak ada (statis). Teks persis hasil/naskah-T-55-20261225-late30-final.json
+(sha256 bd5cb2bba09c5d1779dc104bbb6e0deacd71f844dbc01addad7a001d5ea6d670).
+-->
+<style>
+@font-face{font-family:'Liberation Sans';font-weight:400;src:local('Liberation Sans'),local('LiberationSans')}
+@font-face{font-family:'Liberation Sans';font-weight:700;src:local('Liberation Sans Bold'),local('LiberationSans-Bold')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:400;src:local('DejaVu Sans Mono'),local('DejaVuSansMono')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:700;src:local('DejaVu Sans Mono Bold'),local('DejaVuSansMono-Bold')}
+:root{--g:#11131A;--k:#F5F2EA;--p:#FF3B5C;--y:#FFC93C;--n:#1A1D27;--l:#3A4054;--t:#B9B6AD;--m:#C41835}
+.slide{background-color:var(--g);color:var(--k);font-family:'Liberation Sans',sans-serif}
+.dots{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:radial-gradient(circle,#2B2F3D 2.5px,transparent 3px);background-size:54px 54px;background-position:27px 27px}
+.abs{position:absolute}
+.wm{position:absolute;left:72px;top:68px;margin:0;font:700 28px/36px 'DejaVu Sans Mono',monospace;display:flex;align-items:center;gap:14px}
+.wm i{width:18px;height:18px;background:var(--y);display:block}
+.src{position:absolute;bottom:72px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;white-space:nowrap}
+h1{margin:0;font-weight:700;letter-spacing:-.5px}
+.j{font-size:96px;line-height:104px;white-space:nowrap}
+.isi{margin:0;font:400 32px/46px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.tutup{margin:0;font:700 40px/52px 'Liberation Sans',sans-serif;text-wrap:balance}
+.lock{position:absolute;display:block}
+.pelat{position:absolute;background:#11131A;border-radius:18px}
+.butir{position:absolute;left:540px;width:468px;margin:0;font:400 32px/46px 'Liberation Sans',sans-serif;text-wrap:pretty}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <!-- peti isometric: P di (0,0); A = 1.4 unit X (72.8,42), B = 1 unit Y (-52,30), tinggi 64 -->
+ <g id="peti">
+  <path d="M-52 30L20.8 72V8L-52 -34Z" fill="#E0A82E"/>
+  <path d="M20.8 72L72.8 42V-22L20.8 8Z" fill="#B8861F"/>
+  <path d="M0 -64L72.8 -22L20.8 8L-52 -34Z" fill="#FFC93C"/>
+  <path d="M-52 -14L20.8 28L72.8 -2" fill="none" stroke="#11131A" stroke-width="4"/>
+  <path d="M-52 -34L20.8 8L72.8 -22L0 -64Z" fill="none" stroke="#11131A" stroke-width="3"/>
+  <path d="M-21 8L-9 15V35L-21 28Z" fill="#11131A"/>
+ </g>
+</defs></svg>
+
+<!-- ============ GAMBAR 1: FAKTA (ruangan isometric, dua peti sama besar) ============ -->
+<section class="slide" id="s1" style="background-color:#FF3B5C;color:#11131A">
+ <!-- Ruangan: pojok belakang lantai (540,560). Unit X (52,30), unit Y (-52,30). 6x6 unit. Dinding 130. Tanpa teks. -->
+ <svg class="abs" style="left:0;top:0" width="1080" height="1350" viewBox="0 0 1080 1350" aria-hidden="true">
+  <!-- dinding kiri dan kanan -->
+  <path d="M540 560L228 740V610L540 430Z" fill="#1A1D27"/>
+  <path d="M540 560L852 740V610L540 430Z" fill="#232735"/>
+  <path d="M540 430V560" stroke="#3A4054" stroke-width="4"/>
+  <!-- lantai -->
+  <path d="M540 560L852 740L540 920L228 740Z" fill="#11131A"/>
+  <g stroke="#3A4054" stroke-width="2.5">
+   <path d="M592 590L280 770M644 620L332 800M696 650L384 830M748 680L436 860M800 710L488 890"/>
+   <path d="M488 590L800 770M436 620L748 800M384 650L696 830M332 680L644 860M280 710L592 890"/>
+  </g>
+  <path d="M540 560L852 740L540 920L228 740Z" fill="none" stroke="#3A4054" stroke-width="4"/>
+  <!-- peti belakang: unit (1.8,0.3) dekat dinding belakang, skala 1.3 -->
+  <use href="#peti" transform="translate(618 623) scale(1.3)"/>
+  <!-- peti depan: unit (3.6,3.9) dekat pojok depan, skala 1.3 -->
+  <use href="#peti" transform="translate(524 785) scale(1.3)"/>
+  <!-- kurung tinggi sama panjang (83) di samping kiri tiap peti -->
+  <g stroke="#F5F2EA" stroke-width="6" stroke-linecap="round" fill="none">
+   <path d="M526 662V579M514 662H538M514 579H538"/>
+   <path d="M432 824V741M420 824H444M420 741H444"/>
+  </g>
+ </svg>
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Peti di ujung peta<br><span style="color:#F5F2EA">gak ikut mengecil?</span></h1>
+ <p class="isi abs" style="left:72px;top:950px;width:936px">Di game isometric, dunia dilihat miring dari atas biar kerasa 3D. Benda gak mengecil walau digeser jauh, jadi gambarnya gak perlu diubah ukurannya.</p>
+ <p class="tutup abs" style="left:72px;top:1104px;width:640px">Benda pertama yang mau kamu gambar buat peta isometric apa?</p>
+ <div class="pelat" style="right:72px;bottom:150px;width:268px;height:88px">
+  <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="left:14px;top:12px;width:240px;height:64px">
+ </div>
+ <p class="src" style="left:72px;color:#11131A" data-sumber data-kecil>Sumber: Wikipedia, Isometric game graphics</p>
+</section>
+
+<!-- ============ GAMBAR 2: CHECKLIST (mockup halaman game beranotasi) ============ -->
+<section class="slide" id="s2">
+ <div class="dots"></div>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:66px;top:52px;width:240px;height:64px">
+ <!-- Mockup halaman: krem, empat bagian, penanda pink di tepi kanan tiap bagian. Tanpa teks. -->
+ <svg class="abs" style="left:0;top:0" width="1080" height="1350" viewBox="0 0 1080 1350" aria-hidden="true">
+  <rect x="72" y="520" width="404" height="560" rx="14" fill="#F5F2EA"/>
+  <!-- judul + tombol unduh -->
+  <rect x="96" y="548" width="226" height="32" rx="4" fill="#11131A"/>
+  <rect x="352" y="544" width="100" height="40" rx="8" fill="#FF3B5C"/>
+  <path d="M402 552V574M392 564L402 574L412 564" fill="none" stroke="#F5F2EA" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- sampul -->
+  <rect x="96" y="604" width="356" height="200" rx="6" fill="#1A1D27"/>
+  <circle cx="390" cy="650" r="22" fill="#FFC93C"/>
+  <path d="M96 804V740L170 690L232 744L300 700L380 760L452 724V804Z" fill="#3A4054"/>
+  <path d="M96 804V776H452V804Z" fill="#FF3B5C"/>
+  <!-- deskripsi -->
+  <g fill="#8A90A6"><rect x="96" y="836" width="356" height="12" rx="6"/><rect x="96" y="862" width="336" height="12" rx="6"/><rect x="96" y="888" width="356" height="12" rx="6"/><rect x="96" y="914" width="210" height="12" rx="6"/></g>
+  <!-- tiga screenshot -->
+  <g fill="#1A1D27"><rect x="96" y="950" width="108" height="100" rx="6"/><rect x="220" y="950" width="108" height="100" rx="6"/><rect x="344" y="950" width="108" height="100" rx="6"/></g>
+  <g fill="#FFC93C"><rect x="108" y="1020" width="50" height="10"/><rect x="250" y="1004" width="60" height="10"/><rect x="356" y="1030" width="84" height="10"/></g>
+  <g fill="#FF3B5C"><circle cx="176" cy="1004" r="9"/><circle cx="240" cy="990" r="9"/><circle cx="410" cy="1012" r="9"/></g>
+  <!-- penanda + garis ke butir -->
+  <g stroke="#FF3B5C" stroke-width="5"><path d="M476 564H524M476 704H524M476 880H524M476 1000H524"/></g>
+  <g fill="#FF3B5C" stroke="#11131A" stroke-width="5">
+   <circle cx="476" cy="564" r="15"/><circle cx="476" cy="704" r="15"/><circle cx="476" cy="880" r="15"/><circle cx="476" cy="1000" r="15"/>
+  </g>
+ </svg>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Halaman itch.io<br>kamu cuma judul<br><span style="color:#FFC93C">dan file download?</span></h1>
+ <p class="butir" style="top:518px">Judul game-nya gampang dibaca dan dieja?</p>
+ <p class="butir" style="top:658px">Sampulnya nunjukin isi game, bukan logo polos?</p>
+ <p class="butir" style="top:834px">Kalimat pertama deskripsi udah jelasin cara mainnya?</p>
+ <p class="butir" style="top:977px">Ada screenshot dari dalam game?</p>
+ <p class="tutup abs" style="left:72px;top:1130px;width:936px">Butir mana yang belum ada di halaman game kamu?</p>
+</section>
+
+<!-- ============ GAMBAR 3: KESALAHAN (ilustrasi duluan: not kecil, ledakan besar, headset terlempar) ============ -->
+<section class="slide" id="s3" style="background-color:#FFC93C;color:#11131A">
+ <svg class="abs" style="left:0;top:0" width="1080" height="1350" viewBox="0 0 1080 1350" aria-hidden="true">
+  <!-- not musik kecil + satu gelombang tipis -->
+  <g fill="#11131A">
+   <ellipse cx="130" cy="470" rx="20" ry="15" transform="rotate(-20 130 470)"/>
+   <rect x="146" y="404" width="7" height="64"/>
+   <path d="M153 404Q178 414 172 436Q168 420 153 418Z"/>
+  </g>
+  <path d="M196 432Q208 452 196 472" fill="none" stroke="#11131A" stroke-width="4" stroke-linecap="round"/>
+  <!-- ledakan besar -->
+  <path d="M410 200L440 278L520 236L494 318L584 332L506 378L566 450L478 430L470 520L420 452L360 520L352 436L262 456L316 384L240 336L326 316L296 236L374 276Z" fill="#FF3B5C" stroke="#11131A" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M414 290L430 334L474 318L456 360L496 382L450 392L460 438L420 410L384 440L388 396L344 386L380 362L360 320L400 334Z" fill="#F5F2EA"/>
+  <!-- tiga gelombang tebal ke arah headset -->
+  <g fill="none" stroke="#11131A" stroke-width="12" stroke-linecap="round">
+   <path d="M604 290Q632 360 604 430"/>
+   <path d="M646 262Q684 360 646 458"/>
+   <path d="M690 236Q736 360 690 484"/>
+  </g>
+  <!-- headset terlempar, miring -->
+  <g transform="rotate(22 880 330)">
+   <path d="M790 360V320A90 90 0 0 1 970 320V360" fill="none" stroke="#11131A" stroke-width="22" stroke-linecap="round"/>
+   <rect x="758" y="340" width="56" height="104" rx="22" fill="#11131A"/>
+   <rect x="946" y="340" width="56" height="104" rx="22" fill="#11131A"/>
+   <rect x="806" y="356" width="18" height="72" rx="8" fill="#FF3B5C"/>
+   <rect x="936" y="356" width="18" height="72" rx="8" fill="#FF3B5C"/>
+  </g>
+  <!-- garis gerak di bawah headset -->
+  <g stroke="#11131A" stroke-width="7" stroke-linecap="round">
+   <path d="M790 500V548M846 520V580M904 536V588"/>
+  </g>
+  <g stroke="#C41835" stroke-width="6" stroke-linecap="round">
+   <path d="M1000 200L1030 176M1012 240L1046 236M976 172L986 140"/>
+  </g>
+ </svg>
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:620px;width:936px">Ledakan di game<br>kamu bikin pemain<br><span style="color:#C41835">copot headset?</span></h1>
+ <p class="isi abs" style="left:72px;top:964px;width:936px">Kalau tiap suara dicek satu-satu, beda keras-pelannya baru ketahuan pas musik dan ledakan bunyi bareng.</p>
+ <p class="tutup abs" style="left:72px;top:1080px;width:936px">Coba main pakai headset.<br>Suara mana yang bikin kamu kaget?</p>
+ <div class="pelat" style="left:72px;bottom:72px;width:268px;height:88px">
+  <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="left:14px;top:12px;width:240px;height:64px">
+ </div>
+</section>
+
+<!-- ============ GAMBAR 4: TIPS (grafik riwayat commit, dua kolom) ============ -->
+<section class="slide" id="s4" style="background-color:#11131A">
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:66px;top:52px;width:240px;height:64px">
+ <!-- Riwayat vertikal. Tanpa teks: pesan digambar sebagai batang. -->
+ <svg class="abs" style="left:0;top:0" width="1080" height="1350" viewBox="0 0 1080 1350" aria-hidden="true">
+  <path d="M100 560V1118" stroke="#3A4054" stroke-width="8"/>
+  <!-- commit terbaru: pink, satu batang judul krem panjang -->
+  <circle cx="100" cy="560" r="22" fill="#FF3B5C" stroke="#11131A" stroke-width="6"/>
+  <rect x="140" y="544" width="300" height="32" rx="8" fill="#F5F2EA"/>
+  <!-- commit lama: semua batang sama pendek -->
+  <g fill="#3A4054"><circle cx="100" cy="653" r="16"/><circle cx="100" cy="746" r="16"/><circle cx="100" cy="839" r="16"/><circle cx="100" cy="932" r="16"/><circle cx="100" cy="1025" r="16"/><circle cx="100" cy="1118" r="16"/></g>
+  <g fill="#8A90A6"><rect x="140" y="641" width="110" height="24" rx="8"/><rect x="140" y="734" width="110" height="24" rx="8"/><rect x="140" y="827" width="110" height="24" rx="8"/><rect x="140" y="920" width="110" height="24" rx="8"/><rect x="140" y="1013" width="110" height="24" rx="8"/><rect x="140" y="1106" width="110" height="24" rx="8"/></g>
+ </svg>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Riwayat commit<br>kamu isinya<br><span style="color:#FF3B5C">“update”</span> semua?</h1>
+ <p class="isi abs" style="left:480px;top:536px;width:528px">Coba awali pesan commit (simpanan perubahan proyek di Git) dengan satu baris soal yang berubah, misalnya “Lompatan dibikin lebih tinggi”. Git pakai baris itu sebagai judul commit.</p>
+ <p class="tutup abs" style="left:480px;top:864px;width:528px;color:#FFC93C">Commit terakhir kamu judulnya apa?</p>
+ <p class="src" style="left:72px;color:#B9B6AD" data-sumber data-kecil>Sumber: git-scm.com, git-commit</p>
+</section>
+</html>

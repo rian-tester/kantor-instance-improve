@@ -1,0 +1,10 @@
+{
+  "judul": "Tiga file namanya “Kayu”, teksturnya file mana? (gambar 2, late30 siang)",
+  "caption": "Tekstur, material, dan model yang namanya sama gampang ketuker. Panduan Unreal nyaranin awalan jenis aset di depan nama, misalnya T_ buat tekstur, M_ buat material, dan SM_ buat static mesh. Aset di proyekmu sekarang pakai pola nama kayak gimana? #UnrealEngine #TipsUnreal #GameDev #PemulaGameDev #late30studio",
+  "media": ["hasil/carousel-T-55-20261217-late30-v2/slide-02.png"],
+  "akun": ["instagram:@late30_studio"],
+  "waktu": "2026-12-17 13:26",
+  "task": "T-55",
+  "labelAI": false,
+  "catatan": "Eksperimen jam posting T-52, hari 16, slot siang. Jam diacak dari jendela 11.00-13.59 (jadwal di hasil/eksperimen-jam-posting-batch3-20261201.md). Jangan ubah jamnya, itu variabel eksperimen. Gambar desain HTML brand (bukan fal). Naskah lolos Satpam putaran 2 (hasil/satpam-T-55-20261217-late30-putaran2.md, LOLOS DENGAN CATATAN). Kritikus putaran 2 (render v2) LOLOS CAKUPAN DIAM, bukan setara standar Ale penuh (hasil/kritik-T-55-20261217-late30-putaran-2.md). Sumber: Unreal Docs, Naming Conventions."
+}

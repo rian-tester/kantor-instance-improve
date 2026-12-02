@@ -1,2 +1,2 @@
-0.26.4
-Diperbaiki: tim kantor otomatis (detak) gak lagi gagal nulis berkas di Claude Code versi baru (2.1.325 ke atas). Laporan pagi dan malam serta task otomatis jalan lagi, dan folder yang dikunci tetap terkunci. Gak ada yang perlu kamu ubah.
+0.27.0
+Baru: Mode developer di Pengaturan (bawaannya mati). Kalau kamu nyalain, satpam kantor dilonggarin buat sesi chat kamu sampai kamu matiin lagi, ada spanduk merah di dashboard, dan setelah nyalain atau matiin kamu perlu nutup sesi chat dan mulai sesi baru. Berkas rahasia dan tim otomatis (detak) tetap dijaga, tapi mode ini bukan pengaman buat ngelawan AI yang sengaja ngakalin. Diperbaiki (PC Windows): kantor yang macet pas nyala pulih sendiri sekitar 15 menit setelah update, dan sesi kantor di aplikasi Claude muncul lagi. Gak ada yang perlu kamu ubah.

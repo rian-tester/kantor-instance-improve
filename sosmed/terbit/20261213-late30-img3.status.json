@@ -1,0 +1,26 @@
+{
+ "status": "terjadwal",
+ "sidik": "01211d84e7b545a9adea4a8f2730305d892a0ad84c6f0181bf87f20e64e5986d",
+ "disetujui": "2026-12-01T13:39:58.807Z",
+ "waktuTayang": "2026-12-13T10:17:00.000Z",
+ "dimajuin": false,
+ "token": "f914b2b6df8d3d000fc370a080b47d3f5971",
+ "media": [
+  {
+   "file": "hasil/carousel-T-54-20261213-late30/slide-03.png",
+   "sha": "f1ec7b223a3cbbff373fb4aa1bc36c74cf47bff59dcd0ce6bb60ed9927e63ea8",
+   "mime": "image/png",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/f914b2b6df8d3d000fc370a080b47d3f5971/1.png"
+  }
+ ],
+ "jadwal": [
+  {
+   "akunId": "6af0288bfc43f81b786740b4",
+   "platform": "instagram",
+   "username": "late30_studio",
+   "scheduleId": "6b0ece2ee1c4b4134a646121",
+   "status": "terjadwal"
+  }
+ ],
+ "diperbarui": "2026-12-01T13:39:59.028Z"
+}

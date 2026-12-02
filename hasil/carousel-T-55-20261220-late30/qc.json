@@ -1,0 +1,133 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 38,
+      "teks_render": "late30_studio\n\nPengin bikin\ndunia luas, tapi\nbaru mulai?\n\nSatu ruangan udah bisa jadi latihan nyusun level yang utuh. Isinya pintu masuk, satu rintangan, dan jalan keluar yang kelihatan dari awal.\n\nRuangan pertama di game kamu bakal kayak apa?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 46,
+      "teks_render": "late30_studio\n\nPixel art\nkamu buram\npas diperbesar?\n\nCara bilinear ngerata-ratain warna piksel tetangga, jadi tepinya kurang tegas.\n\nNearest neighbor cuma ambil warna piksel terdekat, jadi kotaknya tetap tajam.\n\nDi Unity, coba set Filter Mode sprite (gambar 2D) kamu ke Point.\n\nSumber: Wikipedia Image scaling, Unity Docs",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia Image scaling, Unity Docs",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 38,
+      "teks_render": "late30_studio\n\n“Harus lulusan IT\nbuat bikin game”\n\nEngine gak nanya ijazah. Dokumentasi Godot nyaranin pemula mulai dari GDScript, bahasa coding buatan Godot.\n\nCoba kursus “Learn GDScript From Zero”, latihannya langsung di browser.\n\nSumber: Godot Docs, Learn to code",
+      "sumber": [
+        {
+          "teks": "Sumber: Godot Docs, Learn to code",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 58,
+      "teks_render": "late30_studio\n\nAset game\nmasih nyebar di\nfolder Downloads?\n\nCoba cek folder proyek Unity kamu pakai daftar ini.\n\nAset hasil download udah masuk folder Assets?\n\nIsi folder Library (simpanan hasil import) gak kamu edit manual, kan?\n\nFolder Library gak ikut masuk version control (alat penyimpan riwayat file)?\n\nFolder mana yang paling berantakan minggu ini?\n\nSumber: Unity Manual, Project directories",
+      "sumber": [
+        {
+          "teks": "Sumber: Unity Manual, Project directories",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "d0c698e90353e80b473e135ed14b39dcee8e94a7ef4a89143d8ba549f6da5eb0",
+    "hp-01.png": "bbf42f60aeb32e7a7315cef3f0bddd59ae29096418ba3f80faf22fbd9d1d07b7",
+    "hp-02.png": "621df41c0d92c39974148c251caff285ef3db993f745b0feac9f23f8cdf99045",
+    "hp-03.png": "c2a504c3cfd0836de2e54c2d9fc4e3ba162f019128afea1b53f181f92cb92ac9",
+    "hp-04.png": "59aab8cdcfdecb294e790144649032f3a5779786c626d1fc9d813a7a253c74ee",
+    "kontak.png": "2cece1b2f7eb29953ed1a9415836670443522b6b52c2277058f1bc674bf88ec5",
+    "slide-01.png": "1c08ef2f7c450ae8e11fb9cdbd59e83dfa9f2e1aac6bb016aae7aed1d99511cb",
+    "slide-02.png": "2e80d8cf103ef708ae39e1473de3d208024e72e232f59e60b7042d2b1be4e3bd",
+    "slide-03.png": "c5319465e9a6f5647c8b4fb36dc74ed2bfdbd00aa2920d2b27c77c689daf0ca0",
+    "slide-04.png": "0d268d6865c157603888d13a36be1765c327631e9d1002d44e5c86f989bc5e16",
+    "strip-01.png": "4ff0c4e8aa94443e988e544284e32d674b16e5c5958285c3fe2752cb9dd37dce",
+    "strip-02.png": "c70de9b70f3a5730343d75615d72e71edf1411d170cc14f8e45694dfb2d365d9",
+    "strip-03.png": "509808cddec9b7b5766cb5340b99d18b2ae182591cb6542259a22e3227fe48ee",
+    "strip-04.png": "48e22a126b25efb243e8653a99ba62aee1d42d6087e1701b3694499806522bb5"
+  },
+  "total_temuan": 0
+}

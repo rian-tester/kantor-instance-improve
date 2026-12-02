@@ -1,0 +1,128 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 46,
+      "teks_render": "late30_studio\n\nGame baru dibuka,\nkarakternya\nlangsung di\ndepan bos?\n\nKarakter mulai dari titik awal level?\n\nMode kebal buat ngetes udah dimatiin?\n\nTulisan debug (catatan ngecek kode) udah hilang dari layar?\n\nTombol pintas buat lompat level udah dihapus?\n\nPernah lupa matiin apa sebelum kirim game ke teman?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 39,
+      "teks_render": "late30_studio\n\nAmbil koin tanpa\nbunyi “cling”\nsama sekali?\n\nTanpa bunyi, pemain bisa ragu aksinya berhasil atau gak. Coba kasih bunyi pas ambil koin atau kena pukul, biar game gak terasa kosong.\n\nAksi mana di game kamu yang masih sepi?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 57,
+      "teks_render": "late30_studio\n\nKarakter kamu lari\nlebih cepat di\nPC lain?\n\nKalau gerak ditambah tiap frame (gambar di layar), PC yang frame-nya lebih banyak tiap detik bikin karakter lebih cepat. Kecepatannya bisa dikali delta time, alias jeda waktu antar frame, biar geraknya dihitung per detik.\n\nDi script gerak kamu, kecepatannya udah dikali Time.deltaTime?\n\nSumber: Unity Docs & Wikipedia, delta time",
+      "sumber": [
+        {
+          "teks": "Sumber: Unity Docs & Wikipedia, delta time",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 50,
+      "teks_render": "late30_studio\n\nLevel dua masih\nsatu scene sama\nlevel satu?\n\nDi teater, tiap babak punya dekorasi dan pemainnya sendiri. Di Unity, satu level bisa jadi satu scene (wadah isi game), dan scene lama bisa ditutup pas ganti level.\n\nKalau dipecah per level, game kamu butuh berapa scene?\n\nSumber: Unity Docs, Scenes",
+      "sumber": [
+        {
+          "teks": "Sumber: Unity Docs, Scenes",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "508b1ffe72c3dc7e69e0f2f081d13185d395003f162be07144de71320a52b18c",
+    "hp-01.png": "ad60e6019dffb6256740b7bf3ed4b3cbfdfb0b07656c614aa0eefcef39ae3001",
+    "hp-02.png": "17b7138c9797ebd6164da6267f293b131add22593759158c2569ff4db6ab1e1e",
+    "hp-03.png": "682df087d1ad653ba04a4d0ef11e6823ed185ece5af7be5d855a536a015bd01c",
+    "hp-04.png": "ca55a2d4feaa16f97994be35de8979cb5f9633dad4cb2208a8f5842c41e27d4d",
+    "kontak.png": "58c8ea99aa24f5fec00a63f008ce15ffa881a9347e9537249c58d5de7eeb0eda",
+    "slide-01.png": "23962db6177b135256ef38512d29d1b532b6affd38a9b58e16c9c87ee1057bf1",
+    "slide-02.png": "f61c1caecc31a8f0554575bd2ad717dd90592b2ad0036f2744994423c560716c",
+    "slide-03.png": "15dad079eb9467832f2ee7e6c0daa0d0a1a61d4e533c3e400e0dacd009afdacf",
+    "slide-04.png": "a24b4ee65ef918d955e6b1fe8c3b9cc7ee2592a06b4b46507b0e9294c5dd6728",
+    "strip-01.png": "db9e2a6796d5987bd6033ff4840d97fc2d6c499bda1112ede792befb31602f1d",
+    "strip-02.png": "db07dbcaa394f25c190386dbf11a2aeb6f09970095688865ee31922093dac0a9",
+    "strip-03.png": "0a4f7608c6caf06ffeddd13cde554f34efdbbf344d931d0a7d705449878200d4",
+    "strip-04.png": "b60c839f817e89ebffb2d2fe1ddfb0abdbeba98feee194dbe8606401fd189b8d"
+  },
+  "total_temuan": 0
+}

@@ -1,0 +1,123 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 39,
+      "teks_render": "autoaja.agency\nStory kemarin\nhilang, kok\npostingan feed\nmasih ada?\n\nStory hilang sendiri setelah 24 jam. Postingan feed tetap ada di profil sampai kamu arsipkan atau hapus.\n\nCoba taruh info yang cuma berlaku hari ini di story.\n\nSumber: Wikipedia, Instagram",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Instagram",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 32,
+      "teks_render": "autoaja.agency\nHari posting\ntokomu udah\nada temanya?\n\nCoba kasih tema buat hari-hari itu, misalnya Selasa produk baru dan Sabtu kenalan sama orang di balik tokomu.\n\nTema pertama yang mau kamu coba apa?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 40,
+      "teks_render": "autoaja.agency\nDitanya “harga?”,\nkamu cuma balas\n“DM aja”?\n\nGak semua yang nanya di komentar mau pindah ke chat. Coba tulis harganya langsung di balasan, lalu ajak chat kalau mau tanya ukuran atau ongkir.\n\nKomentar “harga?” terakhir di akunmu dijawab gimana?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 34,
+      "teks_render": "autoaja.agency\nHari paling ramai\ndi tokomu, siapa\nyang belanja?\n\nTiap toko jawabannya beda. Ada yang ramai sama pekerja kantor, ada yang sama anak sekolah.\n\nDi tokomu, yang paling sering belanja pas hari ramai siapa?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "7f9388e5f7be50c094ebf253ae42b365eb80e2ba7732913b02fa0c3493ac866f",
+    "hp-01.png": "8eab96c8fa09f2ced3a1c7bc4a2a0e1ae3ac983f4ed31842c6c076d0e3c18eb5",
+    "hp-02.png": "9c630e2b8ed9476b421874a794578afb85955209fcf54b5931f6413f2f6e2fd3",
+    "hp-03.png": "10a3578a43c5cedf5a23b3317a90d1ee40cc1dbf133d2b938ac05927938c8df0",
+    "hp-04.png": "437feff22692fbc051901f3ae0b899b906922fbb027594ae26960197f6bcfb48",
+    "kontak.png": "a749a1eebc9893fa9565acc5e74437a633f7c709be177a92e0a14d4608110d5b",
+    "slide-01.png": "4b7089845a89e17586ee1374fbca0b9985775fa6a678f5e87df5d41119582881",
+    "slide-02.png": "99326cb4ef83c64614f910963c81ad83d3fd16475c13503e52800158eadce0ab",
+    "slide-03.png": "db609644c6739959dee356cd8b77a47d4fc410e5cb5adcef3aeb53418549425c",
+    "slide-04.png": "11af4da690ad8c4006692334c259e95ae75a38249f9248bc22788ebef51abb40",
+    "strip-01.png": "4c337db092ec3230c4ca3ac5f27114d0c73a605bcf31682772143e96542ad6c2",
+    "strip-02.png": "6f9138af3f47e7031681c99e1310e67892abe617ecc74975a77aa36ad0b68b23",
+    "strip-03.png": "5253407ced35d1fdc960d7e8b948ff3c517fd9aa54d566af52dd435935d4224f",
+    "strip-04.png": "bd78ce0c0aa350295316817816547f74c2a5f41dc0051388206faea28fa81699"
+  },
+  "total_temuan": 0
+}

@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><title>late30_studio T-55 18/12/2026: 4 gambar mandiri</title>
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL (sistem: brand/sistem-desain-late30.md, "Graph"; kerangka CSS/token/lockup dari seri T-52 v2 dan T-54).
+BUKAN carousel: tiap section.slide = satu postingan mandiri di jam berbeda. Tanpa nomor slide, tanpa ajakan geser.
+Pemersatu hari ini: "aturan sederhana di balik yang kelihatan". Tiap gambar memperlihatkan mesin kecil di balik
+pengalaman pemain: deret angka yang jadi tinggi tanah, satu aturan balok yang bikin baris hilang, tata letak tombol
+di menu, dan catatan momen dari game orang. Ilustrasi digambar sendiri (SVG), tanpa teks di dalam ilustrasi,
+tanpa logo pihak lain (Unity, Tetris cuma kata). Tiap gambar membawa wordmark tertulis (teks[0]) DAN lockup asli
+(hasil/logo-late30-svg-v4 sebagai <img>, maksimal 560 px).
+
+Skala huruf: 96 (judul) / 40 (sub: penutup, "Gak harus.") / 32 (isi, butir) / 28 (label mono: wordmark, sumber).
+Font: Liberation Sans + DejaVu Sans Mono lokal (local()), tanpa URL luar.
+
+Peran per gambar (tipe | jangkar | motif | alas | kaki/lockup):
+1 fakta     | "Bukit di game / dibentuk satu / per satu?" ("satu per satu?" merah tua) | gelombang angka (garis + titik sampel)
+              yang ditarik garis putus-putus ke kolom tanah heightmap berpucuk pink; dua kalimat isi satu blok rapat
+              tepat di atas gelombang (Perlin noise langsung dijelaskan kalimat kedua) | bidang kuning atas, tanah gelap
+              bawah | penutup + sumber di tanah gelap, lockup gelap 280 kanan di tanah
+2 mitos     | "“Game bagus / harus punya / cerita rumit”" | sumur balok setinggi slide di kolom kanan: balok T jatuh +
+              bayangan putus-putus tempat mendarat, satu baris penuh kuning dengan garis hapus | gelap + titik, belah
+              vertikal (teks kiri 608 px, ilustrasi kanan penuh tinggi). Beda dari mitos 2/12, 7/12, 10/12, 12/12, 15/12
+              yang semuanya kutipan di atas lebar penuh + ilustrasi mendatar | lockup gelap 360 kiri bawah, sumber kiri bawah
+3 checklist | "Pemain mau mulai, / malah kepencet / tombol keluar?" ("tombol keluar?" merah tua) | layar menu game gelap
+              (tombol mulai kuning, tombol kembali, baris tulisan, tombol keluar pink dengan ukuran jarak), tiap bagian
+              ditarik garis penunjuk ke butir cek di kanan. Beda dari 7/12 (kotak daftar), 10/12 dan 14/12 (baris ikon) |
+              bidang krem | lockup terang 260 kanan atas, tanpa sumber
+4 tips      | "Abis main game / orang, apa yang / kamu ingat?" ("ingat?" kuning) | layar game orang (karakter melompat,
+              wajah senyum kuning = momen) -> panah putus-putus -> HP berisi catatan (senyum + baris momen + baris
+              alasan, baris ketiga sedang diketik) | gelap + titik, ilustrasi di atas judul | penutup kiri bawah, lockup gelap 360 kanan bawah
+
+Motif: gelombang+heightmap 1; sumur balok 1; layar menu + penunjuk 1; layar game + HP catatan 1; bidang kuning 1,
+bidang krem 1, gelap 2; lockup 4 (wajib, mandiri). Empat posisi lockup berbeda. Node+kabel tidak dipakai hari ini.
+Gerak: tidak ada (statis). Teks persis hasil/naskah-T-55-20261218-late30-final.json
+(sha256 a67da76a3266fe0361ea34895e146b23267e98124b011827ee99066f377e33fd).
+-->
+<style>
+@font-face{font-family:'Liberation Sans';font-weight:400;src:local('Liberation Sans'),local('LiberationSans')}
+@font-face{font-family:'Liberation Sans';font-weight:700;src:local('Liberation Sans Bold'),local('LiberationSans-Bold')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:400;src:local('DejaVu Sans Mono'),local('DejaVuSansMono')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:700;src:local('DejaVu Sans Mono Bold'),local('DejaVuSansMono-Bold')}
+:root{--g:#11131A;--k:#F5F2EA;--p:#FF3B5C;--y:#FFC93C;--n:#1A1D27;--l:#3A4054;--t:#B9B6AD;--m:#C41835}
+.slide{background-color:var(--g);color:var(--k);font-family:'Liberation Sans',sans-serif}
+.dots{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:radial-gradient(circle,#2B2F3D 2.5px,transparent 3px);background-size:54px 54px;background-position:27px 27px}
+.abs{position:absolute}
+.wm{position:absolute;left:72px;top:68px;margin:0;font:700 28px/36px 'DejaVu Sans Mono',monospace;display:flex;align-items:center;gap:14px}
+.wm i{width:18px;height:18px;background:var(--y);display:block}
+.src{position:absolute;bottom:72px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;white-space:nowrap}
+h1{margin:0;font-weight:700;letter-spacing:-.5px}
+.j{font-size:96px;line-height:104px;white-space:nowrap}
+.isi{margin:0;font:400 32px/46px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.tutup{margin:0;font:700 40px/52px 'Liberation Sans',sans-serif;text-wrap:balance}
+.lock{position:absolute;display:block}
+svg.abs{overflow:visible}
+/* gambar 2 */
+.gk{display:block;font:700 40px/52px 'Liberation Sans',sans-serif;color:#FF3B5C;margin-bottom:8px}
+/* gambar 3: butir cek */
+.ck{position:absolute;left:556px;width:452px;margin:0}
+.ck i{position:absolute;left:0;top:5px;width:28px;height:28px;border:4px solid #11131A;border-radius:4px;display:block;background:#F5F2EA}
+.ck p{margin:0 0 0 52px;font:400 32px/46px 'Liberation Sans',sans-serif;text-wrap:pretty}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <marker id="ujungK" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#B9B6AD"/></marker>
+ <marker id="ujungY" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#FFC93C"/></marker>
+</defs></svg>
+
+<!-- ============ GAMBAR 1: FAKTA (gelombang angka jadi tinggi tanah, bidang kuning) ============ -->
+<section class="slide" id="s1" style="background-color:#FFC93C;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Bukit di game<br>dibentuk <span style="color:#C41835">satu<br>per satu?</span></h1>
+ <div class="abs" style="left:72px;top:494px;width:936px">
+  <p class="isi"><b>Perlin noise</b> sering dipakai buat bikin terrain, alias permukaan tanah, secara otomatis.</p>
+  <p class="isi" style="margin-top:12px">Angka dari Perlin noise naik-turun pelan kayak gelombang, lalu jadi tinggi tanah.</p>
+ </div>
+ <!-- Ilustrasi: garis gelombang (angka yang naik-turun pelan) dengan titik sampel tiap kolom; garis putus-putus
+      turun dari tiap titik ke satu kolom tanah. Kolom makin tinggi saat gelombang makin tinggi = heightmap.
+      Pucuk kolom pink, celah kuning memperlihatkan kolom satu-satu. Tanpa teks. -->
+ <svg class="abs" style="left:0;top:700px" width="1080" height="340" viewBox="0 0 1080 340" aria-hidden="true">
+  <g stroke="#11131A" stroke-width="2.5" stroke-dasharray="5 7" opacity=".55">
+   <path d="M18 60V206M54 46V191M90 36V181M126 33V178M162 37V182M198 49V194M234 65V212M270 85V233M306 105V255M342 123V274M378 135V287M414 141V294M450 140V292M486 132V284M522 119V270M558 103V252M594 86V235M630 72V220M666 63V210M702 60V207M738 64V211M774 74V222M810 88V237M846 104V254M882 120V271M918 132V283M954 138V290M990 137V289M1026 129V281M1062 115V266"/>
+  </g>
+  <g stroke="#FFC93C" stroke-width="3">
+   <g fill="#11131A">
+    <rect x="0" y="214" width="36" height="140"/><rect x="36" y="199" width="36" height="155"/><rect x="72" y="189" width="36" height="165"/><rect x="108" y="186" width="36" height="168"/><rect x="144" y="190" width="36" height="164"/><rect x="180" y="202" width="36" height="152"/><rect x="216" y="220" width="36" height="134"/><rect x="252" y="241" width="36" height="113"/><rect x="288" y="263" width="36" height="91"/><rect x="324" y="282" width="36" height="72"/>
+    <rect x="360" y="295" width="36" height="59"/><rect x="396" y="302" width="36" height="52"/><rect x="432" y="300" width="36" height="54"/><rect x="468" y="292" width="36" height="62"/><rect x="504" y="278" width="36" height="76"/><rect x="540" y="260" width="36" height="94"/><rect x="576" y="243" width="36" height="111"/><rect x="612" y="228" width="36" height="126"/><rect x="648" y="218" width="36" height="136"/><rect x="684" y="215" width="36" height="139"/>
+    <rect x="720" y="219" width="36" height="135"/><rect x="756" y="230" width="36" height="124"/><rect x="792" y="245" width="36" height="109"/><rect x="828" y="262" width="36" height="92"/><rect x="864" y="279" width="36" height="75"/><rect x="900" y="291" width="36" height="63"/><rect x="936" y="298" width="36" height="56"/><rect x="972" y="297" width="36" height="57"/><rect x="1008" y="289" width="36" height="65"/><rect x="1044" y="274" width="36" height="80"/>
+   </g>
+   <g fill="#FF3B5C">
+    <rect x="0" y="214" width="36" height="14"/><rect x="36" y="199" width="36" height="14"/><rect x="72" y="189" width="36" height="14"/><rect x="108" y="186" width="36" height="14"/><rect x="144" y="190" width="36" height="14"/><rect x="180" y="202" width="36" height="14"/><rect x="216" y="220" width="36" height="14"/><rect x="252" y="241" width="36" height="14"/><rect x="288" y="263" width="36" height="14"/><rect x="324" y="282" width="36" height="14"/>
+    <rect x="360" y="295" width="36" height="14"/><rect x="396" y="302" width="36" height="14"/><rect x="432" y="300" width="36" height="14"/><rect x="468" y="292" width="36" height="14"/><rect x="504" y="278" width="36" height="14"/><rect x="540" y="260" width="36" height="14"/><rect x="576" y="243" width="36" height="14"/><rect x="612" y="228" width="36" height="14"/><rect x="648" y="218" width="36" height="14"/><rect x="684" y="215" width="36" height="14"/>
+    <rect x="720" y="219" width="36" height="14"/><rect x="756" y="230" width="36" height="14"/><rect x="792" y="245" width="36" height="14"/><rect x="828" y="262" width="36" height="14"/><rect x="864" y="279" width="36" height="14"/><rect x="900" y="291" width="36" height="14"/><rect x="936" y="298" width="36" height="14"/><rect x="972" y="297" width="36" height="14"/><rect x="1008" y="289" width="36" height="14"/><rect x="1044" y="274" width="36" height="14"/>
+   </g>
+  </g>
+  <polyline fill="none" stroke="#11131A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" points="18,51 54,37 90,28 126,25 162,29 198,40 234,57 270,77 306,97 342,114 378,127 414,133 450,132 486,124 522,111 558,94 594,78 630,64 666,55 702,52 738,56 774,66 810,80 846,96 882,111 918,123 954,129 990,128 1026,121 1062,107"/>
+  <g fill="#FFC93C" stroke="#11131A" stroke-width="3">
+   <circle cx="18" cy="51" r="6"/><circle cx="54" cy="37" r="6"/><circle cx="90" cy="28" r="6"/><circle cx="126" cy="25" r="6"/><circle cx="162" cy="29" r="6"/><circle cx="198" cy="40" r="6"/><circle cx="234" cy="57" r="6"/><circle cx="270" cy="77" r="6"/><circle cx="306" cy="97" r="6"/><circle cx="342" cy="114" r="6"/>
+   <circle cx="378" cy="127" r="6"/><circle cx="414" cy="133" r="6"/><circle cx="450" cy="132" r="6"/><circle cx="486" cy="124" r="6"/><circle cx="522" cy="111" r="6"/><circle cx="558" cy="94" r="6"/><circle cx="594" cy="78" r="6"/><circle cx="630" cy="64" r="6"/><circle cx="666" cy="55" r="6"/><circle cx="702" cy="52" r="6"/>
+   <circle cx="738" cy="56" r="6"/><circle cx="774" cy="66" r="6"/><circle cx="810" cy="80" r="6"/><circle cx="846" cy="96" r="6"/><circle cx="882" cy="111" r="6"/><circle cx="918" cy="123" r="6"/><circle cx="954" cy="129" r="6"/><circle cx="990" cy="128" r="6"/><circle cx="1026" cy="121" r="6"/><circle cx="1062" cy="107" r="6"/>
+  </g>
+ </svg>
+ <!-- tanah gelap: penutup, sumber, lockup -->
+ <div class="abs" style="left:0;top:1030px;width:1080px;height:320px;background-color:#11131A;color:#F5F2EA">
+  <p class="tutup abs" style="left:72px;top:40px;width:600px">Coba perhatiin bukitnya. Mirip gelombang, gak?</p>
+  <p class="src" style="left:72px;color:#B9B6AD" data-sumber data-kecil>Sumber: Wikipedia &amp; Unity Docs, Perlin noise</p>
+  <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:72px;top:44px;width:280px;height:75px">
+ </div>
+</section>
+
+<!-- ============ GAMBAR 2: MITOS (belah vertikal, sumur balok di kanan) ============ -->
+<section class="slide" id="s2">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:608px;letter-spacing:-2px">“Game bagus<br>harus punya<br>cerita rumit”</h1>
+ <p class="isi abs" style="left:72px;top:506px;width:600px"><span class="gk">Gak harus.</span> Di Tetris, kamu cuma nyusun balok yang jatuh. Begitu satu baris penuh, baris itu hilang.</p>
+ <p class="tutup abs" style="left:72px;top:790px;width:590px">Game kamu juga bisa mulai dari satu aturan main. Aturan apa yang mau kamu coba duluan?</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="left:72px;top:1086px;width:360px;height:96px">
+ <p class="src" style="left:72px;color:#B9B6AD" data-sumber data-kecil>Sumber: Wikipedia, Tetris</p>
+ <!-- Ilustrasi: sumur main setinggi slide. Balok T pink jatuh, panah putus-putus ke bayangannya (tempat mendarat).
+      Di bawah, tumpukan balok; satu baris penuh kuning dengan garis hapus di kedua sisi = baris yang hilang.
+      Satu aturan, tanpa cerita. Tanpa teks. -->
+ <svg class="abs" style="left:716px;top:150px" width="292" height="1128" viewBox="0 0 292 1128" aria-hidden="true">
+  <rect x="6" y="0" width="280" height="1120" fill="#1A1D27"/>
+  <path d="M3 0V1123H289V0" fill="none" stroke="#3A4054" stroke-width="6"/>
+  <g stroke="#11131A" stroke-width="3">
+   <!-- baris 0 -->
+   <rect x="6" y="1092" width="28" height="28" fill="#6B7186"/><rect x="34" y="1092" width="28" height="28" fill="#6B7186"/><rect x="62" y="1092" width="28" height="28" fill="#B9B6AD"/><rect x="90" y="1092" width="28" height="28" fill="#B9B6AD"/>
+   <rect x="146" y="1092" width="28" height="28" fill="#FF3B5C"/><rect x="174" y="1092" width="28" height="28" fill="#FF3B5C"/><rect x="202" y="1092" width="28" height="28" fill="#6B7186"/><rect x="230" y="1092" width="28" height="28" fill="#B9B6AD"/><rect x="258" y="1092" width="28" height="28" fill="#B9B6AD"/>
+   <!-- baris 1: penuh, hilang -->
+   <rect x="6" y="1064" width="28" height="28" fill="#FFC93C"/><rect x="34" y="1064" width="28" height="28" fill="#FFC93C"/><rect x="62" y="1064" width="28" height="28" fill="#FFC93C"/><rect x="90" y="1064" width="28" height="28" fill="#FFC93C"/><rect x="118" y="1064" width="28" height="28" fill="#FFC93C"/>
+   <rect x="146" y="1064" width="28" height="28" fill="#FFC93C"/><rect x="174" y="1064" width="28" height="28" fill="#FFC93C"/><rect x="202" y="1064" width="28" height="28" fill="#FFC93C"/><rect x="230" y="1064" width="28" height="28" fill="#FFC93C"/><rect x="258" y="1064" width="28" height="28" fill="#FFC93C"/>
+   <!-- baris 2 -->
+   <rect x="6" y="1036" width="28" height="28" fill="#B9B6AD"/><rect x="34" y="1036" width="28" height="28" fill="#6B7186"/><rect x="62" y="1036" width="28" height="28" fill="#6B7186"/>
+   <rect x="146" y="1036" width="28" height="28" fill="#6B7186"/><rect x="174" y="1036" width="28" height="28" fill="#B9B6AD"/><rect x="230" y="1036" width="28" height="28" fill="#FF3B5C"/><rect x="258" y="1036" width="28" height="28" fill="#FF3B5C"/>
+   <!-- baris 3-4 -->
+   <rect x="6" y="1008" width="28" height="28" fill="#B9B6AD"/><rect x="34" y="1008" width="28" height="28" fill="#6B7186"/><rect x="174" y="1008" width="28" height="28" fill="#B9B6AD"/><rect x="258" y="1008" width="28" height="28" fill="#FF3B5C"/>
+   <rect x="6" y="980" width="28" height="28" fill="#B9B6AD"/><rect x="34" y="980" width="28" height="28" fill="#6B7186"/><rect x="258" y="980" width="28" height="28" fill="#6B7186"/>
+   <rect x="6" y="952" width="28" height="28" fill="#6B7186"/><rect x="258" y="952" width="28" height="28" fill="#6B7186"/>
+   <rect x="6" y="924" width="28" height="28" fill="#6B7186"/>
+   <!-- balok T jatuh -->
+   <rect x="90" y="300" width="28" height="28" fill="#FF3B5C"/><rect x="118" y="300" width="28" height="28" fill="#FF3B5C"/><rect x="146" y="300" width="28" height="28" fill="#FF3B5C"/><rect x="118" y="328" width="28" height="28" fill="#FF3B5C"/>
+  </g>
+  <!-- bayangan tempat mendarat -->
+  <path d="M90 1008H174V1036H146V1064H118V1036H90Z" fill="none" stroke="#F5F2EA" stroke-width="3" stroke-dasharray="7 5" stroke-linejoin="round"/>
+  <!-- arah jatuh -->
+  <path d="M132 372V984" stroke="#B9B6AD" stroke-width="5" stroke-dasharray="14 12" marker-end="url(#ujungK)"/>
+  <!-- garis hapus baris penuh -->
+  <g stroke="#FFC93C" stroke-width="5" stroke-linecap="round">
+   <path d="M302 1070H340M302 1086H326"/>
+   <path d="M-12 1070H-30M-12 1086H-22"/>
+  </g>
+ </svg>
+</section>
+
+<!-- ============ GAMBAR 3: CHECKLIST (layar menu + garis penunjuk, bidang krem) ============ -->
+<section class="slide" id="s3" style="background-color:#F5F2EA;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#FFC93C;outline:3px solid #11131A"></i>late30_studio</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-terang.svg" alt="" style="right:72px;top:54px;width:260px;height:70px">
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Pemain mau mulai,<br>malah kepencet<br><span style="color:#C41835">tombol keluar?</span></h1>
+ <!-- Ilustrasi: layar menu utama game (gelap). Atas: tombol mulai besar kuning (ikon main). Garis tipis = layar
+      berikutnya, dengan tombol kembali (panah kiri). Baris tulisan tebal (keterbacaan). Bawah: tombol keluar pink
+      (ikon pintu + panah), dijauhkan dari tombol mulai; garis ukur di kiri menandai jaraknya. Tiap bagian punya
+      garis penunjuk pink ke butir cek di kanan. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:500px" width="476" height="510" viewBox="0 0 476 510" aria-hidden="true">
+  <rect x="0" y="0" width="420" height="510" rx="22" fill="#11131A"/>
+  <!-- tombol mulai -->
+  <rect x="48" y="26" width="272" height="76" rx="16" fill="#FFC93C"/>
+  <path d="M170 46L202 64L170 82Z" fill="#11131A"/>
+  <!-- layar berikutnya + tombol kembali -->
+  <path d="M48 138H392" stroke="#3A4054" stroke-width="3" stroke-dasharray="8 8"/>
+  <rect x="48" y="156" width="64" height="56" rx="12" fill="none" stroke="#F5F2EA" stroke-width="4"/>
+  <path d="M96 184H64M76 172L64 184L76 196" fill="none" stroke="#F5F2EA" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- baris tulisan -->
+  <rect x="48" y="293" width="232" height="22" rx="11" fill="#F5F2EA"/>
+  <rect x="48" y="325" width="160" height="14" rx="7" fill="#B9B6AD"/>
+  <!-- tombol keluar -->
+  <rect x="48" y="396" width="150" height="56" rx="12" fill="none" stroke="#FF3B5C" stroke-width="4"/>
+  <rect x="68" y="408" width="24" height="32" fill="none" stroke="#FF3B5C" stroke-width="4"/>
+  <path d="M104 424H140M130 414L140 424L130 434" fill="none" stroke="#FF3B5C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- garis ukur jarak mulai-keluar -->
+  <path d="M14 102H34M14 396H34M24 110V388" fill="none" stroke="#6B7186" stroke-width="3"/>
+  <!-- garis penunjuk -->
+  <g stroke="#FF3B5C" stroke-width="4" fill="none">
+   <path d="M320 64H476"/><path d="M112 184H476"/><path d="M280 304H476"/><path d="M198 424H476"/>
+  </g>
+  <g fill="#FF3B5C"><circle cx="320" cy="64" r="7"/><circle cx="112" cy="184" r="7"/><circle cx="280" cy="304" r="7"/><circle cx="198" cy="424" r="7"/></g>
+ </svg>
+ <div class="ck" style="top:541px"><i></i><p>Tombol mulai paling gampang ketemu?</p></div>
+ <div class="ck" style="top:661px"><i></i><p>Tiap layar punya tombol kembali?</p></div>
+ <div class="ck" style="top:781px"><i></i><p>Tulisannya kebaca dari jarak kamu biasa main?</p></div>
+ <div class="ck" style="top:901px"><i></i><p>Tombol keluar gak nempel sama tombol mulai?</p></div>
+ <p class="tutup abs" style="left:72px;top:1060px;width:936px;text-wrap:pretty">Coba jalanin menumu tanpa mouse, cuma pakai keyboard atau gamepad. Semua tombol masih bisa dipilih?</p>
+</section>
+
+<!-- ============ GAMBAR 4: TIPS (layar game orang -> catatan di HP) ============ -->
+<section class="slide" id="s4">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <!-- Ilustrasi: layar game orang: karakter melompati celah (busur putus-putus), wajah senyum kuning = momen yang
+      bikin senyum. Panah putus-putus kuning ke HP. Di HP: catatan dua baris (senyum + baris momen tebal + baris
+      alasan tipis), baris ketiga senyum kosong dan kursor pink = sedang dicatat. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:130px" width="936" height="450" viewBox="0 0 936 450" aria-hidden="true">
+  <!-- layar game -->
+  <rect x="0" y="40" width="560" height="320" rx="18" fill="#1A1D27" stroke="#3A4054" stroke-width="4"/>
+  <g fill="#6B7186" stroke="#11131A" stroke-width="3">
+   <rect x="24" y="290" width="44" height="44"/><rect x="68" y="290" width="44" height="44"/><rect x="112" y="290" width="44" height="44"/><rect x="156" y="290" width="44" height="44"/><rect x="200" y="290" width="44" height="44"/>
+   <rect x="360" y="290" width="44" height="44"/><rect x="404" y="290" width="44" height="44"/><rect x="448" y="290" width="44" height="44"/><rect x="492" y="290" width="44" height="44"/>
+  </g>
+  <path d="M24 290H244M360 290H536" stroke="#F5F2EA" stroke-width="4"/>
+  <path d="M200 280C230 150 330 150 400 280" fill="none" stroke="#B9B6AD" stroke-width="4" stroke-dasharray="10 9"/>
+  <rect x="284" y="150" width="34" height="62" rx="17" fill="#F5F2EA" stroke="#11131A" stroke-width="3"/>
+  <rect x="292" y="164" width="18" height="7" rx="3.5" fill="#11131A"/>
+  <!-- momen: wajah senyum -->
+  <g transform="translate(410 110)">
+   <circle r="34" fill="#FFC93C" stroke="#11131A" stroke-width="4"/>
+   <circle cx="-11" cy="-8" r="4.5" fill="#11131A"/><circle cx="11" cy="-8" r="4.5" fill="#11131A"/>
+   <path d="M-15 8Q0 22 15 8" fill="none" stroke="#11131A" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- penyangga layar -->
+  <path d="M250 360H310L322 392H238Z" fill="#3A4054"/>
+  <rect x="200" y="392" width="160" height="12" rx="6" fill="#3A4054"/>
+  <!-- panah ke HP -->
+  <path d="M448 92C530 40 600 50 664 96" fill="none" stroke="#FFC93C" stroke-width="5" stroke-dasharray="12 9" marker-end="url(#ujungY)"/>
+  <!-- HP -->
+  <rect x="660" y="0" width="276" height="450" rx="36" fill="#1A1D27" stroke="#3A4054" stroke-width="4"/>
+  <rect x="678" y="40" width="240" height="370" rx="14" fill="#F5F2EA"/>
+  <rect x="768" y="16" width="60" height="10" rx="5" fill="#3A4054"/>
+  <g stroke="#11131A" stroke-width="3">
+   <circle cx="710" cy="92" r="16" fill="#FFC93C"/><circle cx="710" cy="202" r="16" fill="#FFC93C"/><circle cx="710" cy="312" r="16" fill="none" stroke-dasharray="5 4"/>
+  </g>
+  <g fill="#11131A"><circle cx="704" cy="88" r="2.5"/><circle cx="716" cy="88" r="2.5"/><circle cx="704" cy="198" r="2.5"/><circle cx="716" cy="198" r="2.5"/></g>
+  <path d="M703 96Q710 102 717 96M703 206Q710 212 717 206" fill="none" stroke="#11131A" stroke-width="2.5" stroke-linecap="round"/>
+  <g fill="#11131A"><rect x="738" y="78" width="160" height="16" rx="8"/><rect x="738" y="188" width="140" height="16" rx="8"/><rect x="738" y="298" width="90" height="16" rx="8"/></g>
+  <g fill="#B9B6AD"><rect x="738" y="106" width="120" height="12" rx="6"/><rect x="738" y="216" width="150" height="12" rx="6"/></g>
+  <rect x="834" y="292" width="6" height="28" fill="#FF3B5C"/>
+ </svg>
+ <h1 class="j abs" style="left:72px;top:610px;width:936px">Abis main game<br>orang, apa yang<br>kamu <span style="color:#FFC93C">ingat?</span></h1>
+ <p class="isi abs" style="left:72px;top:960px;width:936px">Pas main, siapin catatan di HP. Tiap ada momen yang bikin kamu senyum, tulis momennya dan kenapa kamu suka.</p>
+ <p class="tutup abs" style="left:72px;bottom:72px;width:540px">Malam ini, momen apa yang mau kamu catat?</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:72px;bottom:72px;width:360px;height:96px">
+</section>
+</html>

@@ -1,0 +1,24 @@
+# Lembar sumber T-55, autoaja, 23 Des 2026
+
+Ditulis Penulis 1/12/2026, direvisi 2/12/2026 setelah Satpam putaran 1 (W1, W2 versi B, C1, K1). URL S1 dan S2 dibuka dengan WebFetch tanggal 1/12/2026 dan dibuka ulang Satpam 1-2/12/2026.
+Jam autoaja 23/12: 06.41 / 12.08 / 17.26 / 20.57 (hari 22 eksperimen).
+Salinan naskah sebelum revisi: hasil/naskah-T-55-20261223-autoaja-final-putaran1.json.
+
+| Kode | Gambar | URL | Tanggal akses | Kutipan asli pendek | Batas sumber |
+|---|---|---|---|---|---|
+| S1 | Gambar 3 (sore, FAKTA batas caption) dan caption 3; label slide "Sumber: Meta Developers, IG User Media" | https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media (Meta for Developers, halaman "IG User Media", Graph API, tanpa tanggal ubah; ada catatan fitur 24 Maret 2025 dan 9 Juli 2025) | 1/12/2026 | Parameter caption: "Maximum 2200 characters, 30 hashtags, and 20 @ tags." | Dokumentasi resmi Meta untuk aplikasi lain yang posting lewat API (Content Publishing, mis. alat penjadwal), bukan Help Center aplikasi Instagram. Karena itu isi gambar dan caption 3 menyebut "dokumentasi Meta buat aplikasi lain, misalnya alat penjadwal" dan "kalau posting langsung dari aplikasi Instagram, batasnya bisa beda". Kata "developer" tidak dipakai lagi. Yang dipakai cuma angka 2.200 karakter. Halaman tidak menyebut apakah spasi/enter/emoji ikut dihitung, jadi naskah tidak mengklaimnya. |
+| S2 | Gambar 1 (pagi, TIPS komentar sematan) dan caption 1; label slide "Sumber: The Next Web, 7 Juli 2020" | https://thenextweb.com/news/instagram-now-lets-you-pin-3-comments-on-your-posts-heres-how (The Next Web, "Instagram now lets you pin 3 comments on your posts – here's how", Rachel Kaser, 7 Juli 2020) | 1/12/2026 | "you can pluck up to three comments you most want to highlight out of the comments section and pin them to the top"; "After you pin each one, it'll be at the top of the comments section." | Berita 2020 (media teknologi; fiturnya dari pengumuman resmi Instagram yang disematkan di artikel). Mendukung: komentar yang disematkan tampil paling atas di kolom komentar. Revisi 2/12 memakai Versi B Satpam: yang disematkan komentar orang lain (contoh: komentar pembeli yang ngasih tips pakai barang), karena artikel tidak menyebut pemilik postingan bisa menyematkan komentarnya sendiri. Caption 1 menyebut fitur diumumkan Juli 2020 dan letak tombol bisa beda sekarang. Angka "tiga komentar" dan langkah "geser ke kiri" tidak dipakai. Contoh komentar pembeli dari Penulis, bukan dari sumber. |
+
+## Kenapa angka hashtag dan tag akun dihapus (W1)
+Versi putaran 1 menulis "30 hashtag dan 20 tag akun" dari S1. Satpam menemukan berita batas lima hashtag di aplikasi Instagram: Génération NT, "Publié le 19 décembre 2025", "ne pourra plus comporter que cinq hashtags au maximum", "communiquée par Adam Mosseri" (dibaca Satpam 1/12/2026, juga ada di Google News: The Verge, Gadgets 360, Social Media Today, 18-20 Des 2025). Angka 30 hashtag bisa menyesatkan dan bertentangan dengan 12/12 G4 (mitos hashtag). Jadi angka hashtag dan tag akun dihapus dari gambar dan caption. Penulis tidak memakai Génération NT sebagai klaim di naskah (hanya alasan penghapusan); URL artikel ada di catatan Satpam putaran 1.
+
+Gagal dibuka / tidak dipakai:
+- https://help.instagram.com/1631821640426723 (yang terbaca cuma "Help Center", isi kosong).
+- https://help.instagram.com/700284123459336 (yang terbaca cuma "Help Center", isi kosong).
+- https://techcrunch.com/2020/07/07/instagram-officially-launches-pinned-comments/ (404).
+- Hasil pencarian web soal batas caption (Sked Social, Sendible, Bitly, dll.) cuma situs pihak ketiga; tidak dibuka sebagai bukti dan tidak dipakai.
+- Sumber untuk "pemilik postingan bisa menyematkan komentarnya sendiri" tidak dicari lebih jauh 2/12 (arahan Sari: Versi B cukup). Klaim itu tidak ada di naskah.
+
+Gambar 2 dan 4: tanpa klaim fakta, sumber kosong.
+Catatan gambar 2 (KESALAHAN akun toko dicampur urusan pribadi): saran, tanpa angka atau sebab-akibat pasti. Caption 2 menyebut cerita pemilik usaha tetap cocok di akun toko, supaya gak bertentangan dengan 17/12 G2 ("kenalan sama orang di balik tokomu"). Revisi C1: "pindah ke akun pribadi" jadi "ditaruh di akun pribadi" (postingan gak bisa dipindah antar-akun).
+Catatan gambar 4 (ANALOGI, diganti total 2/12 sesuai K1): sekarang "pembuka video toko = trailer film" (tunjukin hasil jadi dulu, proses menyusul). Bukan soal komentar, bukan toko fisik, tanpa angka, tanpa klaim algoritma atau sebab-akibat pasti ("bisa"). "Trailer biasanya memamerkan adegan paling seru duluan" adalah pengamatan umum soal film, bukan klaim fakta bersumber. Sudut ini belum dipakai di autoaja 2-31/12 (dicek dari judul tabel 2-16/12 dan naskah final 17-24/12 serta tema 26/12, 29/12, 31/12). Contoh "kue yang udah dipotong" cuma teks; Desainer jangan memakai foto produk.

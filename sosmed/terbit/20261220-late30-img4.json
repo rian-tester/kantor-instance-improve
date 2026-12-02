@@ -1,0 +1,10 @@
+{
+  "judul": "Aset game masih nyebar di folder Downloads? (gambar 4, late30 malam)",
+  "caption": "Akhir pekan pas buat beresin folder proyek sebelum minggu depan makin numpuk. Menurut Unity Manual, folder Library isinya simpanan (cache) hasil import yang unik di tiap komputer, jadi jangan dimasukin ke version control (pencatat riwayat file, misalnya Git) dan jangan diedit manual. Folder mana di proyek kamu yang paling berantakan minggu ini? #Unity #GameDev #TipsUnity #PemulaGameDev #late30studio",
+  "media": ["hasil/carousel-T-55-20261220-late30/slide-04.png"],
+  "akun": ["instagram:@late30_studio"],
+  "waktu": "2026-12-20 19:53",
+  "task": "T-55",
+  "labelAI": false,
+  "catatan": "Eksperimen jam posting T-52, hari 19, slot malam. Jam diacak dari jendela 19.30-21.59 (jadwal di hasil/eksperimen-jam-posting-batch3-20261201.md). Jangan ubah jamnya, itu variabel eksperimen. Gambar desain HTML brand (bukan fal). Naskah lolos Satpam putaran 2 (hasil/satpam-T-55-20261220-late30-putaran2.md, LOLOS DENGAN CATATAN). Kritikus putaran 1 LOLOS CAKUPAN DIAM, bukan setara standar Ale penuh (hasil/kritik-T-55-20261220-late30-putaran-1.md). Sumber: Unity Manual, Project directories."
+}

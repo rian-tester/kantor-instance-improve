@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><title>late30_studio T-55 17/12/2026: 4 gambar mandiri</title>
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL (sistem: brand/sistem-desain-late30.md, "Graph"; kerangka CSS/token/lockup dari seri T-52 v2 dan T-54).
+BUKAN carousel: tiap section.slide = satu postingan mandiri di jam berbeda. Tanpa nomor slide, tanpa ajakan geser.
+Pemersatu hari ini: "isi file di balik game". Tiap gambar membuka satu benda yang biasanya cuma dilihat dari luar:
+satu file gambar berisi enam pose, tiga file bernama sama yang ternyata beda jenis, kotak hitbox yang lebih besar dari
+badan, dan potongan lagu yang berubah jadi level. Semua ilustrasi SVG buatan sendiri, tanpa teks di dalam ilustrasi,
+tanpa logo pihak lain (Godot, Unreal cuma kata). Tiap gambar membawa wordmark teks[0] DAN lockup asli
+(hasil/logo-late30-svg-v4 sebagai <img>).
+
+Skala huruf: 96 (judul) / 40 (sub: penutup, pertanyaan) / 32 (isi, nama awalan mono) / 28 (label mono: wordmark, sumber).
+Font: Liberation Sans + DejaVu Sans Mono lokal (local()), tanpa URL luar.
+
+Peran per gambar (tipe | jangkar | motif | alas | kaki/lockup):
+1 definisi  | "Animasi lari enam frame, / kok file-nya cuma satu?" ("cuma satu?" kuning) | sprite sheet sebagai SATU file
+              (sudut terlipat) berlatar papan catur transparansi, 3 kolom x 2 baris pose lari karakter piksel bersyal
+              (buatan sendiri, bukan bola/strip lari generik); penggaris kurung kuning di atas (3, mendatar) dan di kiri
+              (2, menurun) = jumlah frame yang diisi di Godot; satu sel ditandai pink dan diperbesar ke kanan = satu
+              gambar diam; v2: lipatan sudut 28 px (cuma kena papan catur sel 3, bukan pose) | gelap + titik | lockup gelap 260 kanan ATAS, sumber kiri bawah
+2 tips      | "Tiga file namanya / “Kayu”, teksturnya / file mana?" | tiga ikon file sejajar, nama (pil krem 70%) sama
+              persis tanpa teks. v2: SATU rasa kayu kuning di ketiganya (premis "sama-sama Kayu"), bentuk beda jenis:
+              tekstur = tiga papan kuning datar, celah gelap 6, serat + mata kayu gelap 45%; material = bola kuning
+              berserat lengkung gelap 40% + mata kayu + sorot krem; static mesh = balok kawat, muka depan kuning 35%;
+              file tekstur ditandai pink. BUKAN kursi/outliner 2/12 | bidang kuning penuh,
+              pita gelap bawah berisi penutup (nama berawalan mono kuning) | lockup gelap kanan bawah di pita, sumber kiri
+3 kesalahan | "Belum nyentuh, / kok karakternya / udah kena?" ("udah kena?" pink) | tampak samping: karakter krem padat
+              di dalam kotak hitbox pink bergaris tegas + gagang editor, kotak jauh lebih lebar dari badan (celah
+              diarsir, ada kurung jarak), tombak musuh berhenti di celah dan kena (ledakan kuning) sebelum menyentuh
+              badan. v2: mata tombak segitiga 30x22 kelihatan, ujungnya menyentuh tepi ledakan r~34. BUKAN bentuk transparan mengikuti karakter seperti 7/12 | gelap + titik, visual di atas judul |
+              lockup gelap kiri bawah, sumber rata kanan bawah
+4 pertanyaan| "Lagu game apa / yang masih nempel / di kepala?" ("nempel" merah tua) | panel pemutar audio: batang
+              gelombang abu, potongan beberapa detik di tengah (playhead) berubah jadi tangga blok level dengan karakter
+              (v2: skala 6, berdiri di anak tangga teratas dekat bendera, TANPA busur lompat putus-putus), koin,
+              bendera | bidang krem penuh | lockup terang 400 kanan bawah, tanpa sumber
+
+Motif: sprite sheet + papan catur 1; ikon file 1; kotak hitbox + gagang 1; gelombang audio -> level 1; karakter piksel
+G1 dan G4 (2, maksimal); bidang kuning 1, krem 1, gelap 2; lockup 4 (wajib, mandiri). Empat posisi lockup berbeda.
+Kuning: satu makna per gambar (G1 jumlah frame + "cuma satu?", G2 alas + nama berawalan, G3 titik kena, G4 koin/bendera).
+Gerak: tidak ada (statis). Teks persis hasil/naskah-T-55-20261217-late30-final.json (sha256 86405a34...a42da7f).
+-->
+<style>
+@font-face{font-family:'Liberation Sans';font-weight:400;src:local('Liberation Sans'),local('LiberationSans')}
+@font-face{font-family:'Liberation Sans';font-weight:700;src:local('Liberation Sans Bold'),local('LiberationSans-Bold')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:400;src:local('DejaVu Sans Mono'),local('DejaVuSansMono')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:700;src:local('DejaVu Sans Mono Bold'),local('DejaVuSansMono-Bold')}
+:root{--g:#11131A;--k:#F5F2EA;--p:#FF3B5C;--y:#FFC93C;--n:#1A1D27;--l:#3A4054;--t:#B9B6AD;--m:#C41835}
+.slide{background-color:var(--g);color:var(--k);font-family:'Liberation Sans',sans-serif}
+.dots{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:radial-gradient(circle,#2B2F3D 2.5px,transparent 3px);background-size:54px 54px;background-position:27px 27px}
+.abs{position:absolute}
+.wm{position:absolute;left:72px;top:68px;margin:0;font:700 28px/36px 'DejaVu Sans Mono',monospace;display:flex;align-items:center;gap:14px}
+.wm i{width:18px;height:18px;background:var(--y);display:block}
+.src{position:absolute;bottom:72px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;white-space:nowrap}
+h1{margin:0;font-weight:700;letter-spacing:-1px}
+.j{font-size:96px;line-height:104px;white-space:nowrap}
+.isi{margin:0;font:400 32px/46px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.tutup{margin:0;font:700 40px/52px 'Liberation Sans',sans-serif;text-wrap:balance}
+.lock{position:absolute;display:block}
+.nw{white-space:nowrap}
+.kode{font-family:'DejaVu Sans Mono',monospace;font-weight:700}
+svg .px{shape-rendering:crispEdges}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <!-- papan catur transparansi (satuan piksel sprite) -->
+ <pattern id="cekU" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#1C2030"/><rect width="2" height="2" fill="#272C3C"/><rect x="2" y="2" width="2" height="2" fill="#272C3C"/></pattern>
+ <!-- karakter piksel bersyal: bagian atas (kepala, syal, badan) diberi offset naik-turun per frame -->
+ <g id="atasA" class="px"><rect x="8" y="2" width="6" height="5" fill="#F5F2EA"/><rect x="8" y="2" width="6" height="1" fill="#FF3B5C"/><rect x="12" y="4" width="1" height="2" fill="#11131A"/><rect x="8" y="7" width="4" height="1" fill="#FFC93C"/><rect x="5" y="7" width="3" height="1" fill="#FFC93C"/><rect x="3" y="8" width="2" height="1" fill="#FFC93C"/><rect x="9" y="8" width="4" height="4" fill="#FF3B5C"/></g>
+ <g id="atasB" class="px"><rect x="8" y="2" width="6" height="5" fill="#F5F2EA"/><rect x="8" y="2" width="6" height="1" fill="#FF3B5C"/><rect x="12" y="4" width="1" height="2" fill="#11131A"/><rect x="8" y="7" width="4" height="1" fill="#FFC93C"/><rect x="5" y="8" width="3" height="1" fill="#FFC93C"/><rect x="3" y="7" width="2" height="1" fill="#FFC93C"/><rect x="9" y="8" width="4" height="4" fill="#FF3B5C"/></g>
+ <!-- 6 pose: kontak, turun, lewat, lalu cerminnya (kaki dekat krem, kaki jauh abu) -->
+ <g id="f1" class="px">
+  <rect x="9" y="12" width="2" height="3" fill="#6B7186"/><rect x="7" y="15" width="2" height="3" fill="#6B7186"/>
+  <rect x="13" y="9" width="2" height="1" fill="#C41835"/><rect x="14" y="10" width="2" height="2" fill="#C41835"/>
+  <use href="#atasA"/>
+  <rect x="12" y="12" width="2" height="3" fill="#F5F2EA"/><rect x="14" y="15" width="2" height="3" fill="#F5F2EA"/>
+  <rect x="7" y="9" width="2" height="1" fill="#F5F2EA"/><rect x="6" y="10" width="2" height="2" fill="#F5F2EA"/>
+ </g>
+ <g id="f2" class="px">
+  <rect x="9" y="13" width="2" height="2" fill="#6B7186"/><rect x="6" y="14" width="3" height="2" fill="#6B7186"/>
+  <rect x="13" y="10" width="2" height="2" fill="#C41835"/>
+  <use href="#atasB" y="1"/>
+  <rect x="11" y="13" width="2" height="3" fill="#F5F2EA"/><rect x="11" y="16" width="3" height="2" fill="#F5F2EA"/>
+  <rect x="8" y="10" width="1" height="2" fill="#F5F2EA"/>
+ </g>
+ <g id="f3" class="px">
+  <rect x="11" y="11" width="4" height="2" fill="#6B7186"/><rect x="13" y="13" width="2" height="3" fill="#6B7186"/>
+  <rect x="8" y="8" width="1" height="3" fill="#C41835"/>
+  <use href="#atasA" y="-1"/>
+  <rect x="10" y="11" width="2" height="7" fill="#F5F2EA"/>
+  <rect x="10" y="8" width="2" height="3" fill="#F5F2EA"/>
+ </g>
+ <g id="f4" class="px">
+  <rect x="12" y="12" width="2" height="3" fill="#6B7186"/><rect x="14" y="15" width="2" height="3" fill="#6B7186"/>
+  <rect x="7" y="9" width="2" height="1" fill="#C41835"/><rect x="6" y="10" width="2" height="2" fill="#C41835"/>
+  <use href="#atasB"/>
+  <rect x="9" y="12" width="2" height="3" fill="#F5F2EA"/><rect x="7" y="15" width="2" height="3" fill="#F5F2EA"/>
+  <rect x="13" y="9" width="2" height="1" fill="#F5F2EA"/><rect x="14" y="10" width="2" height="2" fill="#F5F2EA"/>
+ </g>
+ <g id="f5" class="px">
+  <rect x="11" y="13" width="2" height="3" fill="#6B7186"/><rect x="11" y="16" width="3" height="2" fill="#6B7186"/>
+  <rect x="8" y="10" width="1" height="2" fill="#C41835"/>
+  <use href="#atasA" y="1"/>
+  <rect x="9" y="13" width="2" height="2" fill="#F5F2EA"/><rect x="6" y="14" width="3" height="2" fill="#F5F2EA"/>
+  <rect x="13" y="10" width="2" height="2" fill="#F5F2EA"/>
+ </g>
+ <g id="f6" class="px">
+  <rect x="10" y="11" width="2" height="7" fill="#6B7186"/>
+  <rect x="10" y="8" width="2" height="3" fill="#C41835"/>
+  <use href="#atasB" y="-1"/>
+  <rect x="11" y="11" width="4" height="2" fill="#F5F2EA"/><rect x="13" y="13" width="2" height="3" fill="#F5F2EA"/>
+  <rect x="8" y="8" width="1" height="3" fill="#F5F2EA"/>
+ </g>
+ <!-- arsir celah hitbox -->
+ <pattern id="arsir" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="22" height="22" fill="#FF3B5C" fill-opacity=".10"/><rect width="5" height="22" fill="#FF3B5C" fill-opacity=".45"/></pattern>
+ <!-- bata blok level -->
+ <pattern id="bata" width="32" height="28" patternUnits="userSpaceOnUse" x="344" y="360"><rect width="32" height="28" fill="#FF3B5C"/><path d="M0 1H32M0 15H32M1 1V15M17 15V28" stroke="#11131A" stroke-width="3"/></pattern>
+ <radialGradient id="bayang" cx=".38" cy=".34" r=".75"><stop offset=".45" stop-color="#11131A" stop-opacity="0"/><stop offset="1" stop-color="#11131A" stop-opacity=".35"/></radialGradient>
+ <clipPath id="klipBola"><circle cx="136" cy="170" r="96"/></clipPath>
+ <marker id="ujungK" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#F5F2EA"/></marker>
+</defs></svg>
+
+<!-- ============ GAMBAR 1: DEFINISI (sprite sheet satu file) ============ -->
+<section class="slide" id="s1">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:60px;top:52px;width:260px;height:69px">
+ <h1 class="j abs" style="left:72px;top:136px;width:936px">Animasi lari enam<br>frame, kok file-nya<br><span style="color:#FFC93C">cuma satu?</span></h1>
+ <p class="isi abs" style="left:72px;top:474px;width:900px">Itu sprite sheet: semua frame animasi berjejer dalam satu gambar. Frame itu satu gambar diam.</p>
+ <!-- Ilustrasi: satu file (sudut kanan atas terlipat) berlatar papan catur transparansi, 3 kolom x 2 baris pose lari.
+      Kurung kuning atas = 3 frame mendatar, kurung kuning kiri = 2 frame menurun. Sel kanan bawah ditandai pink dan
+      diperbesar ke kanan (satu gambar diam). Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:594px" width="936" height="372" viewBox="0 0 936 372" aria-hidden="true">
+  <!-- kurung jumlah frame -->
+  <g fill="none" stroke="#FFC93C" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+   <path d="M66 30V14H214V30"/><path d="M226 30V14H374V30"/><path d="M386 30V14H534V30"/>
+   <path d="M36 46H20V194H36"/><path d="M36 206H20V354H36"/>
+  </g>
+  <!-- sel -->
+  <g transform="translate(60 40) scale(8)"><rect width="20" height="20" fill="url(#cekU)"/><use href="#f1"/></g>
+  <g transform="translate(220 40) scale(8)"><rect width="20" height="20" fill="url(#cekU)"/><use href="#f2"/></g>
+  <g transform="translate(380 40) scale(8)"><rect width="20" height="20" fill="url(#cekU)"/><use href="#f3"/></g>
+  <g transform="translate(60 200) scale(8)"><rect width="20" height="20" fill="url(#cekU)"/><use href="#f4"/></g>
+  <g transform="translate(220 200) scale(8)"><rect width="20" height="20" fill="url(#cekU)"/><use href="#f5"/></g>
+  <g transform="translate(380 200) scale(8)"><rect width="20" height="20" fill="url(#cekU)"/><use href="#f6"/></g>
+  <!-- garis batas frame -->
+  <path d="M220 40V360M380 40V360M60 200H540" stroke="#F5F2EA" stroke-width="2" stroke-dasharray="8 8" opacity=".45"/>
+  <!-- sudut terlipat: satu file -->
+  <path d="M512 38H542V68Z" fill="#11131A"/>
+  <path d="M60 40H512L540 68V360H60Z" fill="none" stroke="#F5F2EA" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M512 40V68H540Z" fill="#B9B6AD" stroke="#F5F2EA" stroke-width="4" stroke-linejoin="round"/>
+  <!-- sel terpilih + garis perbesar -->
+  <g stroke="#FF3B5C" stroke-width="3" stroke-dasharray="6 8" fill="none"><path d="M540 200L616 60"/><path d="M540 360L616 360"/></g>
+  <rect x="383" y="203" width="154" height="154" fill="none" stroke="#FF3B5C" stroke-width="6"/>
+  <g transform="translate(616 60) scale(15)"><rect width="20" height="20" fill="url(#cekU)"/><use href="#f6"/></g>
+  <rect x="616" y="60" width="300" height="300" fill="none" stroke="#FF3B5C" stroke-width="6"/>
+ </svg>
+ <p class="isi abs" style="left:72px;top:986px;width:860px">Di Godot, kamu tinggal isi jumlah frame mendatar dan menurun.</p>
+ <p class="tutup abs" style="left:72px;top:1106px;width:900px">Animasi lari karakter kamu butuh berapa frame?</p>
+ <p class="src" style="left:72px;color:#B9B6AD" data-sumber data-kecil>Sumber: Godot Docs, 2D sprite animation</p>
+</section>
+
+<!-- ============ GAMBAR 2: TIPS (tiga file bernama sama, beda jenis) ============ -->
+<section class="slide" id="s2" style="background-color:#FFC93C;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:136px;width:936px">Tiga file namanya<br>“Kayu”, teksturnya<br>file mana?</h1>
+ <p class="isi abs" style="left:72px;top:472px;width:936px">Panduan Unreal nyaranin awalan jenis aset di depan nama: <span class="nw"><span class="kode">T_</span> buat tekstur,</span> <span class="nw"><span class="kode">M_</span> buat material,</span> <span class="nw"><span class="kode">SM_</span> buat static mesh</span> <span class="nw">(model 3D penyusun level).</span></p>
+ <!-- Ilustrasi: tiga ikon file sejajar, pil nama abu sama persis (nama sama), pratinjau beda jenis:
+      tekstur = papan kayu datar 2D, material = bola pratinjau berserat, static mesh = balok kawat dengan vertex.
+      File tekstur ditandai pink (jawaban judul). Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:640px" width="936" height="350" viewBox="0 0 936 350" aria-hidden="true">
+  <g id="kartuFile">
+   <path d="M4 4H226L268 46V346H4Z" fill="#11131A" stroke="#11131A" stroke-width="8" stroke-linejoin="round"/>
+  </g>
+  <use href="#kartuFile" x="332"/><use href="#kartuFile" x="664"/>
+  <g fill="#3A4054"><path d="M226 4V46H268Z"/><path d="M558 4V46H600Z"/><path d="M890 4V46H932Z"/></g>
+  <!-- pil nama: sama persis di tiga file -->
+  <g fill="#F5F2EA" fill-opacity=".7"><rect x="36" y="300" width="150" height="18" rx="9"/><rect x="368" y="300" width="150" height="18" rx="9"/><rect x="700" y="300" width="150" height="18" rx="9"/></g>
+  <!-- tekstur: papan kayu kuning datar (3 papan, celah gelap 6 px, serat + mata kayu gelap 45%) -->
+  <rect x="36" y="70" width="200" height="200" fill="#FFC93C"/>
+  <g fill="none" stroke="#11131A" stroke-opacity=".45" stroke-width="4" stroke-linecap="round">
+   <path d="M48 92C90 84 130 100 224 90"/><path d="M48 114C110 122 160 106 224 116"/>
+   <path d="M48 154C80 146 96 160 112 158"/><path d="M152 160C176 156 196 150 224 154"/><path d="M48 186C120 194 170 178 224 188"/>
+   <path d="M108 170C118 160 140 160 148 170C140 180 118 180 108 170Z"/><path d="M122 170C126 166 132 166 136 170C132 174 126 174 122 170Z"/>
+   <path d="M48 226C96 218 140 234 224 224"/><path d="M48 250C110 256 170 244 224 252"/>
+  </g>
+  <path d="M36 135H236M36 205H236" stroke="#11131A" stroke-width="6"/>
+  <rect x="36" y="70" width="200" height="200" fill="none" stroke="#11131A" stroke-width="4"/>
+  <!-- material: bola kuning berserat lengkung gelap 40% + sorot krem -->
+  <g transform="translate(332 0)">
+   <circle cx="136" cy="170" r="96" fill="#FFC93C"/>
+   <g clip-path="url(#klipBola)" fill="none" stroke="#11131A" stroke-opacity=".4" stroke-width="4" stroke-linecap="round">
+    <path d="M40 100C70 112 96 98 128 116C160 132 196 104 232 104"/>
+    <path d="M40 134C74 150 104 136 132 150C146 156 150 144 166 146C184 148 204 132 232 140"/>
+    <path d="M40 170C70 188 100 174 128 186C142 192 146 196 164 194C186 192 204 178 232 176"/>
+    <path d="M40 206C78 222 110 210 140 222C172 234 200 216 232 214"/>
+    <path d="M44 238C84 250 124 240 152 248C180 256 206 244 228 242"/>
+    <path d="M146 170C152 158 176 158 182 170C176 182 152 182 146 170Z"/><path d="M158 170C160 166 168 166 170 170C168 174 160 174 158 170Z"/>
+   </g>
+   <circle cx="136" cy="170" r="96" fill="url(#bayang)"/>
+   <ellipse cx="102" cy="124" rx="16" ry="10" fill="#F5F2EA" opacity=".9" transform="rotate(-25 102 124)"/>
+  </g>
+  <!-- static mesh: balok kawat, muka depan kuning 35% -->
+  <g transform="translate(664 0)" fill="none" stroke-linejoin="round">
+   <path d="M88 170L220 124V184L88 230Z" fill="#FFC93C" fill-opacity=".35"/>
+   <!-- rusuk tersembunyi -->
+   <path d="M172 104V164M40 210L172 164L220 184" stroke="#6B7186" stroke-width="3" stroke-dasharray="6 6"/>
+   <!-- rusuk terlihat -->
+   <g stroke="#F5F2EA" stroke-width="5">
+    <path d="M40 150L172 104L220 124L88 170Z"/>
+    <path d="M40 150V210L88 230L220 184V124"/><path d="M88 170V230"/>
+   </g>
+   <g fill="#F5F2EA" stroke="none"><rect x="33" y="143" width="14" height="14"/><rect x="165" y="97" width="14" height="14"/><rect x="213" y="117" width="14" height="14"/><rect x="81" y="163" width="14" height="14"/><rect x="33" y="203" width="14" height="14"/><rect x="81" y="223" width="14" height="14"/><rect x="213" y="177" width="14" height="14"/></g>
+  </g>
+  <!-- penanda: file tekstur -->
+  <path d="M4 4H226L268 46V346H4Z" fill="none" stroke="#FF3B5C" stroke-width="8" stroke-linejoin="round"/>
+ </svg>
+ <div class="abs" style="left:0;top:1030px;width:1080px;height:320px;background:#11131A;color:#F5F2EA">
+  <p class="tutup abs" style="left:72px;top:40px;width:936px">Jadi <span class="kode" style="color:#FFC93C">T_Kayu</span>, <span class="kode" style="color:#FFC93C">M_Kayu</span>, dan <span class="kode" style="color:#FFC93C">SM_Kayu</span>. Gak bakal ketuker lagi, kan?</p>
+  <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:60px;bottom:66px;width:220px;height:59px">
+  <p class="src" style="left:72px;color:#B9B6AD" data-sumber data-kecil>Sumber: Unreal Docs, Naming Conventions</p>
+ </div>
+</section>
+
+<!-- ============ GAMBAR 3: KESALAHAN (hitbox kegedean) ============ -->
+<section class="slide" id="s3">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <!-- Ilustrasi tampak samping: karakter krem padat di dalam kotak hitbox pink bergaris tegas + gagang editor.
+      Kotak jauh lebih lebar dari badan, celahnya diarsir, kurung jarak krem di celah kanan. Tombak musuh berhenti
+      di celah (belum menyentuh badan) dan kena: ledakan kuning. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:130px" width="936" height="456" viewBox="0 0 936 456" aria-hidden="true">
+  <path d="M0 420H936" stroke="#3A4054" stroke-width="6"/>
+  <!-- kotak hitbox -->
+  <rect x="96" y="60" width="440" height="360" fill="url(#arsir)"/>
+  <!-- karakter -->
+  <g stroke="#11131A" stroke-width="6" stroke-linejoin="round">
+   <rect x="236" y="290" width="26" height="130" rx="10" fill="#B9B6AD"/>
+   <rect x="270" y="290" width="26" height="130" rx="10" fill="#F5F2EA"/>
+   <rect x="222" y="196" width="90" height="120" rx="30" fill="#F5F2EA"/>
+   <circle cx="266" cy="150" r="44" fill="#F5F2EA"/>
+  </g>
+  <rect x="280" y="138" width="10" height="20" rx="4" fill="#11131A"/>
+  <path d="M232 118C246 98 290 98 304 116" fill="none" stroke="#FF3B5C" stroke-width="10" stroke-linecap="round"/>
+  <!-- garis kaget di kepala -->
+  <g stroke="#F5F2EA" stroke-width="5" stroke-linecap="round"><path d="M200 112L184 96M210 92L200 72M224 82L222 60"/></g>
+  <rect x="96" y="60" width="440" height="360" fill="none" stroke="#FF3B5C" stroke-width="6"/>
+  <!-- gagang editor -->
+  <g fill="#F5F2EA" stroke="#FF3B5C" stroke-width="4">
+   <rect x="86" y="50" width="20" height="20"/><rect x="526" y="50" width="20" height="20"/><rect x="86" y="410" width="20" height="20"/><rect x="526" y="410" width="20" height="20"/>
+   <rect x="306" y="50" width="20" height="20"/><rect x="86" y="230" width="20" height="20"/><rect x="526" y="230" width="20" height="20"/>
+  </g>
+  <!-- kurung jarak badan ke tepi kotak -->
+  <g stroke="#F5F2EA" stroke-width="4"><path d="M318 360V384M530 360V384"/></g>
+  <path d="M330 372H518" stroke="#F5F2EA" stroke-width="5" marker-start="url(#ujungK)" marker-end="url(#ujungK)"/>
+  <!-- musuh + tombak -->
+  <g stroke="#11131A" stroke-width="6" stroke-linejoin="round">
+   <path d="M760 420V250C760 196 800 172 836 172C872 172 912 196 912 250V420Z" fill="#6B7186"/>
+  </g>
+  <path d="M782 230H858" stroke="#11131A" stroke-width="22" stroke-linecap="round"/>
+  <rect x="800" y="222" width="18" height="16" fill="#FF3B5C"/>
+  <path d="M770 290H510" stroke="#F5F2EA" stroke-width="10" stroke-linecap="round"/>
+  <path d="M756 276C770 276 780 284 780 290C780 296 770 304 756 304C744 304 736 298 736 290C736 282 744 276 756 276Z" fill="#6B7186" stroke="#11131A" stroke-width="5"/>
+  <!-- titik kena (di celah, bukan di badan): ledakan r~34 pusat x 450 (slide ~522) -->
+  <path d="M484 290L465 296L476 316L456 305L450 324L444 305L426 314L435 296L416 290L435 284L422 262L444 275L450 256L456 275L474 266L465 284Z" fill="#FFC93C" stroke="#11131A" stroke-width="4" stroke-linejoin="round"/>
+  <!-- mata tombak 30x22, ujung menyentuh tepi ledakan (slide x ~554) -->
+  <path d="M512 279L482 290L512 301Z" fill="#F5F2EA" stroke="#11131A" stroke-width="3" stroke-linejoin="round"/>
+ </svg>
+ <h1 class="j abs" style="left:72px;top:604px;width:936px">Belum nyentuh,<br>kok karakternya<br><span style="color:#FF3B5C">udah kena?</span></h1>
+ <p class="isi abs" style="left:72px;top:940px;width:936px">Bisa jadi <span class="nw">hitbox-nya</span> kegedean. Hitbox sering cuma kotak gak kelihatan yang nempel di karakter, bukan bentuk badannya.</p>
+ <p class="tutup abs" style="left:72px;top:1094px;width:936px">Coba cek hitbox karakter kamu di editor. Udah pas sama badannya?</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="left:72px;bottom:66px;width:220px;height:59px">
+ <p class="src" style="right:72px;color:#B9B6AD" data-sumber data-kecil>Sumber: Wikipedia, Collision detection</p>
+</section>
+
+<!-- ============ GAMBAR 4: PERTANYAAN (potongan lagu jadi level) ============ -->
+<section class="slide" id="s4" style="background-color:#F5F2EA;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#FFC93C;outline:3px solid #11131A"></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:136px;width:936px">Lagu game apa<br>yang masih <span style="color:#C41835">nempel</span><br>di kepala?</h1>
+ <!-- Ilustrasi: panel pemutar audio gelap. Batang gelombang abu di kiri-kanan; potongan beberapa detik di tengah
+      (mulai dari playhead krem) berubah jadi tangga blok level bata pink dengan karakter melompat, koin, bendera,
+      awan. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:484px" width="936" height="400" viewBox="0 0 936 400" aria-hidden="true">
+  <rect x="0" y="0" width="936" height="400" rx="24" fill="#11131A"/>
+  <!-- kepala pemutar: tombol putar + bar progres -->
+  <path d="M30 16L52 30L30 44Z" fill="#F5F2EA"/>
+  <rect x="80" y="25" width="826" height="10" rx="5" fill="#3A4054"/>
+  <rect x="80" y="25" width="262" height="10" rx="5" fill="#F5F2EA"/>
+  <!-- langit potongan -->
+  <rect x="340" y="62" width="300" height="300" fill="#232838"/>
+  <g fill="#F5F2EA" opacity=".85" class="px"><rect x="372" y="92" width="48" height="12"/><rect x="384" y="80" width="24" height="12"/><rect x="560" y="104" width="40" height="10"/><rect x="570" y="94" width="20" height="10"/></g>
+  <!-- batang gelombang (abu) -->
+  <g fill="#3A4054">
+   <rect x="28" y="300" width="24" height="60"/><rect x="60" y="250" width="24" height="110"/><rect x="92" y="280" width="24" height="80"/><rect x="124" y="210" width="24" height="150"/><rect x="156" y="265" width="24" height="95"/><rect x="188" y="230" width="24" height="130"/><rect x="220" y="290" width="24" height="70"/><rect x="252" y="190" width="24" height="170"/><rect x="284" y="240" width="24" height="120"/><rect x="316" y="270" width="16" height="90"/>
+   <rect x="648" y="260" width="24" height="100"/><rect x="680" y="200" width="24" height="160"/><rect x="712" y="285" width="24" height="75"/><rect x="744" y="220" width="24" height="140"/><rect x="776" y="270" width="24" height="90"/><rect x="808" y="240" width="24" height="120"/><rect x="840" y="295" width="24" height="65"/><rect x="872" y="260" width="24" height="100"/>
+  </g>
+  <!-- blok level (bata) dari batang potongan -->
+  <g fill="url(#bata)" class="px">
+   <rect x="344" y="270" width="64" height="90"/><rect x="408" y="230" width="64" height="130"/><rect x="472" y="190" width="64" height="170"/><rect x="536" y="250" width="32" height="110"/><rect x="568" y="220" width="64" height="140"/>
+  </g>
+  <g fill="#F5F2EA" class="px"><rect x="344" y="270" width="64" height="8"/><rect x="408" y="230" width="64" height="8"/><rect x="472" y="190" width="64" height="8"/><rect x="536" y="250" width="32" height="8"/><rect x="568" y="220" width="64" height="8"/></g>
+  <!-- karakter skala 6 berdiri di anak tangga teratas, dekat bendera (tanpa busur lompat) -->
+  <g class="px" transform="translate(450 82) scale(6)"><use href="#f3"/></g>
+  <!-- koin + bendera -->
+  <g fill="#FFC93C" stroke="#11131A" stroke-width="3"><circle cx="440" cy="196" r="10"/><circle cx="552" cy="216" r="10"/></g>
+  <path d="M616 220V140" stroke="#F5F2EA" stroke-width="5"/>
+  <path d="M616 142L582 154L616 166Z" fill="#FFC93C"/>
+  <!-- playhead -->
+  <path d="M340 48V372" stroke="#F5F2EA" stroke-width="4"/>
+  <path d="M328 46H352L340 60Z" fill="#F5F2EA"/>
+  <path d="M0 360H936" stroke="#3A4054" stroke-width="3" opacity=".6"/>
+ </svg>
+ <p class="isi abs" style="left:72px;top:912px;width:900px">Kadang cukup denger beberapa detik, kamu langsung kebayang level dan suasananya.</p>
+ <p class="tutup abs" style="left:72px;top:1032px;width:860px;color:#C41835">Tulis judul game-nya, terus lagu itu muncul di bagian mana?</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-terang.svg" alt="" style="right:60px;bottom:72px;width:400px;height:107px">
+</section>
+</html>

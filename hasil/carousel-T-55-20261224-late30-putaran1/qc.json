@@ -1,0 +1,128 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 43,
+      "teks_render": "late30_studio\n\nBug-nya gak\nmuncul lagi pas\nmau dibenerin?\n\nBegitu nemu bug (kesalahan di game), coba catat tombol yang barusan kamu tekan dan posisi karakternya.\n\nDari catatan itu, kamu bisa ngulang langkahnya sampai bug-nya muncul lagi.\n\nBug mana yang paling susah kamu munculin lagi?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 40,
+      "teks_render": "late30_studio\n\nGimana game\ntahu pukulan\nkamu kena?\n\nBiasanya, pukulan baru masuk kalau hitbox (area serangan, misalnya tinju) nyentuh hurtbox (area badan lawan yang bisa kena).\n\nKalau dua pukulan saling tabrakan, di game kamu siapa yang kena?\n\nSumber: Wikipedia, Collision detection",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Collision detection",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 34,
+      "teks_render": "late30_studio\n\nKalau bisa\nnongkrong bareng\nsatu karakter\ngame, siapa?\n\nKarakternya gak harus jagoan utama. Pedagang yang cuma muncul sebentar juga boleh, asal kamu betah lama-lama bareng dia.\n\nKira-kira kamu bakal ngobrolin apa sama dia?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 43,
+      "teks_render": "late30_studio\n\n“Pixel art cuma\nkotak-kotak,\npasti gampang”\n\nKelihatannya simpel, padahal tiap piksel biasanya dipasang satu per satu dengan sengaja.\n\nGeser beberapa piksel aja, gambarnya bisa berubah jauh.\n\nCoba gambar muka senyum, lalu geser satu piksel di mulutnya. Masih senyum?\n\nSumber: Wikipedia, Pixel art",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Pixel art",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "51a28a2229e357079f979df8857bfb838470f8838e8cc12711aa232822e46cab",
+    "hp-01.png": "097601f2f0ee1cf6520862c8c86ef4ec37ba1b4279ad3f76347343ca3a612298",
+    "hp-02.png": "dd643b5f18874e51b18f86db1197d0f43aae38f7f1046badf105efd30bfc5dba",
+    "hp-03.png": "8a851eb4cb9be66ad0f2699f8fab2d3171660c2efacee6cf8acbedcf431ebff4",
+    "hp-04.png": "ca0c6f71339715949f1c93f991efb8fb699509bea0ee1afac54158eadafe867a",
+    "kontak.png": "afebbe7c8fd8368c9560a6e133596c98faeef86f22add87201b5f364e8ce87a9",
+    "slide-01.png": "94b0531b4afa95f411dbeaf013ed20856cec81cf75cc83ed82aa8db28c7d6e45",
+    "slide-02.png": "2ba339d7998a58cb01a5644286f0b9ab51676725a576af5a43b370f849dc4ad8",
+    "slide-03.png": "08d1b1cc37c808b026958fa06369e60a554e951c57ac0b82bfe1e47e0c187895",
+    "slide-04.png": "9ce33dd9e84a816f627229ed7b054c120d446be49a66eeea7fa15ebd2132aaa0",
+    "strip-01.png": "122d307e981a97a41cb71d09793833b905908fedc1b501b6ed9b77aeb71e25e2",
+    "strip-02.png": "3a1cb421b98d1cbe712ed02c558ecae174f82c154bfee2461641c6b4ef4e9eaf",
+    "strip-03.png": "cf73c9dec6b305f9c4e864b02ddd01059bc96b67aef4e1b3c94da47b94cbf831",
+    "strip-04.png": "1a3deaa1e33da7051981180caa92821e7d62775c70dd3a8b181629ed4dc563c1"
+  },
+  "total_temuan": 0
+}

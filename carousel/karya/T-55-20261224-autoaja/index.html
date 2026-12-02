@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL T-55 24/12 autoaja (4 gambar MANDIRI, bukan carousel): "pesan dari toko, sampai ke tangan pembeli".
+Tiap gambar menggambar satu jalan pesan antara toko dan pembeli: siaran satu arah dari satu pengirim ke banyak pengikut,
+alasan pembeli akhirnya mau transfer, tulisan tangan di balik nota, dan hitungan siapa yang beneran membaca caption.
+Seri sama dengan T-52/T-54/T-55: navy, judul putih tebal 96, garis emas 140x8, ikon garis putih, pelat logo asli
+(horizontal-trans-crop-logo.png) 320x96 radius 24 kiri atas + wordmark teks[0] span transparan.
+Teks persis hasil/naskah-T-55-20261224-autoaja-final.json (v2: SHA256 5143f6fbb7f05fad6877339615e6259390ddef28492354a2068a75cc7ed6fa3e).
+V2 (kritik putaran 1): G2 wajah senyum -> figur penjual garis 6 px di balik garis meja ~185 px; lingkaran emas bertanda tambah -> slot kosong
+persegi membulat 175x175 r24 garis emas 6 px tanpa simbol. G4 bidang emas naik ke y~900, sempoa 200 px bertiang ujung, manik 52, satu terisi sisanya kosong.
+G3 sorot "cuma nota" rata kolom judul.
+Font Liberation Sans lokal, satu keluarga. Skala 96 (judul) / 48 (isi, penutup) / 36 (wordmark transparan) / 28 (label sumber gambar 1).
+Peta (tipe | jangkar | motif | susunan):
+1 definisi  | "Ada fitur pesan / satu arah / di Instagram?" 96, emas "satu arah" | megafon emas + tiga gelombang putih padat ke kanan,
+             lalu barisan kepala pengikut yang memudar dan tembus tepi kanan (banyak penerima, satu pengirim) | judul atas, pita ilustrasi, isi, penutup polos, label sumber
+2 pertanyaan| "Apa yang bikin / kamu mau beli / lewat sosmed?" 96, emas "mau beli" | tiga ikon garis sejajar tanpa teks: penjual di balik meja (ramah),
+             rumah ke penanda lokasi yang jauh (gak ada di dekat rumah), slot kosong bergaris emas (alasan lain) | judul atas, kalimat pilihan utuh putih, deret ikon, penutup berbilah
+3 tips      | "Pembeli buka paket, / yang ketemu / cuma nota?" 96 navy di atas kertas, "cuma nota" bersorot emas | PECAH KERANGKA: seluruh judul+isi ditulis di balik nota putih besar
+             bergerigi bawah; tulisan tangan emas (garis sambung berliuk, bukan bilah) + pulpen | nota sebagai kanvas, penutup polos di navy di bawahnya
+4 mitos     | "Yakin pembelimu / gak ada yang / baca caption?" 96, emas "baca caption" | PECAH KERANGKA: bidang emas penuh di sepertiga bawah berisi sempoa garis navy
+             (manik yang sudah dihitung terisi, sisanya kosong) dan penutup navy | judul atas, isi, bidang emas bawah. Tanpa kutip, tanpa coretan
+Motif (maks 2 gambar): penutup polos = 1 dan 3; bilah emas = 2; bidang emas = 4; ilustrasi tembus tepi = 1 (dekorasi) dan 4 (latar).
+Dihindari: gelembung chat, mockup DM/HP, foto produk, kartu kecil, nota berbaris seperti 16/12, busur emas putus-putus, hati, tanda tanya emas,
+garis lurus pengganti teks, dua kolom benda+isi, pita navy2 tembus tepi, ilustrasi duluan dengan judul di tengah, logo Instagram.
+Garis emas 140x8 = elemen tetap (di G3 diganti sorot emas di judul karena berada di atas kertas). Gerak: tidak ada; hasil diam, tidak mengaku lolos aspek gerak.
+-->
+<style>
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { position:relative; background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; }
+.pelat { position:absolute; left:72px; top:72px; width:320px; height:96px; border-radius:24px; background:#FFFFFF; display:flex; align-items:center; justify-content:center; overflow:hidden; z-index:2; }
+.pelat img { width:268px; height:auto; display:block; clip-path:inset(0 0 1px 0); }
+.sr { position:absolute; left:96px; top:102px; font-size:36px; line-height:36px; font-weight:700; opacity:0; white-space:nowrap; }
+h1 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; flex:none; text-wrap:balance; }
+h1 b { color:var(--emas); }
+.atas { margin-top:128px; }
+.garis { width:140px; height:8px; background:var(--emas); margin:36px 0; flex:none; }
+.isi { font-size:48px; line-height:1.3; margin:0; color:var(--redup); text-wrap:pretty; flex:none; }
+.tutup { font-size:48px; line-height:1.2; margin:0; font-weight:700; text-wrap:balance; flex:none; }
+.bilah { border-left:8px solid var(--emas); padding-left:32px; }
+.spasi { flex:1; }
+.nw { white-space:nowrap; }
+.src { font-size:28px; line-height:36px; margin:20px 0 0; padding:0; color:var(--redup); white-space:nowrap; flex:none; }
+svg { display:block; }
+.w { fill:none; stroke:#FFFFFF; stroke-linecap:round; stroke-linejoin:round; }
+.e { fill:none; stroke:#E8A33D; stroke-linecap:round; stroke-linejoin:round; }
+
+/* gambar 2: kalimat pilihan */
+.pilih { font-size:48px; line-height:1.3; margin:0; color:var(--putih); text-wrap:pretty; flex:none; }
+
+/* gambar 3: nota sebagai kanvas */
+.nota { position:relative; margin:128px -40px 0; background:#FFFFFF; color:var(--navy); padding:48px 52px 16px; flex:none; }
+.nota h1 { color:var(--navy); }
+.nota h1 b { color:var(--navy); background:linear-gradient(transparent 24%, var(--emas) 24%, var(--emas) 90%, transparent 90%); padding:0 10px 0 4px; margin:0 -4px 0 0; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+.nota .isi { color:var(--navy2); margin-top:36px; }
+.gigi { display:block; margin:0; flex:none; }
+
+/* gambar 4: bidang emas bawah */
+.ladang { margin:0 -72px -72px; padding:64px 72px 72px; background:var(--emas); flex:none; }
+.tutup.gelap { color:var(--navy); }
+</style>
+</head>
+<body>
+
+<!-- ============ GAMBAR 1: DEFINISI (judul atas, pita siaran satu arah, isi, penutup polos, label sumber) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas">Ada fitur pesan<br><b>satu arah</b><br>di Instagram?</h1>
+  <div class="garis" style="margin:28px 0 24px"></div>
+  <!-- satu pengirim (megafon emas) ke banyak pengikut; barisan pengikut tembus tepi kanan -->
+  <svg data-bleed width="1008" height="152" viewBox="0 0 1326 200" aria-hidden="true" style="flex:none; margin:0 -72px 0 0">
+    <!-- megafon -->
+    <rect x="6" y="78" width="40" height="52" rx="8" fill="#FFFFFF"/>
+    <path d="M46 72 L176 18 V190 L46 136 Z" fill="#E8A33D" stroke="#E8A33D" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M70 136 L84 176 H114 L104 146" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- gelombang keluar, satu arah -->
+    <path class="w" d="M206 74 Q226 104 206 134" stroke-width="9"/>
+    <path class="w" d="M238 52 Q270 104 238 156" stroke-width="9"/>
+    <path class="w" d="M270 30 Q314 104 270 178" stroke-width="9"/>
+    <!-- pengikut: kepala + bahu, memudar ke kanan -->
+    <g fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round">
+      <g opacity="1">
+        <circle cx="390" cy="30" r="15"/><path d="M364 74 Q390 44 416 74"/>
+        <circle cx="390" cy="122" r="15"/><path d="M364 166 Q390 136 416 166"/>
+        <circle cx="470" cy="76" r="15"/><path d="M444 120 Q470 90 496 120"/>
+      </g>
+      <g opacity="0.8">
+        <circle cx="550" cy="30" r="15"/><path d="M524 74 Q550 44 576 74"/>
+        <circle cx="550" cy="122" r="15"/><path d="M524 166 Q550 136 576 166"/>
+        <circle cx="630" cy="76" r="15"/><path d="M604 120 Q630 90 656 120"/>
+      </g>
+      <g opacity="0.6">
+        <circle cx="710" cy="30" r="15"/><path d="M684 74 Q710 44 736 74"/>
+        <circle cx="710" cy="122" r="15"/><path d="M684 166 Q710 136 736 166"/>
+        <circle cx="790" cy="76" r="15"/><path d="M764 120 Q790 90 816 120"/>
+      </g>
+      <g opacity="0.4">
+        <circle cx="870" cy="30" r="15"/><path d="M844 74 Q870 44 896 74"/>
+        <circle cx="870" cy="122" r="15"/><path d="M844 166 Q870 136 896 166"/>
+        <circle cx="950" cy="76" r="15"/><path d="M924 120 Q950 90 976 120"/>
+      </g>
+      <g opacity="0.3">
+        <circle cx="1030" cy="30" r="15"/><path d="M1004 74 Q1030 44 1056 74"/>
+        <circle cx="1030" cy="122" r="15"/><path d="M1004 166 Q1030 136 1056 166"/>
+        <circle cx="1110" cy="76" r="15"/><path d="M1084 120 Q1110 90 1136 120"/>
+      </g>
+      <g opacity="0.2">
+        <circle cx="1190" cy="30" r="15"/><path d="M1164 74 Q1190 44 1216 74"/>
+        <circle cx="1190" cy="122" r="15"/><path d="M1164 166 Q1190 136 1216 166"/>
+        <circle cx="1270" cy="76" r="15"/><path d="M1244 120 Q1270 90 1296 120"/>
+        <circle cx="1350" cy="30" r="15"/><path d="M1324 74 Q1350 44 1376 74"/>
+        <circle cx="1350" cy="122" r="15"/><path d="M1324 166 Q1350 136 1376 166"/>
+      </g>
+    </g>
+  </svg>
+  <p class="isi" style="margin-top:24px">Ada, namanya broadcast channel (saluran siaran), buat kirim pesan ke banyak pengikut sekaligus. Pas diumumkan <span class="nw">Februari 2023,</span> pengikut yang gabung bisa kasih reaksi, tapi gak bisa kirim pesan.</p>
+  <div class="spasi" style="min-height:28px"></div>
+  <p class="tutup">Kamu pernah gabung saluran kayak gini?</p>
+  <p class="src" data-sumber data-kecil>Sumber: Meta Newsroom, 16 Feb 2023</p>
+</section>
+
+<!-- ============ GAMBAR 2: PERTANYAAN (judul atas, kalimat pilihan utuh, deret tiga ikon, penutup berbilah) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas">Apa yang bikin<br>kamu <b>mau beli</b><br>lewat sosmed?</h1>
+  <div class="garis"></div>
+  <p class="pilih">Karena penjualnya ramah waktu ditanya, atau karena barangnya gak ada di toko dekat rumah?</p>
+  <div class="spasi" style="min-height:40px"></div>
+  <svg width="936" height="200" viewBox="0 0 936 200" aria-hidden="true" style="flex:none">
+    <!-- 1: penjual di balik meja (kepala, bahu terpotong garis meja ~185 px, kaki meja) -->
+    <circle class="w" cx="98" cy="46" r="30" stroke-width="6"/>
+    <path class="w" d="M44 124 Q44 90 98 90 Q152 90 152 124" stroke-width="6"/>
+    <path class="w" d="M6 126 H191" stroke-width="6"/>
+    <path class="w" d="M24 126 V190 M173 126 V190 M24 160 H173" stroke-width="6"/>
+    <!-- 2: rumah, jalan jauh, penanda lokasi -->
+    <path class="w" d="M300 112 L350 66 L400 112 V176 H300 Z" stroke-width="9"/>
+    <path class="w" d="M336 176 V140 H364 V176" stroke-width="7"/>
+    <path class="w" d="M410 170 C470 170 470 120 530 120 C580 120 580 150 610 150" stroke-width="7"/>
+    <path d="M640 150 C612 118 600 98 600 76 A40 40 0 0 1 680 76 C680 98 668 118 640 150 Z" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round"/>
+    <circle cx="640" cy="76" r="14" fill="#FFFFFF"/>
+    <!-- 3: alasan lain = slot kosong (persegi membulat 175x175 r24, garis emas 6 px, tanpa simbol) -->
+    <rect x="752" y="12" width="175" height="175" rx="24" fill="none" stroke="#E8A33D" stroke-width="6"/>
+  </svg>
+  <div class="spasi" style="min-height:40px"></div>
+  <p class="tutup bilah">Atau ada alasan lain yang bikin kamu yakin transfer?</p>
+</section>
+
+<!-- ============ GAMBAR 3: TIPS (nota putih besar sebagai kanvas judul+isi, tulisan tangan emas + pulpen, penutup polos di bawah) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <div class="nota">
+    <h1>Pembeli buka paket,<br>yang ketemu<br><b>cuma nota</b>?</h1>
+    <p class="isi">Coba tulis ucapan terima kasih dengan tangan di balik nota atau di bungkusannya. Cukup satu kalimat yang nyebut barang pesanannya, biar kelihatan ditulis buat dia.</p>
+    <!-- tulisan tangan sambung (bentuk, bukan teks) + pulpen -->
+    <svg width="832" height="120" viewBox="0 0 832 120" aria-hidden="true" style="margin-top:20px">
+      <path class="e" stroke-width="6" d="M6 80 C30 76 40 30 54 30 C66 30 60 80 50 78 C40 76 58 58 76 60 C92 62 86 80 102 78 C116 76 118 60 130 60 C142 60 136 80 150 78 C166 76 176 24 190 26 C202 28 194 80 184 78 C174 76 192 56 210 58 C226 60 222 80 238 78 C252 76 258 62 270 62 C282 62 278 80 292 78 C306 76 312 66 326 64"/>
+      <path class="e" stroke-width="6" d="M372 78 C386 76 394 60 406 60 C418 60 414 80 428 78 C444 76 452 22 466 24 C478 26 470 80 460 78 C450 76 468 56 486 58 C502 60 498 80 514 78 C528 76 536 60 548 62"/>      <!-- pulpen -->
+      <g transform="rotate(-24 720 60)">
+        <rect x="610" y="44" width="200" height="30" rx="15" fill="#14155E"/>
+        <rect x="770" y="40" width="14" height="38" rx="4" fill="#2B2C8C"/>
+        <path d="M612 46 L576 59 L612 72 Z" fill="#E8A33D" stroke="#14155E" stroke-width="4" stroke-linejoin="round"/>
+      </g>
+    </svg>
+  </div>
+  <svg class="gigi" width="1016" height="22" viewBox="0 0 1016 22" aria-hidden="true" style="margin:0 -40px">
+    <defs><pattern id="gigi" width="25.4" height="22" patternUnits="userSpaceOnUse"><path d="M0 0 L12.7 22 L25.4 0 Z" fill="#FFFFFF"/></pattern></defs>
+    <rect x="0" y="0" width="1016" height="22" fill="url(#gigi)"/>
+  </svg>
+  <div class="spasi" style="min-height:24px"></div>
+  <p class="tutup">Pembeli mana yang paling pengin kamu tulisin duluan?</p>
+</section>
+
+<!-- ============ GAMBAR 4: MITOS (judul atas, isi, bidang emas bawah berisi sempoa + penutup) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas">Yakin pembelimu<br>gak ada yang<br><b>baca caption</b>?</h1>
+  <div class="garis"></div>
+  <p class="isi">Coba tulis satu info yang cuma ada di caption, misalnya sandal ukuran 42 udah ada lagi. Lalu catat berapa pembeli yang nyebut info itu waktu chat.</p>
+  <div class="spasi" style="min-height:40px"></div>
+  <!-- bidang emas bawah (tembus tepi kiri, kanan, bawah): sempoa + penutup -->
+  <div class="ladang">
+  <!-- sempoa: manik terisi = pembeli yang sudah nyebut, manik kosong = belum ketahuan -->
+  <svg width="936" height="200" viewBox="0 0 936 200" aria-hidden="true" style="flex:none">
+    <!-- tiang ujung (berkaki) + palang atas/bawah -->
+    <g fill="#14155E">
+      <rect x="0" y="0" width="40" height="200" rx="12"/>
+      <rect x="896" y="0" width="40" height="200" rx="12"/>
+      <rect x="20" y="14" width="896" height="12"/>
+      <rect x="20" y="174" width="896" height="12"/>
+    </g>
+    <!-- dua jeruji -->
+    <path d="M40 66 H896 M40 134 H896" stroke="#14155E" stroke-width="6"/>
+    <!-- satu manik terisi (sudah ada yang nyebut) -->
+    <rect x="52" y="40" width="64" height="52" rx="24" fill="#14155E"/>
+    <!-- manik kosong (belum ketahuan) -->
+    <g fill="#E8A33D" stroke="#14155E" stroke-width="6">
+      <rect x="406" y="40" width="64" height="52" rx="24"/>
+      <rect x="476" y="40" width="64" height="52" rx="24"/>
+      <rect x="546" y="40" width="64" height="52" rx="24"/>
+      <rect x="616" y="40" width="64" height="52" rx="24"/>
+      <rect x="686" y="40" width="64" height="52" rx="24"/>
+      <rect x="756" y="40" width="64" height="52" rx="24"/>
+      <rect x="826" y="40" width="64" height="52" rx="24"/>
+      <rect x="266" y="108" width="64" height="52" rx="24"/>
+      <rect x="336" y="108" width="64" height="52" rx="24"/>
+      <rect x="406" y="108" width="64" height="52" rx="24"/>
+      <rect x="476" y="108" width="64" height="52" rx="24"/>
+      <rect x="546" y="108" width="64" height="52" rx="24"/>
+      <rect x="616" y="108" width="64" height="52" rx="24"/>
+      <rect x="686" y="108" width="64" height="52" rx="24"/>
+      <rect x="756" y="108" width="64" height="52" rx="24"/>
+      <rect x="826" y="108" width="64" height="52" rx="24"/>
+    </g>
+  </svg>
+  <p class="tutup gelap" style="margin-top:44px">Kira-kira, berapa yang bakal nyebut?</p>
+  </div>
+</section>
+
+</body>
+</html>

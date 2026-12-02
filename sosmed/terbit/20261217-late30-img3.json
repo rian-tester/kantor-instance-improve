@@ -1,0 +1,10 @@
+{
+  "judul": "Belum nyentuh, kok karakternya udah kena? (gambar 3, late30 sore)",
+  "caption": "Di banyak game, hitbox cuma kotak gak kelihatan yang nempel di karakter, bukan bentuk badannya. Kalau kotaknya kegedean, pemain bisa kena padahal di layar kelihatannya belum nyentuh. Kamu pernah kesel kena serangan yang kelihatannya meleset? #GameDev #GameDesign #TipsGameDev #PemulaGameDev #late30studio",
+  "media": ["hasil/carousel-T-55-20261217-late30-v2/slide-03.png"],
+  "akun": ["instagram:@late30_studio"],
+  "waktu": "2026-12-17 15:41",
+  "task": "T-55",
+  "labelAI": false,
+  "catatan": "Eksperimen jam posting T-52, hari 16, slot sore. Jam diacak dari jendela 15.30-17.59 (jadwal di hasil/eksperimen-jam-posting-batch3-20261201.md). Jangan ubah jamnya, itu variabel eksperimen. Gambar desain HTML brand (bukan fal). Naskah lolos Satpam putaran 2 (hasil/satpam-T-55-20261217-late30-putaran2.md, LOLOS DENGAN CATATAN). Kritikus putaran 2 (render v2) LOLOS CAKUPAN DIAM, bukan setara standar Ale penuh (hasil/kritik-T-55-20261217-late30-putaran-2.md). Sumber: Wikipedia, Collision detection."
+}

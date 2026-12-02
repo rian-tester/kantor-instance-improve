@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><title>late30_studio T-55 20/12/2026: 4 gambar mandiri</title>
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL (sistem: brand/sistem-desain-late30.md, "Graph"; kerangka CSS/token/lockup dari seri T-52 v2 dan T-54).
+BUKAN carousel: tiap section.slide = satu postingan mandiri di jam berbeda (hari 20 eksperimen, Minggu). Tanpa nomor
+slide, tanpa ajakan geser. Pemersatu hari ini: "mulai dari yang bisa kamu pegang hari ini". Satu ruangan utuh yang bisa
+dimainkan, satu sprite yang sama dilihat dua cara, satu jendela browser tempat latihan coding, dan satu pohon folder
+proyek yang dirapikan akhir pekan. Semua ilustrasi digambar sendiri (SVG), tanpa teks di dalam ilustrasi, tanpa logo
+pihak lain (Unity, Godot cukup kata). Tiap gambar membawa wordmark tertulis (teks[0]) DAN lockup asli
+(hasil/logo-late30-svg-v4 sebagai <img>, maks 560 px), dengan empat posisi lockup berbeda.
+
+Skala huruf: 96 (judul) / 40 (sub: penutup) / 32 (isi, butir) / 28 (label mono: wordmark, sumber).
+Font: Liberation Sans + DejaVu Sans Mono lokal (local()), tanpa URL luar. Nama objek/kode (Filter Mode, Point, GDScript) mono.
+Kuning: satu penekanan per gambar (G1 pintu keluar + garis pandang; G2 alas bidang kuning saja; G3 bantahan
+"Engine gak nanya ijazah."; G4 hanya kotak wordmark berkontur).
+
+Peran per gambar (tipe | jangkar | motif | alas | kaki/lockup):
+1 tips      | "Pengin bikin / dunia luas, tapi / baru mulai?" ("baru mulai?" pink) | SATU ruangan utuh isometrik terbuka
+              (diorama, dua dinding belakang): pintu masuk berbingkai pink + kapsul pemain, satu rintangan = parit di
+              tengah lantai, pintu keluar kuning menyala di dinding kanan; garis pandang kuning putus-putus dari pemain ke
+              pintu keluar (kelihatan dari awal) dan jalur lompat krem di atas parit | gelap + titik, judul atas, ruangan
+              lebar di tengah | penutup kiri bawah, lockup gelap 280 kanan bawah
+2 fakta/banding | "Pixel art / kamu buram / pas diperbesar?" | banding kiri-kanan: sprite hati piksel yang sama
+              diperbesar di dua panel gelap sama ukuran; kiri buram (bilinear), kanan kotak tegas berkisi (nearest
+              neighbor). Label sisi = awal kalimat isi yang ditebalkan tepat di bawah panelnya ("Cara bilinear" kiri,
+              "Nearest neighbor" kanan); isi naskah satu elemen dipecah jadi dua paragraf tanpa mengubah kata | bidang
+              kuning penuh | lockup gelap 240 di pelat gelap kanan ATAS, sumber kiri bawah
+3 mitos     | "“Harus lulusan IT / buat bikin game”" (kutipan utuh, tanpa coret) + bantahan tebal kuning di awal isi |
+              komposisi terbelah: bidang pink penuh lebar di setengah atas (bidang ilustrasi) berisi jendela browser
+              gelap: panel kode (batang kode berindentasi, tanpa huruf) + tombol jalankan berkontur krem (bukan blok
+              pink, supaya gak terbaca tombol pemutar video) + pratinjau robot kecil yang
+              jalan ke titik tujuan; kutipan di BAWAH ilustrasi. Beda dari mitos 2/12 (node+kabel, coret), 10/12
+              (laptop, coret), 12/12 (dunia kubus, krem), 15/12 (pohon low poly, kuning) | pink atas + gelap titik bawah |
+              lockup gelap 280 kiri bawah, sumber rata kanan bawah
+4 checklist | "Aset game / masih nyebar di / folder Downloads?" ("folder Downloads?" merah tua #C41835) | pohon folder
+              proyek: ikon folder akar di samping pengantar, cabang ke TIGA butir (folder + panah unduh; folder berkunci;
+              folder putus-putus di luar tumpukan riwayat), tiap butir kotak cek kosong di kanan; tepat tiga baris, tanpa
+              kotak keempat | bidang krem penuh | penutup kiri + lockup terang 320 kanan sejajar, sumber kiri bawah
+
+Motif: ruangan isometrik + parit 1; piksel (sprite berkisi) 1; jendela/layar browser 1; pohon folder 1; bidang kuning 1;
+bidang pink 1; bidang krem 1; gelap+titik 2; lockup 4 (wajib, mandiri). Node+kabel tidak dipakai hari ini.
+Gerak: tidak ada (statis). Teks persis hasil/naskah-T-55-20261220-late30-final.json
+(sha256 7d524b13b322086ac5b476d0ef49bdc663b5163121b7ce7487c1638b5cb30df5).
+-->
+<style>
+@font-face{font-family:'Liberation Sans';font-weight:400;src:local('Liberation Sans'),local('LiberationSans')}
+@font-face{font-family:'Liberation Sans';font-weight:700;src:local('Liberation Sans Bold'),local('LiberationSans-Bold')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:400;src:local('DejaVu Sans Mono'),local('DejaVuSansMono')}
+@font-face{font-family:'DejaVu Sans Mono';font-weight:700;src:local('DejaVu Sans Mono Bold'),local('DejaVuSansMono-Bold')}
+:root{--g:#11131A;--k:#F5F2EA;--p:#FF3B5C;--y:#FFC93C;--n:#1A1D27;--l:#3A4054;--t:#B9B6AD;--m:#C41835}
+.slide{background-color:var(--g);color:var(--k);font-family:'Liberation Sans',sans-serif}
+.dots{position:absolute;left:0;top:0;width:1080px;height:1350px;background-image:radial-gradient(circle,#2B2F3D 2.5px,transparent 3px);background-size:54px 54px;background-position:27px 27px}
+.abs{position:absolute}
+.wm{position:absolute;left:72px;top:68px;margin:0;font:700 28px/36px 'DejaVu Sans Mono',monospace;display:flex;align-items:center;gap:14px}
+.wm i{width:18px;height:18px;background:var(--y);display:block}
+.src{position:absolute;bottom:72px;margin:0;font:400 28px/36px 'DejaVu Sans Mono',monospace;white-space:nowrap}
+h1{margin:0;font-weight:700;letter-spacing:-.5px}
+.j{font-size:96px;line-height:104px;white-space:nowrap}
+.isi{margin:0;font:400 32px/46px 'Liberation Sans',sans-serif;text-wrap:pretty}
+.tutup{margin:0;font:700 40px/52px 'Liberation Sans',sans-serif;text-wrap:balance}
+.lock{position:absolute;display:block}
+.nw{white-space:nowrap}
+.mono{font-family:'DejaVu Sans Mono',monospace;letter-spacing:-1px;word-spacing:-8px}
+/* gambar 2: panel banding */
+.panel{position:absolute;top:494px;width:440px;height:340px;background:#11131A;border-radius:20px}
+.panel svg{position:absolute;left:0;top:0}
+/* gambar 4: pohon folder */
+.pohon{position:absolute;left:106px;top:600px;width:902px;margin:0;padding:0;list-style:none}
+.pohon li{position:relative;display:grid;grid-template-columns:72px 1fr 56px;column-gap:20px;align-items:start;padding:0 0 46px 44px}
+.pohon li::before{content:"";position:absolute;left:0;top:-46px;bottom:0;border-left:4px solid #11131A}
+.pohon li:first-child::before{top:-38px}
+.pohon li:last-child::before{bottom:auto;height:76px}
+.pohon li::after{content:"";position:absolute;left:0;top:26px;width:36px;border-top:4px solid #11131A}
+.pohon li:last-child{padding-bottom:0}
+.pohon p{margin:0;font:400 32px/46px 'Liberation Sans',sans-serif;text-wrap:pretty;color:#11131A}
+.pohon svg{display:block}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <marker id="ujungK" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#F5F2EA"/></marker>
+ <marker id="ujungG" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#11131A"/></marker>
+ <filter id="bilinear" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="11"/></filter>
+ <clipPath id="parit"><path d="M580 240L660 280L420 400L340 360Z"/></clipPath>
+</defs></svg>
+
+<!-- ============ GAMBAR 1: TIPS (satu ruangan utuh: masuk, rintangan, keluar) ============ -->
+<section class="slide" id="s1">
+ <div class="dots"></div>
+ <p class="wm"><i></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Pengin bikin<br>dunia luas, tapi<br><span style="color:#FF3B5C">baru mulai?</span></h1>
+ <!-- Ilustrasi: satu ruangan isometrik terbuka (dua dinding belakang). Pintu masuk berbingkai pink di dinding kiri,
+      kapsul pemain di depannya. Parit di tengah lantai = satu rintangan. Pintu keluar kuning menyala di dinding kanan,
+      cahayanya jatuh ke lantai. Garis pandang kuning putus-putus pemain -> pintu keluar; jalur lompat krem. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:474px" width="936" height="500" viewBox="32 30 936 500" aria-hidden="true">
+  <ellipse cx="500" cy="520" rx="330" ry="14" fill="#000" opacity=".35"/>
+  <!-- tebal lantai (muka depan); parit memotong muka depan kiri -->
+  <path d="M200 290L340 360L340 404L200 334Z" fill="#2B2F3D"/>
+  <path d="M420 400L560 470L560 514L420 444Z" fill="#2B2F3D"/>
+  <path d="M560 470L800 350L800 394L560 514Z" fill="#1F2230"/>
+  <path d="M200 334L340 404M420 444L560 514L800 394" fill="none" stroke="#3A4054" stroke-width="3"/>
+  <!-- dinding belakang -->
+  <path d="M200 290L440 170L440 40L200 160Z" fill="#4A5168"/>
+  <path d="M440 170L800 350L800 220L440 40Z" fill="#3A4054"/>
+  <path d="M200 160L440 40L800 220" fill="none" stroke="#F5F2EA" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M440 40V170" stroke="#2B2F3D" stroke-width="3"/>
+  <!-- lantai -->
+  <path d="M440 170L800 350L560 470L200 290Z" fill="#232733"/>
+  <g stroke="#3A4054" stroke-width="2.5">
+   <path d="M480 190L240 310M520 210L280 330M560 230L320 350M600 250L360 370M640 270L400 390M680 290L440 410M720 310L480 430M760 330L520 450"/>
+   <path d="M400 190L760 370M360 210L720 390M320 230L680 410M280 250L640 430M240 270L600 450"/>
+  </g>
+  <!-- parit (satu rintangan) -->
+  <path d="M580 240L660 280L420 400L340 360Z" fill="#07080C"/>
+  <g clip-path="url(#parit)">
+   <path d="M580 240L340 360L340 404L580 284Z" fill="#1A1D27"/>
+   <path d="M580 240L660 280L660 324L580 284Z" fill="#14161E"/>
+  </g>
+  <path d="M340 360L420 400L420 444L340 404Z" fill="#07080C"/>
+  <path d="M340 360V404M420 400V444" stroke="#6B7186" stroke-width="3"/>
+  <path d="M580 240L340 360M660 280L420 400" stroke="#6B7186" stroke-width="3"/>
+  <!-- pintu masuk (pink) -->
+  <path d="M300 240L240 270L240 174L300 144Z" fill="#11131A" stroke="#FF3B5C" stroke-width="8" stroke-linejoin="round"/>
+  <!-- pintu keluar (kuning, menyala) -->
+  <path d="M700 300L760 330L700 360L640 330Z" fill="#FFC93C" opacity=".28"/>
+  <path d="M700 300L760 330L760 234L700 204Z" fill="#FFC93C" stroke="#11131A" stroke-width="4" stroke-linejoin="round"/>
+  <!-- garis pandang dari awal: pemain -> pintu keluar -->
+  <path d="M318 222L694 262" stroke="#FFC93C" stroke-width="4" stroke-dasharray="4 12" stroke-linecap="round"/>
+  <!-- jalur lompat di atas parit -->
+  <path d="M337 280L454 297Q528 190 602 319L664 328" fill="none" stroke="#F5F2EA" stroke-width="5" stroke-dasharray="14 10" marker-end="url(#ujungK)"/>
+  <!-- kapsul pemain -->
+  <g transform="translate(300 276)">
+   <ellipse cx="0" cy="2" rx="22" ry="10" fill="#07080C" opacity=".7"/>
+   <rect x="-17" y="-64" width="34" height="66" rx="17" fill="#F5F2EA" stroke="#11131A" stroke-width="3"/>
+   <rect x="-4" y="-52" width="20" height="8" rx="4" fill="#11131A"/>
+  </g>
+ </svg>
+ <p class="isi abs" style="left:72px;top:996px;width:936px">Satu ruangan udah bisa jadi latihan nyusun level yang utuh. Isinya pintu masuk, satu rintangan, dan jalan keluar yang kelihatan dari awal.</p>
+ <p class="tutup abs" style="left:72px;top:1158px;width:600px">Ruangan pertama di game kamu bakal kayak apa?</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="right:66px;bottom:72px;width:280px;height:75px">
+</section>
+
+<!-- ============ GAMBAR 2: FAKTA / BANDING (bilinear vs nearest neighbor, bidang kuning) ============ -->
+<section class="slide" id="s2" style="background-color:#FFC93C;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="background:#11131A"></i>late30_studio</p>
+ <div class="abs" style="right:72px;top:46px;width:276px;height:88px;background:#11131A;border-radius:16px">
+  <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="left:18px;top:12px;width:240px;height:64px">
+ </div>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Pixel art<br>kamu buram<br>pas diperbesar?</h1>
+ <!-- Panel kiri: sprite hati piksel yang sama, diperbesar lalu dirata-rata (buram). Tanpa teks. -->
+ <div class="panel" style="left:72px">
+  <svg width="440" height="340" viewBox="0 0 440 340" aria-hidden="true">
+   <g filter="url(#bilinear)" transform="translate(101 68)">
+    <g fill="#FF3B5C">
+     <rect x="34" y="0" width="68" height="34"/><rect x="136" y="0" width="68" height="34"/>
+     <rect x="0" y="34" width="238" height="68"/><rect x="34" y="102" width="170" height="34"/>
+     <rect x="68" y="136" width="102" height="34"/><rect x="102" y="170" width="34" height="34"/>
+    </g>
+    <rect x="34" y="34" width="34" height="34" fill="#F5F2EA"/>
+    <g fill="#C41835"><rect x="204" y="68" width="34" height="34"/><rect x="170" y="102" width="34" height="34"/><rect x="136" y="136" width="34" height="34"/></g>
+   </g>
+  </svg>
+ </div>
+ <!-- Panel kanan: sprite yang sama, tiap piksel tetap kotak tegas, kisi piksel kelihatan. Tanpa teks. -->
+ <div class="panel" style="left:568px">
+  <svg width="440" height="340" viewBox="0 0 440 340" aria-hidden="true">
+   <g transform="translate(101 68)">
+    <g fill="#FF3B5C">
+     <rect x="34" y="0" width="68" height="34"/><rect x="136" y="0" width="68" height="34"/>
+     <rect x="0" y="34" width="238" height="68"/><rect x="34" y="102" width="170" height="34"/>
+     <rect x="68" y="136" width="102" height="34"/><rect x="102" y="170" width="34" height="34"/>
+    </g>
+    <rect x="34" y="34" width="34" height="34" fill="#F5F2EA"/>
+    <g fill="#C41835"><rect x="204" y="68" width="34" height="34"/><rect x="170" y="102" width="34" height="34"/><rect x="136" y="136" width="34" height="34"/></g>
+    <g stroke="#11131A" stroke-width="3">
+     <path d="M34 0V204M68 0V204M102 0V204M136 0V204M170 0V204M204 0V204"/>
+     <path d="M0 34H238M0 68H238M0 102H238M0 136H238M0 170H238"/>
+    </g>
+   </g>
+  </svg>
+ </div>
+ <p class="isi abs" style="left:72px;top:862px;width:440px"><b>Cara bilinear</b> ngerata-ratain warna piksel tetangga, jadi tepinya kurang tegas.</p>
+ <p class="isi abs" style="left:568px;top:862px;width:440px"><b>Nearest neighbor</b> cuma ambil warna piksel terdekat, jadi kotaknya tetap tajam.</p>
+ <p class="tutup abs" style="left:72px;top:1064px;width:936px">Di Unity, coba set <span class="mono nw">Filter Mode</span> sprite (gambar 2D) kamu ke <span class="mono">Point</span>.</p>
+ <p class="src" style="left:72px;color:#11131A" data-sumber data-kecil>Sumber: Wikipedia Image scaling, Unity Docs</p>
+</section>
+
+<!-- ============ GAMBAR 3: MITOS (bidang pink atas + jendela browser, kutipan di bawah) ============ -->
+<section class="slide" id="s3">
+ <div class="dots"></div>
+ <div class="abs" style="left:0;top:0;width:1080px;height:600px;background:#FF3B5C">
+  <p class="wm" style="color:#11131A"><i style="outline:3px solid #11131A"></i>late30_studio</p>
+ </div>
+ <!-- Ilustrasi: jendela browser gelap. Kiri: panel kode (batang berindentasi, tanpa huruf) + tombol jalankan.
+      Kanan: pratinjau latihan, robot kecil sudah jalan dari posisi awal (putus-putus) ke titik tujuan. Tanpa teks. -->
+ <svg class="abs" style="left:72px;top:140px" width="936" height="420" viewBox="0 0 936 420" aria-hidden="true">
+  <rect x="70" y="28" width="816" height="384" rx="22" fill="#000" opacity=".22"/>
+  <rect x="60" y="16" width="816" height="384" rx="22" fill="#11131A"/>
+  <path d="M60 38A22 22 0 0 1 82 16H854A22 22 0 0 1 876 38V76H60Z" fill="#1A1D27"/>
+  <!-- navigasi browser: mundur, maju, muat ulang, kolom alamat kosong -->
+  <g stroke="#B9B6AD" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M108 46H90M98 37L89 46L98 55"/><path d="M128 46H146M138 37L147 46L138 55"/>
+   <path d="M182 40A10 10 0 1 0 186 50"/><path d="M183 33V41H175"/>
+  </g>
+  <rect x="216" y="30" width="560" height="32" rx="16" fill="#2B2F3D"/>
+  <!-- panel kode -->
+  <path d="M520 76V400" stroke="#2B2F3D" stroke-width="4"/>
+  <g fill="#3A4054"><rect x="84" y="104" width="14" height="14" rx="3"/><rect x="84" y="140" width="14" height="14" rx="3"/><rect x="84" y="176" width="14" height="14" rx="3"/><rect x="84" y="212" width="14" height="14" rx="3"/><rect x="84" y="248" width="14" height="14" rx="3"/><rect x="84" y="284" width="14" height="14" rx="3"/></g>
+  <g>
+   <rect x="122" y="102" width="76" height="18" rx="9" fill="#FF3B5C"/><rect x="210" y="102" width="150" height="18" rx="9" fill="#F5F2EA"/>
+   <rect x="162" y="138" width="118" height="18" rx="9" fill="#F5F2EA"/><rect x="292" y="138" width="92" height="18" rx="9" fill="#6B7186"/>
+   <rect x="162" y="174" width="196" height="18" rx="9" fill="#F5F2EA"/>
+   <rect x="202" y="210" width="66" height="18" rx="9" fill="#FF3B5C"/><rect x="280" y="210" width="112" height="18" rx="9" fill="#F5F2EA"/>
+   <rect x="162" y="246" width="150" height="18" rx="9" fill="#6B7186"/>
+   <rect x="162" y="282" width="134" height="18" rx="9" fill="#F5F2EA"/><rect x="306" y="278" width="5" height="26" fill="#F5F2EA"/>
+  </g>
+  <!-- tombol jalankan -->
+  <rect x="410" y="334" width="84" height="44" rx="10" fill="none" stroke="#F5F2EA" stroke-width="4"/>
+  <path d="M442 344L466 356L442 368Z" fill="#FF3B5C"/>
+  <!-- pratinjau latihan -->
+  <rect x="544" y="100" width="308" height="276" rx="12" fill="#1A1D27"/>
+  <g stroke="#2B2F3D" stroke-width="3"><path d="M621 100V376M698 100V376M775 100V376M544 169H852M544 238H852M544 307H852"/></g>
+  <!-- titik tujuan -->
+  <circle cx="813" cy="134" r="22" fill="none" stroke="#F5F2EA" stroke-width="6"/><circle cx="813" cy="134" r="8" fill="#F5F2EA"/>
+  <!-- posisi awal robot (putus-putus) dan jalur -->
+  <rect x="560" y="320" width="44" height="44" rx="10" fill="none" stroke="#6B7186" stroke-width="4" stroke-dasharray="8 7"/>
+  <path d="M582 312V214H738" fill="none" stroke="#F5F2EA" stroke-width="5" stroke-dasharray="12 9" marker-end="url(#ujungK)"/>
+  <!-- robot -->
+  <g transform="translate(791 182)">
+   <rect x="0" y="12" width="44" height="40" rx="10" fill="#F5F2EA"/>
+   <rect x="8" y="22" width="28" height="12" rx="6" fill="#FF3B5C"/>
+   <path d="M22 12V2" stroke="#F5F2EA" stroke-width="4"/><circle cx="22" cy="2" r="5" fill="#F5F2EA"/>
+  </g>
+ </svg>
+ <h1 class="j abs" style="left:72px;top:640px;width:936px">“Harus lulusan IT<br>buat bikin game”</h1>
+ <p class="isi abs" style="left:72px;top:880px;width:936px"><b style="color:#FFC93C">Engine gak nanya ijazah.</b> Dokumentasi Godot nyaranin pemula mulai dari <span class="mono">GDScript</span>, bahasa coding buatan Godot.</p>
+ <p class="tutup abs" style="left:72px;top:1040px;width:936px">Coba kursus <span class="nw">“Learn GDScript From Zero”,</span> latihannya langsung di browser.</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-gelap.svg" alt="" style="left:66px;bottom:66px;width:280px;height:75px">
+ <p class="src" style="right:72px;color:#B9B6AD" data-sumber data-kecil>Sumber: Godot Docs, Learn to code</p>
+</section>
+
+<!-- ============ GAMBAR 4: CHECKLIST (pohon folder proyek, bidang krem) ============ -->
+<section class="slide" id="s4" style="background-color:#F5F2EA;color:#11131A">
+ <p class="wm" style="color:#11131A"><i style="outline:3px solid #11131A"></i>late30_studio</p>
+ <h1 class="j abs" style="left:72px;top:150px;width:936px">Aset game<br>masih nyebar di<br><span style="color:#C41835">folder Downloads?</span></h1>
+ <!-- folder akar proyek di samping pengantar -->
+ <svg class="abs" style="left:72px;top:496px" width="76" height="60" viewBox="0 0 76 60" aria-hidden="true">
+  <path d="M4 10A6 6 0 0 1 10 4H28L36 12H66A6 6 0 0 1 72 18V50A6 6 0 0 1 66 56H10A6 6 0 0 1 4 50Z" fill="#11131A"/>
+  <path d="M4 22H72" stroke="#FF3B5C" stroke-width="5"/>
+ </svg>
+ <p class="isi abs" style="left:168px;top:500px;width:840px;color:#11131A">Coba cek folder proyek Unity kamu pakai daftar ini.</p>
+ <ul class="pohon">
+  <li>
+   <svg width="72" height="56" viewBox="0 0 72 56" aria-hidden="true">
+    <path d="M3 9A6 6 0 0 1 9 3H25L33 11H63A6 6 0 0 1 69 17V47A6 6 0 0 1 63 53H9A6 6 0 0 1 3 47Z" fill="none" stroke="#11131A" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M36 20V42M26 33L36 43L46 33" fill="none" stroke="#C41835" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+   </svg>
+   <p>Aset hasil download udah masuk folder Assets?</p>
+   <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><rect x="5" y="5" width="46" height="46" rx="8" fill="#F5F2EA" stroke="#11131A" stroke-width="5"/></svg>
+  </li>
+  <li>
+   <svg width="72" height="56" viewBox="0 0 72 56" aria-hidden="true">
+    <path d="M3 9A6 6 0 0 1 9 3H25L33 11H63A6 6 0 0 1 69 17V47A6 6 0 0 1 63 53H9A6 6 0 0 1 3 47Z" fill="none" stroke="#11131A" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="25" y="28" width="22" height="17" rx="3" fill="#C41835"/>
+    <path d="M29 28V23A7 7 0 0 1 43 23V28" fill="none" stroke="#C41835" stroke-width="4"/>
+   </svg>
+   <p>Isi folder Library (simpanan hasil import) gak kamu edit manual, kan?</p>
+   <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><rect x="5" y="5" width="46" height="46" rx="8" fill="#F5F2EA" stroke="#11131A" stroke-width="5"/></svg>
+  </li>
+  <li>
+   <svg width="72" height="56" viewBox="0 0 72 56" aria-hidden="true">
+    <path d="M3 9A6 6 0 0 1 9 3H25L33 11H63A6 6 0 0 1 69 17V47A6 6 0 0 1 63 53H9A6 6 0 0 1 3 47Z" fill="none" stroke="#11131A" stroke-width="4" stroke-dasharray="7 6" stroke-linejoin="round"/>
+    <path d="M24 35A12 12 0 1 0 28 24M27 17V25H35" fill="none" stroke="#C41835" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+   </svg>
+   <p>Folder Library gak ikut masuk version control (alat penyimpan riwayat file)?</p>
+   <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><rect x="5" y="5" width="46" height="46" rx="8" fill="#F5F2EA" stroke="#11131A" stroke-width="5"/></svg>
+  </li>
+ </ul>
+ <p class="tutup abs" style="left:72px;top:1030px;width:560px;color:#C41835">Folder mana yang paling berantakan minggu ini?</p>
+ <img class="lock" src="../../../hasil/logo-late30-svg-v4/lockup-terang.svg" alt="" style="right:66px;top:1034px;width:320px;height:86px">
+ <p class="src" style="left:72px;color:#3A3D47" data-sumber data-kecil>Sumber: Unity Manual, Project directories</p>
+</section>
+</html>

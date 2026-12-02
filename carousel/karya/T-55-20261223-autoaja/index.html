@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL T-55 23/12 autoaja (4 gambar MANDIRI, bukan carousel): "posisi menentukan apa yang dilihat duluan".
+Keempat gambar bicara soal letak: komentar yang naik ke paling atas (pin), barang yang pindah ke akun yang pas,
+caption yang diukur panjangnya (meteran), adegan yang ditaruh paling depan (bingkai film).
+Seri sama dengan T-52/T-54/T-55: navy, judul putih tebal 96, garis emas 140x8, ikon garis putih, pelat logo asli
+(horizontal-trans-crop-logo.png) 320x96 radius 24 kiri atas + wordmark teks[0] span transparan.
+Pemecah kerangka (2 gambar): G3 rel meteran gulung vertikal di kanan setinggi gambar, semua teks dalam kolom 760 px;
+G4 seluruh gambar jadi seluloid film (rel lubang perforasi di tepi kiri dan kanan, data-bleed dekorasi).
+G1 dan G2 memakai urutan seri (judul atas, garis, isi/ilustrasi, penutup) dengan ilustrasi dan penutup beda.
+Tanpa nomor slide, tanpa "geser", tanpa maskot, tanpa gelembung chat, tanpa mockup layar HP, tanpa logo pihak lain,
+tanpa foto produk, tanpa makanan/kue, tanpa tirai/panggung, tanpa coretan, tanpa busur emas putus-putus, tanpa hati,
+tanpa tanda tanya emas digambar, tanpa garis pengganti teks, tanpa dua kolom benda+isi, tanpa pita navy2 tembus tepi,
+tanpa kancing, tanpa label gantung, tanpa angka tambahan di ilustrasi (2.200 hanya ada di kalimat naskah), tanpa hashtag.
+Teks persis hasil/naskah-T-55-20261223-autoaja-final.json
+(SHA256 a64a1cfa13d8f1c551ea5c72f94d34d53430a21dad27ae76d3bbc6fd5183f945; Satpam putaran 2 BELUM LOLOS, W1 dan W2
+Satpam dipasang persis oleh Sari tanpa putaran 3 Satpam, cek-bahasa []).
+Font Liberation Sans lokal, satu keluarga. Skala 96 (judul) / 48 (isi, penutup) / 36 (wordmark transparan) / 28 (label sumber).
+Peta (tipe | jangkar | motif | susunan):
+1 tips      | "Ada pembeli yang / ngasih tips bagus / di komentar?" 96, emas "tips bagus" | daftar komentar datar tiga baris (avatar + ikon isi, tanpa garis teks), baris teratas bidang navy2 + bohlam + paku pin emas | judul atas, isi, daftar, penutup polos, label sumber
+2 kesalahan | "Akun toko, / tapi isinya / urusan keluarga?" 96, emas "urusan keluarga" | dua lingkaran akun: tas belanja (toko) dan rumah (pribadi); payung pantai emas (foto liburan) keluar dari sisi toko lewat panah putih ke sisi pribadi | judul atas, isi, banding kiri-kanan dengan panah, penutup di bidang navy2
+3 fakta     | "Caption / Instagram bisa / sepanjang apa?" 96, emas "sepanjang apa?" | meteran gulung: rumah meteran kanan atas, pita emas berstrip putih turun setinggi gambar, tanpa angka | kolom teks kiri 760, rel meteran kanan, penutup polos, label sumber
+4 analogi   | "Trailer film pamer / adegan seru, awal / videomu gimana?" 96, emas "adegan seru" | seluloid: rel perforasi tepi kiri-kanan; tiga bingkai adegan berurutan: sepatu bersih berkilau + tombol play (bingkai emas, besar) lalu sikat + busa, lalu tetes air (pudar) | judul atas, deret bingkai, isi, penutup polos
+Motif dalam set (maks 2): bidang navy2 = 1 (baris pin) dan 2 (panel penutup); paku pin = 1; lingkaran akun = 2; meteran = 3; perforasi/bingkai film = 4; kilau bintang empat sudut = 4 saja.
+Garis emas 140x8 = elemen tetap. Gerak: tidak ada; hasil diam, tidak mengaku lolos aspek gerak.
+-->
+<style>
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; position:relative; }
+.pelat { position:absolute; left:72px; top:72px; width:320px; height:96px; border-radius:24px; background:#FFFFFF; display:flex; align-items:center; justify-content:center; overflow:hidden; z-index:2; }
+.pelat img { width:268px; height:auto; display:block; clip-path:inset(0 0 1px 0); }
+.sr { position:absolute; left:96px; top:102px; font-size:36px; line-height:36px; font-weight:700; opacity:0; white-space:nowrap; }
+h1 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; flex:none; text-wrap:balance; }
+h1 b { color:var(--emas); }
+.atas { margin-top:120px; }
+.garis { width:140px; height:8px; background:var(--emas); margin:32px 0; flex:none; }
+.isi { font-size:48px; line-height:1.25; margin:0; color:var(--redup); text-wrap:pretty; flex:none; }
+.isi strong { color:var(--putih); }
+.tutup { font-size:48px; line-height:1.2; margin:0; font-weight:700; text-wrap:balance; flex:none; }
+.spasi { flex:1; }
+.src { font-size:28px; line-height:36px; margin:16px 0 0; padding:0; color:var(--redup); white-space:nowrap; flex:none; }
+svg { display:block; flex:none; }
+
+/* gambar 2: penutup di bidang navy2 */
+.bidang { background:var(--navy2); border-radius:24px; padding:26px 40px; flex:none; }
+
+/* gambar 3: kolom teks kiri + rel meteran kanan */
+.kolom { width:760px; }
+.meteran { position:absolute; right:72px; top:72px; }
+
+/* gambar 4: seluloid, rel perforasi tepi */
+.rel { position:absolute; top:0; width:44px; height:1350px; }
+.rel.kiri { left:0; }
+.rel.kanan { right:0; }
+</style>
+</head>
+<body>
+
+<!-- ============ GAMBAR 1: TIPS (judul atas, isi, daftar komentar datar dengan baris pin, penutup polos, sumber) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas">Ada pembeli yang<br>ngasih <b>tips bagus</b><br>di komentar?</h1>
+  <div class="garis"></div>
+  <p class="isi">Sematkan (pin) komentar itu supaya nempel paling atas di kolom komentar, biar pembeli yang mampir belakangan langsung lihat tipsnya.</p>
+  <div class="spasi" style="min-height:28px"></div>
+  <!-- daftar komentar datar: baris teratas disematkan (bidang navy2, bohlam = tips, paku pin emas); baris lain pudar, tanpa garis teks -->
+  <svg width="936" height="232" viewBox="0 0 936 232" aria-hidden="true">
+    <!-- baris disematkan -->
+    <rect x="0" y="0" width="936" height="80" rx="20" fill="#2B2C8C"/>
+    <circle cx="48" cy="40" r="24" fill="#E8A33D"/>
+    <g fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M118 50 C 104 42, 104 18, 126 16 C 148 18, 148 42, 134 50 Z"/>
+      <path d="M118 58 H134"/>
+      <path d="M120 66 H132"/>
+    </g>
+    <!-- paku pin emas -->
+    <g transform="translate(866 10) rotate(28 20 30)" fill="#E8A33D">
+      <rect x="4" y="0" width="32" height="10" rx="4"/>
+      <path d="M10 10 H30 V30 L38 40 H2 L10 30 Z"/>
+      <rect x="18" y="40" width="4" height="22" rx="2"/>
+    </g>
+    <!-- baris biasa -->
+    <g opacity="0.55">
+      <circle cx="48" cy="124" r="20" fill="#C9CBEF"/>
+      <g fill="none" stroke="#C9CBEF" stroke-width="5" stroke-linecap="round">
+        <circle cx="126" cy="124" r="18"/>
+        <path d="M118 128 Q126 136 134 128"/>
+      </g>
+      <circle cx="120" cy="118" r="2.5" fill="#C9CBEF"/><circle cx="132" cy="118" r="2.5" fill="#C9CBEF"/>
+      <circle cx="48" cy="200" r="20" fill="#C9CBEF"/>
+      <path d="M126 180 L131 194 L146 194 L134 203 L139 218 L126 209 L113 218 L118 203 L106 194 L121 194 Z" fill="none" stroke="#C9CBEF" stroke-width="5" stroke-linejoin="round"/>
+    </g>
+    <path d="M0 162 H936" stroke="#C9CBEF" stroke-width="2" opacity="0.3"/>
+    <path d="M0 231 H936" stroke="#C9CBEF" stroke-width="2" opacity="0.3"/>
+  </svg>
+  <div class="spasi" style="min-height:28px"></div>
+  <p class="tutup">Komentar mana di postinganmu yang pantas nempel paling atas?</p>
+  <p class="src" data-sumber data-kecil>Sumber: The Next Web, 7 Juli 2020</p>
+</section>
+
+<!-- ============ GAMBAR 2: KESALAHAN (judul atas, isi, banding akun toko -> akun pribadi dengan panah, penutup di bidang navy2) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas">Akun toko,<br>tapi isinya<br><b>urusan keluarga</b>?</h1>
+  <div class="garis"></div>
+  <p class="isi">Pembeli yang mampir mau lihat barangmu, malah ketemu foto liburan dan curhatan. Coba pisahkan akun toko dan akun pribadi.</p>
+  <div class="spasi" style="min-height:28px"></div>
+  <!-- kiri: akun toko (tas belanja); kanan: akun pribadi (rumah); payung pantai emas (liburan) dipindah lewat panah -->
+  <svg width="936" height="220" viewBox="0 0 936 220" aria-hidden="true">
+    <!-- akun toko -->
+    <circle cx="110" cy="110" r="100" fill="none" stroke="#FFFFFF" stroke-width="8"/>
+    <g fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M70 92 H150 L144 160 H76 Z"/>
+      <path d="M92 92 V80 Q92 58 110 58 Q128 58 128 80 V92"/>
+    </g>
+    <!-- payung pantai emas (foto liburan) -->
+    <g transform="translate(244 26)">
+      <path d="M0 80 Q 80 -10 160 80 Z" fill="#E8A33D"/>
+      <path d="M80 80 V176" stroke="#E8A33D" stroke-width="9" stroke-linecap="round"/>
+      <path d="M20 176 Q 50 160 80 176 Q 110 192 140 176" fill="none" stroke="#E8A33D" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    <!-- panah lurus ke akun pribadi -->
+    <path d="M452 110 H690" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round"/>
+    <path d="M662 84 L694 110 L662 136" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- akun pribadi -->
+    <circle cx="826" cy="110" r="100" fill="none" stroke="#FFFFFF" stroke-width="8"/>
+    <g fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M776 106 L826 64 L876 106"/>
+      <path d="M788 98 V160 H864 V98"/>
+      <path d="M814 160 V130 H838 V160"/>
+    </g>
+  </svg>
+  <div class="spasi" style="min-height:28px"></div>
+  <div class="bidang"><p class="tutup">Postingan mana di akun tokomu yang lebih cocok ditaruh di akun pribadi?</p></div>
+</section>
+
+<!-- ============ GAMBAR 3: FAKTA (kolom teks kiri 760, rel meteran gulung kanan setinggi gambar, penutup polos, sumber) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas kolom">Caption<br>Instagram bisa<br><b>sepanjang apa?</b></h1>
+  <div class="garis"></div>
+  <p class="isi kolom">Menurut dokumentasi Meta buat aplikasi lain, misalnya alat penjadwal, satu caption maksimal <strong>2.200 karakter</strong>. Kalau posting langsung dari aplikasi Instagram, batasnya bisa beda.</p>
+  <div class="spasi" style="min-height:40px"></div>
+  <p class="tutup kolom">Cerita apa di tokomu yang butuh caption sepanjang itu?</p>
+  <p class="src" data-sumber data-kecil>Sumber: Meta Developers, IG User Media</p>
+  <!-- meteran gulung: rumah meteran kanan atas, pita emas berstrip turun hampir setinggi gambar; tanpa angka -->
+  <svg class="meteran" width="140" height="1160" viewBox="0 0 140 1160" aria-hidden="true">
+    <defs>
+      <pattern id="strip" x="0" y="0" width="72" height="40" patternUnits="userSpaceOnUse">
+        <rect x="0" y="0" width="36" height="5" fill="#14155E"/>
+        <rect x="0" y="20" width="18" height="4" fill="#14155E"/>
+      </pattern>
+    </defs>
+    <!-- pita -->
+    <rect x="44" y="110" width="72" height="1010" fill="#E8A33D"/>
+    <rect x="44" y="110" width="72" height="1010" fill="url(#strip)"/>
+    <!-- kait ujung -->
+    <path d="M36 1120 H124 V1150 H108 V1134 H36 Z" fill="#FFFFFF"/>
+    <!-- rumah meteran -->
+    <rect x="4" y="4" width="132" height="132" rx="30" fill="#14155E" stroke="#FFFFFF" stroke-width="8"/>
+    <circle cx="70" cy="70" r="26" fill="none" stroke="#FFFFFF" stroke-width="8"/>
+    <circle cx="70" cy="70" r="6" fill="#FFFFFF"/>
+  </svg>
+</section>
+
+<!-- ============ GAMBAR 4: ANALOGI (seluloid: rel perforasi tepi, judul atas, deret tiga bingkai adegan, isi, penutup polos) ============ -->
+<section class="slide">
+  <svg class="rel kiri" data-bleed width="44" height="1350" viewBox="0 0 44 1350" aria-hidden="true">
+    <defs>
+      <pattern id="lubang" x="0" y="0" width="44" height="64" patternUnits="userSpaceOnUse">
+        <rect x="10" y="20" width="24" height="32" rx="6" fill="#14155E"/>
+      </pattern>
+    </defs>
+    <rect width="44" height="1350" fill="#0A0B36"/>
+    <rect width="44" height="1350" fill="url(#lubang)"/>
+  </svg>
+  <svg class="rel kanan" data-bleed width="44" height="1350" viewBox="0 0 44 1350" aria-hidden="true">
+    <rect width="44" height="1350" fill="#0A0B36"/>
+    <rect width="44" height="1350" fill="url(#lubang)"/>
+  </svg>
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas">Trailer film pamer<br><b>adegan seru</b>, awal<br>videomu gimana?</h1>
+  <div class="garis"></div>
+  <!-- tiga bingkai adegan: (1) sepatu bersih berkilau + play, bingkai emas besar; (2) sikat + busa; (3) tetes air. 2 dan 3 pudar -->
+  <svg width="936" height="250" viewBox="0 0 936 250" aria-hidden="true">
+    <!-- bingkai 1 -->
+    <rect x="4" y="4" width="452" height="242" rx="24" fill="#2B2C8C" stroke="#E8A33D" stroke-width="8"/>
+    <g transform="translate(70 70)">
+      <path d="M10 104 V44 Q10 30 24 30 H66 Q78 30 86 42 L104 68 Q112 78 132 80 L196 88 Q222 92 222 116 V120 H10 Z" fill="#FFFFFF"/>
+      <rect x="4" y="118" width="224" height="22" rx="11" fill="#FFFFFF"/>
+      <path d="M20 120 H220" stroke="#2B2C8C" stroke-width="5"/>
+      <g stroke="#2B2C8C" stroke-width="6" stroke-linecap="round">
+        <path d="M84 52 L100 44"/><path d="M96 66 L112 58"/><path d="M108 78 L124 70"/>
+      </g>
+    </g>
+    <!-- kilau bintang empat sudut -->
+    <g fill="#E8A33D">
+      <path d="M376 50 Q380 72 398 76 Q380 80 376 102 Q372 80 354 76 Q372 72 376 50 Z"/>
+      <path d="M60 52 Q62 64 72 66 Q62 68 60 80 Q58 68 48 66 Q58 64 60 52 Z"/>
+    </g>
+    <!-- tombol play -->
+    <circle cx="380" cy="186" r="34" fill="#E8A33D"/>
+    <path d="M370 170 L396 186 L370 202 Z" fill="#14155E"/>
+    <!-- bingkai 2: sikat + busa -->
+    <g opacity="0.55">
+      <rect x="496" y="34" width="200" height="182" rx="20" fill="none" stroke="#C9CBEF" stroke-width="6"/>
+      <g transform="rotate(-24 596 120)" fill="none" stroke="#C9CBEF" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+        <rect x="540" y="92" width="104" height="38" rx="10"/>
+        <path d="M554 130 V158 M570 130 V158 M586 130 V158 M602 130 V158 M618 130 V158 M634 130 V158"/>
+        <rect x="644" y="102" width="52" height="18" rx="9"/>
+      </g>
+      <g fill="none" stroke="#C9CBEF" stroke-width="5">
+        <circle cx="540" cy="180" r="12"/><circle cx="566" cy="190" r="8"/><circle cx="650" cy="186" r="10"/>
+      </g>
+    </g>
+    <!-- bingkai 3: tetes air -->
+    <g opacity="0.55">
+      <rect x="732" y="34" width="200" height="182" rx="20" fill="none" stroke="#C9CBEF" stroke-width="6"/>
+      <g fill="none" stroke="#C9CBEF" stroke-width="6" stroke-linejoin="round">
+        <path d="M800 80 Q820 110 820 124 A20 20 0 0 1 780 124 Q780 110 800 80 Z"/>
+        <path d="M862 120 Q878 144 878 154 A16 16 0 0 1 846 154 Q846 144 862 120 Z"/>
+      </g>
+    </g>
+  </svg>
+  <div class="spasi" style="min-height:32px"></div>
+  <p class="isi">Detik pertama video tokomu bisa jadi trailer. Tunjukin momen paling seru dulu, misalnya sepatu pelanggan yang udah bersih, baru cara nyucinya.</p>
+  <div class="spasi" style="min-height:28px"></div>
+  <p class="tutup">Momen apa dari usahamu yang pantas jadi adegan pembuka?</p>
+</section>
+
+</body>
+</html>

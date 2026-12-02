@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL T-55 17/12 autoaja (4 gambar MANDIRI, bukan carousel): "yang kelihatan di toko".
+Tiap gambar menggambar satu hal yang dilihat pembeli dari tokomu: cincin story yang memudar dalam sehari di samping
+kisi profil yang tetap, kalender minggu dengan dua hari bertema, label harga yang kosong, dan etalase toko di hari ramai.
+Emas cuma menandai inti: yang sementara (story), hari bertema, harga yang gak ditulis, dan pintu tokomu.
+Seri sama dengan T-52/T-54/T-55: navy, judul putih tebal, garis emas 140x8, ikon garis putih, pelat logo asli
+(horizontal-trans-crop-logo.png) 320x96 radius 24 kiri atas + wordmark teks[0] span transparan.
+Tanpa nomor slide, tanpa "geser", tanpa maskot, tanpa gelembung chat, tanpa kolom komentar tiruan, tanpa ikon pesan,
+tanpa angka harga, tanpa foto produk, tanpa logo Instagram (cukup kata), tanpa coretan, tanpa foto/fal/jaringan.
+Ilustrasi tanpa teks (huruf hari, angka, tanda tanya digambar sebagai garis, bukan teks).
+Teks persis hasil/naskah-T-55-20261217-autoaja-final.json
+(v2: SHA256 627489237b34e4877cb7f5a4d3b10b27c426d28eb4198c47b5abd00ba2c9c28c, penutup G4 baru dari Sari, cek-bahasa [] oleh Sari;
+v1 memakai f5f9be99...2b71).
+REVISI v2 (Kritikus putaran 1): G1 bulatan nyasar di kisi dihapus + panah redup antar cincin; G2 ikon produk baru jadi kardus
+terbuka (tutup miring keluar, kilau emas) + garis emas 4 px di bawah kolom 6-7 (akhir pekan); G4 kerangka baru: judul atas,
+dua kolom fasad toko tegak KIRI | isi kanan, panel emas di bawah (bukan pita adegan di atas + judul + isi + panel).
+Font Liberation Sans lokal, satu keluarga. Skala 112 (judul gambar 2) / 96 (judul 1, 3, 4) / 48 (isi, penutup) / 36 (wordmark transparan);
+label sumber gambar 1 = data-kecil 28.
+Peta (tipe | jangkar | motif | susunan):
+1 definisi  | "Story kemarin / hilang, kok / postingan feed / masih ada?" 96, emas "hilang" | pita banding: tiga cincin story berurutan dengan panah redup (emas penuh -> emas separuh + redup putus-putus -> putus-putus pudar) | garis pemisah | kisi profil 3x3 utuh | judul atas, pita lebar, isi, penutup polos tebal, label sumber di kaki
+2 tips      | "Hari posting / tokomu udah / ada temanya?" 112, emas "temanya" | kalender minggu tanpa huruf: tujuh kolom, kolom ke-2 dan ke-6 terisi (kardus terbuka berkilau, sosok pemilik bercelemek) dengan bilah emas, garis emas tipis di bawah kolom 6-7 | judul besar atas, isi, kalender lebar, penutup di kotak navy2
+3 kesalahan | "Ditanya “harga?”, / kamu cuma balas / “DM aja”?" 96, emas "“DM aja”" | label harga gantung tanpa angka, tanda tanya emas besar digambar | judul atas, dua kolom: isi kiri | label harga kanan, penutup berbilah
+4 pertanyaan| "Hari paling ramai / di tokomu, siapa / yang belanja?" 96, emas "siapa yang belanja?" | adegan etalase toko berkanopi, pintu terbuka bercahaya emas, tas kerja dan ransel sekolah di trotoar depan toko (benda, bukan tombol) | judul atas, dua kolom: fasad toko tegak kiri | isi kanan, panel emas bawah
+Motif (maks 2 gambar): emas penuh pada benda = 1 (cincin), 2 (bilah hari), 3 (tanda tanya), 4 (pintu) masing-masing benda beda;
+bidang navy2 = 2 (kotak penutup); panel emas = 4; bilah = 3; sosok = 2 saja; tas = 4 saja; dua kolom = 3 (isi kiri | label kanan) dan 4 (toko kiri | isi kanan, dicerminkan); kisi/kalender = bentuk beda (1 kisi profil, 2 kolom minggu).
+Garis emas 140x8 = elemen tetap. Gerak: tidak ada; hasil diam, tidak mengaku lolos aspek gerak.
+-->
+<style>
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; }
+.pelat { position:absolute; left:72px; top:72px; width:320px; height:96px; border-radius:24px; background:#FFFFFF; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.pelat img { width:268px; height:auto; display:block; clip-path:inset(0 0 1px 0); }
+.sr { position:absolute; left:96px; top:102px; font-size:36px; line-height:36px; font-weight:700; opacity:0; white-space:nowrap; }
+h1 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; text-wrap:wrap; flex:none; }
+h1.besar { font-size:112px; letter-spacing:-4px; }
+h1 b { color:var(--emas); }
+.atas { margin-top:128px; }
+.garis { width:140px; height:8px; background:var(--emas); margin:32px 0; flex:none; }
+.isi { font-size:48px; line-height:1.25; margin:0; color:var(--redup); text-wrap:pretty; flex:none; }
+.isi strong { color:var(--putih); }
+.tutup { font-size:48px; line-height:1.2; margin:0; font-weight:700; text-wrap:balance; flex:none; }
+.bilah { border-left:8px solid var(--emas); padding-left:32px; }
+.panel { background:var(--emas); border-radius:24px; padding:36px 40px; flex:none; }
+.panel p { color:var(--navy); }
+.kotak { background:var(--navy2); border-radius:24px; padding:36px 40px; flex:none; }
+.spasi { flex:1; }
+.src { font-size:28px; line-height:36px; margin:20px 0 0; padding:0; color:var(--redup); white-space:nowrap; flex:none; }
+svg { display:block; }
+.w { fill:none; stroke:#FFFFFF; stroke-linecap:round; stroke-linejoin:round; }
+.e { fill:none; stroke:#E8A33D; stroke-linecap:round; stroke-linejoin:round; }
+.r { fill:none; stroke:#C9CBEF; stroke-linecap:round; stroke-linejoin:round; }
+.duakol { display:flex; gap:32px; align-items:flex-start; flex:none; }
+</style>
+</head>
+<body>
+
+<!-- ============ GAMBAR 1: DEFINISI (judul atas, pita banding cincin story memudar | kisi profil utuh, isi, penutup polos, sumber) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas">Story kemarin<br><b>hilang</b>, kok<br>postingan feed<br>masih ada?</h1>
+  <div class="garis" style="margin:28px 0"></div>
+  <svg width="936" height="212" viewBox="0 0 936 212" aria-hidden="true" style="flex:none">
+    <!-- panah redup: satu story yang memudar -->
+    <path class="r" d="M173 106 H186 M180 100 L186 106 L180 112 M359 106 H372 M366 100 L372 106 L366 112" stroke-width="4" opacity="0.6"/>
+    <!-- cincin story 1: baru diunggah, emas penuh -->
+    <circle cx="86" cy="106" r="76" fill="none" stroke="#E8A33D" stroke-width="12"/>
+    <circle cx="86" cy="106" r="56" fill="#2B2C8C"/>
+    <circle cx="86" cy="106" r="18" fill="#FFFFFF"/>
+    <!-- cincin story 2: separuh hari, emas tinggal separuh -->
+    <circle cx="272" cy="106" r="76" fill="none" stroke="#C9CBEF" stroke-width="8" stroke-dasharray="6 16" opacity="0.7"/>
+    <circle cx="272" cy="106" r="76" fill="none" stroke="#E8A33D" stroke-width="12" stroke-dasharray="239 600" transform="rotate(-90 272 106)"/>
+    <circle cx="272" cy="106" r="56" fill="#2B2C8C" opacity="0.6"/>
+    <circle cx="272" cy="106" r="18" fill="#FFFFFF" opacity="0.6"/>
+    <!-- cincin story 3: lewat sehari, tinggal bekas pudar -->
+    <circle cx="458" cy="106" r="76" fill="none" stroke="#C9CBEF" stroke-width="8" stroke-dasharray="6 16" opacity="0.35"/>
+    <!-- pemisah -->
+    <path class="r" d="M588 14 V198" stroke-width="6" opacity="0.6"/>
+    <!-- kisi profil 3x3: tetap utuh -->
+    <g fill="#2B2C8C" stroke="#FFFFFF" stroke-width="6">
+      <rect x="664" y="4" width="62" height="62" rx="8"/><rect x="736" y="4" width="62" height="62" rx="8"/><rect x="808" y="4" width="62" height="62" rx="8"/>
+      <rect x="664" y="75" width="62" height="62" rx="8"/><rect x="736" y="75" width="62" height="62" rx="8"/><rect x="808" y="75" width="62" height="62" rx="8"/>
+      <rect x="664" y="146" width="62" height="62" rx="8"/><rect x="736" y="146" width="62" height="62" rx="8"/><rect x="808" y="146" width="62" height="62" rx="8"/>
+    </g>
+    <path class="w" d="M676 54 L690 36 L702 48 L708 42 L716 54" stroke-width="4"/>
+    <path class="w" d="M820 194 L834 176 L846 188 L852 182 L860 194" stroke-width="4"/>
+  </svg>
+  <p class="isi" style="margin-top:32px">Story hilang sendiri setelah 24 jam. Postingan feed tetap ada di profil sampai kamu arsipkan atau hapus.</p>
+  <div class="spasi" style="min-height:28px"></div>
+  <p class="tutup">Coba taruh info yang cuma berlaku hari ini di story.</p>
+  <p class="src" data-sumber data-kecil>Sumber: Wikipedia, Instagram</p>
+</section>
+
+<!-- ============ GAMBAR 2: TIPS (judul 112 atas, isi, kalender minggu lebar dengan dua hari bertema, kotak navy2) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas besar">Hari posting<br>tokomu udah<br>ada <b>temanya</b>?</h1>
+  <div class="garis"></div>
+  <p class="isi">Coba kasih tema buat hari-hari itu, misalnya Selasa produk baru dan Sabtu kenalan sama orang di balik tokomu.</p>
+  <svg width="936" height="248" viewBox="6 0 936 248" aria-hidden="true" style="flex:none; margin-top:40px">
+    <!-- batang kalender + dua cincin gantung -->
+    <rect x="10" y="22" width="928" height="22" rx="11" fill="#FFFFFF"/>
+    <path class="w" d="M202 6 V40 M746 6 V40" stroke-width="12"/>
+    <!-- tujuh kolom hari, tanpa huruf -->
+    <g fill="none" stroke="#C9CBEF" stroke-width="5" opacity="0.7">
+      <rect x="10" y="64" width="112" height="166" rx="16"/>
+      <rect x="282" y="64" width="112" height="166" rx="16"/>
+      <rect x="418" y="64" width="112" height="166" rx="16"/>
+      <rect x="554" y="64" width="112" height="166" rx="16"/>
+      <rect x="826" y="64" width="112" height="166" rx="16"/>
+    </g>
+    <!-- garis emas akhir pekan (kolom 6-7) -->
+    <rect x="690" y="242" width="248" height="4" rx="2" fill="#E8A33D"/>
+    <!-- hari bertema 1: produk baru (kardus terbuka, tutup miring keluar, kilau emas) -->
+    <rect x="146" y="64" width="112" height="166" rx="16" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7"/>
+    <rect x="146" y="64" width="112" height="22" rx="11" fill="#E8A33D"/>
+    <path class="w" d="M172 164 H232 V210 H172 Z" stroke-width="6"/>
+    <path class="w" d="M172 164 L156 146 L184 142 L198 164 M232 164 L248 146 L220 142 L206 164" stroke-width="5"/>
+    <path d="M202 102 L206 114 L218 118 L206 122 L202 134 L198 122 L186 118 L198 114 Z" fill="#E8A33D"/>
+    <!-- hari bertema 2: orang di balik toko (sosok bercelemek) -->
+    <rect x="690" y="64" width="112" height="166" rx="16" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7"/>
+    <rect x="690" y="64" width="112" height="22" rx="11" fill="#E8A33D"/>
+    <circle cx="746" cy="128" r="20" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+    <path class="w" d="M712 210 C712 176 724 160 746 160 C768 160 780 176 780 210" stroke-width="6"/>
+    <path class="w" d="M734 172 V204 H758 V172" stroke-width="5"/>
+  </svg>
+  <div class="spasi" style="min-height:36px"></div>
+  <div class="kotak"><p class="tutup">Tema pertama yang mau kamu coba apa?</p></div>
+</section>
+
+<!-- ============ GAMBAR 3: KESALAHAN (judul atas, dua kolom isi | label harga kosong bertanda tanya, penutup berbilah) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas">Ditanya “harga?”,<br>kamu cuma balas<br><b>“DM aja”</b>?</h1>
+  <div class="garis"></div>
+  <div class="duakol">
+    <p class="isi" style="flex:1">Gak semua yang nanya di komentar mau pindah ke chat. Coba tulis harganya langsung di balasan, lalu ajak chat kalau mau tanya ukuran atau ongkir.</p>
+    <svg width="340" height="533" viewBox="0 0 300 470" aria-hidden="true" style="flex:none">
+      <!-- paku dan tali -->
+      <circle cx="150" cy="14" r="12" fill="#FFFFFF"/>
+      <path class="r" d="M150 26 L128 112 M150 26 L172 112" stroke-width="5"/>
+      <!-- label harga, miring sedikit, tanpa angka -->
+      <g transform="rotate(7 150 120)">
+        <path d="M150 84 L250 150 V440 Q250 462 228 462 H72 Q50 462 50 440 V150 Z" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+        <circle cx="150" cy="140" r="16" fill="#14155E" stroke="#FFFFFF" stroke-width="6"/>
+        <!-- tanda tanya besar, digambar -->
+        <path class="e" d="M100 236 C100 182 200 182 200 238 C200 284 150 282 150 334 V350" stroke-width="22"/>
+        <circle cx="150" cy="404" r="15" fill="#E8A33D"/>
+      </g>
+    </svg>
+  </div>
+  <div class="spasi" style="min-height:36px"></div>
+  <p class="tutup bilah">Komentar “harga?” terakhir di akunmu dijawab gimana?</p>
+</section>
+
+<!-- ============ GAMBAR 4: PERTANYAAN (judul atas, fasad toko tegak kiri | isi kanan, panel emas) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas">Hari paling ramai<br>di tokomu, <b>siapa</b><br><b>yang belanja?</b></h1>
+  <div class="garis"></div>
+  <div class="duakol" style="gap:48px">
+    <svg width="372" height="470" viewBox="0 0 372 470" aria-hidden="true" style="flex:none">
+      <!-- fasad toko tegak: kanopi bergaris -->
+      <rect x="10" y="10" width="352" height="52" fill="#14155E"/>
+      <g fill="#C9CBEF" opacity="0.85">
+        <rect x="10" y="10" width="44" height="52"/><rect x="98" y="10" width="44" height="52"/><rect x="186" y="10" width="44" height="52"/><rect x="274" y="10" width="44" height="52"/>
+      </g>
+      <path class="w" d="M10 10 H362 V62 H10 Z" stroke-width="7"/>
+      <path d="M10 62 Q32 90 54 62 Q76 90 98 62 Q120 90 142 62 Q164 90 186 62 Q208 90 230 62 Q252 90 274 62 Q296 90 318 62 Q340 90 362 62" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linejoin="round"/>
+      <!-- bangunan -->
+      <rect x="26" y="84" width="320" height="260" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+      <!-- etalase kecil -->
+      <rect x="50" y="128" width="96" height="120" rx="8" fill="#14155E" stroke="#C9CBEF" stroke-width="6"/>
+      <path class="r" d="M50 200 H146" stroke-width="5"/>
+      <rect x="64" y="166" width="28" height="34" rx="4" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+      <circle cx="120" cy="184" r="15" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+      <!-- pintu terbuka, cahaya emas -->
+      <rect x="176" y="128" width="146" height="216" fill="#E8A33D"/>
+      <path d="M176 128 L232 146 V344 L176 344 Z" fill="#14155E" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+      <path class="w" d="M176 128 H322 V344" stroke-width="8"/>
+      <!-- tas kerja -->
+      <path class="w" d="M50 386 V374 Q50 366 58 366 H94 Q102 366 102 374 V386" stroke-width="7"/>
+      <rect x="20" y="386" width="112" height="74" rx="10" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7"/>
+      <path class="w" d="M20 414 H132" stroke-width="5"/>
+      <rect x="68" y="406" width="16" height="16" rx="3" fill="#FFFFFF"/>
+      <!-- ransel sekolah -->
+      <path class="w" d="M244 376 Q244 354 268 354 Q292 354 292 376" stroke-width="7"/>
+      <rect x="222" y="370" width="92" height="90" rx="24" fill="#2B2C8C" stroke="#FFFFFF" stroke-width="7"/>
+      <rect x="238" y="414" width="60" height="34" rx="9" fill="none" stroke="#C9CBEF" stroke-width="5"/>
+      <!-- trotoar -->
+      <path class="w" d="M0 462 H372" stroke-width="8"/>
+    </svg>
+    <p class="isi" style="flex:1">Tiap toko jawabannya beda. Ada yang ramai sama <strong>pekerja kantor</strong>, ada yang sama <strong>anak sekolah</strong>.</p>
+  </div>
+  <div class="spasi" style="min-height:32px"></div>
+  <div class="panel"><p class="tutup">Mereka biasanya paling sering beli apa?</p></div>
+</section>
+
+</body>
+</html>

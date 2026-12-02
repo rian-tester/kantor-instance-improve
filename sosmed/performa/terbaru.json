@@ -1,5 +1,5 @@
 {
- "waktu": "2026-11-30T23:07:22.327Z",
+ "waktu": "2026-12-01T23:01:43.441Z",
  "akun": [
   {
    "platform": "threads",
@@ -10,8 +10,8 @@
     "reposts": 1,
     "quotes": 0,
     "followersCount": 4,
-    "views": 14422,
-    "clicks": 60
+    "views": 14429,
+    "clicks": 61
    }
   },
   {
@@ -20,18 +20,18 @@
    "statistik": {
     "followersCount": 94,
     "followingCount": 389,
-    "mediaCount": 40,
+    "mediaCount": 41,
     "accountsEngaged": 50,
     "comments": 0,
-    "likes": 30,
+    "likes": 31,
     "profileLinksTaps": 0,
-    "reach": 1353,
+    "reach": 1366,
     "replies": 0,
     "reposts": 1,
     "saves": 26,
     "shares": 7,
-    "totalInteractions": 71,
-    "views": 1554,
+    "totalInteractions": 72,
+    "views": 1583,
     "newFollows": 0,
     "unfollows": 0,
     "videoViews30Hari": 0,
@@ -53,13 +53,13 @@
     "comments": 0,
     "likes": 12,
     "profileLinksTaps": 0,
-    "reach": 362,
+    "reach": 368,
     "replies": 0,
     "reposts": 0,
     "saves": 6,
     "shares": 0,
     "totalInteractions": 18,
-    "views": 488,
+    "views": 503,
     "newFollows": 0,
     "unfollows": 0,
     "videoViews30Hari": 0,
@@ -88,10 +88,10 @@
     "share": 7,
     "reach": 1018,
     "saved": 23,
-    "views": 1131,
+    "views": 1132,
     "interaction": 51,
     "averageWatchTime": 8.4,
-    "watchTime": 8857,
+    "watchTime": 8861,
     "skipRate": 40.8
    }
   },
@@ -111,11 +111,11 @@
     "share": 0,
     "reach": 252,
     "saved": 6,
-    "views": 275,
+    "views": 277,
     "interaction": 11,
     "averageWatchTime": 11.6,
-    "watchTime": 2938,
-    "skipRate": 48.2
+    "watchTime": 2945,
+    "skipRate": 48.4
    }
   },
   {
@@ -131,7 +131,7 @@
    "angka": {
     "like": 1,
     "replies": 6,
-    "views": 229,
+    "views": 230,
     "repost": 0,
     "quotes": 0,
     "share": 0
@@ -193,8 +193,8 @@
     "saved": 2,
     "views": 134,
     "interaction": 3,
-    "averageWatchTime": 16.3,
-    "watchTime": 2042,
+    "averageWatchTime": 16.2,
+    "watchTime": 2044,
     "skipRate": 37.7
    }
   },
@@ -239,8 +239,8 @@
     "saved": 1,
     "views": 122,
     "interaction": 4,
-    "averageWatchTime": 7.4,
-    "watchTime": 835,
+    "averageWatchTime": 7.3,
+    "watchTime": 837,
     "skipRate": 59.5
    }
   },
@@ -260,11 +260,11 @@
     "share": 0,
     "reach": 103,
     "saved": 0,
-    "views": 108,
+    "views": 109,
     "interaction": 0,
-    "averageWatchTime": 6.8,
-    "watchTime": 716,
-    "skipRate": 63.5
+    "averageWatchTime": 6.7,
+    "watchTime": 718,
+    "skipRate": 63.8
    }
   },
   {
@@ -356,10 +356,33 @@
    "angka": {
     "like": 0,
     "replies": 0,
-    "views": 65,
+    "views": 66,
     "repost": 0,
     "quotes": 0,
     "share": 0
+   }
+  },
+  {
+   "platform": "instagram",
+   "username": "late30_studio",
+   "akunId": "6af0288bfc43f81b786740b4",
+   "id": "18236155354325637",
+   "url": "https://instagram.com/p/DgZ8YaOBpD1",
+   "tayang": "2026-12-01T12:08:25.000Z",
+   "tipe": "video",
+   "teks": "Satu prompt, lalu agen AI membangun game web. Klip ini contoh dari tiga demo OpenGame di README (Marvel Avengers…",
+   "dariKantor": "20261201-late30-opengame-reels",
+   "angka": {
+    "like": 1,
+    "comment": 0,
+    "share": 0,
+    "reach": 26,
+    "saved": 0,
+    "views": 29,
+    "interaction": 1,
+    "averageWatchTime": 4,
+    "watchTime": 113,
+    "skipRate": 57.1
    }
   },
   {
@@ -401,7 +424,7 @@
     "share": 0,
     "reach": 8,
     "saved": 0,
-    "views": 17,
+    "views": 18,
     "interaction": 2,
     "follows": 0,
     "profileVisits": 0,
@@ -424,11 +447,34 @@
     "share": 0,
     "reach": 6,
     "saved": 0,
-    "views": 14,
+    "views": 15,
     "interaction": 2,
     "follows": 0,
     "profileVisits": 0,
     "profileActivity": 0
+   }
+  },
+  {
+   "platform": "instagram",
+   "username": "autoaja.agency",
+   "akunId": "6af02863fc43f81b7867405e",
+   "id": "17989545173891977",
+   "url": "https://instagram.com/p/DgXXwnfhqox",
+   "tayang": "2026-11-30T12:10:19.000Z",
+   "tipe": "video",
+   "teks": "Penghormatan untuk Martha Tilaar, pendiri Sariayu, yang memulai salonnya di garasi sekitar 4x6 meter di Menteng. Tahun…",
+   "dariKantor": "20261130-autoaja-martha-tilaar-reels",
+   "angka": {
+    "like": 0,
+    "comment": 0,
+    "share": 0,
+    "reach": 10,
+    "saved": 0,
+    "views": 14,
+    "interaction": 0,
+    "averageWatchTime": 7.4,
+    "watchTime": 89,
+    "skipRate": 63.6
    }
   },
   {
@@ -620,10 +666,10 @@
    "username": "late30_studio",
    "akunId": "6af0288bfc43f81b786740b4",
    "id": "18651071308009107",
-   "url": "https://instagram.com/p/DfmcANDiSu9",
-   "tayang": "2026-11-11T12:03:58.000Z",
-   "tipe": "album",
-   "teks": "Cincin di Mark of the Ninja sempat gak nyambung sama suara aslinya. Baru setelah ukurannya disamakan dengan jangkauan…",
+   "url": "",
+   "tayang": "2026-11-11T12:06:00.348Z",
+   "tipe": "",
+   "teks": "",
    "dariKantor": "20261111-late30-mark-of-the-ninja",
    "angka": {
     "like": 0,
@@ -636,29 +682,6 @@
     "follows": 0,
     "profileVisits": 0,
     "profileActivity": 0
-   }
-  },
-  {
-   "platform": "instagram",
-   "username": "autoaja.agency",
-   "akunId": "6af02863fc43f81b7867405e",
-   "id": "17989545173891977",
-   "url": "https://instagram.com/p/DgXXwnfhqox",
-   "tayang": "2026-11-30T12:10:19.000Z",
-   "tipe": "video",
-   "teks": "Penghormatan untuk Martha Tilaar, pendiri Sariayu, yang memulai salonnya di garasi sekitar 4x6 meter di Menteng. Tahun…",
-   "dariKantor": "20261130-autoaja-martha-tilaar-reels",
-   "angka": {
-    "like": 0,
-    "comment": 0,
-    "share": 0,
-    "reach": 3,
-    "saved": 0,
-    "views": 4,
-    "interaction": 0,
-    "averageWatchTime": 5.9,
-    "watchTime": 24,
-    "skipRate": 66.7
    }
   },
   {

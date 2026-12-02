@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../dasar.css">
+<!--
+KONSEP VISUAL T-55 25/12 autoaja (4 gambar MANDIRI, bukan carousel): "toko tutup, jadwalnya tetap kebaca".
+Hari libur nasional. Tiap gambar menggambar satu bagian dari masa libur toko: papan jadwal libur dengan empat penanda,
+info yang dipindah dari story ke tempat yang lebih awet, kalender dinding yang tetap terisi postingan selama toko tutup,
+dan rolling door toko yang setengah turun dengan kursi jaga kosong. Netral soal Natal: tanpa simbol agama, tanpa hiasan, tanpa promo.
+Seri sama dengan T-52/T-54/T-55: navy, judul putih tebal 96, garis emas 140x8, ikon garis putih, pelat logo asli
+(horizontal-trans-crop-logo.png) 320x96 radius 24 kiri atas + wordmark teks[0] span transparan.
+Teks persis hasil/naskah-T-55-20261225-autoaja-final.json (SHA256 069d9a8c96dae608f7179347f399e82ba71a97d586a01842d3043615daf986bc).
+Font Liberation Sans lokal, satu keluarga. Skala 96 (judul) / 48 (isi, penutup) / 36 (butir G1, wordmark transparan) / 28 (label sumber G4).
+Peta (tipe | jangkar | motif | susunan):
+1 checklist | "Libur akhir tahun, / info tutupnya / udah lengkap?" 96, emas "info tutupnya" | PECAH KERANGKA: papan jadwal (gantt) empat jalur;
+             tiap butir tanya duduk di atas jalurnya, rentang libur navy2 sejajar di keempat jalur, penanda emas di titik yang ditanya
+             (mulai tutup, buka lagi, kirim, balas). Bukan daftar centang | judul atas, papan, penutup polos
+2 kesalahan | "Info libur cuma / di story, pesanan / tetap masuk?" 96, emas "tetap masuk" | cincin story memudar bercabang panah ke dua tujuan:
+             bingkai profil (bio) dan pesawat kertas (chat). Tanpa gelembung chat, tanpa logo aplikasi | judul atas, isi, diagram cabang, penutup berbilah
+3 tips      | "Tokomu libur, / akunnya ikut / libur juga?" 96, emas "ikut libur juga" | PECAH KERANGKA: kalender dinding besar miring di pojok kanan bawah
+             tembus tepi (dekorasi, data-bleed); hari libur berbidang navy2, tiga di antaranya berisi kotak postingan emas | judul atas, isi, penutup kiri bawah
+4 pertanyaan| "Tokomu buka atau / libur hari ini?" 96 navy | PECAH KERANGKA: judul ditulis di rolling door toko yang setengah turun (bidang terang
+             bergaris, tembus atas/kiri/kanan), pegangan emas = garis emas; di bawahnya bukaan toko, tiang, lantai, kursi jaga kosong | pintu atas, isi, penutup, label sumber
+Motif (maks 2 gambar): rentang libur navy2 = 1 dan 3; tembus tepi = 3 (kalender) dan 4 (pintu); penutup polos = 1 dan 4; bilah emas = 2.
+Dihindari: gelembung chat, mockup DM/HP, foto produk, daftar centang (23/12 late30, 22/12 G4), papan BUKA/TUTUP (8/12), strip minggu 7 kotak (17/12),
+busur emas putus-putus, hati, tanda tanya emas, garis lurus pengganti teks, dua kolom benda+isi, pita navy2 tembus tepi, lingkaran emas solid berisi simbol,
+label gantung, kancing, sempoa, nota, trailer/film, megafon, ilustrasi duluan dengan judul di tengah, simbol agama/hiasan Natal.
+Gerak: tidak ada; hasil diam, tidak mengaku lolos aspek gerak.
+-->
+<style>
+@font-face { font-family:"AA Sans"; font-weight:400; src:local("Liberation Sans"), local("LiberationSans"); }
+@font-face { font-family:"AA Sans"; font-weight:700; src:local("Liberation Sans Bold"), local("LiberationSans-Bold"); }
+:root { --navy:#14155E; --navy2:#2B2C8C; --emas:#E8A33D; --putih:#FFFFFF; --redup:#C9CBEF; }
+body { font-family:"AA Sans", sans-serif; background:#000; }
+section.slide { position:relative; background:var(--navy); color:var(--putih); padding:72px; display:flex; flex-direction:column; }
+.pelat { position:absolute; left:72px; top:72px; width:320px; height:96px; border-radius:24px; background:#FFFFFF; display:flex; align-items:center; justify-content:center; overflow:hidden; z-index:3; }
+.pelat img { width:268px; height:auto; display:block; clip-path:inset(0 0 1px 0); }
+.sr { position:absolute; left:96px; top:102px; font-size:36px; line-height:36px; font-weight:700; opacity:0; white-space:nowrap; z-index:3; }
+h1 { margin:0; font-weight:700; font-size:96px; line-height:1; letter-spacing:-3px; flex:none; text-wrap:balance; position:relative; z-index:1; }
+h1 b { color:var(--emas); }
+.atas { margin-top:128px; }
+.garis { width:140px; height:8px; background:var(--emas); margin:36px 0; flex:none; }
+.isi { font-size:48px; line-height:1.3; margin:0; color:var(--redup); text-wrap:pretty; flex:none; position:relative; z-index:1; }
+.tutup { font-size:48px; line-height:1.2; margin:0; font-weight:700; text-wrap:balance; flex:none; position:relative; z-index:1; }
+.bilah { border-left:8px solid var(--emas); padding-left:32px; }
+.spasi { flex:1; }
+.src { font-size:28px; line-height:36px; margin:20px 0 0; padding:0; color:var(--redup); white-space:nowrap; flex:none; position:relative; z-index:1; }
+svg { display:block; }
+.w { fill:none; stroke:#FFFFFF; stroke-linecap:round; stroke-linejoin:round; }
+
+/* gambar 1: papan jadwal empat jalur */
+.papan { flex:none; display:flex; flex-direction:column; gap:30px; }
+.butir { font-size:36px; line-height:1.25; margin:0 0 10px; color:var(--putih); white-space:nowrap; }
+
+/* gambar 3: kalender dinding pojok */
+.kal { position:absolute; right:-70px; bottom:-96px; transform:rotate(-6deg); z-index:0; }
+.tutup.sempit { max-width:470px; }
+
+/* gambar 4: rolling door */
+.pintu { margin:-72px -72px 0; padding:204px 72px 56px; flex:none; position:relative; background-color:#C9CBEF;
+  background-image:repeating-linear-gradient(to bottom, #C9CBEF 0px, #C9CBEF 54px, #B3B6E3 54px, #B3B6E3 60px);
+  border-bottom:22px solid #2B2C8C; }
+.pintu h1 { color:var(--navy); }
+.pegangan { position:absolute; left:72px; bottom:-34px; width:140px; height:24px; border-radius:0 0 10px 10px; background:var(--emas); }
+.tiang { position:absolute; top:0; bottom:0; width:10px; background:#FFFFFF; opacity:.85; }
+.lantai { position:absolute; left:0; right:0; bottom:46px; height:8px; background:#FFFFFF; opacity:.85; }
+.kursi { position:absolute; right:84px; bottom:54px; z-index:0; }
+.tutup.kiri { max-width:640px; }
+</style>
+</head>
+<body>
+
+<!-- ============ GAMBAR 1: CHECKLIST (judul atas, papan jadwal empat jalur, penutup polos) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas">Libur akhir tahun,<br><b>info tutupnya</b><br>udah lengkap?</h1>
+  <div class="garis"></div>
+  <div class="papan">
+    <div>
+      <p class="butir">Tanggal mulai tutup udah ditulis?</p>
+      <svg width="936" height="44" viewBox="0 0 936 44" aria-hidden="true">
+        <path d="M2 22 H934" stroke="#C9CBEF" stroke-width="4" stroke-linecap="round" opacity=".45"/>
+        <rect x="330" y="8" width="320" height="28" rx="14" fill="#2B2C8C"/>
+        <rect x="320" y="0" width="20" height="44" rx="10" fill="#E8A33D"/>
+      </svg>
+    </div>
+    <div>
+      <p class="butir">Pembeli tahu tokomu buka lagi tanggal berapa?</p>
+      <svg width="936" height="44" viewBox="0 0 936 44" aria-hidden="true">
+        <path d="M2 22 H934" stroke="#C9CBEF" stroke-width="4" stroke-linecap="round" opacity=".45"/>
+        <rect x="330" y="8" width="320" height="28" rx="14" fill="#2B2C8C"/>
+        <rect x="660" y="0" width="20" height="44" rx="10" fill="#E8A33D"/>
+      </svg>
+    </div>
+    <div>
+      <p class="butir">Pesanan yang masuk selama libur dikirim kapan?</p>
+      <svg width="936" height="44" viewBox="0 0 936 44" aria-hidden="true">
+        <path d="M2 22 H934" stroke="#C9CBEF" stroke-width="4" stroke-linecap="round" opacity=".45"/>
+        <rect x="330" y="8" width="320" height="28" rx="14" fill="#2B2C8C"/>
+        <rect x="770" y="0" width="20" height="44" rx="10" fill="#E8A33D"/>
+      </svg>
+    </div>
+    <div>
+      <p class="butir">Chat dari pembeli mulai dibalas kapan?</p>
+      <svg width="936" height="44" viewBox="0 0 936 44" aria-hidden="true">
+        <path d="M2 22 H934" stroke="#C9CBEF" stroke-width="4" stroke-linecap="round" opacity=".45"/>
+        <rect x="330" y="8" width="320" height="28" rx="14" fill="#2B2C8C"/>
+        <rect x="710" y="0" width="20" height="44" rx="10" fill="#E8A33D"/>
+      </svg>
+    </div>
+  </div>
+  <div class="spasi" style="min-height:40px"></div>
+  <p class="tutup">Mana yang belum ada di info libur tokomu?</p>
+</section>
+
+<!-- ============ GAMBAR 2: KESALAHAN (judul atas, isi, diagram cabang story ke bio + chat, penutup berbilah) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas">Info libur cuma<br>di story, pesanan<br><b>tetap masuk</b>?</h1>
+  <div class="garis"></div>
+  <p class="isi">Gak semua pembeli buka story, jadi coba tulis juga di bio. Pelanggan yang biasa pesan lewat WhatsApp belum tentu ngikutin Instagram tokomu, makanya kabari juga lewat chat.</p>
+  <div class="spasi" style="min-height:32px"></div>
+  <svg width="936" height="196" viewBox="0 0 936 196" aria-hidden="true" style="flex:none">
+    <!-- story: cincin memudar dengan kepala di dalam -->
+    <g opacity=".45">
+      <circle class="w" cx="78" cy="98" r="70" stroke-width="9"/>
+      <circle class="w" cx="78" cy="84" r="18" stroke-width="6"/>
+      <path class="w" d="M46 132 Q78 100 110 132" stroke-width="6"/>
+    </g>
+    <!-- cabang panah -->
+    <path class="w" d="M172 98 H330" stroke-width="7"/>
+    <path class="w" d="M330 98 C400 98 400 46 470 46 H600" stroke-width="7"/>
+    <path class="w" d="M330 98 C400 98 400 150 470 150 H600" stroke-width="7"/>
+    <path class="w" d="M582 30 L602 46 L582 62" stroke-width="7"/>
+    <path class="w" d="M582 134 L602 150 L582 166" stroke-width="7"/>
+    <!-- bio: bingkai profil bergaris emas -->
+    <rect x="640" y="4" width="84" height="84" rx="20" fill="none" stroke="#E8A33D" stroke-width="7"/>
+    <circle class="w" cx="682" cy="36" r="13" stroke-width="6"/>
+    <path class="w" d="M658 72 Q682 50 706 72" stroke-width="6"/>
+    <!-- chat: pesawat kertas -->
+    <path d="M644 152 L724 112 L704 190 L684 164 Z" fill="none" stroke="#E8A33D" stroke-width="7" stroke-linejoin="round"/>
+    <path class="w" d="M684 164 L724 112" stroke-width="6"/>
+  </svg>
+  <div class="spasi" style="min-height:32px"></div>
+  <p class="tutup bilah">Pelanggan siapa yang perlu kamu kabari duluan?</p>
+</section>
+
+<!-- ============ GAMBAR 3: TIPS (judul atas, isi, kalender dinding miring pojok kanan bawah, penutup kiri bawah) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <h1 class="atas">Tokomu libur,<br>akunnya <b>ikut</b><br><b>libur juga</b>?</h1>
+  <div class="garis"></div>
+  <p class="isi">Sebelum libur berikutnya, coba jadwalkan beberapa postingan yang gak ngajak pesan, misalnya cerita asal nama tokomu atau cara merawat barang.</p>
+  <!-- kalender dinding: hari libur berbidang navy2, tiga postingan terjadwal (kotak emas) di hari libur -->
+  <svg class="kal" data-bleed width="560" height="560" viewBox="0 0 560 560" aria-hidden="true">
+    <rect x="8" y="40" width="544" height="512" rx="28" fill="#14155E" stroke="#FFFFFF" stroke-width="8"/>
+    <path d="M8 130 H552" stroke="#FFFFFF" stroke-width="6"/>
+    <rect x="130" y="8" width="20" height="70" rx="10" fill="#FFFFFF"/>
+    <rect x="410" y="8" width="20" height="70" rx="10" fill="#FFFFFF"/>
+    <g fill="none" stroke="#C9CBEF" stroke-width="3" opacity=".55">
+      <rect x="34" y="152" width="58" height="58" rx="10"/><rect x="106" y="152" width="58" height="58" rx="10"/><rect x="178" y="152" width="58" height="58" rx="10"/><rect x="250" y="152" width="58" height="58" rx="10"/><rect x="322" y="152" width="58" height="58" rx="10"/><rect x="394" y="152" width="58" height="58" rx="10"/><rect x="466" y="152" width="58" height="58" rx="10"/>
+      <rect x="34" y="224" width="58" height="58" rx="10"/><rect x="106" y="224" width="58" height="58" rx="10"/><rect x="178" y="224" width="58" height="58" rx="10"/>
+      <rect x="250" y="368" width="58" height="58" rx="10"/><rect x="322" y="368" width="58" height="58" rx="10"/><rect x="394" y="368" width="58" height="58" rx="10"/><rect x="466" y="368" width="58" height="58" rx="10"/>
+      <rect x="34" y="440" width="58" height="58" rx="10"/><rect x="106" y="440" width="58" height="58" rx="10"/><rect x="178" y="440" width="58" height="58" rx="10"/><rect x="250" y="440" width="58" height="58" rx="10"/><rect x="322" y="440" width="58" height="58" rx="10"/><rect x="394" y="440" width="58" height="58" rx="10"/><rect x="466" y="440" width="58" height="58" rx="10"/>
+    </g>
+    <!-- rentang libur -->
+    <g fill="#2B2C8C">
+      <rect x="250" y="224" width="58" height="58" rx="10"/><rect x="322" y="224" width="58" height="58" rx="10"/><rect x="394" y="224" width="58" height="58" rx="10"/><rect x="466" y="224" width="58" height="58" rx="10"/>
+      <rect x="34" y="296" width="58" height="58" rx="10"/><rect x="106" y="296" width="58" height="58" rx="10"/><rect x="178" y="296" width="58" height="58" rx="10"/><rect x="250" y="296" width="58" height="58" rx="10"/><rect x="322" y="296" width="58" height="58" rx="10"/><rect x="394" y="296" width="58" height="58" rx="10"/><rect x="466" y="296" width="58" height="58" rx="10"/>
+      <rect x="34" y="368" width="58" height="58" rx="10"/><rect x="106" y="368" width="58" height="58" rx="10"/><rect x="178" y="368" width="58" height="58" rx="10"/>
+    </g>
+    <!-- postingan terjadwal: kotak emas bergambar gunung -->
+    <g>
+      <rect x="400" y="230" width="46" height="46" rx="8" fill="#E8A33D"/><path d="M406 268 L418 252 L428 262 L434 256 L442 268 Z" fill="#14155E"/>
+      <rect x="112" y="302" width="46" height="46" rx="8" fill="#E8A33D"/><path d="M118 340 L130 324 L140 334 L146 328 L154 340 Z" fill="#14155E"/>
+      <rect x="400" y="302" width="46" height="46" rx="8" fill="#E8A33D"/><path d="M406 340 L418 324 L428 334 L434 328 L442 340 Z" fill="#14155E"/>
+      <rect x="184" y="374" width="46" height="46" rx="8" fill="#E8A33D"/><path d="M190 412 L202 396 L212 406 L218 400 L226 412 Z" fill="#14155E"/>
+    </g>
+  </svg>
+  <div class="spasi" style="min-height:40px"></div>
+  <p class="tutup sempit">Cerita asal nama tokomu udah pernah kamu posting?</p>
+</section>
+
+<!-- ============ GAMBAR 4: PERTANYAAN (judul di rolling door setengah turun, bukaan toko, isi, penutup, label sumber) ============ -->
+<section class="slide">
+  <div class="pelat"><img src="../../../masuk/autoaja-aset/horizontal-trans-crop-logo.png" alt=""></div>
+  <span class="sr">autoaja.agency</span>
+  <div class="tiang" style="left:28px"></div>
+  <div class="tiang" style="right:28px"></div>
+  <div class="lantai"></div>
+  <div class="pintu">
+    <h1>Tokomu buka atau<br>libur hari ini?</h1>
+    <div class="pegangan"></div>
+  </div>
+  <p class="isi" style="margin-top:84px">Hari ini 25 Desember, libur nasional Natal menurut keputusan tiga menteri soal libur 2026. Ada toko yang tutup, ada juga yang tetap buka.</p>
+  <!-- kursi jaga kosong -->
+  <svg class="kursi" width="170" height="200" viewBox="0 0 170 200" aria-hidden="true">
+    <rect x="10" y="10" width="150" height="30" rx="15" fill="none" stroke="#E8A33D" stroke-width="8"/>
+    <path class="w" d="M40 40 L22 196 M130 40 L148 196 M85 40 V196 M34 130 H136" stroke-width="8"/>
+  </svg>
+  <div class="spasi" style="min-height:32px"></div>
+  <p class="tutup kiri">Kalau tetap buka, siapa yang jaga tokonya?</p>
+  <p class="src" data-sumber data-kecil>Sumber: detikNews, 1 Des 2025</p>
+</section>
+
+</body>
+</html>

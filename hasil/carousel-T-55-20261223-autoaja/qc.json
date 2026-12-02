@@ -1,0 +1,128 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 44,
+      "teks_render": "autoaja.agency\nAda pembeli yang\nngasih tips bagus\ndi komentar?\n\nSematkan (pin) komentar itu supaya nempel paling atas di kolom komentar, biar pembeli yang mampir belakangan langsung lihat tipsnya.\n\nKomentar mana di postinganmu yang pantas nempel paling atas?\n\nSumber: The Next Web, 7 Juli 2020",
+      "sumber": [
+        {
+          "teks": "Sumber: The Next Web, 7 Juli 2020",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 38,
+      "teks_render": "autoaja.agency\nAkun toko,\ntapi isinya\nurusan keluarga?\n\nPembeli yang mampir mau lihat barangmu, malah ketemu foto liburan dan curhatan. Coba pisahkan akun toko dan akun pribadi.\n\nPostingan mana di akun tokomu yang lebih cocok ditaruh di akun pribadi?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 44,
+      "teks_render": "autoaja.agency\nCaption\nInstagram bisa\nsepanjang apa?\n\nMenurut dokumentasi Meta buat aplikasi lain, misalnya alat penjadwal, satu caption maksimal 2.200 karakter. Kalau posting langsung dari aplikasi Instagram, batasnya bisa beda.\n\nCerita apa di tokomu yang butuh caption sepanjang itu?\n\nSumber: Meta Developers, IG User Media",
+      "sumber": [
+        {
+          "teks": "Sumber: Meta Developers, IG User Media",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 39,
+      "teks_render": "autoaja.agency\nTrailer film pamer\nadegan seru, awal\nvideomu gimana?\n\nDetik pertama video tokomu bisa jadi trailer. Tunjukin momen paling seru dulu, misalnya sepatu pelanggan yang udah bersih, baru cara nyucinya.\n\nMomen apa dari usahamu yang pantas jadi adegan pembuka?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "f2a3485805f6e5b9bfb7ca2b290357cb19feafea7eed09d0335fe99bcdd2c20f",
+    "hp-01.png": "cbe7462347ca3fb98a2ca3f01b74265fd1bdb3262ba611583c6c35e7f53c93cc",
+    "hp-02.png": "8e12852afcc3305f15aea7ac546a2d12c7a3a8339e7cd317daae769e373a9a1e",
+    "hp-03.png": "98cdbcf6b02e0171416e4c9dcd28acb968ce48f8693487be666147d37241df09",
+    "hp-04.png": "61020c66a4e5e7008c0e4e708bda747456d00caaf249e06c1988a0dff3e49492",
+    "kontak.png": "2ebe6d0c553e72b49e59c109803bc998c84ef55942704915cf7ce3186d049bab",
+    "slide-01.png": "2777bc96359c30501d958fa8d655ec709e36ee95d079b034e13a7e704e5b99b6",
+    "slide-02.png": "a22a7870587b8e5dd4798917146bf8b79696baa8535f6cbfbdc8c3ae889e8c4e",
+    "slide-03.png": "da3d0cca141305f8147188c6176b54eea3c59cf0afd1c92fcc311d7daf74a301",
+    "slide-04.png": "06b671a38798871d16c842252242f6f7b13a239aaf50c589759cc719387677bc",
+    "strip-01.png": "d87b84957275af31ff3e73c1a3f5c7a7d312d82ebdb9ec9227f4cf2b4051ad04",
+    "strip-02.png": "159837ee10da55bf7f6fe97c3b00f881d4835c548c6ae45de90408c171639cdf",
+    "strip-03.png": "1606a81565480c3ff899e03a949a828daa08e5df5f11f90e0b9074b1d13d3e28",
+    "strip-04.png": "c74ba3d2d6355bfe5a17d1e661d9c153a116fa8ceca531c81b14d52600cc5fc4"
+  },
+  "total_temuan": 0
+}

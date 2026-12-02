@@ -1,0 +1,141 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 48,
+      "teks_render": "autoaja.agency\nAda fitur pesan\nsatu arah\ndi Instagram?\n\nAda, namanya broadcast channel (saluran siaran), buat kirim pesan ke banyak pengikut sekaligus. Pas diumumkan Februari 2023, pengikut yang gabung bisa kasih reaksi, tapi gak bisa kirim pesan.\n\nKamu pernah gabung saluran kayak gini?\n\nSumber: Meta Newsroom, 16 Feb 2023",
+      "sumber": [
+        {
+          "teks": "Sumber: Meta Newsroom, 16 Feb 2023",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": [
+        {
+          "jenis": "luar_area_aman",
+          "teks": "Sumber: Meta Newsroom, 16 Feb 2023",
+          "nilai": "kiri 72 atas 1265 kanan 511 bawah 54 px"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "kata": 32,
+      "teks_render": "autoaja.agency\nApa yang bikin\nkamu mau beli\nlewat sosmed?\n\nKarena penjualnya ramah waktu ditanya, atau karena barangnya gak ada di toko dekat rumah?\n\nAtau ada alasan lain yang bikin kamu yakin transfer?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 41,
+      "teks_render": "autoaja.agency\nPembeli buka paket,\nyang ketemu\ncuma nota?\n\nCoba tulis ucapan terima kasih dengan tangan di balik nota atau di bungkusannya. Cukup satu kalimat yang nyebut barang pesanannya, biar kelihatan ditulis buat dia.\n\nPembeli mana yang paling pengin kamu tulisin duluan?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": [
+        {
+          "jenis": "luar_area_aman",
+          "teks": "Pembeli mana yang paling pengin kamu tul",
+          "nilai": "kiri 72 atas 1208 kanan 362 bawah 31 px"
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "kata": 40,
+      "teks_render": "autoaja.agency\nYakin pembelimu\ngak ada yang\nbaca caption?\n\nCoba tulis satu info yang cuma ada di caption, misalnya sandal ukuran 42 bisa dikirim hari Minggu. Lalu catat berapa pembeli yang nyebut info itu waktu chat.\n\nKira-kira, berapa yang bakal nyebut?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": [
+        {
+          "jenis": "kontras",
+          "teks": "Kira-kira, berapa yang bakal nyebut?",
+          "nilai": "1.00:1 (min 3)"
+        }
+      ]
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "4389e892c66fae34eb04d02fab8687539424abeccb70643f374464199a256117",
+    "hp-01.png": "e7707a859fb08c986fda2ac1859ed9a887a16ee92d06f8791f341201a99f29c0",
+    "hp-02.png": "807dfda841926dd62f03e6ea245dcea5aee10b87985d78631d614e36266f9354",
+    "hp-03.png": "641e4ecc9240caf98b379ce6f27ac6625160821a3aad9f58e8ba412041ab3eae",
+    "hp-04.png": "b8b82001bb062b336c6a48967243fb17d7184f11d2b8e0973873342d7263893d",
+    "kontak.png": "4263dd2bb5dda067982b28384bc3f31f2f3a23823c480b8461dc4750e2def056",
+    "slide-01.png": "2ae12bef29099d2ed20264aab22a3b18fc7b767d0a6a80f343e78f78659c0a1e",
+    "slide-02.png": "357fb1c2999ce8d5c97211fea3ee1fc96a2199e0042c9fc346fe1ce2a1616a8c",
+    "slide-03.png": "6f725ead4545f4b2d49ca453023498d36ddc2adefec77892bad7b527352188f0",
+    "slide-04.png": "c3c0be96124a60053b35ff0a67bb656a480a34573d54db1f5744e0841bd49187",
+    "strip-01.png": "4a0dc41918f5812b4a724a5a838bd3f2d9b8411c18ae3cbc630da279bbca7bbf",
+    "strip-02.png": "76c1486adc6066404fa238d78fe3230a693be348d4e24cb4017a4b3035b5140e",
+    "strip-03.png": "cd57124460ba0f1c9054800bb222540156e3b92cc16191f3b5cdfb93ec427c25",
+    "strip-04.png": "cf99e763a5d16b4ffba86bb2b662d88244b3bf9017cc0e4d1dc8f5857b116343"
+  },
+  "total_temuan": 3
+}

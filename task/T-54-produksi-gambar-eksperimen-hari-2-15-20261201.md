@@ -3,7 +3,7 @@ kode: T-54
 judul: Produksi 112 gambar eksperimen jam posting, hari 2–15 (3–16/12), late30 dan autoaja
 divisi: sosmed
 pegang: sari
-status: nunggu-kamu
+status: beres
 update: 2026-12-01
 ---
 ## Tujuan
@@ -18,24 +18,18 @@ dan owner sudah menyetujui atau minta revisi.
 - 01/12 7 set dirender ulang (v2) sesudah kritik berat, rencananya memakai folder v2: autoaja 5/12, 9/12, 15/12; late30 7/12, 9/12, 12/12, 15/12. Sebabnya: coretan kata membalik arti (late30 7/12), ilustrasi/kerangka kembar dengan hari lain (autoaja 9/12, late30 9/12, 12/12), kalimat naskah terjemahan (autoaja 5/12, late30 15/12), sudut naskah berulang (autoaja 15/12).
 - 01/12 112 rencana posting masuk Konten (sosmed/terbit/<tgl>-<akun>-img1..4.json, task T-54), dicek `node alat/repliz.mjs rencana`: semuanya "Nunggu kamu setujuin", tanpa ✗, jam sesuai jadwal acak. Jam jangan diubah (variabel eksperimen).
 - 01/12 keputusan Sari yang dipakai: pilihan di gambar pertanyaan = satu kalimat tanya utuh (alat cek-bahasa menolak kata lepas); label sumber 28 px satu baris = ukuran seri ini; tanpa coretan kata di kutipan/judul.
+- 01/12 owner setujui lewat Konten semua 112 gambar (3–16/12): 16 gambar 3–4/12, 48 gambar 5–10/12 (19.59–20.01), 48 gambar 11–16/12 (20.39–20.40). Dicek `node alat/repliz.mjs rencana`: 120 rencana (2–16/12) semuanya Terjadwal, belum ada yang Tayang (eksperimen mulai 2/12). T-54 beres.
 
 ## Hasil
 - sosmed/terbit/ (112 rencana, tanggal 3–16/12)
-- hasil/eksperimen-jam-posting-tabel.md (tabel induk; sedang dilengkapi baris 3–16/12)
+- hasil/eksperimen-jam-posting-tabel.md (tabel induk; baris 2–16/12 terisi, kolom angka kosong sampai tayang)
 - hasil/eksperimen-jam-posting-batch2-20261201.md
 - hasil/carousel-T-54-<tgl>-<akun>/ (tiap set; v2 di folder -v2)
 
 ## Keputusan kamu
-1. Setujuin 112 gambar (28 set) di halaman Konten?
-   Kenapa: pratinjau, caption, dan jam ada di sana. Jam tayang acak adalah variabel eksperimen, jadi jangan diubah; kalau satu gambar mau direvisi, pakai Minta revisi.
-   a) Setujuin per hari di Konten, mulai dari Kam 3/12 (rekomendasi: yang tayang paling dekat dulu; hari 3/12 jam 06.37 sudah makin dekat)
-   b) Mau diubah dulu: tulis catatannya lewat tombol Minta revisi di Konten
-2. Gambar autoaja yang memakai gelembung chat tanpa teks (mis. 3/12 gambar 4, 5/12 gambar 4) boleh?
-   Kenapa: sistem desain autoaja melarang "gelembung chat karangan"; Kritikus menilai gelembung tanpa teks wajar.
-   a) Boleh, catat pengecualiannya di sistem desain (rekomendasi)
-   b) Jangan pakai gelembung, ganti bentuk lain
+(kosong)
 
 ## Berikutnya
-- Setelah owner menyetujui: cek `node alat/repliz.mjs rencana` (Terjadwal/Tayang), task jadi beres.
+- Gelembung chat tanpa teks di gambar autoaja (3/12 gambar 4, 5/12 gambar 4) belum dijawab owner (sistem desain melarang "gelembung chat karangan"; Kritikus menilai tanpa teks wajar). Tanyakan sebelum batch 17/12.
 - Tiap Senin baca sosmed/performa/terbaru.md dan isi angka ke tabel induk. 31/12 analisis sementara, 31/1/2027 kesimpulan (lihat T-52).
 - Catatan lanjutan (bukan penghalang): berkas kosong nyasar hasil/kritik-T-54-20261209-late30-putaran-2.json.tmp-ignore minta dihapus owner; sistem desain late30/autoaja perlu catatan (label sumber 28 px, judul 88 px untuk satu hari, pelat lockup terang di kuning, kata jangkar berblok); topik foto produk autoaja sudah 6 kali, batch 17/12 dst. jangan menambah; kerangka berulang (checklist, mitos berkutip, pertanyaan pilihan) batasi sekali per minggu.

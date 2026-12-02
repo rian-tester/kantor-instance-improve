@@ -1,0 +1,128 @@
+{
+  "jumlah_slide": 4,
+  "galat_halaman": [],
+  "slide": [
+    {
+      "slide": 1,
+      "kata": 41,
+      "teks_render": "late30_studio\n\nLagi capek, pilih\ngame santai\natau menantang?\n\nAda yang pengin nyiram kebun virtual pelan-pelan, ada juga yang malah ngulang lawan bos game yang sama sampai tumbang.\n\nKalau bikin game sendiri, kamu mau nemenin pemain yang capek atau yang pengin ditantang?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 2,
+      "kata": 45,
+      "teks_render": "late30_studio\n\nMain ulang,\ndenah level-nya\nganti lagi?\n\nDi Rogue (1980), denah level-nya diacak ulang tiap kali main.\n\nCaranya pakai procedural generation: isi game dibikin otomatis dari aturan dan angka acak.\n\nKalau level kamu diacak, apa yang gak boleh ikut diacak?\n\nSumber: Wikipedia, Procedural generation, Rogue",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Procedural generation, Rogue",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 3,
+      "kata": 42,
+      "teks_render": "late30_studio\n\nLupa bagian\nmana teman kamu\ntadi bingung?\n\nPas teman playtest (main buat nguji), coba rekam layarnya dan jangan bantu dia. Momen dia muter-muter atau ragu bisa kamu putar ulang nanti.\n\nPas rekamannya diputar ulang, ada momen yang tadi gak kamu sadari?",
+      "sumber": [],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    },
+    {
+      "slide": 4,
+      "kata": 44,
+      "teks_render": "late30_studio\n\n“Kerja seharian,\nmana sempat\nbikin game”\n\nMike Bithell ngerjain game Thomas Was Alone di luar jam kerja, waktu dia masih kerja jadi desainer game di Bossa Studios.\n\nDi luar jam kerja, kapan kamu paling bisa nyicil proyek game?\n\nSumber: Wikipedia, Thomas Was Alone",
+      "sumber": [
+        {
+          "teks": "Sumber: Wikipedia, Thomas Was Alone",
+          "baris": 1
+        }
+      ],
+      "lebar": 1080,
+      "tinggi": 1350,
+      "cek_manual_kontras": 0,
+      "temuan": []
+    }
+  ],
+  "detik_still": 3,
+  "animasi": [
+    {
+      "slide": 1,
+      "gerak": false,
+      "strip": "strip-01.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 2,
+      "gerak": false,
+      "strip": "strip-02.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 3,
+      "gerak": false,
+      "strip": "strip-03.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    },
+    {
+      "slide": 4,
+      "gerak": false,
+      "strip": "strip-04.png",
+      "detik_strip": [
+        0,
+        0.4,
+        0.8,
+        1.5,
+        3,
+        5.5
+      ]
+    }
+  ],
+  "sha256": {
+    "grid.png": "2b0d8fe61878cee5e2e02580bef15683a5d99667f267186967f3e95db98fb411",
+    "hp-01.png": "659193a54d6ed61005adee09729b56c0828e7ba38183cfe86e442eb433be608f",
+    "hp-02.png": "b2895f428a60943633954dbdf2926cbf9652dc55218ead558c6d48be37a9f918",
+    "hp-03.png": "3df8c2cdecb98d0eacf245a8ca46096b314da7da8fcf42d2db7331c7d614b282",
+    "hp-04.png": "c90b49b6919e5ada321b373c8de107e8b93c3d5b5e360f8134b295a2a5b164aa",
+    "kontak.png": "2261d1c886640e5ac8a611397ca42d9bf4a5f177df75665b635350b68c2e8357",
+    "slide-01.png": "b84265173834433257f7718ac9f2b0fa6fb4fc864ae4fe23416bb36909c22a77",
+    "slide-02.png": "5d2ceae8c0170801aac5872f1e42af9485550a4daab3124ba46a0a5ff056178e",
+    "slide-03.png": "ea06f083737d396e1b9e372f59ad6e988dc8a8fd09d8bc69fe4fe76002f9d3ae",
+    "slide-04.png": "4753fc71ffb642a791c088c3536186cac392b597dc7f008ff0401837c87bb919",
+    "strip-01.png": "a90a9c00b0161ed84bef41893957d175261822bd032ff4b914b8f65518de6b38",
+    "strip-02.png": "6a644e6b3e1e937f30f98acc997a7e2c081a3887f911813abaad7925052b35c3",
+    "strip-03.png": "2393b96f61cbc4b2938cd217039666e59d911f545ecacac09f093d7b3006b9e2",
+    "strip-04.png": "5876862d736ed0bf098b9fe17d30c69b46231ac8d03f7a43564e97707666ab49"
+  },
+  "total_temuan": 0
+}
