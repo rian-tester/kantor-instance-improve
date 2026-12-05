@@ -1,0 +1,48 @@
+{
+  "vo": "konten/fal/2026-12-04/suara-1796375481805-355828f5da6d-olah.mp3",
+  "voDurasi": 40.23,
+  "voVolume": 1,
+  "captionSumber": "konten/fal/2026-12-04/suara-1796375481805-355828f5da6d-olah.mp3.kata.json",
+  "naskahSumber": "hasil/naskah-T-61-20261214-v2.json",
+  "sumber": ["Foto: George Bush Presidential Library and Museum / Wikimedia Commons", "Sumber: tangkapan layar corporate.walmart.com", "Sumber: corporate.walmart.com"],
+  "aset": [
+    {"berkas": "public/T61/sam-walton-1992.jpg", "adegan": 1, "lisensi": "domain publik AS (Wikimedia Commons, Sam_Walton_(1992).jpg)", "kredit": "Foto: George Bush Presidential Library and Museum / Wikimedia Commons"},
+    {"berkas": "public/T61/walmart-aturan-9-layar.webp", "adegan": 2, "lisensi": "tangkapan layar halaman publik dari owner (04/12/2026), dipakai sebagai bukti sumber, crop blok aturan 8-10", "kredit": "Sumber: tangkapan layar corporate.walmart.com"},
+    {"berkas": "../masuk/autoaja-aset/mascot_original_V2-removebg-preview.png", "adegan": 8, "lisensi": "milik brand", "kredit": ""},
+    {"berkas": "public/font/jetbrains-mono-700-latin.woff2", "adegan": "semua", "lisensi": "OFL", "kredit": ""},
+    {"berkas": "public/font/kalam-700-latin.woff2", "adegan": 7, "lisensi": "OFL", "kredit": ""}
+  ],
+  "adegan": [
+    {"no": 1, "mulaiFrame": 0, "akhirFrame": 140, "vo": "0,32-4,48"},
+    {"no": 2, "mulaiFrame": 140, "akhirFrame": 274, "vo": "4,88-8,96"},
+    {"no": 3, "mulaiFrame": 274, "akhirFrame": 456, "vo": "9,32-14,98"},
+    {"no": 4, "mulaiFrame": 456, "akhirFrame": 640, "vo": "15,40-21,16"},
+    {"no": 5, "mulaiFrame": 640, "akhirFrame": 886, "vo": "21,54-29,38"},
+    {"no": 6, "mulaiFrame": 886, "akhirFrame": 1003, "vo": "29,72-33,18"},
+    {"no": 7, "mulaiFrame": 1003, "akhirFrame": 1105, "vo": "33,62-36,64"},
+    {"no": 8, "mulaiFrame": 1105, "akhirFrame": "akhir VO + 45 frame", "vo": "37,02-39,92"}
+  ],
+  "layar": [
+    ["Lima pengeluaran terbesarmu, mana yang bisa dipotong tanpa turun kualitas?", "Sam Walton dari Walmart", "Ini tafsiran untuk UMKM", "Foto: George Bush Presidential Library and Museum / Wikimedia Commons"],
+    ["Aturan ke-9 dari 10 aturan Sam Walton", "\"Control your expenses better than your competition\"", "Terjemahan sendiri: Kendalikan pengeluaranmu lebih baik dari pesaing.", "Walton gak bicara soal warung. Ini tafsiran untuk UMKM.", "Sumber: tangkapan layar corporate.walmart.com"],
+    ["\"You can make a lot of different mistakes and still recover if you run an efficient operation.\"", "Terjemahan sendiri: Kamu bisa bikin banyak kesalahan dan tetap pulih kalau usahamu efisien.", "Efisien artinya gak boros", "Sumber: corporate.walmart.com"],
+    ["SIMULASI: warung contoh, pengeluaran bulan lalu", "Belanja barang Rp6.000.000 (60%)", "Gaji 1 penjaga Rp2.000.000 (20%)", "Sewa tempat Rp1.000.000 (10%)", "Listrik dan air Rp600.000 (6%)", "Plastik dan kemasan Rp400.000 (4%)", "Total Rp10.000.000", "Angka rekaan, bukan data nyata"],
+    ["Tandai satu yang bisa dipotong tanpa turun kualitas", "Plastik dan kemasan Rp400.000", "Contoh: paling kecil, tapi paling gampang dipotong", "Ukurannya pas atau kebesaran?", "Gaji dan mutu barang dagangan gak ikut dipotong", "Ini tafsiran untuk UMKM"],
+    ["SIMULASI: plastik Rp400 ribu jadi Rp300 ribu", "Hemat Rp100 ribu sebulan = Rp1,2 juta setahun", "Pengeluaran berkurang, bukan janji untung", "Angka rekaan, bukan data nyata"],
+    ["Malam ini: urutkan 5 pengeluaran terbesarmu bulan lalu", "Tandai satu yang bisa dipotong tanpa turun kualitas", "Simpan video ini buat nanti"],
+    ["autoaja.agency", "Follow atau repost postingan ini biar yang lain tau juga!"]
+  ],
+  "caption": [
+    {"kalimat": "Lima pengeluaran terbesarmu, mana yang bisa dipotong tanpa turun kualitas?", "mulai": 0.32, "akhir": 4.48},
+    {"kalimat": "Aturan kesembilan Sam Walton: kendalikan pengeluaran lebih baik dari pesaing.", "mulai": 4.88, "akhir": 8.96},
+    {"kalimat": "Menurut halaman Walmart, usaha efisien, alias gak boros, masih bisa pulih walau banyak salah langkah.", "mulai": 9.32, "akhir": 14.98},
+    {"kalimat": "Di warung contoh, total lima pengeluarannya sepuluh juta.", "mulai": 15.4, "akhir": 18.28},
+    {"kalimat": "Belanja barang enam puluh persen, plastik cuma empat persen.", "mulai": 18.5, "akhir": 21.16},
+    {"kalimat": "Tandai satu, misalnya plastik.", "mulai": 21.54, "akhir": 23.48},
+    {"kalimat": "Memang terkecil, tapi paling gampang dipotong tanpa nyentuh gaji atau mutu.", "mulai": 23.82, "akhir": 27.46},
+    {"kalimat": "Ukurannya pas atau kebesaran?", "mulai": 27.84, "akhir": 29.38},
+    {"kalimat": "Kalau plastiknya turun seratus ribu, setahun hemat satu koma dua juta.", "mulai": 29.72, "akhir": 33.18},
+    {"kalimat": "Malam ini, urutkan pengeluaranmu, lalu tandai satu.", "mulai": 33.62, "akhir": 36.64},
+    {"kalimat": "Follow atau repost postingan ini biar yang lain tau juga!", "mulai": 37.02, "akhir": 39.92}
+  ]
+}

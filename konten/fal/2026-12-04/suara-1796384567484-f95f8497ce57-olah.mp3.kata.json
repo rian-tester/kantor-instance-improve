@@ -1,0 +1,833 @@
+{
+  "text": "Resident Evil 4 diem-diem nilai cara kamu main menurut buku panduan resminya. Nilainya satu sampai sepuluh. Di Normal, kamu mulai di empat. Mainnya jelek, bisa turun ke dua. Mainnya bagus, naik sampai tujuh. Musuh ikut berubah dari serangan sampai ketahanannya. Di luar buku itu, Capcom nggak pernah mengonfirmasinya, kata Engadget. Contoh yang diakui pembuatnya, Crash Bandicoot. Pemain sering mati dikejar batu, batunya diperlambat sedikit tiap kali. Versi kamu, coba satu angka tersembunyi mulai di empat. Pemain mati, turun satu. Lolos ruangan tanpa luka, naik satu. Angka itu mengatur sakitnya pukulan musuh. Bedanya tipis biar pemain nggak sadar. Follow atau repost postingan ini biar yang lain tahu juga.",
+  "language_code": "ind",
+  "language_probability": 1,
+  "words": [
+    {
+      "text": "Resident",
+      "start": 0.3,
+      "end": 0.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Evil",
+      "start": 0.72,
+      "end": 0.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "4",
+      "start": 0.98,
+      "end": 1.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "diem-diem",
+      "start": 1.68,
+      "end": 2.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "nilai",
+      "start": 2.2,
+      "end": 2.46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "cara",
+      "start": 2.5,
+      "end": 2.66,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kamu",
+      "start": 2.7,
+      "end": 2.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "main",
+      "start": 2.92,
+      "end": 3.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "menurut",
+      "start": 3.56,
+      "end": 3.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "buku",
+      "start": 3.88,
+      "end": 4.019,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "panduan",
+      "start": 4.059,
+      "end": 4.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "resminya.",
+      "start": 4.36,
+      "end": 4.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Nilainya",
+      "start": 5.18,
+      "end": 5.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "satu",
+      "start": 5.92,
+      "end": 6.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sampai",
+      "start": 6.42,
+      "end": 6.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sepuluh.",
+      "start": 6.62,
+      "end": 7.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Di",
+      "start": 7.38,
+      "end": 7.46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Normal,",
+      "start": 7.5,
+      "end": 8.039,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kamu",
+      "start": 8.26,
+      "end": 8.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "mulai",
+      "start": 8.54,
+      "end": 8.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 8.74,
+      "end": 8.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "empat.",
+      "start": 8.84,
+      "end": 9.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Mainnya",
+      "start": 9.64,
+      "end": 9.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "jelek,",
+      "start": 9.96,
+      "end": 10.52,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bisa",
+      "start": 10.6,
+      "end": 10.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "turun",
+      "start": 10.8,
+      "end": 10.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ke",
+      "start": 11,
+      "end": 11.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dua.",
+      "start": 11.14,
+      "end": 11.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Mainnya",
+      "start": 11.64,
+      "end": 11.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bagus,",
+      "start": 11.94,
+      "end": 12.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "naik",
+      "start": 12.68,
+      "end": 12.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sampai",
+      "start": 13.02,
+      "end": 13.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tujuh.",
+      "start": 13.24,
+      "end": 13.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Musuh",
+      "start": 13.98,
+      "end": 14.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ikut",
+      "start": 14.34,
+      "end": 14.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "berubah",
+      "start": 14.54,
+      "end": 15.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dari",
+      "start": 15.46,
+      "end": 15.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "serangan",
+      "start": 15.68,
+      "end": 16.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sampai",
+      "start": 16.4,
+      "end": 16.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ketahanannya.",
+      "start": 16.62,
+      "end": 17.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Di",
+      "start": 17.64,
+      "end": 17.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "luar",
+      "start": 17.74,
+      "end": 17.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "buku",
+      "start": 17.94,
+      "end": 18.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "itu,",
+      "start": 18.16,
+      "end": 18.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Capcom",
+      "start": 18.7,
+      "end": 19.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "nggak",
+      "start": 19.04,
+      "end": 19.14,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pernah",
+      "start": 19.18,
+      "end": 19.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "mengonfirmasinya,",
+      "start": 19.36,
+      "end": 20.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kata",
+      "start": 20.38,
+      "end": 20.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Engadget.",
+      "start": 20.58,
+      "end": 21.12,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Contoh",
+      "start": 21.46,
+      "end": 21.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 21.88,
+      "end": 21.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "diakui",
+      "start": 22,
+      "end": 22.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pembuatnya,",
+      "start": 22.34,
+      "end": 22.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Crash",
+      "start": 23.06,
+      "end": 23.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Bandicoot.",
+      "start": 23.3,
+      "end": 23.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Pemain",
+      "start": 24.1,
+      "end": 24.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sering",
+      "start": 24.52,
+      "end": 24.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "mati",
+      "start": 24.72,
+      "end": 24.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dikejar",
+      "start": 24.88,
+      "end": 25.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "batu,",
+      "start": 25.2,
+      "end": 25.52,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "batunya",
+      "start": 25.9,
+      "end": 26.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "diperlambat",
+      "start": 26.38,
+      "end": 26.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sedikit",
+      "start": 26.98,
+      "end": 27.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tiap",
+      "start": 27.36,
+      "end": 27.52,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kali.",
+      "start": 27.58,
+      "end": 27.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Versi",
+      "start": 28.28,
+      "end": 28.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kamu,",
+      "start": 28.54,
+      "end": 28.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "coba",
+      "start": 29.2,
+      "end": 29.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "satu",
+      "start": 29.52,
+      "end": 29.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "angka",
+      "start": 29.74,
+      "end": 29.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tersembunyi",
+      "start": 29.92,
+      "end": 30.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "mulai",
+      "start": 30.56,
+      "end": 30.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 30.88,
+      "end": 30.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "empat.",
+      "start": 30.96,
+      "end": 31.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Pemain",
+      "start": 31.58,
+      "end": 31.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "mati,",
+      "start": 31.86,
+      "end": 32.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "turun",
+      "start": 32.42,
+      "end": 32.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "satu.",
+      "start": 32.619,
+      "end": 32.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Lolos",
+      "start": 33.28,
+      "end": 33.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ruangan",
+      "start": 33.64,
+      "end": 33.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tanpa",
+      "start": 33.94,
+      "end": 34.14,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "luka,",
+      "start": 34.18,
+      "end": 34.46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "naik",
+      "start": 34.66,
+      "end": 34.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "satu.",
+      "start": 34.86,
+      "end": 35.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Angka",
+      "start": 35.54,
+      "end": 35.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "itu",
+      "start": 35.84,
+      "end": 36.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "mengatur",
+      "start": 36.08,
+      "end": 36.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sakitnya",
+      "start": 36.56,
+      "end": 36.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pukulan",
+      "start": 36.98,
+      "end": 37.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "musuh.",
+      "start": 37.28,
+      "end": 37.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Bedanya",
+      "start": 37.98,
+      "end": 38.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tipis",
+      "start": 38.32,
+      "end": 39.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "biar",
+      "start": 39.06,
+      "end": 39.22,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pemain",
+      "start": 39.24,
+      "end": 39.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "nggak",
+      "start": 39.5,
+      "end": 39.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sadar.",
+      "start": 39.66,
+      "end": 40.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Follow",
+      "start": 40.46,
+      "end": 40.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "atau",
+      "start": 40.9,
+      "end": 41.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "repost",
+      "start": 41.1,
+      "end": 41.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "postingan",
+      "start": 41.36,
+      "end": 41.66,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini",
+      "start": 41.74,
+      "end": 42.1,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "biar",
+      "start": 42.16,
+      "end": 42.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 42.34,
+      "end": 42.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lain",
+      "start": 42.46,
+      "end": 42.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tahu",
+      "start": 42.64,
+      "end": 42.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "juga.",
+      "start": 42.82,
+      "end": 43.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    }
+  ],
+  "kalimat": [
+    {
+      "kalimat": "Resident Evil 4 diem-diem nilai cara kamu main menurut buku panduan resminya.",
+      "mulai": 0.3,
+      "akhir": 4.88
+    },
+    {
+      "kalimat": "Nilainya satu sampai sepuluh.",
+      "mulai": 5.18,
+      "akhir": 7.06
+    },
+    {
+      "kalimat": "Di Normal, kamu mulai di empat.",
+      "mulai": 7.38,
+      "akhir": 9.26
+    },
+    {
+      "kalimat": "Mainnya jelek, bisa turun ke dua.",
+      "mulai": 9.64,
+      "akhir": 11.44
+    },
+    {
+      "kalimat": "Mainnya bagus, naik sampai tujuh.",
+      "mulai": 11.64,
+      "akhir": 13.6
+    },
+    {
+      "kalimat": "Musuh ikut berubah dari serangan sampai ketahanannya.",
+      "mulai": 13.98,
+      "akhir": 17.26
+    },
+    {
+      "kalimat": "Di luar buku itu, Capcom nggak pernah mengonfirmasinya, kata Engadget.",
+      "mulai": 17.64,
+      "akhir": 21.12
+    },
+    {
+      "kalimat": "Contoh yang diakui pembuatnya, Crash Bandicoot.",
+      "mulai": 21.46,
+      "akhir": 23.76
+    },
+    {
+      "kalimat": "Pemain sering mati dikejar batu, batunya diperlambat sedikit tiap kali.",
+      "mulai": 24.1,
+      "akhir": 27.88
+    },
+    {
+      "kalimat": "Versi kamu, coba satu angka tersembunyi mulai di empat.",
+      "mulai": 28.28,
+      "akhir": 31.26
+    },
+    {
+      "kalimat": "Pemain mati, turun satu.",
+      "mulai": 31.58,
+      "akhir": 32.94
+    },
+    {
+      "kalimat": "Lolos ruangan tanpa luka, naik satu.",
+      "mulai": 33.28,
+      "akhir": 35.16
+    },
+    {
+      "kalimat": "Angka itu mengatur sakitnya pukulan musuh.",
+      "mulai": 35.54,
+      "akhir": 37.68
+    },
+    {
+      "kalimat": "Bedanya tipis biar pemain nggak sadar.",
+      "mulai": 37.98,
+      "akhir": 40.06
+    },
+    {
+      "kalimat": "Follow atau repost postingan ini biar yang lain tahu juga.",
+      "mulai": 40.46,
+      "akhir": 43.16
+    }
+  ]
+}

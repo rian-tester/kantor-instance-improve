@@ -1,0 +1,28 @@
+{
+  "catatan": "Props ReelsT60 (video/src/T60.tsx). Teks layar = salinan persis hasil/naskah-T-60-20261213-v3.json (layar). mulaiAdegan (detik) dari kata.json VO olah; adegan 2 sengaja 5,2 (bukan 5,58) supaya klip hook gak ditahan >0,6 dtk. Batas frame = round(mulai*30)-6: 0,150,305,374,483,623,755,894,1094. Durasi 1292 frame = ceil(41,85*30+36).",
+  "vo": "konten/fal/2026-12-04/suara-1796384599740-50e8b30138d7-olah.mp3",
+  "voVolume": 1.1,
+  "voDurasi": 41.85,
+  "naskah": "Di demo situs Summer Engine, satu kalimat diketik ke chat, kristal muncul di game. Repo GitHub-nya berisi MCP server, jalur agen AI ke alat engine. Di terminal, pakai baris README ini. Ini lanjutan demonya, tapi hasilmu tetap perlu kamu cek. Situsnya majang game yang dibikin pakai Summer, sebagian bisa dimainkan di browser. Pakai Claude Code? Pasang plugin-nya, lalu ketik slash summer start. Aplikasinya cuma buat Windows dan Mac Apple silicon, butuh ruang beberapa giga. Agen di aplikasi Summer pakai kuota AI, jatah gratisnya terbatas. Langganan Claude-mu dibayar terpisah ke Anthropic. Simpan video ini buat nanti. Follow atau repost postingan ini biar yang lain tau juga!",
+  "caption": "konten/fal/2026-12-04/suara-1796384599740-50e8b30138d7-olah.mp3.kata.json",
+  "mulaiAdegan": [0, 5.2, 10.38, 12.66, 16.3, 20.96, 25.38, 30.0, 36.68],
+  "klip": {
+    "hook": {"src": "T60/rec3-situs-demo.mp4", "srcW": 1280, "srcH": 708, "mulai": 42.0, "akhir": 46.2, "potong": {"x": 453, "y": 120, "w": 642, "h": 440}},
+    "hookZoom": {"src": "T60/rec3-situs-demo.mp4", "srcW": 1280, "srcH": 708, "mulai": 42.0, "akhir": 46.2, "potong": {"x": 812, "y": 236, "w": 273, "h": 50}},
+    "payoff": {"src": "T60/rec3-situs-demo.mp4", "srcW": 1280, "srcH": 708, "mulai": 47.9, "akhir": 51.5, "potong": {"x": 453, "y": 120, "w": 642, "h": 440}},
+    "founderstar": {"src": "T60/rec2-founderstar.mp4", "srcW": 1280, "srcH": 706, "mulai": 0.0, "akhir": 2.6, "potong": {"x": 140, "y": 92, "w": 700, "h": 449}, "batasKananX": 840},
+    "arena": {"src": "T60/rec1-warlock-arena.mp4", "srcW": 1280, "srcH": 796, "mulai": 12.0, "akhir": 14.4, "potong": {"x": 19, "y": 0, "w": 1242, "h": 796}},
+    "galeriJudul": {"src": "T60/rec3-situs-demo.mp4", "srcW": 1280, "srcH": 708, "mulai": 4.0, "akhir": 5.2, "potong": {"x": 184, "y": 470, "w": 540, "h": 90}, "pakai": false, "alasan": "Dibuang (S2): halaman sedang scroll, baris logo Trusted by people from cuma ±120 px di atas judul, posisi per frame gak bisa dipastikan dari sampel 1 fps. Komponen gak memakai entri ini."}
+  },
+  "layar": [
+    ["DEMO DI SITUS SUMMER ENGINE: SATU KALIMAT DIKETIK, KRISTAL MUNCUL DI GAME", "Kalimat di demo: \"Create a magical forest clearing with floating crystals.\"", "Artinya: bikin tanah lapang di hutan ajaib, dengan kristal melayang", "Cuplikan dari situs summerengine.com. Game milik pembuatnya."],
+    ["SUMMER ENGINE: aplikasi bikin game, dibangun di atas Godot (menurut docs)", "repo = folder kode di GitHub", "Isi repo: alat perintah (CLI), MCP server, integrasi agen", "MCP server = jalur biar agen AI bisa pakai alat di engine", "agen AI = AI yang mengerjakan tugas sendiri", "github.com/SummerEngine/summer dan docs.summerengine.com, dibaca 04/12/2026"],
+    ["TERMINAL: kolom tempat ngetik perintah ke komputer", "npx -y summer-engine@latest dev", "Kata README, perintah ini buat mulai bikin game. Butuh Node 22 ke atas", "README = petunjuk pakai di halaman repo", "Ilustrasi, bukan rekaman: perintah dari README github.com/SummerEngine/summer, dibaca 04/12/2026"],
+    ["LANJUTAN DEMO TADI: KRISTALNYA MUNCUL DI SEKITAR KARAKTER", "Panel chat di demo bernama Summer Agent, agen di aplikasi Summer", "Ini video demo dari situs, bukan rekaman tim late30", "Hasilmu bisa beda dari demo ini", "Cuplikan dari situs summerengine.com. Game milik pembuatnya."],
+    ["GALERI SITUS: GAME YANG DIBIKIN PAKAI SUMMER, MENURUT SITUSNYA", "Founderstar, game komedi startup. Halamannya bertuliskan Plays in browser", "Game arena di atas lava, juga dipajang di situs Summer Engine", "Game ini bukan buatan tim late30, dan bukan bukti hasil satu prompt", "Cuplikan dari situs summerengine.com. Game milik pembuatnya."],
+    ["CLAUDE CODE: pasang plugin, alias tambahan kemampuan untuk Claude Code", "/plugin install summer --marketplace summerengine/summer", "Lalu ketik /summer:start", "Dua perintah ini diketik di dalam Claude Code (menurut README)", "Ilustrasi, bukan rekaman: perintah dari README github.com/SummerEngine/summer, dibaca 04/12/2026"],
+    ["SYARAT SEBELUM KAMU MULAI", "Aplikasi: Windows 10 atau lebih baru 64-bit, atau Mac Apple silicon dengan macOS 11 ke atas", "Untuk Linux gak ada aplikasinya", "Unduhan aplikasi sekitar 660 MB, ruang kosong sekitar 2 GB", "Kalau mulai dari templat Sun Temple (dunia 3D siap pakai dari Summer), perlu tambahan sekitar 3,7 GB", "Perintah npx tadi butuh Node 22 ke atas, program penjalan kode JavaScript", "README dan docs install Summer Engine, dibaca 04/12/2026"],
+    ["YANG PERLU KAMU BAYAR", "Agen di aplikasi Summer pakai kuota AI. Paket gratis jatahnya terbatas, sisanya berbayar (docs Summer, 04/12/2026)", "Kalau lewat Claude Code, langganan Claude-mu dibayar terpisah ke Anthropic", "Bikin aset (gambar, model 3D, audio) juga makan kuota Summer", "Paket Pro $20/bulan, top-up mulai $5", "Yang gratis: aplikasi dan MCP lokal. Repo-nya MIT, kode engine-nya tertutup", "summerengine.com dan docs.summerengine.com, dibuka 04/12/2026"],
+    ["late30_studio", "SIMPAN VIDEO INI BUAT NANTI", "FOLLOW ATAU REPOST POSTINGAN INI BIAR YANG LAIN TAU JUGA!", "Repo: github.com/SummerEngine/summer (MIT)"]
+  ]
+}

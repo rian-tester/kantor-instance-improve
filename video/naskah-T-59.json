@@ -1,0 +1,19 @@
+{
+  "vo": "konten/fal/2026-12-04/suara-1796384567484-f95f8497ce57-olah.mp3",
+  "voVolume": 1.1,
+  "voDurasi": 43.4,
+  "caption": "konten/fal/2026-12-04/suara-1796384567484-f95f8497ce57-olah.mp3.kata.json",
+  "naskah": "Resident Evil empat diam-diam menilai cara kamu main, menurut buku panduan resminya. Nilainya satu sampai sepuluh. Di Normal, kamu mulai di empat. Mainnya jelek, bisa turun ke dua. Mainnya bagus, naik sampai tujuh. Musuh ikut berubah, dari serangan sampai ketahanannya. Di luar buku itu, Capcom gak pernah mengonfirmasinya, kata Engadget. Contoh yang diakui pembuatnya: Crash Bandicoot. Pemain sering mati dikejar batu? Batunya diperlambat sedikit tiap kali. Versi kamu: coba satu angka tersembunyi, mulai di empat. Pemain mati, turun satu. Lolos ruangan tanpa luka, naik satu. Angka itu mengatur sakitnya pukulan musuh. Bedanya tipis, biar pemain gak sadar. Follow atau repost postingan ini biar yang lain tau juga!",
+  "mulaiAdegan": [0, 5.18, 9.64, 17.64, 21.46, 28.28, 35.54, 40.46],
+  "klip": {"src": "T59/re4-trailer-switch.mp4", "mulai": 5.8, "akhir": 9.4, "x0": 100, "zoom": 1.1},
+  "layar": [
+    ["RE4 DIAM-DIAM MENILAI CARA KAMU MAIN", "+ cara bikin versimu di game sendiri", "NILAI CARA MAIN KAMU: ?", "Menurut buku panduan resmi RE4 (2005), dikutip Wikipedia", "Klip: Nintendo Portugal (YouTube). Game: Resident Evil 4, Capcom"],
+    ["SKALA 1-10, GAK DISEBUT DI DALAM GAME", "Normal: mulai di nilai 4", "nilai (grade) = angka tersembunyi untuk cara kamu main", "Menurut buku panduan resmi RE4 (2005), dikutip Wikipedia. Ilustrasi"],
+    ["NORMAL: 2 SAMPAI 7", "Mainnya jelek: turun ke 2", "Mainnya bagus: naik ke 7", "Yang berubah: serangan musuh, sakit pukulannya, ketahanannya", "Pemain mati: nilai turun", "Pemain main bagus: nilai naik", "Menurut buku panduan resmi RE4 (2005), dikutip Wikipedia. Ilustrasi, langkah meter bukan dari sumber"],
+    ["DI LUAR BUKU ITU, CAPCOM GAK PERNAH MENGONFIRMASI", "BELUM DIKONFIRMASI OLEH CAPCOM", "Engadget, 3 Jun 2015"],
+    ["DIAKUI PEMBUATNYA: CRASH BANDICOOT", "Kata Jason Rubin: kalau pemain sering mati dikejar batu, batunya diperlambat sedikit tiap kali", "Pemain mati: 1, 2, 3", "Blog Andy Gavin, 7 Feb 2011. Ilustrasi, bukan rekaman Crash"],
+    ["VERSI KAMU UNTUK GAME SENDIRI", "rank = nilai tersembunyi untuk cara pemain main", "rank mulai 4 (jangan tampil di layar game)", "Pemain mati -> rank - 1", "Lolos ruangan tanpa luka -> rank + 1", "Batas: 2 sampai 7", "Saran late30, bukan dari RE4"],
+    ["damage = 10 x (0,8 + rank x 0,05)", "rank 2: damage 9", "rank 4: damage 10", "rank 7: damage 11,5", "damage = sakitnya pukulan musuh", "Tambahkan rank tersembunyi, mulai 4, batas 2 sampai 7. Pemain mati: rank -1. Lolos ruangan tanpa kena damage: rank +1. Damage musuh = damage dasar x (0,8 + rank x 0,05). Jangan tampilkan rank di layar.", "Angka contoh late30, uji dulu di game kamu"],
+    ["late30_studio", "SIMPAN BUAT GAME KAMU", "FOLLOW ATAU REPOST POSTINGAN INI BIAR YANG LAIN TAU JUGA!", "Klip RE4: Nintendo Portugal (YouTube). Resident Evil 4: Capcom. Crash Bandicoot: Naughty Dog"]
+  ]
+}

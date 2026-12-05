@@ -1,0 +1,757 @@
+{
+  "text": "Lima pengeluaran terbesarmu mana yang bisa dipotong tanpa turun kualitas? Aturan kesembilan Sam Walton, kendalikan pengeluaran lebih baik dari pesaing. Menurut halaman Walmart, usaha efisien alias gak boros masih bisa pulih walau banyak salah langkah. Di warung contoh, total lima pengeluarannya sepuluh juta, belanja barang enam puluh persen, plastik cuma empat persen. Tandai satu. Misalnya plastik. Memang terkecil tapi paling gampang dipotong tanpa nyentuh gaji atau mutu. Ukurannya pas atau kebesaran. Kalau plastiknya turun seratus ribu, setahun hemat satu koma dua juta. Malam ini, urutkan pengeluaranmu lalu tandai satu. Follow atau repost postingan ini biar yang lain tahu juga.",
+  "language_code": "ind",
+  "language_probability": 1,
+  "words": [
+    {
+      "text": "Lima",
+      "start": 0.36,
+      "end": 0.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pengeluaran",
+      "start": 0.92,
+      "end": 1.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "terbesarmu",
+      "start": 1.48,
+      "end": 2.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "mana",
+      "start": 2.76,
+      "end": 3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 3.04,
+      "end": 3.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bisa",
+      "start": 3.2,
+      "end": 3.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dipotong",
+      "start": 3.42,
+      "end": 4.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tanpa",
+      "start": 4.16,
+      "end": 4.52,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "turun",
+      "start": 4.58,
+      "end": 4.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kualitas?",
+      "start": 4.88,
+      "end": 5.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Aturan",
+      "start": 6.16,
+      "end": 6.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kesembilan",
+      "start": 6.54,
+      "end": 7.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Sam",
+      "start": 7.22,
+      "end": 7.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Walton,",
+      "start": 7.42,
+      "end": 7.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kendalikan",
+      "start": 8.34,
+      "end": 8.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pengeluaran",
+      "start": 9.02,
+      "end": 9.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lebih",
+      "start": 9.72,
+      "end": 10,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "baik",
+      "start": 10.08,
+      "end": 10.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dari",
+      "start": 10.48,
+      "end": 10.64,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pesaing.",
+      "start": 10.66,
+      "end": 11.12,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Menurut",
+      "start": 11.76,
+      "end": 12.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "halaman",
+      "start": 12.1,
+      "end": 12.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Walmart,",
+      "start": 12.48,
+      "end": 12.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "usaha",
+      "start": 13.36,
+      "end": 13.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "efisien",
+      "start": 13.8,
+      "end": 14.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "alias",
+      "start": 14.72,
+      "end": 14.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "gak",
+      "start": 15.02,
+      "end": 15.12,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "boros",
+      "start": 15.16,
+      "end": 15.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "masih",
+      "start": 16.02,
+      "end": 16.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bisa",
+      "start": 16.32,
+      "end": 16.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pulih",
+      "start": 16.62,
+      "end": 17.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "walau",
+      "start": 17.12,
+      "end": 17.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "banyak",
+      "start": 17.44,
+      "end": 17.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "salah",
+      "start": 17.86,
+      "end": 18.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "langkah.",
+      "start": 18.12,
+      "end": 18.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Di",
+      "start": 19.18,
+      "end": 19.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "warung",
+      "start": 19.32,
+      "end": 19.66,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "contoh,",
+      "start": 19.7,
+      "end": 20.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "total",
+      "start": 20.44,
+      "end": 20.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lima",
+      "start": 20.84,
+      "end": 21.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pengeluarannya",
+      "start": 21.12,
+      "end": 21.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sepuluh",
+      "start": 22,
+      "end": 22.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "juta,",
+      "start": 22.34,
+      "end": 22.66,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "belanja",
+      "start": 23.2,
+      "end": 23.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "barang",
+      "start": 23.6,
+      "end": 23.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "enam",
+      "start": 24,
+      "end": 24.14,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "puluh",
+      "start": 24.18,
+      "end": 24.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "persen,",
+      "start": 24.36,
+      "end": 24.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "plastik",
+      "start": 25.1,
+      "end": 25.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "cuma",
+      "start": 25.6,
+      "end": 25.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "empat",
+      "start": 25.8,
+      "end": 25.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "persen.",
+      "start": 26.02,
+      "end": 26.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Tandai",
+      "start": 26.94,
+      "end": 27.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "satu.",
+      "start": 27.48,
+      "end": 27.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Misalnya",
+      "start": 28.16,
+      "end": 28.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "plastik.",
+      "start": 28.76,
+      "end": 29.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Memang",
+      "start": 29.7,
+      "end": 29.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "terkecil",
+      "start": 29.98,
+      "end": 30.66,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tapi",
+      "start": 30.72,
+      "end": 30.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "paling",
+      "start": 31.04,
+      "end": 31.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "gampang",
+      "start": 31.36,
+      "end": 31.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dipotong",
+      "start": 31.78,
+      "end": 32.259,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tanpa",
+      "start": 32.32,
+      "end": 32.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "nyentuh",
+      "start": 32.6,
+      "end": 32.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "gaji",
+      "start": 32.96,
+      "end": 33.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "atau",
+      "start": 33.42,
+      "end": 33.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "mutu.",
+      "start": 33.62,
+      "end": 33.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Ukurannya",
+      "start": 34.64,
+      "end": 35.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pas",
+      "start": 35.34,
+      "end": 35.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "atau",
+      "start": 35.68,
+      "end": 35.82,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kebesaran.",
+      "start": 35.86,
+      "end": 36.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Kalau",
+      "start": 37.02,
+      "end": 37.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "plastiknya",
+      "start": 37.28,
+      "end": 37.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "turun",
+      "start": 37.76,
+      "end": 38.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "seratus",
+      "start": 38.06,
+      "end": 38.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ribu,",
+      "start": 38.44,
+      "end": 38.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "setahun",
+      "start": 39.2,
+      "end": 39.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "hemat",
+      "start": 39.68,
+      "end": 39.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "satu",
+      "start": 40.02,
+      "end": 40.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "koma",
+      "start": 40.42,
+      "end": 40.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dua",
+      "start": 40.66,
+      "end": 40.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "juta.",
+      "start": 40.86,
+      "end": 41.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Malam",
+      "start": 41.78,
+      "end": 42.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini,",
+      "start": 42.1,
+      "end": 42.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "urutkan",
+      "start": 42.78,
+      "end": 43.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pengeluaranmu",
+      "start": 43.24,
+      "end": 44.14,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lalu",
+      "start": 44.22,
+      "end": 44.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tandai",
+      "start": 44.56,
+      "end": 45.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "satu.",
+      "start": 45.06,
+      "end": 45.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Follow",
+      "start": 46.02,
+      "end": 46.52,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "atau",
+      "start": 46.62,
+      "end": 46.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "repost",
+      "start": 46.84,
+      "end": 47.22,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "postingan",
+      "start": 47.26,
+      "end": 47.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini",
+      "start": 47.7,
+      "end": 48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "biar",
+      "start": 48.08,
+      "end": 48.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 48.32,
+      "end": 48.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lain",
+      "start": 48.46,
+      "end": 48.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tahu",
+      "start": 48.74,
+      "end": 48.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "juga.",
+      "start": 49,
+      "end": 49.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    }
+  ],
+  "kalimat": [
+    {
+      "kalimat": "Lima pengeluaran terbesarmu mana yang bisa dipotong tanpa turun kualitas?",
+      "mulai": 0.36,
+      "akhir": 5.42
+    },
+    {
+      "kalimat": "Aturan kesembilan Sam Walton, kendalikan pengeluaran lebih baik dari pesaing.",
+      "mulai": 6.16,
+      "akhir": 11.12
+    },
+    {
+      "kalimat": "Menurut halaman Walmart, usaha efisien alias gak boros masih bisa pulih walau banyak salah langkah.",
+      "mulai": 11.76,
+      "akhir": 18.54
+    },
+    {
+      "kalimat": "Di warung contoh, total lima pengeluarannya sepuluh juta, belanja barang enam puluh persen, plastik cuma empat persen.",
+      "mulai": 19.18,
+      "akhir": 26.44
+    },
+    {
+      "kalimat": "Tandai satu.",
+      "mulai": 26.94,
+      "akhir": 27.86
+    },
+    {
+      "kalimat": "Misalnya plastik.",
+      "mulai": 28.16,
+      "akhir": 29.2
+    },
+    {
+      "kalimat": "Memang terkecil tapi paling gampang dipotong tanpa nyentuh gaji atau mutu.",
+      "mulai": 29.7,
+      "akhir": 33.98
+    },
+    {
+      "kalimat": "Ukurannya pas atau kebesaran.",
+      "mulai": 34.64,
+      "akhir": 36.44
+    },
+    {
+      "kalimat": "Kalau plastiknya turun seratus ribu, setahun hemat satu koma dua juta.",
+      "mulai": 37.02,
+      "akhir": 41.2
+    },
+    {
+      "kalimat": "Malam ini, urutkan pengeluaranmu lalu tandai satu.",
+      "mulai": 41.78,
+      "akhir": 45.42
+    },
+    {
+      "kalimat": "Follow atau repost postingan ini biar yang lain tahu juga.",
+      "mulai": 46.02,
+      "akhir": 49.4
+    }
+  ]
+}

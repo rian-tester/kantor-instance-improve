@@ -1,0 +1,28 @@
+{
+  "vo": "",
+  "voVolume": 1.1,
+  "voDurasi": 44,
+  "naskah": "Di docs Summer Engine, satu permintaan ini jadi game yang bisa di-Play. Summer Engine itu aplikasi bikin game. Repo-nya berisi MCP, jalur biar AI bisa pakai alat engine. Mulainya di terminal, tempat ngetik perintah, pakai baris README ini. Menurut docs, game-nya muncul di editor, dan Summer ngetes dulu sebelum lapor selesai. Pakai Claude Code? Pasang plugin-nya, alias tambahan kemampuan, lalu ketik slash summer start. Hasilnya tetap perlu kamu cek. Butuh Node dua puluh dua ke atas. Aplikasinya sekitar enam ratus enam puluh mega, cuma Windows dan Mac Apple silicon. Claude-nya bayar sendiri, bikin aset pakai kredit berbayar. Simpan buat nanti. Follow atau repost postingan ini biar yang lain tau juga!",
+  "caption": [
+    {"kalimat": "Di docs Summer Engine, satu permintaan ini jadi game yang bisa di-Play.", "mulai": 0.06, "akhir": 3.5},
+    {"kalimat": "Summer Engine itu aplikasi bikin game. Repo-nya berisi MCP, jalur biar AI bisa pakai alat engine.", "mulai": 3.8, "akhir": 9.6},
+    {"kalimat": "Mulainya di terminal, tempat ngetik perintah, pakai baris README ini.", "mulai": 9.9, "akhir": 13.7},
+    {"kalimat": "Menurut docs, game-nya muncul di editor, dan Summer ngetes dulu sebelum lapor selesai.", "mulai": 14.0, "akhir": 19.0},
+    {"kalimat": "Pakai Claude Code? Pasang plugin-nya, alias tambahan kemampuan, lalu ketik slash summer start.", "mulai": 19.3, "akhir": 24.3},
+    {"kalimat": "Hasilnya tetap perlu kamu cek.", "mulai": 24.6, "akhir": 26.6},
+    {"kalimat": "Butuh Node dua puluh dua ke atas. Aplikasinya sekitar enam ratus enam puluh mega, cuma Windows dan Mac Apple silicon.", "mulai": 26.9, "akhir": 34.6},
+    {"kalimat": "Claude-nya bayar sendiri, bikin aset pakai kredit berbayar.", "mulai": 34.9, "akhir": 38.0},
+    {"kalimat": "Simpan buat nanti. Follow atau repost postingan ini biar yang lain tau juga!", "mulai": 38.3, "akhir": 43.5}
+  ],
+  "layar": [
+    ["SATU PERMINTAAN INI JADI GAME YANG BISA DI-PLAY", "Make a third-person adventure in a desert ruin. I collect five glowing relics while stone guardians patrol. Show how many relics I have, and play a sound when I pick one up.", "Contoh prompt dari docs Summer Engine", "Ilustrasi, bukan rekaman Summer Engine"],
+    ["SUMMER ENGINE", "Aplikasi bikin game, dibangun di atas Godot (menurut docs)", "repo = folder kode di GitHub", "Isi repo: alat perintah (CLI), MCP server, integrasi agen", "MCP = jalur biar agen AI bisa pakai alat di engine", "agen AI = AI yang mengerjakan tugas sendiri", "github.com/SummerEngine/summer, dibaca 04/12/2026"],
+    ["TERMINAL", "terminal = kolom tempat mengetik perintah ke komputer", "npx -y summer-engine@latest dev", "Perlu Node 22+", "README = petunjuk pakai di halaman repo", "Ilustrasi: perintah dari README, bukan rekaman"],
+    ["MUNCUL DI EDITOR", "Artinya: game petualangan di reruntuhan gurun. Kumpulkan 5 relik bercahaya, penjaga batu berpatroli.", "Menurut docs: game muncul di editor, Summer mengetesnya sebelum lapor selesai", "Contoh docs memakai aplikasi Summer dan Summer Agent", "Ilustrasi, bukan rekaman Summer Engine"],
+    ["CLAUDE CODE", "plugin = tambahan kemampuan untuk Claude Code", "/plugin install summer --marketplace summerengine/summer", "/summer:start", "Diketik di dalam Claude Code (menurut README)", "Ilustrasi: perintah dari README, bukan rekaman"],
+    ["VERSI KAMU", "Hasilmu bisa beda", "Di editor ada tombol Fix it dan Undo this turn (menurut docs)", "Ilustrasi, bukan rekaman Summer Engine"],
+    ["SYARATNYA", "Node 22 ke atas (program penjalan kode JavaScript)", "Aplikasi sekitar 660 MB", "Windows 10 atau lebih baru, 64-bit", "Mac Apple silicon, macOS 11 ke atas", "Linux: tanpa aplikasi", "README dan docs Summer Engine, dibaca 04/12/2026"],
+    ["BIAYANYA", "Claude: bayar sendiri ke Anthropic", "Aset (gambar, model 3D, audio) pakai Summer credits", "Paket mulai $20/bulan, top-up mulai $5", "Repo: MIT. Engine: gratis diunduh, kode tertutup", "summerengine.com, dicek 04/12/2026"],
+    ["late30_studio", "SIMPAN BUAT NANTI", "FOLLOW ATAU REPOST POSTINGAN INI BIAR YANG LAIN TAU JUGA!", "Repo: github.com/SummerEngine/summer (MIT)"]
+  ]
+}

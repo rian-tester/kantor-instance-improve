@@ -1,0 +1,797 @@
+{
+  "text": "Di demo situs Summer Engine, satu kalimat diketik ke chat, kristal muncul di game. Repo GitHub-nya berisi MCP server, jalur agen AI ke alat engine. Di terminal, pakai baris README ini. Ini lanjutan demonya, tapi hasilmu tetap perlu kamu cek. Situsnya majang game yang dibikin pakai Summer, sebagian bisa dimainkan di browser. Pakai Cloud Code? Pasang plugin-nya, lalu ketik /summer start. Aplikasinya cuma buat Windows dan Mac Apple Silicon, butuh ruang beberapa giga. Agen di aplikasi Summer pakai kuota AI, jatah gratisnya terbatas. Langganan cloud-mu dibayar terpisah ke Anthropic. Simpan video ini buat nanti. Follow atau repost postingan ini biar yang lain tahu juga.",
+  "language_code": "ind",
+  "language_probability": 1,
+  "words": [
+    {
+      "text": "Di",
+      "start": 0.34,
+      "end": 0.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "demo",
+      "start": 0.48,
+      "end": 0.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "situs",
+      "start": 0.78,
+      "end": 0.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Summer",
+      "start": 1.04,
+      "end": 1.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Engine,",
+      "start": 1.34,
+      "end": 1.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "satu",
+      "start": 1.96,
+      "end": 2.18,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kalimat",
+      "start": 2.22,
+      "end": 2.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "diketik",
+      "start": 2.62,
+      "end": 2.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ke",
+      "start": 2.98,
+      "end": 3.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "chat,",
+      "start": 3.18,
+      "end": 3.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kristal",
+      "start": 3.68,
+      "end": 4.22,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "muncul",
+      "start": 4.3,
+      "end": 4.66,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 4.68,
+      "end": 4.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "game.",
+      "start": 4.86,
+      "end": 5.14,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Repo",
+      "start": 5.58,
+      "end": 5.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "GitHub-nya",
+      "start": 5.84,
+      "end": 6.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "berisi",
+      "start": 6.5,
+      "end": 6.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "MCP",
+      "start": 7.06,
+      "end": 7.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "server,",
+      "start": 7.4,
+      "end": 7.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "jalur",
+      "start": 8.02,
+      "end": 8.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "agen",
+      "start": 8.4,
+      "end": 8.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "AI",
+      "start": 8.68,
+      "end": 9.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ke",
+      "start": 9.14,
+      "end": 9.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "alat",
+      "start": 9.32,
+      "end": 9.52,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "engine.",
+      "start": 9.58,
+      "end": 10,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Di",
+      "start": 10.38,
+      "end": 10.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "terminal,",
+      "start": 10.48,
+      "end": 10.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pakai",
+      "start": 11.18,
+      "end": 11.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "baris",
+      "start": 11.46,
+      "end": 11.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "README",
+      "start": 11.72,
+      "end": 11.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini.",
+      "start": 12.04,
+      "end": 12.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Ini",
+      "start": 12.66,
+      "end": 12.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lanjutan",
+      "start": 12.96,
+      "end": 13.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "demonya,",
+      "start": 13.36,
+      "end": 13.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tapi",
+      "start": 14.1,
+      "end": 14.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "hasilmu",
+      "start": 14.44,
+      "end": 14.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tetap",
+      "start": 14.92,
+      "end": 15.1,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "perlu",
+      "start": 15.14,
+      "end": 15.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kamu",
+      "start": 15.36,
+      "end": 15.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "cek.",
+      "start": 15.64,
+      "end": 15.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Situsnya",
+      "start": 16.3,
+      "end": 16.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "majang",
+      "start": 16.92,
+      "end": 17.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "game",
+      "start": 17.32,
+      "end": 17.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 17.54,
+      "end": 17.64,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dibikin",
+      "start": 17.66,
+      "end": 18,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pakai",
+      "start": 18.04,
+      "end": 18.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Summer,",
+      "start": 18.26,
+      "end": 18.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sebagian",
+      "start": 18.86,
+      "end": 19.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bisa",
+      "start": 19.44,
+      "end": 19.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dimainkan",
+      "start": 19.64,
+      "end": 20.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 20.08,
+      "end": 20.12,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "browser.",
+      "start": 20.16,
+      "end": 20.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Pakai",
+      "start": 20.96,
+      "end": 21.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Cloud",
+      "start": 21.36,
+      "end": 21.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Code?",
+      "start": 21.64,
+      "end": 21.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Pasang",
+      "start": 22.12,
+      "end": 22.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "plugin-nya,",
+      "start": 22.42,
+      "end": 23,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lalu",
+      "start": 23.26,
+      "end": 23.52,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ketik",
+      "start": 23.58,
+      "end": 23.94,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "/summer",
+      "start": 23.96,
+      "end": 24.64,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "start.",
+      "start": 24.72,
+      "end": 25,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Aplikasinya",
+      "start": 25.38,
+      "end": 26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "cuma",
+      "start": 26.06,
+      "end": 26.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "buat",
+      "start": 26.28,
+      "end": 26.46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Windows",
+      "start": 26.5,
+      "end": 26.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dan",
+      "start": 26.98,
+      "end": 27.12,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Mac",
+      "start": 27.16,
+      "end": 27.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Apple",
+      "start": 27.32,
+      "end": 27.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Silicon,",
+      "start": 27.52,
+      "end": 28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "butuh",
+      "start": 28.24,
+      "end": 28.46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ruang",
+      "start": 28.52,
+      "end": 28.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "beberapa",
+      "start": 28.8,
+      "end": 29.12,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "giga.",
+      "start": 29.18,
+      "end": 29.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Agen",
+      "start": 30,
+      "end": 30.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "di",
+      "start": 30.3,
+      "end": 30.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "aplikasi",
+      "start": 30.44,
+      "end": 30.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Summer",
+      "start": 30.84,
+      "end": 31.18,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pakai",
+      "start": 31.22,
+      "end": 31.42,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kuota",
+      "start": 31.44,
+      "end": 31.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "AI,",
+      "start": 31.74,
+      "end": 32.1,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "jatah",
+      "start": 32.34,
+      "end": 32.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "gratisnya",
+      "start": 32.6,
+      "end": 32.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "terbatas.",
+      "start": 33.02,
+      "end": 33.6,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Langganan",
+      "start": 34,
+      "end": 34.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "cloud-mu",
+      "start": 34.42,
+      "end": 34.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dibayar",
+      "start": 34.9,
+      "end": 35.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "terpisah",
+      "start": 35.24,
+      "end": 35.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ke",
+      "start": 35.66,
+      "end": 35.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Anthropic.",
+      "start": 35.76,
+      "end": 36.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Simpan",
+      "start": 36.68,
+      "end": 37.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "video",
+      "start": 37.1,
+      "end": 37.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini",
+      "start": 37.38,
+      "end": 37.52,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "buat",
+      "start": 37.54,
+      "end": 37.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "nanti.",
+      "start": 37.72,
+      "end": 38.12,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Follow",
+      "start": 38.48,
+      "end": 38.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "atau",
+      "start": 38.98,
+      "end": 39.12,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "repost",
+      "start": 39.18,
+      "end": 39.46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "postingan",
+      "start": 39.5,
+      "end": 39.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini",
+      "start": 39.94,
+      "end": 40.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "biar",
+      "start": 40.38,
+      "end": 40.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 40.6,
+      "end": 40.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lain",
+      "start": 40.74,
+      "end": 40.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tahu",
+      "start": 40.94,
+      "end": 41.08,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "juga.",
+      "start": 41.14,
+      "end": 41.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    }
+  ],
+  "kalimat": [
+    {
+      "kalimat": "Di demo situs Summer Engine, satu kalimat diketik ke chat, kristal muncul di game.",
+      "mulai": 0.34,
+      "akhir": 5.14
+    },
+    {
+      "kalimat": "Repo GitHub-nya berisi MCP server, jalur agen AI ke alat engine.",
+      "mulai": 5.58,
+      "akhir": 10
+    },
+    {
+      "kalimat": "Di terminal, pakai baris README ini.",
+      "mulai": 10.38,
+      "akhir": 12.3
+    },
+    {
+      "kalimat": "Ini lanjutan demonya, tapi hasilmu tetap perlu kamu cek.",
+      "mulai": 12.66,
+      "akhir": 15.9
+    },
+    {
+      "kalimat": "Situsnya majang game yang dibikin pakai Summer, sebagian bisa dimainkan di browser.",
+      "mulai": 16.3,
+      "akhir": 20.6
+    },
+    {
+      "kalimat": "Pakai Cloud Code?",
+      "mulai": 20.96,
+      "akhir": 21.88
+    },
+    {
+      "kalimat": "Pasang plugin-nya, lalu ketik /summer start.",
+      "mulai": 22.12,
+      "akhir": 25
+    },
+    {
+      "kalimat": "Aplikasinya cuma buat Windows dan Mac Apple Silicon, butuh ruang beberapa giga.",
+      "mulai": 25.38,
+      "akhir": 29.58
+    },
+    {
+      "kalimat": "Agen di aplikasi Summer pakai kuota AI, jatah gratisnya terbatas.",
+      "mulai": 30,
+      "akhir": 33.6
+    },
+    {
+      "kalimat": "Langganan cloud-mu dibayar terpisah ke Anthropic.",
+      "mulai": 34,
+      "akhir": 36.3
+    },
+    {
+      "kalimat": "Simpan video ini buat nanti.",
+      "mulai": 36.68,
+      "akhir": 38.12
+    },
+    {
+      "kalimat": "Follow atau repost postingan ini biar yang lain tahu juga.",
+      "mulai": 38.48,
+      "akhir": 41.54
+    }
+  ]
+}

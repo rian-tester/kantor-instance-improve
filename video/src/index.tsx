@@ -40,6 +40,12 @@ import {VideoT49v2} from './T49v2';
 import naskahT49v2 from '../naskah-T-49v2.json';
 import {VideoT52} from './T52';
 import naskahT52 from '../naskah-T-52.json';
+import {VideoT59} from './T59';
+import naskahT59 from '../naskah-T-59.json';
+import {VideoT60} from './T60';
+import naskahT60 from '../naskah-T-60.json';
+import {VideoT61} from './T61';
+import naskahT61 from '../naskah-T-61.json';
 
 // Jakarta lokal menjaga huruf yang sama saat render tanpa internet.
 loadFont({family: 'Jakarta', url: staticFile('font/jakarta.woff2'), weight: '100 900'});
@@ -97,7 +103,10 @@ const Root = () => <><Composition id="ReelsT19" component={VideoT19} width={1080
 <Composition id="ReelsT49" component={VideoT49} width={1080} height={1920} fps={30} durationInFrames={1290} defaultProps={naskahT49 as any} calculateMetadata={({props}) => ({durationInFrames: Math.ceil(((props as any).voDurasi ?? 41.78) * 30 + 36)})} />
 <Composition id="ReelsT49v2" component={VideoT49v2} width={1080} height={1920} fps={30} durationInFrames={1150} defaultProps={naskahT49v2 as any} calculateMetadata={({props}) => ({durationInFrames: Math.ceil(((props as any).voDurasi ?? 37.4) * 30 + 30)})} />
 <Composition id="ReelsT52" component={VideoT52} width={1080} height={1920} fps={30} durationInFrames={1182} defaultProps={naskahT52 as any} calculateMetadata={({props}) => ({durationInFrames: Math.ceil(((props as any).voDurasi ?? 37.8) * 30 + 66)})} />
-<Composition id="ContohKantor" component={VideoKantor} width={1080} height={1920} fps={30} durationInFrames={300} defaultProps={contoh as DataVideo} calculateMetadata={({props}) => ({durationInFrames: props.vo && props.voDurasi ? Math.ceil(props.voDurasi * 30) : props.adegan.reduce((total, babak) => total + babak.frame, 0)})} />
+<Composition id="ReelsT59" component={VideoT59} width={1080} height={1920} fps={30} durationInFrames={1332} defaultProps={naskahT59 as any} calculateMetadata={({props}) => ({durationInFrames: Math.ceil(((props as any).voDurasi ?? 43.4) * 30 + 30)})} />
+<Composition id="ReelsT61" component={VideoT61} width={1080} height={1920} fps={30} durationInFrames={1253} defaultProps={naskahT61 as any} calculateMetadata={({props}) => ({durationInFrames: Math.ceil(((props as any).voDurasi ?? 40.23) * 30 + 45)})} />
+<Composition id="ReelsT60" component={VideoT60} width={1080} height={1920} fps={30} durationInFrames={1292} defaultProps={naskahT60 as any} calculateMetadata={({props}) => ({durationInFrames: Math.ceil(((props as any).voDurasi ?? 41.85) * 30 + 36)})} />
+<Composition id="ContohKantor"component={VideoKantor} width={1080} height={1920} fps={30} durationInFrames={300} defaultProps={contoh as DataVideo} calculateMetadata={({props}) => ({durationInFrames: props.vo && props.voDurasi ? Math.ceil(props.voDurasi * 30) : props.adegan.reduce((total, babak) => total + babak.frame, 0)})} />
 <Composition id="ContohAffiliate" component={Affiliate} width={1080} height={1920} fps={30} durationInFrames={450} defaultProps={produk as DataAffiliate} calculateMetadata={({props}) => ({durationInFrames: Math.ceil(props.durasi * 30)})} />
 </>;
 registerRoot(Root);

@@ -1,4 +1,4 @@
-# Foto pratinjau 2026-11-10T11:18:41.623Z
+# Foto pratinjau 2026-12-04T11:45:31.622Z
 
 - index.html (hp 390px, tinggi 4159px) → web/foto/index-hp.png ✅
 - index.html (laptop 1440px, tinggi 2882px) → web/foto/index-laptop.png ✅

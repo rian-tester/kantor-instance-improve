@@ -1,5 +1,5 @@
 {
- "status": "terjadwal",
+ "status": "gagal",
  "sidik": "0212e9a421e0ef06a8c7259908fab3dec11c97a26c42459c6fc2130eaa1661f0",
  "disetujui": "2026-11-28T14:24:10.395Z",
  "waktuTayang": "2026-12-02T12:00:00.000Z",
@@ -19,8 +19,9 @@
    "platform": "instagram",
    "username": "autoaja.agency",
    "scheduleId": "6b0ae40a7a5f5494d3095aa3",
-   "status": "terjadwal"
+   "status": "gagal",
+   "pesan": "Media download has failed.: The media could not be fetched from the provided URI. Video download failed with: HTTP error code 404. Not Found"
   }
  ],
- "diperbarui": "2026-11-28T14:24:10.625Z"
+ "diperbarui": "2026-12-02T12:10:31.004Z"
 }

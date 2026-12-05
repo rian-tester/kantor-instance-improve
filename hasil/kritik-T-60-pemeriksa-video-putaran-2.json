@@ -1,0 +1,59 @@
+{
+  "task": "T-60",
+  "peran": "pemeriksa-video",
+  "putaran": 2,
+  "tanggal": "2026-12-04",
+  "cakupan": "Render ulang v2 hasil/video-T-60-20261213-v2.mp4 dinilai dari frame per detik (masuk/video-study/t60-out-v2), still f464-v2, klip sumber rec3 f_049-f_053, kode video/src/T60.tsx dan props video/naskah-T-60.json. Video gak diputar, jadi gerak antar frame dan audio belum dinilai.",
+  "berkas_diperiksa": [
+    "hasil/video-T-60-20261213-v2.mp4",
+    "masuk/video-study/t60-out-v2/study.json",
+    "masuk/video-study/t60-out-v2/sheet.jpg",
+    "masuk/video-study/t60-out-v2/f_001,012,013,014,015,016,017,018,030,037.jpg",
+    "hasil/still-T60-f464-v2.png",
+    "masuk/video-study/t60-rec3/f_049,050,052,053.jpg",
+    "masuk/video-study/t60-rec3/study.json",
+    "video/src/T60.tsx",
+    "video/naskah-T-60.json",
+    "hasil/naskah-T-60-20261213-v3.md",
+    "hasil/sutradara-T-60-20261213.md",
+    "hasil/satpam-T-60-20261213-putaran3.md",
+    "brand/standar-reels.md",
+    "hasil/pemeriksa-video-T-60-20261213-putaran1.md"
+  ],
+  "skor": {
+    "cerita": {"nilai": 4, "alasan": "Alurnya runtut. Adegan 4 sekarang menutup janji hook: kalimat, Done., lalu kristal."},
+    "hook": {"nilai": 4, "alasan": "Gak berubah. f_001 konkret di frame 0, detik pertamanya padat."},
+    "ritme": {"nilai": 3, "alasan": "Puncak payoff sekarang ada di dalam adegan. Tapi perintah npx cuma lewat ±0,7-1 dtk (T2), ditambah T5 dan T7. Nilainya jadi 4 kalau T2 beres."},
+    "transisi": {"nilai": 4, "alasan": "Dip 3 ke 4 bersih (f_013). Potongan 8 ke 9 masih terdeteksi alat (T8)."},
+    "kebaca_hp": {"nilai": 3, "alasan": "T2 belum diperbaiki. Teks panel payoff masih terpotong di tepi kanan (T6)."},
+    "payoff": {"nilai": 4, "alasan": "Kristal di sekitar karakter dan Done. tersorot terlihat bersamaan (f464-v2, f_016). Jendela tampil penuhnya ±1-1,3 dtk, dan frame ekor 465-490 belum terbukti (C1)."},
+    "fakta": {"nilai": 4, "alasan": "Nilai akhirnya sesuai naskah (f_030). Nilai antara '2,4 GB' masih sempat tampil (T3)."},
+    "audio": {"nilai": null, "alasan": "Belum dinilai. Belum didengar, dan Claude/cloud serta 'slash' belum dicek."}
+  },
+  "masalah": [
+    {"id": "B1", "berat": "berat", "status": "beres", "lokasi": "Adegan 4; f_016, still f464-v2", "kutipan": "KRISTALNYA MUNCUL DI SEKITAR KARAKTER", "masalah": "Di P1, kristal gak tampil.", "perbaikan": "Sudah diperbaiki: klip 47,9-51,5 dan bingkai Done. di t=26. Kristal dan Done. sekarang terlihat."},
+    {"id": "C1", "berat": "syarat-bukti", "lokasi": "Global 465-490 (sumber 50,9-51,5 + freeze)", "kutipan": "Add a wizard", "masalah": "Frame ekor klip belum terlihat. Di rec3, t≈52 sudah loop.", "perbaikan": "Still frame 476 dan 482 harus bebas 'Add a wizard' dan orb merah. Kalau gak, akhir 51,2 dan mulai 47,6."},
+    {"id": "T2", "berat": "sedang", "penghalang": true, "lokasi": "Adegan 3, T60.tsx baris 267 ketik(t,10,40); f_012, f_013", "kutipan": "npx -y summer-engine@latest dev", "masalah": "Perintah lengkap cuma tampil ±0,7-1 dtk sebelum pudar di global 367.", "perbaikan": "ketik(t,3,21,cmd), lalu tambah sorot garis bawah. Bukti: still 330, 350, dan 366 dengan perintah utuh. VO dan S3 Satpam jangan diubah."},
+    {"id": "T3", "berat": "sedang", "penghalang": false, "lokasi": "Adegan 7, T60.tsx baris 408-409; sheet baris 3 kolom 4", "kutipan": "sekitar 2,4 GB", "masalah": "Nilai antara yang salah sempat tampil. Animasi 3,7 gak diminta naskah.", "perbaikan": "Tampilkan 3,7 langsung. Hitungan 660 dan 2 ≤12 frame."},
+    {"id": "T5", "berat": "ringan", "lokasi": "Adegan 8; sheet baris 4 kolom 1", "kutipan": "", "masalah": "Slot kartu Claude kosong ±1,4 dtk.", "perbaikan": "Sisipkan kartu tanpa slot kosong."},
+    {"id": "T6", "berat": "ringan", "lokasi": "Adegan 4; f464-v2, f_016", "kutipan": "Create a magical forest cle:", "masalah": "Teks panel terpotong di tepi kanan.", "perbaikan": "Geser anchor ±20 px ke kiri tanpa memotong kristal, atau terima apa adanya."},
+    {"id": "T7", "berat": "ringan", "lokasi": "Adegan 5; f_017, f_018", "kutipan": "", "masalah": "±2,6 dtk nyaris statis.", "perbaikan": "Pindahkan ±0,5 dtk ke arena."},
+    {"id": "T8", "berat": "ringan", "lokasi": "36,47-36,53 dtk; f_037", "kutipan": "", "masalah": "Terdeteksi alat sebagai potongan.", "perbaikan": "Cek still 1090-1100. Kalau perlu, perlambat jadi ±20 frame."},
+    {"id": "T9", "berat": "ringan", "lokasi": "Penutup 41,5-43,1 dtk", "kutipan": "", "masalah": "Ekor nyaris diam.", "perbaikan": "Tambah gerak sampai frame akhir, atau pendekkan ekor."},
+    {"id": "T10", "berat": "ringan", "lokasi": "Adegan 4, sorot t=26 (sumber ±48,8)", "kutipan": "Done.", "masalah": "Bingkai mungkin menyala sebelum teks Done. muncul di sumber (rec3 f_049 belum ada, f_050 sudah ada).", "perbaikan": "Cek still 400-405. Kalau masih kosong, sorot mulai di t=32."}
+  ],
+  "syarat_satpam": {
+    "S1_made_by_tidak_tampil": "terpenuhi (f_017, f_018; frame pan antara belum dilihat, dijamin clamp kode)",
+    "S2_logo_trusted_by_tidak_tampil": "terpenuhi (crop y ≤560; f_014, f_015, f_016, f464-v2)",
+    "S3_transisi_3_ke_4_tanpa_sebab_akibat": "terpenuhi (f_013 kisi kosong)"
+  },
+  "belum_dinilai": [
+    "Audio: Claude/cloud, 'slash', sinkron VO dengan layar (loudness cuma dari data alat)",
+    "Gerak antar frame: pan, dip, kedip bingkai, ritme ketikan, frame dobel",
+    "Frame ekor payoff 465-490 (C1)",
+    "Frame pan Founderstar 477-483 dan 555-563",
+    "Ketajaman di HP sungguhan"
+  ],
+  "lolos": false,
+  "verdict": "BELUM LOLOS"
+}

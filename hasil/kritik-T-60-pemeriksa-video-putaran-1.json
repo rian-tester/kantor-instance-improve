@@ -1,0 +1,59 @@
+{
+  "task": "T-60",
+  "peran": "pemeriksa-video",
+  "putaran": 1,
+  "tanggal": "2026-12-04",
+  "cakupan": "Video hasil/video-T-60-20261213.mp4 dinilai dari frame per detik (masuk/video-study/t60-out), still f100/f375/f464/f520, kode video/src/T60.tsx dan props video/naskah-T-60.json, serta data alat (loudness). Video tidak diputar, jadi gerak antar frame dan audio belum dinilai.",
+  "berkas_diperiksa": [
+    "hasil/video-T-60-20261213.mp4",
+    "masuk/video-study/t60-out/study.json",
+    "masuk/video-study/t60-out/sheet.jpg",
+    "masuk/video-study/t60-out/f_001,005,006,009,011,012,013,015,016,017,018,020,021,025,030,036,038,043.jpg",
+    "hasil/still-T60-f100.png",
+    "hasil/still-T60-f375.png",
+    "hasil/still-T60-f464.png",
+    "hasil/still-T60-f520.png",
+    "masuk/video-study/t60-rec3/f_050.jpg",
+    "masuk/video-study/t60-rec3/f_051.jpg",
+    "masuk/video-study/t60-rec2/f_003.jpg",
+    "hasil/naskah-T-60-20261213-v3.md",
+    "video/naskah-T-60.json",
+    "video/src/T60.tsx",
+    "hasil/sutradara-T-60-20261213.md",
+    "hasil/satpam-T-60-20261213-putaran3.md",
+    "brand/standar-reels.md"
+  ],
+  "skor": {
+    "cerita": {"nilai": 4, "alasan": "Urutannya runtut dari hook sampai penutup, dan label kejujuran tampil di adegan 4 dan 5."},
+    "hook": {"nilai": 4, "alasan": "f_001: judul penuh di frame 0, klip bergerak, 'Create' sedang diketik. Isinya konkret. Detik pertama padat teks."},
+    "ritme": {"nilai": 3, "alasan": "Perintah npx lengkap cuma tampil sekitar 1 dtk, hasil payoff jatuh di jendela pan, Founderstar nyaris statis, ada slot kosong di adegan 8."},
+    "transisi": {"nilai": 4, "alasan": "Pan satu dunia Graph. Dip 3 ke 4 tanpa tumpang tindih (kode Wrap, f_013, f375). Transisi 8 ke 9 terdeteksi sebagai potongan."},
+    "kebaca_hp": {"nilai": 3, "alasan": "Teks ≥28 px dan ruang aman terpenuhi. Perintah npx terlalu singkat di layar, dan teks panel payoff terpotong di tepi kanan."},
+    "payoff": {"nilai": 2, "alasan": "Semburan kristal dan 'Done.' tampil. Kristal di sekitar karakter (judul adegan 4) gak terlihat di f_015, f_016, maupun still hero f464. Di sumber, kristal muncul ±50,0 dtk, setara frame ±476, saat pan keluar."},
+    "fakta": {"nilai": 4, "alasan": "Teks layar dan perintah README sesuai naskah. Angka berjalan sempat menampilkan nilai antara yang salah ('2,4 GB')."},
+    "audio": {"nilai": null, "alasan": "Belum dinilai. Belum didengar, dan pelafalan 'Claude' (terbaca 'cloud') serta 'slash' belum dicek. Loudness dari alat (-13,87 LUFS, -3,9 dBTP) wajar."}
+  },
+  "masalah": [
+    {"id": "B1", "berat": "berat", "lokasi": "Adegan 4, frame 374-490; f_015, f_016, still f464", "kutipan": "KRISTALNYA MUNCUL DI SEKITAR KARAKTER", "masalah": "Barisan kristal di sekitar karakter (sumber rec3 t≈50, f_051) gak tampil di frame yang diperiksa. Di sumber, kristal muncul sekitar frame 476, saat pan keluar ke adegan 5. Frame hero f464 cuma menampilkan lingkaran cyan.", "perbaikan": "Geser jendela payoff ke rec3 ±47,4-51,4 (cek dulu 51-52 dtk bersih), atau tahan frame ber-kristal ≤0,6 dtk sebelum pan. Arahkan anchor zoom ke kristal. Ambil still hero baru di frame dengan sumber ≥50,2 dtk."},
+    {"id": "T2", "berat": "sedang", "lokasi": "Adegan 3, frame ±308-374; f_012, f_013", "kutipan": "npx -y summer-engine@latest dev", "masalah": "Perintah lengkap cuma terlihat sekitar 1 dtk sebelum memudar.", "perbaikan": "Ketikan di t lokal 4-24 dan tunda pemudaran sampai batas dip. VO jangan diubah."},
+    {"id": "T3", "berat": "sedang", "lokasi": "Adegan 7; lembar kontak baris 3 kolom 4", "kutipan": "perlu tambahan sekitar 2,4 GB", "masalah": "AngkaNaik menampilkan nilai antara yang salah. Animasi naik untuk 3,7 GB gak diminta naskah.", "perbaikan": "Tampilkan 3,7 GB langsung tanpa animasi. Selesaikan hitungan 660 dan 2 dalam ≤0,4 dtk, atau pakai sorotan tanpa nilai antara."},
+    {"id": "T5", "berat": "ringan", "lokasi": "Adegan 8; lembar kontak baris 4 kolom 1", "kutipan": "", "masalah": "Slot kartu Claude kosong ±1,4 dtk.", "perbaikan": "Hapus slot kosong. Sisipkan kartu saat VO 'Langganan'."},
+    {"id": "T6", "berat": "ringan", "lokasi": "Adegan 4; f464, f_016", "kutipan": "Create a magical forest cle:", "masalah": "Teks panel klip terpotong di tepi kartu, dan area x 940-1000 tertutup tombol IG.", "perbaikan": "Saat menggeser anchor untuk B1, buat baris YOU utuh atau sengaja di luar bingkai."},
+    {"id": "T7", "berat": "ringan", "lokasi": "Adegan 5 Founderstar; f_017, f_018", "kutipan": "", "masalah": "±2,6 dtk nyaris statis, cuma kursor yang bergerak.", "perbaikan": "Pindahkan sekitar 0,5 dtk ke arena atau mulai rec2 di 0,4 dtk, tetap dengan crop ≤840."},
+    {"id": "T8", "berat": "ringan", "lokasi": "Transisi 8 ke 9, 36,47-36,53 dtk", "kutipan": "", "masalah": "Terdeteksi sebagai potongan keras oleh alat.", "perbaikan": "Cek still 1090-1100. Kalau terasa cut, perlambat 'naik' jadi ±20 frame."},
+    {"id": "T9", "berat": "ringan", "lokasi": "Penutup 41,54-43,09 dtk; f_042, f_043", "kutipan": "", "masalah": "Ekor ±1,5 dtk tampak nyaris diam di sampel.", "perbaikan": "Pastikan zoom-out graf bergerak sampai frame terakhir, atau pendekkan ekor."}
+  ],
+  "syarat_satpam": {
+    "S1_made_by_tidak_tampil": "terpenuhi (f_017, f_018, f520; clamp BATAS_REC2=840 di kode; frame pan di antara sampel belum dilihat)",
+    "S2_logo_trusted_by_tidak_tampil": "terpenuhi (potongan dibuang, pakai:false; crop hook/payoff y ≤560)",
+    "S3_transisi_3_ke_4_tanpa_sebab_akibat": "terpenuhi (Wrap dip tanpa tumpang tindih; f_013 kosong; f375)"
+  },
+  "belum_dinilai": [
+    "Audio: pelafalan Claude/cloud, 'slash' gak terbaca, sinkron VO dengan layar",
+    "Gerak antar frame: kehalusan pan, dip frame per frame 367-381, frame dobel 25/50 fps, ritme ketikan",
+    "Frame pan Founderstar 477-483 dan 555-563, tahan klip hook 126-157",
+    "Ketajaman di HP sungguhan"
+  ],
+  "lolos": false,
+  "verdict": "BELUM LOLOS"
+}

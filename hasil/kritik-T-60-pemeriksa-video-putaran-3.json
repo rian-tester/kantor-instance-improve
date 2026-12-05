@@ -1,0 +1,57 @@
+{
+  "task": "T-60",
+  "peran": "pemeriksa-video",
+  "putaran": 3,
+  "tanggal": "2026-12-05",
+  "cakupan": {
+    "jenis": "video render v3, dinilai lewat 2 still v3 + kode komposisi + strip v2 putaran 2; strip per detik v3 belum dibuat (tidak ada akses shell di sesi ini)",
+    "file_diperiksa": [
+      "hasil/video-T-60-20261213-v3.mp4 (tidak diputar/disampel)",
+      "hasil/still-T60-f350-v3.png",
+      "hasil/still-T60-f480-v3.png",
+      "video/src/T60.tsx",
+      "video/src/T19.tsx (HALF=7, pr)",
+      "video/naskah-T-60.json",
+      "hasil/pemeriksa-video-T-60-20261213-putaran2.md",
+      "hasil/naskah-T-60-20261213-v3.md",
+      "hasil/sutradara-T-60-20261213.md",
+      "brand/standar-reels.md"
+    ],
+    "belum_diperiksa": [
+      "gerak aktual v3 (ketikan, dip 3->4, pan, frame dobel)",
+      "audio dan sinkron VO",
+      "still 330, 366, 482, 400-405",
+      "strip per detik v3 / regresi di luar adegan 3",
+      "ketajaman di HP sungguhan"
+    ]
+  },
+  "skor": {
+    "cerita": {"skor": 4, "alasan": "Alur tidak berubah dari v2; kode adegan lain sama."},
+    "hook": {"skor": 4, "alasan": "S1 tidak diubah; bukti v2 f_001 judul penuh di frame 0 dan klip jalan. Belum disampel ulang di v3."},
+    "ritme": {"skor": 4, "alasan": "T2 beres: perintah utuh ±1,37 dtk (global 326-366) sebelum dip. Catatan ringan T5/T7/T9 tetap. Dinilai dari timing kode + still 350, gerak aktual belum ditonton."},
+    "transisi": {"skor": 4, "alasan": "Wrap tidak berubah; still 480 pan keluar adegan 4 bersih. T8 catatan."},
+    "kebaca_hp": {"skor": 4, "alasan": "Still 350: perintah mono besar kontras tinggi, tampil cukup lama. T6 (teks panel terpotong 'cle:'/'Energy') masih ada, ringan."},
+    "payoff": {"skor": 4, "alasan": "Still 480: kristal + 'Done.' tersorot, tanpa 'Add a wizard'/orb merah. Jendela penuh masih pendek."},
+    "fakta": {"skor": 4, "alasan": "Perintah sesuai README/naskah v3, label 'Ilustrasi, bukan rekaman' ada, nilai akhir syarat benar (v2). T3 catatan."},
+    "audio": {"skor": null, "alasan": "Belum dinilai: belum didengar siapa pun."}
+  },
+  "cek_khusus": {
+    "T2": {"status": "beres", "bukti": "still-T60-f350-v3.png perintah utuh; kode ketik(t,3,21) selesai global 326, pudar 367-374 (HALF=7) -> 330 dan 366 utuh menurut hitungan, still belum dirender"},
+    "C1": {"status": "praktis terbukti", "bukti": "still-T60-f480-v3.png (sumber ±51,43) kristal + Done., tanpa 'Add a wizard'; freeze 482 = frame sumber +1 (±51,47). Still 482 tetap diminta."},
+    "T3": {"status": "belum diubah, catatan", "lokasi": "video/src/T60.tsx baris 408-409"},
+    "T10": {"status": "belum diubah, belum diperiksa", "lokasi": "video/src/T60.tsx baris 305 sorot = pr(t, 26, 34)"}
+  },
+  "masalah": [
+    {"id": "K1", "berat": "syarat-bukti", "lokasi": "seluruh video v3", "kutipan": "masuk/video-study/t60-out-v3 tidak ada", "masalah": "Regresi di luar S3 dinilai dari kode + strip v2, bukan file v3.", "perbaikan": "Jalankan python3 alat/study_video.py hasil/video-T-60-20261213-v3.mp4 -o masuk/video-study/t60-out-v3 --every 1 --colors 8; bandingkan durasi, potongan terdeteksi, dan sampel per adegan dengan t60-out-v2."},
+    {"id": "K2", "berat": "syarat-bukti", "lokasi": "frame 330, 366, 482", "kutipan": "", "masalah": "Still belum dirender; terbukti lewat hitungan kode dan still 480.", "perbaikan": "Render still 330/366 (perintah utuh) dan 482 (kristal + Done., tanpa Add a wizard)."},
+    {"id": "K3", "berat": "syarat-bukti", "lokasi": "VO adegan 6", "kutipan": "Claude terbaca 'cloud', 'slash' tak terbaca (cek-suara 0,968)", "masalah": "Audio belum didengar.", "perbaikan": "Owner/Sari dengarkan 'Claude' dan 'slash summer start' sebelum jadwal."},
+    {"id": "T3", "berat": "ringan", "lokasi": "T60.tsx baris 408-409, adegan 7", "kutipan": "AngkaNaik p={pr(t, 44, 66, lin)} / pr(t, 66, 86, lin)", "masalah": "Angka antara bisa tertangkap saat dijeda.", "perbaikan": "Hitungan <=12 frame atau tampilkan angka akhir langsung untuk kartu d."},
+    {"id": "T10", "berat": "ringan", "lokasi": "T60.tsx baris 305, global ±400-405", "kutipan": "const sorot = pr(t, 26, 34)", "masalah": "Bingkai mungkin menyala sebelum teks 'Done.' muncul di sumber.", "perbaikan": "Mundurkan ke pr(t, 32, 40); bukti still 400-405."},
+    {"id": "T6", "berat": "ringan", "lokasi": "adegan 4, still 480 y ±620 dan ±822", "kutipan": "Create a magical forest cle: / (Cyan, Energy", "masalah": "Teks panel terpotong di tepi kanan.", "perbaikan": "Geser anchor 700 -> ±680/660 atau terima (kalimat lengkap sudah di hook)."},
+    {"id": "T5-T9", "berat": "ringan", "lokasi": "lihat putaran 2", "kutipan": "", "masalah": "Slot kosong adegan 8, Founderstar nyaris statis, potongan 8->9, ekor penutup diam.", "perbaikan": "Opsional, sama dengan putaran 2."}
+  ],
+  "masalah_berat": 0,
+  "lolos": true,
+  "catatan_lolos": "LOLOS BERSYARAT: semua aspek visual >=4 dan tanpa masalah berat, tetapi verdict batal (jadi gagal putaran 3, lapor owner) bila K1 atau K2 menunjukkan regresi/'Add a wizard', atau bila audio (K3) bermasalah. Audio belum dinilai.",
+  "laporan": "hasil/pemeriksa-video-T-60-20261213-putaran3.md"
+}

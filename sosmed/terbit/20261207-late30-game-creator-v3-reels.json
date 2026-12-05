@@ -1,0 +1,10 @@
+{
+  "judul": "Plugin Claude ini bikin game 2D dan 3D: game-creator (reels)",
+  "caption": "Tiga game ini contoh bawaan folder examples repo PlayableIntelligence/game-creator, direkam tim late30 dari versi lokal, bukan game buatan kami. Plugin Claude ini dipasang dengan satu baris dari README lalu /game-creator:make-game; perlu agen coding, Chrome, dan Node 20.19+ atau 22.12+ (catatan praktis kami). Lisensi menurut README: MIT. Follow atau repost postingan ini biar yang lain tau juga! #gamedev #phaser #threejs #claudecode #late30studio",
+  "media": ["hasil/video-T-44-20261207-v3.mp4"],
+  "akun": ["instagram:@late30_studio"],
+  "waktu": "2026-12-07 19:00",
+  "task": "T-56",
+  "labelAI": true,
+  "catatan": "Dijadwalkan ulang atas permintaan owner 04/12: pakai versi TANPA PDF (v3), bukan v5 CTA PDF. Isi sama dengan rencana lama 20261207-late30-game-creator-reels (dibatalkan 30/11), tanpa ajakan komen 'mau'. Reels 41,0 dtk, 1080x1920, 30 fps, -14,27 LUFS (cek-hasil 04/12 wajar), Remotion tanpa fal video. Footage = rekaman owner dari game CONTOH bawaan repo, dijalankan lokal; BUKAN game buatan tim, dan video menyatakannya. Pemeriksa video putaran 3 LOLOS DENGAN CATATAN (hasil/pemeriksa-video-T-44-20261207-putaran3.md): ruang kosong di bawah beberapa adegan, klip vampire singkat. Suara AI (Gemini 3.1 Flash TTS Kore), labelAI true. AUDIO BELUM DIDENGAR siapa pun: dengarkan dulu, terutama 'Claude' dan 'make-game'. Lisensi hanya 'README menulis MIT', file LICENSE belum terbaca. Tanpa tokoh, tanpa tag. Usulan 19.00 WIB."
+}

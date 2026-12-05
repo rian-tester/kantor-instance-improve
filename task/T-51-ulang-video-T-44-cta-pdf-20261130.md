@@ -3,8 +3,8 @@ kode: T-51
 judul: Video ulang T-44 game-creator dengan CTA komen "mau"/"bagi" → PDF (tayang 7/12)
 divisi: sosmed
 pegang: sari
-status: jalan
-update: 2026-12-01
+status: parkir
+update: 2026-12-04
 ---
 ## Tujuan
 Buat versi baru reels T-44 (late30, game-creator) dengan CTA komen "mau"/"bagi" untuk PDF cara jalanin repo. Beres kalau versi baru disetujui di Konten dan terjadwal (slot Sen 7/12 19.00 kalau sempat).
@@ -26,6 +26,8 @@ Buat versi baru reels T-44 (late30, game-creator) dengan CTA komen "mau"/"bagi" 
 - 01/12 detak: still penutup v5 (hasil/video-T-51-penutup-v5-1215.png) dicek: CTA 5 baris muat, ikon DM ada, nama repo tidak terpecah, kontras oke. Sepertiga bawah masih agak kosong (catatan kecil, bukan berat).
 - 01/12 detak: cek LICENSE: raw `.../main/LICENSE` 404 (file LICENSE tidak ada di branch main; cabang lain belum dicek). Klaim lisensi cuma dari README (MIT), jadi video & PDF jangan menyebut lisensi.
 - Belum: Pemeriksa video putaran 2, cek LICENSE (README MIT, file LICENSE belum terbaca), isi PDF belum diperiksa, audio belum didengar, rencana posting (syarat: T-50 jadi + owner setel automation Repliz), tandai T-44 digantikan.
+
+- 04/12 owner: pakai versi tanpa PDF (v3) dan jadwalkan di slot late30 kosong terdekat (T-56, Sen 7/12). T-51 diparkir. Lanjutnya: kalau T-50 (tautan PDF) jadi dan owner sudah setel automation DM di Repliz, versi v5 (hasil/video-T-44-20261207-v5.mp4) bisa dilanjutkan untuk slot lain: Pemeriksa video putaran 2, lalu rencana posting baru.
 
 ## Hasil
 hasil/video-T-44-20261207-v4.mp4 (belum lolos pemeriksa, jangan dijadwalin dulu)
