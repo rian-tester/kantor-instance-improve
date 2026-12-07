@@ -1,0 +1,10 @@
+{
+  "judul": "Di demo situs Summer Engine, satu kalimat diketik ke chat, kristal muncul di game (reels)",
+  "caption": "Kristal di awal video ini dari demo di situs summerengine.com, bukan rekaman tim late30. Founderstar dan game arena lava juga cuplikan dari situs itu, game-nya milik pembuatnya.\nMulai dari terminal: npx -y summer-engine@latest dev (butuh Node 22+). Di Claude Code: /plugin install summer --marketplace summerengine/summer lalu /summer:start.\nJujur dulu: aplikasinya cuma buat Windows 10 ke atas (64-bit) dan Mac Apple silicon. Unduhannya sekitar 660 MB dan butuh ruang sekitar 2 GB, plus 3,7 GB kalau mulai dari templat Sun Temple. Agen di aplikasi Summer pakai kuota AI dan jatah gratisnya terbatas. Kalau lewat Claude Code, langganan Claude-mu dibayar terpisah ke Anthropic. Paket Pro Summer $20/bulan (dicek 04/12/2026).\nRepo: github.com/SummerEngine/summer (MIT), aplikasinya gratis diunduh tapi kode engine-nya tertutup. Simpan video ini buat nanti, lalu follow atau repost postingan ini biar yang lain tau juga!\n\n#gamedev #claudecode #godot #aigamedev #late30studio",
+  "media": ["hasil/video-T-60-20261213-v3.mp4"],
+  "akun": ["instagram:@late30_studio"],
+  "waktu": "2026-12-13 19:00",
+  "task": "T-60",
+  "labelAI": true,
+  "catatan": "Reels 43,1 dtk, 1080x1920, 30 fps, Remotion tanpa fal video. Naskah Satpam putaran 3 LOLOS DENGAN CATATAN; Pemeriksa video putaran 3 LOLOS BERSYARAT, semua aspek visual 4, tanpa masalah berat. Caption = Versi A di hasil/naskah-T-60-20261213-v3.md (sama dengan -v3-final.json). Cuplikan demo, Founderstar, dan game arena = rekaman dari situs summerengine.com (materi pihak ketiga, dipakai atas persetujuan owner 04/12, kredit tampil di layar); nama pembuat Founderstar dan judul game arena tidak tampil. Aplikasi Summer proprietary (jangan sebut open source). Suara AI (Gemini 3.1 Flash TTS Kore), jadi labelAI true. AUDIO BELUM DIDENGAR siapa pun: dengarkan 'Claude' (terbaca cloud di transkrip) dan 'slash summer start'. PERHATIAN: RE4 11/12 gagal karena Repliz tak bisa buka link media dashboard (titipan ke Builder 06/12); jangan disetujui sebelum link beres. Usulan 19.00 WIB."
+}

@@ -3,8 +3,8 @@ kode: T-59
 judul: Produksi sosmed (late30, REELS tayang Jum 11/12): kesulitan tersembunyi (Resident Evil 4)
 divisi: sosmed
 pegang: sari
-status: nunggu-kamu
-update: 2026-12-04
+status: beres
+update: 2026-12-06
 ---
 ## Tujuan
 1 REELS 9:16 @late30_studio tayang Jum 11/12 19.00, jenis mekanik: game menyesuaikan tingkat sulit tanpa memberi tahu pemain (Resident Evil 4), plus ide yang bisa ditiru user. Ikut brand/standar-reels.md dan sop/produksi-konten-mingguan.md. Selesai = rencana posting masuk Konten.
@@ -31,11 +31,12 @@ update: 2026-12-04
 
 - 04/12 render v2 selesai (hasil/video-T-59-20261211-v2.mp4, 44,4 dtk, -14,1 LUFS, -3,9 dBTP); still f860 dicek: node "4" terlihat saat VO "Versi kamu" (S1 beres). Rencana posting sosmed/terbit/20261211-late30-re4-kesulitan-tersembunyi-reels.json (Jum 11/12 19.00), `repliz.mjs rencana`: Nunggu kamu setujuin, tanpa ✗. Caption berganti (tag @capcomusa, kredit "Crash Bandicoot: Naughty Dog"): Satpam cek caption LOLOS DENGAN CATATAN (hasil/satpam-T-59-20261211-caption-tag.md): "Naughty Dog" didukung blog Andy Gavin part 6; @capcomusa belum terverifikasi resmi/aktif (cek di aplikasi IG sebelum menyetujui; kalau bukan akun resmi, pakai caption versi A tanpa tag); opsional tambah "late30 gak berafiliasi dengan Capcom atau Naughty Dog" (perlu cek-bahasa ulang). Caption yang tayang = versi di file rencana, bukan yang di -v2-final.json (versi A).
 
+- 06/12 owner jawab: disetujui di Konten, tapi Repliz gagal ambil media (status gagal, link publik gak kebuka; T-61 di jam yang sama berhasil). Perlu setujuin ulang atau dicek Builder, lihat Keputusan kamu.
+
+- 06/12 owner setujui ulang rencana v2 (20261211-late30-re4-kesulitan-tersembunyi-v2-reels): `repliz.mjs rencana` = Terjadwal, Jum 11/12 19.00, instagram @late30_studio terjadwal. Rencana lama (tanpa v2) berstatus Gagal, diabaikan. Task beres (setuju di Konten = beres).
+
 ## Keputusan kamu
-1. Setujuin "Resident Evil 4 diam-diam menilai cara kamu main, menurut buku panduan resminya (reels)" di halaman Konten?
-   Kenapa: pratinjau, caption, dan pilihan jam ada di sana. Audio belum didengar siapa pun: dengarkan kata "menilai" (terbaca "nilai" di transkrip); cek juga akun @capcomusa (centang, aktif).
-   a) Udah, aku setujuin di Konten (rekomendasi: setelah audio dan akun dicek)
-   b) Mau diubah dulu: tulis catatannya lewat tombol Minta revisi di Konten
+(kosong)
 
 ## Berikutnya
-- Riset (buka sumber asli) → naskah + tabel Kebutuhan aset → Satpam → VO → komposisi Remotion → render → Pemeriksa video → rencana posting. Footage asli: owner unduh (YouTube diblok server), diminta di chat.
+- Gak ada. Task beres.

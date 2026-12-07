@@ -3,8 +3,8 @@ kode: T-61
 judul: Produksi sosmed (autoaja, REELS tayang Sen 14/12): Sam Walton, kendalikan biaya
 divisi: sosmed
 pegang: sari
-status: nunggu-kamu
-update: 2026-12-04
+status: beres
+update: 2026-12-06
 ---
 ## Tujuan
 1 REELS 9:16 @autoaja.agency tayang Sen 14/12 19.00, format standar T-34: Sam Walton, aturan "kendalikan biaya lebih baik dari pesaing" dijahit untuk UMKM (urutkan 5 pengeluaran terbesar, tandai satu yang bisa dipotong tanpa menurunkan kualitas). Bukan jualan. Foto tokoh berlisensi bebas, tag akun resmi hanya kalau terbukti. Selesai = rencana posting masuk Konten.
@@ -31,12 +31,10 @@ update: 2026-12-04
 
 - 04/12 render v1 (hasil/video-T-61-20261214.mp4, 41,7 dtk, -14,76 LUFS) lalu Pemeriksa video putaran 1 LOLOS DENGAN CATATAN (hasil/pemeriksa-video-T-61-20261214-putaran1.md; skor 4–5, fakta 5): temuan sedang judul adegan 7 menumpuk di atas kartu saat kamera pindah, diperbaiki (judul mulai f1026); still f1015 dicek bersih. Render v2: hasil/video-T-61-20261214-v2.mp4 (41,7 dtk, -14,76 LUFS). Catatan ringan belum dikerjakan: paragraf aturan 9 di tangkapan layar terpotong di tepi kanan, kantong plastik samar muncul sejak adegan 4, hook mulai pudar 0,25 dtk sebelum VO selesai, ajakan simpan cuma ±1 dtk.
 - 04/12 rencana posting sosmed/terbit/20261214-autoaja-walton-kendalikan-biaya-reels.json (Sen 14/12 19.00), `repliz.mjs rencana`: Nunggu kamu setujuin, tanpa ✗. Caption = versi dengan @walmart (sama dengan json naskah yang lolos cek-bahasa).
+- 06/12 owner jawab: rencana disetujui & terjadwal di Konten (Sen 14/12 19.00 WIB, status Repliz: terjadwal). Task beres.
 
 ## Keputusan kamu
-1. Setujuin "Lima pengeluaran terbesarmu, mana yang bisa dipotong tanpa turun kualitas? Aturan ke-9 Sam Walton (reels)" di halaman Konten?
-   Kenapa: pratinjau, caption, dan pilihan jam ada di sana. Audio belum didengar siapa pun (VO mengucap "tahu", naskah "tau"; jeda setelah "Sam Walton:"). Tag @walmart pilihanmu: cek di aplikasi IG apakah akun resmi (centang, aktif).
-   a) Udah, aku setujuin di Konten (rekomendasi: setelah audio dan akun dicek)
-   b) Mau diubah dulu: tulis catatannya lewat tombol Minta revisi di Konten
+(kosong)
 
 ## Berikutnya
-- Naskah (pakai cuma kutipan terverifikasi) + tabel Kebutuhan aset; foto diambil lewat alat/ambil-gambar.mjs → naskah + tabel Kebutuhan aset → Satpam → VO Gemini → Remotion → render → Pemeriksa video → rencana posting.
+- Beres. Tinggal tayang Sen 14/12 19.00 WIB lewat Repliz.

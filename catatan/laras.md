@@ -23,3 +23,4 @@
 - 17/11 owner minta laporan final T-18 & T-19 (detail alat, proses, API) ke Drive: hasil/laporan-final-T-18-biaya-claude-2026-11-17.md dan hasil/laporan-final-T-19-biaya-claude-fal-2026-11-17.md, udah di Drive folder Hasil (link di T-09). Belum: cocokin sama billing owner, laporan harian resmi 17/11 jam 23.55.
 - 15/11 putaran detak 23.55: bikin laporan T-09 hasil/laporan-pemakaian-2026-11-15.md (keluar 213.370, turun ±10%), notif ditahan sampai 07.00. Belum: simpan ke Drive, laporan 13/11 & 14/11, persen jatah.
 - 04/12 putaran detak 23.55: bikin laporan T-09 hasil/laporan-pemakaian-2026-12-04.md (keluar 962.511, naik ±42x dari 03/12 yang sepi; agen 766.541). Notif ditahan sampai 07.00. Belum: simpan ke Drive, fal & persen jatah.
+- 05/12 putaran detak 23.55: bikin laporan T-09 hasil/laporan-pemakaian-2026-12-05.md (keluar 67.090, turun ±93% dari 04/12; agen cuma Pemeriksa video). Notif ditahan sampai 07.00. Belum: simpan ke Drive, fal & persen jatah.

@@ -201,3 +201,19 @@ Laporan pemakaian 04/12 sudah jadi di `hasil/laporan-pemakaian-2026-12-04.md`.
 - **Belum:** laporan belum disimpan ke Drive. Biaya fal dan persen jatah belum dicek.
 - **Gak ada jawaban owner baru atau titipan:** tidak ada yang perlu diputuskan owner.
    ↳ 14 giliran · 28 dtk · token baru 16 + cache 375.4k · keluar 3.7k · jatah 5 jam 1% · mingguan 13%
+== 2026-12-05 23:55:02 putaran 1 (laras)
+Laporan pemakaian 05/12 sudah jadi di `hasil/laporan-pemakaian-2026-12-05.md`.
+
+- **Pemakaian hari ini:** token keluar total 67.090, turun sekitar 93% dari 04/12 (962.511). Obrolan 30.294, detak 23.293, agen 13.503. Agennya cuma satu, Pemeriksa video.
+- **Yang janggal:** gak ada lonjakan. Pemanggilan `create_file` Google Drive tercatat 70x di obrolan, jadi aku tandain di laporan buat dicek.
+- **Task T-09:** baris "Udah", jalur di bagian Hasil, dan tanggal `update:` sudah diperbarui. Catatan di `catatan/laras.md` juga sudah ditulis.
+- **Notif:** ditahan sampai 07.00 karena jam senyap.
+- **Belum dikerjain:**
+  - Laporan belum disimpan ke Drive.
+  - Biaya fal dan persen jatah belum dicek putaran ini.
+
+Gak ada yang perlu kamu putuskan.
+   ↳ 11 giliran · 24 dtk · token baru 14 + cache 313.1k · keluar 3.1k · jatah 5 jam 4% · mingguan 50%
+== 2026-12-06 23:55:02 putaran 1 (laras)
+You've hit your 5-hour limit · resets 1:50am (Asia/Jakarta)
+   ↳ 1 giliran · 1 dtk · token baru 0 + cache 0 · keluar 0 · jatah 5 jam 103% · mingguan 76%

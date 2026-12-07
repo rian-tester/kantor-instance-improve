@@ -1470,10 +1470,22 @@ http.createServer((req, res) => {
   if (u.pathname === '/robots.txt') return kirim(200, 'User-agent: *\nAllow: /publik/\nDisallow: /\n', { 'Content-Type': 'text/plain' });
   const pub = u.pathname.match(/^\/publik\/sosmed\/([0-9a-f]{36})\/(\d{1,2}\.[a-z0-9]{3,4})$/);
   if (pub && (req.method === 'GET' || req.method === 'HEAD')) {
-    const m = RZ?.mediaPublik(K, pub[1], pub[2]);
-    if (!m) return kirim(404, '', { 'Content-Type': 'text/plain' });
-    res.writeHead(200, { 'Content-Type': m.mime, 'Content-Length': m.ukuran, 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' });
-    return req.method === 'HEAD' ? res.end() : fs.createReadStream(m.abs).pipe(res);
+    const catatPublik = (kode, ket = '') => { try { fs.appendFileSync(path.join(K, 'catatan/publik-media.log'), `${new Date().toISOString()} ${req.method} ${pub[2]} token=${pub[1].slice(0, 6)} ${kode}${ket ? ` ${ket}` : ''} ua=${String(req.headers['user-agent'] || '-').slice(0, 60)}\n`); } catch {} };
+    let m = null;
+    try { m = RZ?.mediaPublik(K, pub[1], pub[2]); } catch (e) { catatPublik(500, e.message); return kirim(500, '', { 'Content-Type': 'text/plain' }); }
+    if (!m) { catatPublik(404, 'token/sha/berkas gak cocok atau kedaluwarsa'); return kirim(404, '', { 'Content-Type': 'text/plain' }); }
+    // Dukung Range (unduhan video sering minta potongan) + Accept-Ranges.
+    const r = rentang(req.headers.range, m.ukuran);
+    const kepala = { 'Content-Type': m.mime, 'Accept-Ranges': 'bytes', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' };
+    if (!r) { catatPublik(416); res.writeHead(416, { ...kepala, 'Content-Range': `bytes */${m.ukuran}` }); return res.end(); }
+    if (r.status === 206) kepala['Content-Range'] = `bytes ${r.awal}-${r.akhir}/${m.ukuran}`;
+    kepala['Content-Length'] = String(Math.max(0, r.akhir - r.awal + 1));
+    catatPublik(r.status, req.headers.range ? `range=${req.headers.range}` : '');
+    res.writeHead(r.status, kepala);
+    if (req.method === 'HEAD' || !m.ukuran) return res.end();
+    const strim = fs.createReadStream(m.abs, { start: r.awal, end: r.akhir });
+    strim.on('error', () => res.destroy()); res.on('close', () => strim.destroy());
+    return strim.pipe(res);
   }
   const kue = Object.fromEntries((req.headers.cookie || '').split(';').map((x) => x.trim().split('=')));
   const aman = req.headers['x-forwarded-proto'] === 'https';

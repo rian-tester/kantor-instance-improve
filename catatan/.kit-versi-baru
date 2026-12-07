@@ -1,2 +1,2 @@
-0.28.0
-Baru: skill Klip otomatis buat semua kantor. Kasih video panjang punyamu (podcast, live, ngobrol ke kamera), lalu tim motong jadi 5–10 klip pendek 9:16 lengkap dengan subtitle, semuanya dikerjain di komputer kantor sendiri tanpa biaya per klip. Pertama kali dipakai, tim masang alatnya sendiri (sekitar 1,2 GB, 2–10 menit). Transkrip bisa salah tulis nama atau istilah, jadi subtitle tetap dibaca ulang, dan videonya harus punyamu atau kamu punya izin. Fitur ini belum diuji di PC Windows (WSL). Juga: pemasang Windows lebih tahan kalau dijalankan dari PowerShell 7.
+0.28.1
+Diperbaiki: tim lebih jarang minta izin buat perintah baca yang aman. Perintah yang nyari berkas lewat grep -l lalu membacanya (mis. cek task manajer tiap pagi) sekarang langsung jalan, sedangkan perintah yang bisa nyerempet folder rahasia tetap ditanya atau ditahan. Yang lain tidak berubah.

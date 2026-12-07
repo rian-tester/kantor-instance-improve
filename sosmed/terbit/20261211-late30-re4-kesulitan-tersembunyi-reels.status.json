@@ -1,0 +1,17 @@
+{
+ "status": "gagal",
+ "sidik": "7c8217a6f8bd97225c4d43c618c220226ccb7ddb41fe374b0be6ef599be2b9f3",
+ "disetujui": "2026-12-05T18:23:07.803Z",
+ "pesan": "Link media hasil/video-T-59-20261211-v2.mp4 gak kebuka dari internet (gak nyambung), jadi Repliz gak bisa ngambil. Cek alamat HTTPS dashboard.",
+ "token": "364aceee2d4bbe9608b180fd28f2d432bf41",
+ "media": [
+  {
+   "file": "hasil/video-T-59-20261211-v2.mp4",
+   "sha": "ad3096c5a4716fb75f15444d83d1aba3adad335ea15d5cc3cd32e2736c879e44",
+   "mime": "video/mp4",
+   "url": "https://fitra-office.timku.ai.id/publik/sosmed/364aceee2d4bbe9608b180fd28f2d432bf41/1.mp4"
+  }
+ ],
+ "jadwal": [],
+ "diperbarui": "2026-12-05T18:23:27.821Z"
+}

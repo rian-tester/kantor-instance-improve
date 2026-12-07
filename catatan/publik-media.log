@@ -1,0 +1,5 @@
+2026-12-05T18:28:45.132Z HEAD 1.mp4 token=364ace 200 ua=node
+2026-12-05T18:28:45.205Z GET 1.mp4 token=364ace 206 range=bytes=0-99 ua=node
+2026-12-05T18:28:45.230Z GET 1.mp4 token=364ace 206 range=bytes=19875000- ua=node
+2026-12-05T18:28:45.252Z GET 1.mp4 token=364ace 416 ua=node
+2026-12-05T18:28:45.265Z HEAD 1.mp4 token=000ace 404 token/sha/berkas gak cocok atau kedaluwarsa ua=node
