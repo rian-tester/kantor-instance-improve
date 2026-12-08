@@ -1,0 +1,792 @@
+{
+  "text": "Musuh yang membunuhmu bisa ingat kamu. Ini namanya Nemesis System. Kata pembuatnya, kalah dari musuh jadi alasan balas dendam. Di paten Warner Bros, tiap musuh bisa punya nama, gelar, kekuatan, kelemahan, sampai rasa takut. Dialognya berubah sesuai pertemuan sebelumnya. Di contoh paten, musuh yang membunuhmu bilang, \"Bukannya kamu udah kubunuh?\" Musuh yang berhasil membunuhmu bisa naik pangkat. Versi kamu cukup satu daftar musuh, tiga sifat, dan satu slot ingatan. Habis bertarung, isi slot itu, lalu pilih sapaan sesuai isinya. Syaratnya, pemain harus bisa kalah. Kata designer-nya, kalau pemain menang gampang terus, dendamnya nggak muncul. Follow atau repost postingan ini biar yang lain tahu juga.",
+  "language_code": "ind",
+  "language_probability": 1,
+  "words": [
+    {
+      "text": "Musuh",
+      "start": 0.34,
+      "end": 0.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 0.84,
+      "end": 0.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "membunuhmu",
+      "start": 0.98,
+      "end": 1.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bisa",
+      "start": 1.86,
+      "end": 2.14,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ingat",
+      "start": 2.22,
+      "end": 2.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kamu.",
+      "start": 2.56,
+      "end": 3.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Ini",
+      "start": 3.6,
+      "end": 3.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "namanya",
+      "start": 4.019,
+      "end": 4.64,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Nemesis",
+      "start": 4.74,
+      "end": 5.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "System.",
+      "start": 5.42,
+      "end": 5.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Kata",
+      "start": 6.4,
+      "end": 6.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pembuatnya,",
+      "start": 6.62,
+      "end": 7.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kalah",
+      "start": 7.62,
+      "end": 7.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dari",
+      "start": 7.98,
+      "end": 8.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "musuh",
+      "start": 8.22,
+      "end": 8.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "jadi",
+      "start": 8.78,
+      "end": 8.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "alasan",
+      "start": 9.02,
+      "end": 9.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "balas",
+      "start": 9.42,
+      "end": 9.64,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dendam.",
+      "start": 9.68,
+      "end": 10.2,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Di",
+      "start": 10.7,
+      "end": 10.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "paten",
+      "start": 10.82,
+      "end": 11.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Warner",
+      "start": 11.12,
+      "end": 11.4,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Bros,",
+      "start": 11.46,
+      "end": 11.74,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tiap",
+      "start": 12.06,
+      "end": 12.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "musuh",
+      "start": 12.42,
+      "end": 12.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bisa",
+      "start": 12.84,
+      "end": 13.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "punya",
+      "start": 13.06,
+      "end": 13.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "nama,",
+      "start": 13.34,
+      "end": 13.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "gelar,",
+      "start": 14.2,
+      "end": 14.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kekuatan,",
+      "start": 14.86,
+      "end": 15.56,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kelemahan,",
+      "start": 15.68,
+      "end": 16.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sampai",
+      "start": 16.7,
+      "end": 17.22,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "rasa",
+      "start": 17.28,
+      "end": 17.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "takut.",
+      "start": 17.56,
+      "end": 18.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Dialognya",
+      "start": 18.48,
+      "end": 19.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "berubah",
+      "start": 19.1,
+      "end": 19.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sesuai",
+      "start": 19.68,
+      "end": 19.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pertemuan",
+      "start": 20,
+      "end": 20.34,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sebelumnya.",
+      "start": 20.38,
+      "end": 20.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Di",
+      "start": 21.5,
+      "end": 21.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "contoh",
+      "start": 21.62,
+      "end": 21.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "paten,",
+      "start": 21.9,
+      "end": 22.3,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "musuh",
+      "start": 22.62,
+      "end": 22.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 22.94,
+      "end": 23.04,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "membunuhmu",
+      "start": 23.06,
+      "end": 23.54,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bilang,",
+      "start": 23.6,
+      "end": 23.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "\"Bukannya",
+      "start": 24.08,
+      "end": 25,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kamu",
+      "start": 25.06,
+      "end": 25.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "udah",
+      "start": 25.3,
+      "end": 25.46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kubunuh?\"",
+      "start": 25.5,
+      "end": 26.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Musuh",
+      "start": 26.84,
+      "end": 27.22,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 27.28,
+      "end": 27.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "berhasil",
+      "start": 27.4,
+      "end": 27.76,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "membunuhmu",
+      "start": 27.8,
+      "end": 28.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bisa",
+      "start": 28.52,
+      "end": 28.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "naik",
+      "start": 28.84,
+      "end": 29.06,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pangkat.",
+      "start": 29.12,
+      "end": 29.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Versi",
+      "start": 30.28,
+      "end": 30.52,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kamu",
+      "start": 30.58,
+      "end": 30.96,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "cukup",
+      "start": 31.02,
+      "end": 31.24,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "satu",
+      "start": 31.3,
+      "end": 31.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "daftar",
+      "start": 31.54,
+      "end": 31.78,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "musuh,",
+      "start": 31.82,
+      "end": 32.18,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tiga",
+      "start": 32.479,
+      "end": 32.68,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sifat,",
+      "start": 32.74,
+      "end": 33.1,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dan",
+      "start": 33.34,
+      "end": 33.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "satu",
+      "start": 33.58,
+      "end": 33.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "slot",
+      "start": 33.92,
+      "end": 34.12,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ingatan.",
+      "start": 34.18,
+      "end": 34.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Habis",
+      "start": 35.1,
+      "end": 35.32,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bertarung,",
+      "start": 35.34,
+      "end": 35.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "isi",
+      "start": 36.22,
+      "end": 36.46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "slot",
+      "start": 36.52,
+      "end": 36.7,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "itu,",
+      "start": 36.78,
+      "end": 37.02,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lalu",
+      "start": 37.32,
+      "end": 37.58,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pilih",
+      "start": 37.64,
+      "end": 37.92,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sapaan",
+      "start": 37.98,
+      "end": 38.36,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "sesuai",
+      "start": 38.4,
+      "end": 38.66,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "isinya.",
+      "start": 38.72,
+      "end": 39.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Syaratnya,",
+      "start": 39.7,
+      "end": 40.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pemain",
+      "start": 40.6,
+      "end": 41.14,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "harus",
+      "start": 41.22,
+      "end": 41.62,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "bisa",
+      "start": 41.66,
+      "end": 41.86,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kalah.",
+      "start": 41.9,
+      "end": 42.26,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Kata",
+      "start": 42.66,
+      "end": 42.84,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "designer-nya,",
+      "start": 42.88,
+      "end": 43.48,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "kalau",
+      "start": 43.8,
+      "end": 43.98,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "pemain",
+      "start": 44,
+      "end": 44.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "menang",
+      "start": 44.32,
+      "end": 44.52,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "gampang",
+      "start": 44.58,
+      "end": 44.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "terus,",
+      "start": 44.92,
+      "end": 45.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "dendamnya",
+      "start": 45.52,
+      "end": 46,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "nggak",
+      "start": 46.02,
+      "end": 46.18,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "muncul.",
+      "start": 46.24,
+      "end": 47,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "Follow",
+      "start": 47.56,
+      "end": 47.9,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "atau",
+      "start": 47.98,
+      "end": 48.1,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "repost",
+      "start": 48.16,
+      "end": 48.44,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "postingan",
+      "start": 48.48,
+      "end": 48.8,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "ini",
+      "start": 48.88,
+      "end": 49.16,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "biar",
+      "start": 49.22,
+      "end": 49.38,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "yang",
+      "start": 49.42,
+      "end": 49.5,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "lain",
+      "start": 49.54,
+      "end": 49.72,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "tahu",
+      "start": 49.74,
+      "end": 49.88,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    },
+    {
+      "text": "juga.",
+      "start": 49.94,
+      "end": 50.28,
+      "type": "word",
+      "speaker_id": "speaker_0"
+    }
+  ],
+  "kalimat": [
+    {
+      "kalimat": "Musuh yang membunuhmu bisa ingat kamu.",
+      "mulai": 0.34,
+      "akhir": 3.04
+    },
+    {
+      "kalimat": "Ini namanya Nemesis System.",
+      "mulai": 3.6,
+      "akhir": 5.88
+    },
+    {
+      "kalimat": "Kata pembuatnya, kalah dari musuh jadi alasan balas dendam.",
+      "mulai": 6.4,
+      "akhir": 10.2
+    },
+    {
+      "kalimat": "Di paten Warner Bros, tiap musuh bisa punya nama, gelar, kekuatan, kelemahan, sampai rasa takut.",
+      "mulai": 10.7,
+      "akhir": 18.02
+    },
+    {
+      "kalimat": "Dialognya berubah sesuai pertemuan sebelumnya.",
+      "mulai": 18.48,
+      "akhir": 20.98
+    },
+    {
+      "kalimat": "Di contoh paten, musuh yang membunuhmu bilang, \"Bukannya kamu udah kubunuh?\" Musuh yang berhasil membunuhmu bisa naik pangkat.",
+      "mulai": 21.5,
+      "akhir": 29.8
+    },
+    {
+      "kalimat": "Versi kamu cukup satu daftar musuh, tiga sifat, dan satu slot ingatan.",
+      "mulai": 30.28,
+      "akhir": 34.62
+    },
+    {
+      "kalimat": "Habis bertarung, isi slot itu, lalu pilih sapaan sesuai isinya.",
+      "mulai": 35.1,
+      "akhir": 39.16
+    },
+    {
+      "kalimat": "Syaratnya, pemain harus bisa kalah.",
+      "mulai": 39.7,
+      "akhir": 42.26
+    },
+    {
+      "kalimat": "Kata designer-nya, kalau pemain menang gampang terus, dendamnya nggak muncul.",
+      "mulai": 42.66,
+      "akhir": 47
+    },
+    {
+      "kalimat": "Follow atau repost postingan ini biar yang lain tahu juga.",
+      "mulai": 47.56,
+      "akhir": 50.28
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "task": "T-62",
+  "peran": "pemeriksa-video",
+  "putaran": 1,
+  "tanggal": "2026-12-08",
+  "cakupan": {
+    "jenis": "video render v1, dinilai dari lembar kontak 1,5 dtk (29 tile berisi, tile 30-32 hitam karena video 43,3 dtk) + 5 still penuh + kode komposisi. Video tidak diputar sendiri (tanpa Bash).",
+    "file_diperiksa": [
+      "hasil/video-T-62-20261215.mp4 (tidak diputar; angka durasi/LUFS dari manajer)",
+      "hasil/kontak-T-62-20261215-v1.png",
+      "hasil/video-T-62-still042.png",
+      "hasil/video-T-62-still236.png",
+      "hasil/video-T-62-still625.png",
+      "hasil/video-T-62-still720.png",
+      "hasil/video-T-62-still1000.png",
+      "video/src/T62.tsx",
+      "hasil/naskah-T-62-20261215-v3-final.json",
+      "hasil/naskah-T-62-20261215-v3.md",
+      "brand/standar-reels.md",
+      "brand/selera-late30.md",
+      "brand/sistem-desain-late30.md (grep)",
+      "skill/video-remotion.md (bagian 4)"
+    ],
+    "belum_diperiksa": [
+      "gerak aktual per frame (ketikan, pan, zoom 3->4, klip 0,4x adegan 5); sampel cuma tiap 1,5 dtk",
+      "keterbacaan label 'Retreating' di panel adegan 4 (tile terlalu kecil, tidak ada still penuh f560)",
+      "audio, sinkron VO-balon, pengucapan 'Warner Bros'",
+      "tampilan di HP sungguhan / zona UI Instagram"
+    ],
+    "catatan_tile": "tile n = detik (n-1)*1,5. Tile 1=0,0 ... tile 29=42,0."
+  },
+  "skor": {
+    "hook": {"skor": 4, "alasan": "Tile 1 / still042: judul penuh di frame 0, klip Skoth jalan (tile 1 vs 2 beda pose), slot diketik 'membunuhmu'. Panel 720 px, bukan bingkai besar penuh lebar."},
+    "payoff_bergerak_nyata": {"skor": 3, "alasan": "Klip asli ada di adegan 1, 4, 5, tapi kecil: adegan 4 panel 520x293 cuma ±2 dtk (tile 13-14), adegan 5 panel 560x315 gelap dan nyaris diam (tile 16-17 hampir sama, klip 1 dtk diperlambat 0,4x). Bukti utama 'dialog berubah' dan 'naik pangkat' tetap ilustrasi. Owner (selera-late30, T-49) minta cuplikan asli di bingkai besar."},
+    "ritme_gerak": {"skor": 4, "alasan": "Hal baru tiap ±1-2 dtk di adegan 1-6, kamera pan/zoom satu dunia. Dua rentang nyaris diam di adegan 7: awal f982-1038 (judul saja) dan ekor f1124-1173 (±1,6 dtk, hanya drift titik latar)."},
+    "tipografi_kebacaan_hp": {"skor": 4, "alasan": "Semua teks >=28 px, judul 52-120 px, caption 32 px kontras baik. Baris kode 1 adegan 6 terbungkus tanpa indentasi; label abu 28 px (C.redup) agak lemah di HP."},
+    "kejujuran_label_kredit": {"skor": 5, "alasan": "Kredit 'Klip: GameSpot (YouTube)' tampil penuh di adegan 1, 4, 5 dan penutup; label terjemahan bebas/paten/contoh buatan late30 lengkap; subtitle klip tidak diperbesar; 'Power 17' tidak disorot (still720)."},
+    "kesesuaian_naskah_beku": {"skor": 4, "alasan": "Teks layar dibaca langsung dari JSON beku dan cocok. Penyimpangan kecil: label ST(2,4) dipakai ulang di adegan 4-5 (tidak ada di teks slide 4/5), tata letak adegan 5 atas-bawah bukan kiri-kanan, pangkat berupa chevron bukan angka 1->2, adegan 7 tanpa daftar musuh diburamkan."},
+    "kerapian_layout": {"skor": 2, "alasan": "Tidak ada tabrakan, perataan rapi. Tapi tiap adegan menyisakan pita kosong besar di atas caption: adegan 2 ±545 px (y 1075-1620, still236), adegan 7 awal ±1095 px atau 57% layar (y 525-1620, still1000), adegan 1 ±345 px, adegan 3 ±400 px, adegan 4/5 ±255-290 px. Ini persis keluhan owner di T-49 v1 ('ruang kosong separuh layar')."}
+  },
+  "cek_khusus": {
+    "a_ruang_kosong": {"status": "gagal", "bukti": "still1000 dan still236; tile 3, 7, 11, 23 juga hampir kosong di separuh bawah"},
+    "b_panel_klip": {"status": "sebagian", "bukti": "adegan 1 bergerak dan terbaca (still042); adegan 4 bergerak tapi kecil dan singkat (tile 13-14); adegan 5 gelap dan hampir statis (still720, tile 16-17). Kredit tampil di ketiganya."},
+    "c_adegan4_tabrakan": {"status": "lolos", "bukti": "still625: balon 1 di antara Grukh dan Mozg, balon 2 di bawah Mozg; panel pudar t150-156 sebelum balon 2 mulai t156 (kode baris 366, 365), tile 13-15 tidak bertumpuk"},
+    "d_power17": {"status": "lolos", "bukti": "still720: 'Killed You/Power 17' hanya rekaman, tanpa sorotan; kenaikan di chevron kartu Grukh"},
+    "e_kode_terbungkus": {"status": "gagal sebagian", "bukti": "tile 19-22: baris 1 'musuh = { nama, pangkat, sifat: { kuat, lemah,' terpotong lalu 'takut }, ingatan }' di baris baru tanpa indentasi. Baris 2-4 muat."},
+    "f_frame_beku": {"status": "mencurigakan", "bukti": "tile 26 (37,5 dtk) -> tile 27: f1124-1173 tak ada hal baru ±1,6 dtk; tile 23 (33,0 dtk): f±1000-1038 judul saja ±1,3 dtk. Tile 16-17 klip adegan 5 nyaris sama."},
+    "g_penutup": {"status": "lolos", "bukti": "tile 27-29: ajakan persis, lockup late30, handle, sumber + kredit klip"}
+  },
+  "masalah": [
+    {"id": "B1", "berat": "berat", "lokasi": "semua adegan, terparah adegan 7 awal (f982-1038, still1000) dan adegan 2 (still236)", "kutipan": "Kolom top=200, isi berhenti y±525-1365, Cap bottom 230", "masalah": "Pita kosong 255-1095 px di atas caption tiap adegan; adegan 7 awal 57% layar kosong. Mengulang keluhan owner T-49 v1.", "perbaikan": "Pakai ruang itu untuk isi, jangan cuma digeser: (1) S7 Rise kartu d=56 -> d=8-12, NodeAuto font 40->46, Piala 72->110, Kartu Ugrat w 500->868 di baris sendiri; (2) S2 node 300x318 -> 400x420, Tengkorak/Pedang 170->230, tinggi div 330->440; (3) S3 baris tabel 112->140 px (tinggi Node 460->560), ikon 62->76; (4) S1/S4/S5 panel klip ke lebar kolom penuh (lihat B2). Target: isi berakhir >= y 1500 di tiap adegan, termasuk detik pertama adegan."},
+    {"id": "B2", "berat": "berat", "lokasi": "adegan 4 (tile 13-14) dan 5 (still720, tile 16-17)", "kutipan": "<Panel k={KLIP.a4} ... w={520} h={293} /> ; <Panel k={KLIP.a5} ... w={560} h={315} />", "masalah": "Bukti gerak asli kecil dan singkat; adegan 5 gelap dan hampir diam. Payoff jadi bergantung ilustrasi.", "perbaikan": "a4: w 862 h 485, area 357 -> ±550 px, panel tetap tampil t88-156 lalu balon 2 di tempat yang sama. a5: w 862 h 485 (tangga chevron dipindah jadi overlay kecil di kanan kartu Grukh atau dihapus), pertimbangkan rate 0,6-1 + Freeze frame terakhir supaya gak terlihat patah; atau cek klip 58-60 dtk (transisi tanpa potongan) untuk gerak lebih banyak, tetap tanpa sorotan 'Power 17'. S1: w 720 -> 862 (h 485)."},
+    {"id": "R1", "berat": "ringan", "lokasi": "adegan 7, f1124-1173 (tile 26-27)", "kutipan": "const pudar = pr(t, 120, 142)", "masalah": "±1,6 dtk tanpa hal baru sebelum pan ke penutup.", "perbaikan": "Panjangkan pudar ke pr(t,120,170) dan tambahkan kedip slot putus-putus / garis pudar yang berjalan sampai t±185, atau mulai piala lebih lambat (84 -> 110)."},
+    {"id": "R2", "berat": "ringan", "lokasi": "adegan 6, tile 19-22, Editor baris 1", "kutipan": "musuh = { nama, pangkat, sifat: { kuat, lemah, / takut }, ingatan }", "masalah": "Baris kode terbungkus di tengah kurung tanpa indentasi, terbaca seperti dua baris kode.", "perbaikan": "Di Editor, ganti whiteSpace pre-wrap jadi wrap dengan hanging indent: paddingLeft '2ch', textIndent '-2ch' pada div kode; atau pecah manual sebelum 'sifat:' dengan indent 2 spasi (teks JSON tetap)."},
+    {"id": "R3", "berat": "ringan", "lokasi": "adegan 4, still625", "kutipan": "redup={1 - 0.35 * nyala1}", "masalah": "Balon 2 sudah diketik saat VO masih mengucapkan dialog balon 1; mata terbelah.", "perbaikan": "Mulai b2 setelah nyala1 turun (interpolate [204,226]) bila durasi adegan cukup, atau sembunyikan balon 2 sampai t>=200."},
+    {"id": "R4", "berat": "ringan", "lokasi": "Label non-jujur (adegan 3 'Paten US...', adegan 6 'Saran late30_studio')", "kutipan": "color: C.redup, size 28", "masalah": "Abu 28 px di latar gelap lemah di HP.", "perbaikan": "Naikkan ke 30 px atau warna krem 80%."},
+    {"id": "R5", "berat": "ringan", "lokasi": "adegan 4-5", "kutipan": "<Label ... text={ST(2, 4)} jujur />", "masalah": "Label contoh dari slide 3 tampil di adegan 4/5, tidak ada di teks slide 4/5 naskah beku.", "perbaikan": "Pertahankan (menambah kejujuran) tapi minta Satpam/Penulis mencatatnya di naskah v3 sebagai pengecualian tertulis."},
+    {"id": "K1", "berat": "syarat-bukti", "lokasi": "adegan 4 f±549-607", "kutipan": "", "masalah": "Label 'Retreating' di panel tidak terbukti terbaca; tile 13 malah tampak padang rumput berkabut.", "perbaikan": "Render still 560 dan 590 setelah perbaikan B2."},
+    {"id": "K2", "berat": "syarat-bukti", "lokasi": "seluruh video", "kutipan": "", "masalah": "Gerak dinilai dari sampel 1,5 dtk; audio belum didengar.", "perbaikan": "Putaran 2: lembar kontak tiap 0,5 dtk atau strip 10 fps di sekitar transisi dan adegan 7; Sari/owner dengarkan 'Warner Bros' dan sinkron balon."}
+  ],
+  "masalah_berat": 2,
+  "lolos": false,
+  "verdict": "BELUM LOLOS",
+  "catatan_lolos": "Kerapian layout 2 dan payoff 3 di bawah 4; dua masalah berat (B1 ruang kosong, B2 klip kecil). Kejujuran, kredit, penutup, dan cek (c)/(d)/(g) sudah beres, jangan diubah.",
+  "laporan": "hasil/pemeriksa-video-T-62-20261215-putaran1.md"
+}

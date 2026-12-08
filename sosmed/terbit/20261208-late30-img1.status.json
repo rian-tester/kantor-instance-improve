@@ -1,5 +1,5 @@
 {
- "status": "terjadwal",
+ "status": "tayang",
  "sidik": "0078dfdf62bd04942f5d854abd7fac40680dd416d6a89ea956df57e6d867f06a",
  "disetujui": "2026-12-01T13:00:21.711Z",
  "waktuTayang": "2026-12-08T00:26:00.000Z",
@@ -19,8 +19,10 @@
    "platform": "instagram",
    "username": "late30_studio",
    "scheduleId": "6b0ec4e5e1c4b4134a61ed93",
-   "status": "terjadwal"
+   "status": "tayang",
+   "postId": "17927157165221667",
+   "tayangPada": "2026-12-08T00:30:38.659Z"
   }
  ],
- "diperbarui": "2026-12-01T13:00:21.974Z"
+ "diperbarui": "2026-12-08T00:30:38.660Z"
 }

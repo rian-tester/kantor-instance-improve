@@ -1,0 +1,72 @@
+{
+  "task": "T-62",
+  "peran": "pemeriksa-video",
+  "putaran": 3,
+  "putaran_terakhir": true,
+  "tanggal": "2026-12-08",
+  "karya": "hasil/video-T-62-20261215-v3.mp4 (43,3 dtk, 1080x1920, 30 fps; -14,72 LUFS menurut manajer, belum didengar)",
+  "file_diperiksa": [
+    "hasil/kontak-T-62-20261215-v3-frame-kunci.png (12 tile: f470, f520, f560, f590, f606, f625, f650, f668, f700, f740, f860, f1140)",
+    "hasil/kontak-T-62-20261215-v3.png (lembar kontak tiap 1,5 dtk)",
+    "hasil/kontak-T-62-20261215-v2.png (pembanding)",
+    "video/src/T62.tsx (komentar revisi putaran 3, KLIP a4/a5, S4, S5, pecahKode)",
+    "hasil/naskah-T-62-20261215-v3-final.json (naskah beku, tidak berubah)",
+    "masuk/video-study/t62-nemesis/study.json, f_030.jpg (58 dtk), f_031.jpg (60 dtk), f_032.jpg (62 dtk), f_045.jpg (88 dtk, Blorg)",
+    "hasil/pemeriksa-video-T-62-20261215-putaran2.md"
+  ],
+  "cakupan": {
+    "diperiksa": "Tata letak adegan 4-6 dari frame kunci, seluruh alur dari lembar kontak 1,5 dtk, isi klip a5 dibanding studi frame sumber, kode komposisi.",
+    "belum_diperiksa": [
+      "MP4 tidak diputar (tanpa Bash). Gerak dan ritme dinilai dari still berurutan, bukan tontonan.",
+      "Audio/VO dan sinkronnya belum didengar.",
+      "Nama dan angka Power di kartu 'Power Increased!' f740 tidak terbaca di resolusi tile.",
+      "Frame f742-750 (ujung klip a5 62,0-62,1 dtk asli) belum dilihat.",
+      "Kedip slot adegan 7 (masih kena aliasing di strip lama)."
+    ],
+    "aturan_brand": "Tidak ada berkas brand/aturan-*.md di kantor."
+  },
+  "skor": {
+    "hook": {"skor": 5, "alasan": "Tidak berubah dari v2: judul tampil sejak frame 0, klip Skoth jalan, slot diketik 'membunuhmu'."},
+    "payoff_bergerak_nyata": {"skor": 5, "alasan": "Panel a4 tampil sepanjang adegan 4 dan ekor 'Retreating' utuh (f560-f650). Klip a5 sekarang menunjukkan kartu 'Killed You' (f700) lalu 'Power Increased!' (f740), visual langsung untuk 'naik pangkat'. Tidak lagi mengulang shot hook."},
+    "ritme_gerak": {"skor": 4, "alasan": "Dari urutan still: Mozg masuk redup sejak t6, balon 2 diketik di slotnya sendiri (f606), panel bergerak lalu beku. Belum ditonton, jadi skor ini dari still, bukan bukti ritme."},
+    "tipografi_kebacaan_hp": {"skor": 4, "alasan": "R6 beres: baris 3 kode pecah jadi 'if hasil == \"bunuh_pemain\":' lalu 'musuh.pangkat += 1' (f860). Teks 'Retreating' di klip tetap kecil (±10 px di layar), tapi maknanya dibawa balon dan caption."},
+    "kejujuran_label_kredit": {"skor": 4, "alasan": "Kredit dan label lengkap, tidak ada sorotan di atas angka Power. Turun dari 5 karena kartu 'Power Increased!' baru muncul dan nama di kartu belum terbaca. Dari sumber hampir pasti itu Skoth, bukan Blorg (lihat F1)."},
+    "kesesuaian_naskah_beku": {"skor": 4, "alasan": "Teks dari JSON beku, tidak berubah. Pengecualian R5 tetap tercatat di task."},
+    "kerapian_layout": {"skor": 4, "alasan": "B1 beres. Adegan 4 terisi sampai label ±y1545 di atas caption (f470-f650). Ruang kosong tersisa cuma slot balon 1 (±130 px, t0-46) dan slot balon 2 (±86 px, sampai t140)."}
+  },
+  "temuan_putaran_2": [
+    {"id": "B1", "status": "tertutup", "bukti": "f470/f520: panel beku tampil, Mozg redup, celah terbesar ±150 px. f625/f650: balon 2 di slot sendiri antara Mozg dan panel, panel tetap tampil."},
+    {"id": "R6", "status": "tertutup", "bukti": "f860 dan tile kontak baris 3: angka '1' tidak lagi sendirian."},
+    {"id": "R7", "status": "tertutup", "bukti": "f668/f700 menampilkan kartu 'Killed You' di shot gelap, bukan shot dialog hook. Memunculkan F1."},
+    {"id": "R8", "status": "tertutup", "bukti": "f606-f650: panel a4 tidak pudar, frame akhir ditahan."},
+    {"id": "R9", "status": "tertutup", "bukti": "T62.tsx baris 23-38 dan 389-396 sesuai kode (a4 1x t90-148, a5 59,2-62,1, B2_MULAI 140)."},
+    {"id": "K1", "status": "tertutup sebagai catatan", "bukti": "f560-f650: 'Retreating' terlihat di bawah klip tapi kecil. Tidak wajib terbaca karena maknanya dibawa balon 2."},
+    {"id": "K2", "status": "terbuka (di luar jangkauanku)", "bukti": "Audio belum didengar. Angka LUFS dari manajer, belum aku verifikasi."},
+    {"id": "R1-kedip", "status": "terbuka, belum terbukti", "bukti": "Tidak ada strip adegan 7 yang baru."}
+  ],
+  "masalah": [
+    {
+      "id": "F1",
+      "berat": "ringan",
+      "lokasi": "Adegan 5, f740 (tile 10 frame kunci; tile 17 lembar kontak), klip a5 ±61,9 dtk asli",
+      "kutipan": "Power Increased!",
+      "temuan": "Hampir pasti kartu Skoth, bukan Blorg. (1) Berkas klip-a5-killedyou-58-64 memotong 58-64 dtk sumber, sedangkan Blorg ada di 86-88 dtk (f_045). (2) Sosok dan latar di f740 sama dengan kartu 'Skoth Ugly Face / Killed You / Elite Warchief Power 17' di 60 dtk (f_031): orc gelap berduri di latar hitam. Blorg tampil dengan sorot cahaya dan lengan terangkat. (3) Baris nama di atas tulisan berwarna merah seperti ikon Skoth, sedangkan nama Blorg biru. Masih ada keraguan kecil: nama dan angka Power tidak terbaca di resolusi tile. Menurut paten, kemunculan ini sah sebagai pendukung 'naik pangkat', dengan label yang sudah ada ('belum tentu persis begitu di game'). Angka Power ikut terlihat sebagai rekaman tanpa sorotan dari kita.",
+      "perbaikan": "Render still f740 ukuran penuh (atau crop panel) dan baca nama di kartu. Kalau tertulis 'Skoth Ugly Face', biarkan saja. Kalau bukan Skoth atau tetap tidak terbaca, pakai jalan aman: akhiri a5 sebelum kartu berganti (akhir sekitar 61,3 dtk asli, cari frame terakhir yang masih 'Killed You'), lalu tahan frame itu sampai pan. Jangan menambah sorotan atau animasi di atas angka Power."
+    },
+    {
+      "id": "F2",
+      "berat": "ringan",
+      "lokasi": "Ujung adegan 5, sekitar f744-747 (a5 62,0-62,1 dtk asli)",
+      "temuan": "Di sumber, detik 62,0 (f_032) sudah berganti ke shot barisan pasukan gelap. Akibatnya ±3 frame terakhir a5 bisa berupa potongan shot baru yang berkedip sebelum pan. Ini belum terlihat di still.",
+      "perbaikan": "Cek still f742-750. Kalau ada kedip shot pasukan, set akhir a5 ke ±61,95 dtk dan tahan frame akhir."
+    }
+  ],
+  "lolos": true,
+  "verdict": "LOLOS DENGAN CATATAN",
+  "alasan_verdict": "Semua aspek bernilai 4 atau lebih dan tidak ada masalah berat. Catatannya: F1 dan F2 belum terbukti dari still penuh, MP4 dan audio belum ditonton atau didengar.",
+  "catatan_owner": [
+    "Kartu 'Power Increased!' di detik ±24,7 video hampir pasti milik Skoth (yang baru membunuh pemain), bukan Blorg. Pastikan dulu lewat still f740 ukuran penuh sebelum posting.",
+    "Video dan audio belum aku tonton atau dengar. Tolong putar sekali di HP: cek sinkron VO dan kedip singkat di akhir adegan 5 (±24,9 dtk).",
+    "Teks 'Retreating' di klip terlalu kecil untuk dibaca di HP. Ini wajar karena hanya rekaman, maknanya dibawa balon."
+  ]
+}

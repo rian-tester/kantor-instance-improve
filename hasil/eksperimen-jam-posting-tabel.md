@@ -11,28 +11,28 @@ Diisi tiap batch. Angka (views, like, komen, simpan, bagikan) diambil apa adanya
 | 20261202-autoaja-img1 | autoaja | 2/12 | 08.03 | pagi | TIPS | Foto produk kekuningan? Coba cahaya jendela | | | | | |
 | 20261202-autoaja-img2 | autoaja | 2/12 | 11.36 | siang | KESALAHAN | Jangan posting tanpa ajakan | | | | | |
 | 20261202-autoaja-img3 | autoaja | 2/12 | 17.14 | sore | MITOS | "Konten harus selalu baru" | | | | | |
-| 20261202-autoaja-img4 | autoaja | 2/12 | 21.29 | malam | PERTANYAAN | Kendala terbesar kelola sosmed toko? | | | | | |
+| 20261202-autoaja-img4 | autoaja | 2/12 | 21.29 | malam | PERTANYAAN | Kendala terbesar kelola sosmed toko? | 11 | 0 | 0 | 0 | 0 |
 | 20261203-late30-img1 | late30 | 3/12 | 06.37 | pagi | FAKTA | 30 atau 60 fps, bedanya di mana? | | | | | |
 | 20261203-late30-img2 | late30 | 3/12 | 11.19 | siang | KESALAHAN | Baut kecil pakai texture 4096 piksel? | | | | | |
 | 20261203-late30-img3 | late30 | 3/12 | 17.26 | sore | ANALOGI | Model sama, kok tampilannya beda? | | | | | |
 | 20261203-late30-img4 | late30 | 3/12 | 21.04 | malam | CHECKLIST | Rapi di Blender, berantakan di engine? | | | | | |
 | 20261203-autoaja-img1 | autoaja | 3/12 | 07.31 | pagi | DEFINISI | Engagement itu sebenarnya apa, sih? | | | | | |
-| 20261203-autoaja-img2 | autoaja | 3/12 | 13.22 | siang | CHECKLIST | Orang buka profilmu, langsung tahu kamu jual apa? | | | | | |
+| 20261203-autoaja-img2 | autoaja | 3/12 | 13.22 | siang | CHECKLIST | Orang buka profilmu, langsung tahu kamu jual apa? | 9 | 1 | 0 | 0 | 0 |
 | 20261203-autoaja-img3 | autoaja | 3/12 | 15.56 | sore | ANALOGI | Kalau feed-mu etalase, pembeli lihat apa? | | | | | |
-| 20261203-autoaja-img4 | autoaja | 3/12 | 19.38 | malam | TIPS | Komentar pembeli kemarin udah kamu balas? | | | | | |
+| 20261203-autoaja-img4 | autoaja | 3/12 | 19.38 | malam | TIPS | Komentar pembeli kemarin udah kamu balas? | 9 | 1 | 0 | 0 | 0 |
 | 20261204-late30-img1 | late30 | 4/12 | 08.21 | pagi | TIPS | Level udah detail, terus layout-nya berubah? | | | | | |
 | 20261204-late30-img2 | late30 | 4/12 | 13.07 | siang | DEFINISI | Polygon-nya dikit, kok permukaannya penuh lekukan? | | | | | |
 | 20261204-late30-img3 | late30 | 4/12 | 15.47 | sore | PERTANYAAN | Game apa yang bikin kamu pengin bikin game? | | | | | |
 | 20261204-late30-img4 | late30 | 4/12 | 19.52 | malam | KESALAHAN | Model bagus, kok hasil render-nya datar? | | | | | |
 | 20261204-autoaja-img1 | autoaja | 4/12 | 06.18 | pagi | KESALAHAN | Caption kamu satu paragraf rapat tanpa enter? | | | | | |
-| 20261204-autoaja-img2 | autoaja | 4/12 | 12.09 | siang | TIPS | Bingung bikin konten? Pembeli udah kasih pertanyaannya. | | | | | |
+| 20261204-autoaja-img2 | autoaja | 4/12 | 12.09 | siang | TIPS | Bingung bikin konten? Pembeli udah kasih pertanyaannya. | 10 | 1 | 0 | 0 | 0 |
 | 20261204-autoaja-img3 | autoaja | 4/12 | 16.42 | sore | DEFINISI | Konten evergreen itu apa, sih? | | | | | |
-| 20261204-autoaja-img4 | autoaja | 4/12 | 20.57 | malam | MITOS | “Followers banyak, jualan pasti laris” | | | | | |
+| 20261204-autoaja-img4 | autoaja | 4/12 | 20.57 | malam | MITOS | “Followers banyak, jualan pasti laris” | 9 | 0 | 0 | 0 | 0 |
 | 20261205-late30-img1 | late30 | 5/12 | 07.48 | pagi | CHECKLIST | Baru bikin proyek Unity, cek apa dulu? | | | | | |
 | 20261205-late30-img2 | late30 | 5/12 | 12.16 | siang | ANALOGI | Shader sama material, bedanya apa? | | | | | |
 | 20261205-late30-img3 | late30 | 5/12 | 17.03 | sore | MITOS | “Grafik bagus, pasti game-nya bagus” | | | | | |
 | 20261205-late30-img4 | late30 | 5/12 | 21.37 | malam | TIPS | Scene penuh, susah fokus ke satu objek? | | | | | |
-| 20261205-autoaja-img1 | autoaja | 5/12 | 08.36 | pagi | CHECKLIST | Tiap hari bingung mau posting apa? | | | | | |
+| 20261205-autoaja-img1 | autoaja | 5/12 | 08.36 | pagi | CHECKLIST | Tiap hari bingung mau posting apa? | 7 | 0 | 0 | 0 | 0 |
 | 20261205-autoaja-img2 | autoaja | 5/12 | 11.48 | siang | PERTANYAAN | Kamu biasanya posting jam berapa? | | | | | |
 | 20261205-autoaja-img3 | autoaja | 5/12 | 15.33 | sore | TIPS | Feed kamu ganti warna tiap posting? | | | | | |
 | 20261205-autoaja-img4 | autoaja | 5/12 | 20.11 | malam | KESALAHAN | Balasanmu minggu lalu santai, minggu ini kaku? | | | | | |
@@ -45,10 +45,10 @@ Diisi tiap batch. Angka (views, like, komen, simpan, bagikan) diambil apa adanya
 | 20261206-autoaja-img3 | autoaja | 6/12 | 17.39 | sore | DEFINISI | Kalimat ajakan biasanya pakai kata apa? | | | | | |
 | 20261206-autoaja-img4 | autoaja | 6/12 | 19.34 | malam | CHECKLIST | Foto udah siap posting? Cek empat hal dulu | | | | | |
 | 20261207-late30-img1 | late30 | 7/12 | 08.44 | pagi | TIPS | Proyek rusak, backup terakhir minggu lalu? | | | | | |
-| 20261207-late30-img2 | late30 | 7/12 | 11.52 | siang | ANALOGI | Kenapa karakter gak nembus tembok? | | | | | |
+| 20261207-late30-img2 | late30 | 7/12 | 11.52 | siang | ANALOGI | Kenapa karakter gak nembus tembok? | 7 | 1 | 0 | 0 | 0 |
 | 20261207-late30-img3 | late30 | 7/12 | 15.38 | sore | CHECKLIST | Teman kamu bengong di 10 menit pertama? | | | | | |
 | 20261207-late30-img4 | late30 | 7/12 | 19.41 | malam | MITOS | “Game kecil gak layak dirilis” | | | | | |
-| 20261207-autoaja-img1 | autoaja | 7/12 | 06.51 | pagi | MITOS | “Konten harus viral biar jualan jalan” | | | | | |
+| 20261207-autoaja-img1 | autoaja | 7/12 | 06.51 | pagi | MITOS | “Konten harus viral biar jualan jalan” | 12 | 0 | 0 | 0 | 0 |
 | 20261207-autoaja-img2 | autoaja | 7/12 | 13.15 | siang | KESALAHAN | Pembeli tertarik, tapi gak tau cara pesan | | | | | |
 | 20261207-autoaja-img3 | autoaja | 7/12 | 16.17 | sore | TIPS | Mau pajang chat pujian pembeli? Udah minta izin? | | | | | |
 | 20261207-autoaja-img4 | autoaja | 7/12 | 21.46 | malam | PERTANYAAN | Pembeli paling sering pesan lewat mana? | | | | | |

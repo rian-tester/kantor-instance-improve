@@ -1,0 +1,41 @@
+Musuh yang membunuhmu bakal ingat kamu. Ini namanya Nemesis System. Kata pembuatnya, kalah dari musuh jadi alasan balas dendam. Di paten Warner Bros, tiap musuh bisa punya nama, gelar, kekuatan, kelemahan, sampai rasa takut. Dialognya berubah sesuai pertemuan sebelumnya. Contoh di paten: lho, bukannya kamu udah kubunuh? Musuh yang berhasil membunuhmu bisa naik pangkat. Versi kamu: satu daftar musuh, tiga sifat, satu slot ingatan. Abis bertarung, isi slotnya, lalu pilih sapaan dari situ. Syaratnya, pemain harus bisa kalah. Kata desainer sekuelnya, kalau pemain menang gampang terus, dendamnya gak muncul. Follow atau repost postingan ini biar yang lain tau juga!
+DI SHADOW OF MORDOR (2014), MUSUH YANG MEMBUNUHMU BAKAL INGAT KAMU
+Ilustrasi late30, bukan rekaman game
+Game Developer, 4 Feb 2015 dan 9 Apr 2015
+NEMESIS SYSTEM: KALAH DARI MUSUH JADI ALASAN BALAS DENDAM
+nemesis = musuh bebuyutan, lawan yang terus balik lagi
+Michael de Plater, design director Monolith, studio pembuat game ini
+Terjemahan bebas dari kutipan di artikel Game Developer
+Game Developer (Phill Cameron), 9 Apr 2015
+DI PATEN WARNER BROS, TIAP MUSUH BISA PUNYA NAMA, GELAR, KEKUATAN, DAN KELEMAHAN
+paten = hak resmi atas sebuah penemuan
+Kelemahan bisa berupa rasa takut yang bikin dia kabur
+Nama dan sifat di daftar ini contoh buatan late30, bukan isi game
+Paten AS US 10,926,179 B2, Google Patents
+DIALOGNYA BERUBAH SESUAI PERTEMUAN SEBELUMNYA
+Ingatan musuh: pernah membunuhmu
+"Lho, bukannya kamu udah kubunuh? Kali ini harus beres!"
+Ingatan musuh: pernah kabur darimu
+"Kemarin aku mundur cuma strategi! Kali ini kamu habis!"
+Terjemahan bebas contoh dialog di dokumen paten, bukan kutipan dari game
+Paten AS US 10,926,179 B2, Google Patents
+MUSUH YANG BERHASIL MEMBUNUHMU BISA NAIK PANGKAT
+Kalah pun, dia bisa balik lagi dengan bekas luka
+Menurut dokumen paten, belum tentu persis begitu di game
+Paten AS US 10,926,179 B2, Google Patents
+VERSI KAMU: SATU DAFTAR MUSUH, TIGA SIFAT, SATU SLOT INGATAN
+slot = tempat menyimpan satu catatan
+Versi sederhana buatan kita, bukan kode asli game-nya
+Saran late30_studio
+SYARAT: PEMAIN HARUS BISA KALAH
+Bob Roberts, design director Shadow of War, sekuel Shadow of Mordor
+Kalau pemain menang gampang terus, rasa dendam dan permusuhannya gak muncul
+Terjemahan bebas dari kutipan di artikel Game Developer
+Mekanik ini dipatenkan Warner Bros: paten AS 10,926,179, terbit Februari 2021. Ini info, bukan nasihat hukum
+Game Developer (Bryant Francis), 18 Sep 2017
+FOLLOW ATAU REPOST POSTINGAN INI BIAR YANG LAIN TAU JUGA!
+Sumber: paten US 10,926,179 B2 (Google Patents), Game Developer 2015 dan 2017
+Di Shadow of Mordor (2014), musuh yang pernah membunuhmu bisa ingat kamu dan menantangmu lagi. Namanya Nemesis System, dari studio Monolith. Menurut postmortem Michael de Plater, sistem ini berawal dari ide sederhana soal penjahat pribadi.
+Detail nama, gelar, sifat, dialog yang berubah, dan naik pangkat di video ini diambil dari paten Warner Bros US 10,926,179 B2 (Google Patents). Paten menggambarkan metodenya, jadi belum tentu persis sama dengan yang terjadi di game. Dua contoh dialog di video adalah terjemahan bebas dari contoh di dokumen paten, bukan kutipan dari game.
+Kode di bagian versi kamu buatan late30, bukan kode asli game-nya. Kutipan desainer dari artikel Game Developer (2015 dan 2017). Follow atau repost postingan ini biar yang lain tau juga!
+#gamedev #gamedesign #shadowofmordor #nemesissystem #late30studio

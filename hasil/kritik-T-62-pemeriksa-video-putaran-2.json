@@ -1,0 +1,68 @@
+{
+  "task": "T-62",
+  "peran": "pemeriksa-video",
+  "putaran": 2,
+  "tanggal": "2026-12-08",
+  "cakupan": {
+    "jenis": "Ini video render v2. Penilaian dari lembar kontak 1,5 dtk (29 tile berisi), strip frame adegan 4-5 (f600-720 tiap 10 frame), strip adegan 7 (f980-1180 tiap 12 frame), pembanding lembar v1, dan kode komposisi yang dihitung ulang posisinya. Video gak diputar sendiri karena aku gak punya Bash.",
+    "file_diperiksa": [
+      "hasil/video-T-62-20261215-v2.mp4 (gak diputar; durasi, ukuran, fps dan LUFS diambil dari manajer)",
+      "hasil/kontak-T-62-20261215-v2.png",
+      "hasil/kontak-T-62-20261215-v2-adegan45.png",
+      "hasil/kontak-T-62-20261215-v2-adegan7.png",
+      "hasil/kontak-T-62-20261215-v1.png (pembanding)",
+      "video/src/T62.tsx (revisi putaran 2: B2_MULAI=140, a4 rate 1)",
+      "hasil/naskah-T-62-20261215-v3-final.json (beku, tidak berubah)",
+      "hasil/pemeriksa-video-T-62-20261215-putaran1.md",
+      "hasil/kritik-T-62-pemeriksa-video-putaran-1.json",
+      "task/T-62-produksi-sosmed-20261204-late30-reels-tayang-15-desember-nemesis.md (cuma grep, untuk cek catatan pengecualian R5)"
+    ],
+    "belum_diperiksa": [
+      "Gerak antar-sampel dan kedip slot adegan 7: periode kedipnya 12 frame, sama dengan jarak strip, jadi tiap sampel jatuh di fase yang sama (aliasing). Kedipnya gak bisa dibuktikan dari strip.",
+      "Label 'Retreating' di klip a4 terbaca atau tidak (K1): still penuh f560/f590 belum ada.",
+      "Audio, sinkron VO dengan balon, pengucapan 'Warner Bros' (K2).",
+      "Tampilan di HP sungguhan dan zona UI Instagram."
+    ],
+    "catatan_tile": "Ini kesimpulanku, bukan data dari manajer. Kalau dicocokkan dengan jadwal di kode (B[3]=457, isi balon dan nyala), tile lembar kontak sepertinya diambil di tengah interval: tile n kira-kira (n-0,5) x 1,5 dtk. Contohnya tile 14 kira-kira f606, karena balon 2 sudah penuh tapi balon 1 belum menyala (t148-152). Frame dari strip yang dipakai sebagai acuan utama."
+  },
+  "skor": {
+    "hook": {"skor": 5, "alasan": "Tile 1-2: judul sudah penuh sejak frame 0. Klip Skoth jalan di panel lebar penuh 862x485 (v1 cuma 720), lalu slot diketik 'membunuhmu' dan tengkoraknya menyala. Ruang di bawahnya terisi sampai kredit (±y1450)."},
+    "payoff_bergerak_nyata": {"skor": 4, "alasan": "Klip a4 dan a5 sekarang lebar penuh (tile 13, strip f670-720), jauh lebih besar dari v1. Catatan: klip a4 cuma tampil ±1,7 dtk (panelO t86-138, f543-595) dan ekor klipnya kepotong fade. Awal a5 (58,0 dtk asli) adalah shot dialog Skoth yang sama dengan hook. Di strip f670-710 kelihatan nyaris sama, jadi bisa terbaca sebagai pengulangan sebelum kartu 'Killed You' muncul (tile 17)."},
+    "ritme_gerak": {"skor": 4, "alasan": "Ada hal baru tiap 1-2 dtk. Awal adegan 7 sekarang terisi dalam ±0,5 dtk (strip f992-1004). Pialanya menyala berurutan (f1052-1088). Ekor adegan 7 f1112-1160 di strip kelihatan diam ±1,6 dtk. Di kode sudah ada kedip slot, dash yang berjalan dan denyut piala 5%, tapi amplitudonya kecil dan belum terbukti karena aliasing. Adegan 4 f610-650 statis selain balon 1 yang menyala, dan itu wajar karena VO sedang membacakannya."},
+    "tipografi_kebacaan_hp": {"skor": 4, "alasan": "Label sekarang 30 px krem 80% (R4). Baris kode 1 pakai hanging indent dan terbaca sebagai satu baris (tile 19-22). Ada masalah baru: baris 3 kode terbungkus tepat sebelum angka, jadi '... musuh.pangkat +=' lalu '1' sendirian di baris berikutnya (tile 20-22)."},
+    "kejujuran_label_kredit": {"skor": 5, "alasan": "Kredit GameSpot tampil penuh di adegan 1, 4, 5 dan penutup. Label terjemahan bebas, contoh buatan late30 dan 'belum tentu persis di game' lengkap. 'Power 17' dan subtitle klip gak disorot (tile 17)."},
+    "kesesuaian_naskah_beku": {"skor": 4, "alasan": "Semua teks layar dibaca dari JSON beku dan cocok. Label ST(2,4) di adegan 4/5 sudah dicatat sebagai pengecualian di task T-62. Penyimpangan tata letak kecil dari v1 tetap ada (adegan 5 atas-bawah, pangkat tanpa angka 1->2). Balon 2 tampil di layar tapi gak dibacakan VO, dan ini sesuai naskah."},
+    "kerapian_layout": {"skor": 3, "alasan": "Adegan 1, 2, 3, 5, 6 dan 7 sekarang terisi sampai ±y1450-1500 (tile 1-10, 16-26). Adegan 4 masih kosong besar, malah lebih parah dari v1 di paruh keduanya. Hitungan dari kode dan tile: t0-46 kosong ±870 px (y±460-1329), t46-86 kosong ±720 px (tile 11-12), lalu setelah panel pudar t138-203 kosong ±470 px di bawah balon 2 (strip f600-650; v1 di still625 ±255-290 px). Panel cuma mengisi ±1,7 dari ±6,8 dtk adegan."}
+  },
+  "cek_ulang_putaran1": {
+    "B1_ruang_kosong": {"status": "masih terbuka (menyempit ke adegan 4)", "bukti": "Sudah tertutup di adegan 1 (tile 1-2), 2 (tile 4-6), 3 (tile 8-10), 5 (strip f670-720), 6 (tile 18-22) dan 7 (strip f1004 dst., tile 23-26). Masih terbuka di adegan 4: tile 11-12 (pita kosong ±720-870 px, ±2,9 dtk) dan strip f600-650 / tile 14-15 (±470 px di bawah balon 2, ±2 dtk)."},
+    "B2_klip_kecil": {"status": "tertutup (ukuran), dengan catatan durasi a4", "bukti": "Panel 862x485 ada di adegan 1 (tile 1), 4 (tile 13) dan 5 (strip f670-720, tile 16-17). Catatannya: a4 tampil ±1,7 dtk, lebih pendek dari target putaran 1 (t88-156). Awal a5 mengulang shot hook."},
+    "R1_ekor_adegan7": {"status": "tertutup di kode, belum terbukti visual", "bukti": "Kode: pudar pr(120,170), kedip slot t124-188, dash berjalan, denyut piala. Strip f1112-1160 kelihatan identik karena kedip 12 frame sama dengan jarak sampel 12 frame. Kartu Ugrat sudah meredup (f1100 dibanding f1088)."},
+    "R2_kode_terbungkus": {"status": "tertutup untuk baris 1; muncul masalah baru R6", "bukti": "Tile 19-22: 'lemah, takut }, ingatan }' sudah menjorok. Baris 3 sekarang '... += / 1' (lihat R6)."},
+    "R3_balon2_vs_VO": {"status": "sebagian (diterima sebagai kompromi)", "bukti": "B2_MULAI=140 membuat balon 2 diketik f597-605, sebelum VO 'bukannya kamu udah kubunuh?' (t158-199, f615-656). Urutannya terbalik dari saran, tapi hierarki tertolong: balon 2 diredupkan 35% dan balon 1 menyala kuning saat VO (strip f610-650). Masalahnya gak berat."},
+    "R4_label_abu": {"status": "tertutup", "bukti": "Label: 30 px, KREM80 (kode baris 108). Di tile 3-10 dan 18-22 terlihat lebih terang dari v1."},
+    "R5_label_contoh_45": {"status": "tertutup (administratif)", "bukti": "Task T-62 baris 25 mencatat label contoh dipakai ulang di adegan 4/5."},
+    "K1_retreating": {"status": "masih terbuka", "bukti": "Tile 13 kecil. Belum ada still f560/f590."},
+    "K2_audio_gerak": {"status": "sebagian", "bukti": "Strip 10-12 frame sudah ada untuk adegan 4-5 dan 7. Audio belum didengar."}
+  },
+  "animasi_masuk": {
+    "tile7_adegan3": "Wajar. Tabel masuk di t30 (Rise d=30), lalu baris muncul t40-52 dan nama t74+. Kartu kosong cuma ±0,4 dtk sebelum baris pertama masuk, dan bingkai tabelnya sudah mengisi ruang.",
+    "tile3_adegan2": "Wajar. Node masuk di d14/d20, label di d40/d46.",
+    "awal_adegan4": "Tidak wajar. Ini bukan sekadar animasi masuk: wadah panel 549 px kosong dari t0 sampai t86 (±2,9 dtk), dan Mozg tersembunyi sampai t74. Kosongnya mencapai 37-45% tinggi layar. Pola ini sama dengan keluhan owner di T-49."
+  },
+  "masalah": [
+    {"id": "B1", "berat": "berat", "lokasi": "adegan 4: tile 11-12 (t0-86), strip f600-650 dan tile 14-15 (t138-203)", "kutipan": "<div style={{position: 'relative', width: 868, height: KH + 64}}> ... panelO = pr(t, 86, 92) * (1 - pr(t, B2_MULAI - 8, B2_MULAI - 2)) ... <Balon text={g(L, 5)} ... /> di top 0 wadah yang sama", "masalah": "Wadah panel setinggi 549 px cuma terisi klip ±1,7 dtk. Sebelum itu kosong ±720-870 px, sesudahnya balon 2 (±90 px) sendirian dan menyisakan ±470 px kosong. Dari ±6,8 dtk adegan payoff ini, ±4,9 dtk punya pita kosong 25-45% layar.", "perbaikan": "Pisahkan balon 2 dari wadah panel. Urutannya jadi judul, Grukh, balon 1, Mozg, balon 2 (slot ±90 px, kosong sampai t140), panel klip, kredit, label. Panel tampil sepanjang adegan: frame 0 dibekukan dari t0 (Freeze sudah ada di Klip), klip jalan di t90, lalu frame terakhir dibekukan sampai pan. Hapus panelO yang memudarkan panel. Supaya muat di atas caption (top ±1580): Kolom gap 18->12, wadah balon 1 132->sesuai tinggi isi, dan kalau masih lebih, panel 862x485 -> 800x450 (tetap 16:9 dan tetap jauh lebih besar dari v1). Setelah itu render still f470, f520, f625 dan f650. Target: isi sampai >= y1450 di keempatnya, tanpa tabrakan dengan caption."},
+    {"id": "R6", "berat": "ringan", "lokasi": "adegan 6, tile 20-22, Editor baris 3", "kutipan": "if hasil == \"bunuh_pemain\": musuh.pangkat += / 1", "masalah": "Baris ini lebih panjang ±1 karakter dari lebar editor, jadi angka '1' jatuh sendirian ke baris baru.", "perbaikan": "Pecah manual setelah 'if hasil == \"bunuh_pemain\":' lalu lanjutkan '  musuh.pangkat += 1' di baris gantung. Teks JSON tetap, cuma titik pecahnya yang diatur. Cara lain: kurangi padding Editor (16->8) dan paddingLeft baris (14->6) lalu cek ulang di tile."},
+    {"id": "R7", "berat": "ringan", "lokasi": "adegan 5, strip f670-710, tile 16", "kutipan": "a5: {src: 'T62/klip-a5-killedyou-58-64.mp4', mulai: 0.0, akhir: 2.9}", "masalah": "Klip a5 mulai di 58,0 dtk asli, sambungan langsung dari a1 (56,0-57,95). Shot orc dengan perempuannya sama dengan hook dan nyaris diam di f670-710, jadi payoff 'naik pangkat' baru kelihatan saat kartu 'Killed You' muncul.", "perbaikan": "Geser mulai a5 ke titik yang paling dekat dengan transisi ke kartu 'Killed You' (cek 59,0-59,5 dtk asli), lalu tahan frame terakhir. Pastikan 'Power 17' tetap tanpa sorotan."},
+    {"id": "R8", "berat": "ringan", "lokasi": "adegan 4, panel klip a4", "kutipan": "panelO ... (1 - pr(t, 132, 138)); Klip len 59 frame dari t90", "masalah": "Klip a4 dipotong fade di t132-138, padahal klip baru selesai t149. Ekor ±0,4 dtk gak pernah terlihat, dan klip cuma tampil ±1,5 dtk bergerak.", "perbaikan": "Kalau B1 dibereskan dengan cara di atas (panel tampil sepanjang adegan), R8 ikut tertutup."},
+    {"id": "R9", "berat": "ringan", "lokasi": "video/src/T62.tsx baris 29 dan 381-382", "kutipan": "a4 ... 0,6x supaya panel tampil t90-188 tanpa freeze / Adegan 4 cuma sampai t±203 ... balon 2 hanya tampil sebentar saat pan", "masalah": "Komentar header gak cocok dengan kode sekarang (rate 1, panel pudar t132-138, B2_MULAI 140). Ini bisa menyesatkan revisi berikutnya.", "perbaikan": "Samakan komentar dengan kode."},
+    {"id": "R3", "berat": "ringan", "lokasi": "adegan 4, strip f597-650", "kutipan": "const B2_MULAI = 140; nyala1 = pr(t, 152, 160) ...", "masalah": "Balon 2 muncul sebelum VO membacakan balon 1. Kompromi ini diterima karena ada redup 35% dan balon 1 menyala, jadi tidak memblokir.", "perbaikan": "Kalau balon 2 punya slot sendiri (lihat B1), boleh dicoba B2_MULAI ±150 dengan pengetikan 8 frame. Tetap dipertahankan redupnya."},
+    {"id": "K1", "berat": "syarat-bukti", "lokasi": "adegan 4 f±550-595", "kutipan": "", "masalah": "Belum terbukti label 'Retreating' di klip terbaca.", "perbaikan": "Render still f560 dan f590 (atau frame yang sama setelah perbaikan B1)."},
+    {"id": "K2", "berat": "syarat-bukti", "lokasi": "adegan 7 f1100-1170, seluruh audio", "kutipan": "", "masalah": "Kedip slot belum terbukti karena aliasing strip 12 frame. Audio belum didengar.", "perbaikan": "Buat strip adegan 7 f1100-1170 tiap 3 atau 5 frame. Sari atau owner mendengarkan 'Warner Bros' dan sinkron balon."}
+  ],
+  "masalah_berat": 1,
+  "lolos": false,
+  "verdict": "BELUM LOLOS",
+  "catatan_lolos": "Kerapian layout masih 3 karena B1 belum selesai di adegan 4, dan B1 tetap berat (keluhan owner T-49). Aspek lain sudah >=4. Hook naik ke 5 dan payoff naik ke 4. Adegan 1-3 dan 5-7 sudah beres, jangan diubah lagi. Putaran 3 cukup fokus ke tata letak adegan 4, R6, dan bukti K1/K2.",
+  "laporan": "hasil/pemeriksa-video-T-62-20261215-putaran2.md"
+}
