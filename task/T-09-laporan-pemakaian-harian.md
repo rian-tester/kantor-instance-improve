@@ -4,7 +4,7 @@ judul: Laporan pemakaian harian (token, alat, agen, jatah)
 divisi: keuangan
 pegang: laras
 status: jalan
-update: 2026-12-07
+update: 2026-12-12
 ---
 ## Tujuan
 Tiap malam jam 23.55 WIB Laras bikin laporan statistik pemakaian Claude kantor hari itu, simpan lokal + di folder Hasil Drive kantor, kirim notif ke owner. Task tetap, tidak ditutup. Ikutin `sop/laporan-pemakaian.md`.
@@ -60,7 +60,18 @@ Tiap malam jam 23.55 WIB Laras bikin laporan statistik pemakaian Claude kantor h
 
 - 07/12 putaran 23.55: laporan 06/12 (susulan, keluar 59.944, turun ±11%) dan 07/12 (keluar 6.405 sementara, detak belum kehitung) jadi lokal. Drive belum disimpan; fal & persen jatah belum dicek. Notif ditahan (jam 22.00–07.00).
 
+- 08/12 putaran 23.55: laporan 08/12 jadi lokal (keluar 502.404, naik ±50x dari 07/12 yang sepi; agen 401.798, Sutradara 188.172 terbesar). 07/12 diukur ulang: keluar 10.081. Drive belum disimpan; fal & persen jatah belum dicek. Notif ditahan (jam 22.00–07.00).
+
+- 10/12 putaran 23.55: laporan 09/12 (keluar 22.387 → ukur ulang 24.939) dan 10/12 jadi lokal (keluar 23.286, turun ±7% dari 09/12; gak ada agen). Drive belum disimpan; fal & persen jatah belum dicek. Notif ditahan (jam 22.00–07.00).
+
+- 11/12 putaran 23.55: laporan 11/12 jadi lokal (keluar 22.079, turun ±16% dari 10/12 yang diukur ulang 26.217; gak ada agen). Drive belum disimpan; fal & persen jatah belum dicek. Notif ditahan (jam 22.00–07.00).
+- 12/12 putaran 23.55: laporan 12/12 jadi lokal (keluar 23.181, turun ±9% dari 11/12 yang diukur ulang 25.393; gak ada agen). Drive belum disimpan; fal & persen jatah belum dicek. Notif ditahan (jam 22.00–07.00).
+
 ## Hasil
+hasil/laporan-pemakaian-2026-12-11.md
+hasil/laporan-pemakaian-2026-12-10.md
+hasil/laporan-pemakaian-2026-12-09.md
+hasil/laporan-pemakaian-2026-12-08.md
 hasil/laporan-pemakaian-2026-12-07.md
 hasil/laporan-pemakaian-2026-12-06.md
 hasil/laporan-pemakaian-2026-12-05.md
