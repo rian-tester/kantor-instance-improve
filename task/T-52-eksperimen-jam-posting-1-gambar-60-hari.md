@@ -4,7 +4,7 @@ judul: Eksperimen jam posting 1 gambar, 4 per hari per akun, 60 hari (late30 dan
 divisi: sosmed
 pegang: sari
 status: jalan
-update: 2026-12-08
+update: 2026-12-14
 ---
 ## Tujuan
 Cari jam tayang terbaik untuk postingan 1 gambar di @late30_studio dan @autoaja.agency. Mulai 2/12/2026, selesai 30/1/2027
@@ -19,6 +19,7 @@ Cari jam tayang terbaik untuk postingan 1 gambar di @late30_studio dan @autoaja.
 - 01/12 8 rencana posting 2/12 ditulis di sosmed/terbit/ (20261202-late30-img1..4, 20261202-autoaja-img1..4), semua "Nunggu kamu setujuin".
 - 01/12 owner jawab 1a: 8 postingan 2/12 disetujui & terjadwal di Konten (late30 07.12, 12.41, 16.08, 20.23; autoaja 08.03, 11.36, 17.14, 21.29).
 - 08/12 detak: baca performa 08/12, 8 baris gambar yang ada di Repliz diisi ke hasil/eksperimen-jam-posting-tabel.md (views 7–12, belum cukup buat kesimpulan jam; gambar lain belum muncul di data).
+- 14/12 detak: baca performa Senin 14/12 (06.03), tabel induk diisi: 20261207-autoaja-img1 jadi 17 views, baru masuk 20261205-late30-img1 (13), 20261209-autoaja-img4 (11), 20261211-autoaja-img3 (14). Semua masih 10–17 views, belum cukup buat kesimpulan jam. Dua postingan autoaja 12/12 di Repliz belum ada id rencana ("-"), gak diisi ke tabel.
 
 ## Hasil
 - hasil/carousel-T-52-20261202-late30-v2/

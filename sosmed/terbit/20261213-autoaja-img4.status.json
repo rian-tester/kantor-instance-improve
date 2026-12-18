@@ -1,5 +1,5 @@
 {
- "status": "terjadwal",
+ "status": "tayang",
  "sidik": "9bc601eca9374c573ef50f3c40fcbd74e8c8f82538f624f22435b9f2ec107cd5",
  "disetujui": "2026-12-01T13:39:59.808Z",
  "waktuTayang": "2026-12-13T13:16:00.000Z",
@@ -19,8 +19,10 @@
    "platform": "instagram",
    "username": "autoaja.agency",
    "scheduleId": "6b0ece2fb5159f0e94c04ee7",
-   "status": "terjadwal"
+   "status": "tayang",
+   "postId": "18032926157926175",
+   "tayangPada": "2026-12-13T13:20:51.514Z"
   }
  ],
- "diperbarui": "2026-12-01T13:40:00.026Z"
+ "diperbarui": "2026-12-13T13:20:51.519Z"
 }

@@ -1,5 +1,5 @@
 {
- "status": "terjadwal",
+ "status": "gagal",
  "sidik": "462d9112532d2ed294d76af305518cd6365391b907bae6d88546dadce24c4aac",
  "disetujui": "2026-12-01T13:40:00.970Z",
  "waktuTayang": "2026-12-13T14:43:00.000Z",
@@ -19,8 +19,9 @@
    "platform": "instagram",
    "username": "late30_studio",
    "scheduleId": "6b0ece31e1c4b4134a646192",
-   "status": "terjadwal"
+   "status": "gagal",
+   "pesan": "Publishing was interrupted by a Repliz server restart after it was sent to Instagram, so Repliz did not send it again. Check the account before retrying, it may already be live."
   }
  ],
- "diperbarui": "2026-12-01T13:40:01.186Z"
+ "diperbarui": "2026-12-13T14:50:49.826Z"
 }

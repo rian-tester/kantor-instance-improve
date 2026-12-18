@@ -4,7 +4,7 @@ judul: Laporan pemakaian harian (token, alat, agen, jatah)
 divisi: keuangan
 pegang: laras
 status: jalan
-update: 2026-12-12
+update: 2026-12-17
 ---
 ## Tujuan
 Tiap malam jam 23.55 WIB Laras bikin laporan statistik pemakaian Claude kantor hari itu, simpan lokal + di folder Hasil Drive kantor, kirim notif ke owner. Task tetap, tidak ditutup. Ikutin `sop/laporan-pemakaian.md`.
@@ -67,7 +67,21 @@ Tiap malam jam 23.55 WIB Laras bikin laporan statistik pemakaian Claude kantor h
 - 11/12 putaran 23.55: laporan 11/12 jadi lokal (keluar 22.079, turun ±16% dari 10/12 yang diukur ulang 26.217; gak ada agen). Drive belum disimpan; fal & persen jatah belum dicek. Notif ditahan (jam 22.00–07.00).
 - 12/12 putaran 23.55: laporan 12/12 jadi lokal (keluar 23.181, turun ±9% dari 11/12 yang diukur ulang 25.393; gak ada agen). Drive belum disimpan; fal & persen jatah belum dicek. Notif ditahan (jam 22.00–07.00).
 
+- 13/12 putaran 23.55: laporan 13/12 jadi lokal (keluar 23.224, turun ±12% dari 12/12 yang diukur ulang 26.370; gak ada agen). Drive belum disimpan; fal & persen jatah belum dicek. Notif ditahan (jam 22.00–07.00).
+
+- 14/12 putaran 23.55: laporan 14/12 jadi lokal (keluar 31.578, naik ±22% dari 13/12 yang diukur ulang 25.972; gak ada agen). Drive belum disimpan; fal & persen jatah belum dicek. Notif ditahan (jam 22.00–07.00).
+
+- 15/12 putaran 23.55: laporan 15/12 jadi lokal (keluar 21.055, turun ±40% dari 14/12 yang diukur ulang 34.909; gak ada agen). Drive belum disimpan; fal & persen jatah belum dicek. Notif ditahan (jam 22.00–07.00).
+
+- 16/12 putaran 23.55: laporan 16/12 jadi lokal (keluar 21.509, turun ±11% dari 15/12 yang diukur ulang 24.248; gak ada agen). Drive belum disimpan; fal & persen jatah belum dicek. Notif ditahan (jam 22.00–07.00).
+- 17/12 putaran 23.55: laporan 17/12 jadi lokal (keluar 20.728, turun ±16% dari 16/12 yang diukur ulang 24.534; gak ada agen). Drive belum disimpan; fal & persen jatah belum dicek. Notif ditahan (jam 22.00–07.00).
+
 ## Hasil
+- hasil/laporan-pemakaian-2026-12-17.md
+hasil/laporan-pemakaian-2026-12-16.md
+hasil/laporan-pemakaian-2026-12-15.md
+hasil/laporan-pemakaian-2026-12-14.md
+hasil/laporan-pemakaian-2026-12-13.md
 hasil/laporan-pemakaian-2026-12-11.md
 hasil/laporan-pemakaian-2026-12-10.md
 hasil/laporan-pemakaian-2026-12-09.md

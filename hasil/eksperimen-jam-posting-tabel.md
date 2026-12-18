@@ -28,7 +28,7 @@ Diisi tiap batch. Angka (views, like, komen, simpan, bagikan) diambil apa adanya
 | 20261204-autoaja-img2 | autoaja | 4/12 | 12.09 | siang | TIPS | Bingung bikin konten? Pembeli udah kasih pertanyaannya. | 10 | 1 | 0 | 0 | 0 |
 | 20261204-autoaja-img3 | autoaja | 4/12 | 16.42 | sore | DEFINISI | Konten evergreen itu apa, sih? | | | | | |
 | 20261204-autoaja-img4 | autoaja | 4/12 | 20.57 | malam | MITOS | “Followers banyak, jualan pasti laris” | 9 | 0 | 0 | 0 | 0 |
-| 20261205-late30-img1 | late30 | 5/12 | 07.48 | pagi | CHECKLIST | Baru bikin proyek Unity, cek apa dulu? | | | | | |
+| 20261205-late30-img1 | late30 | 5/12 | 07.48 | pagi | CHECKLIST | Baru bikin proyek Unity, cek apa dulu? | 13 | 1 | 0 | 0 | 0 |
 | 20261205-late30-img2 | late30 | 5/12 | 12.16 | siang | ANALOGI | Shader sama material, bedanya apa? | | | | | |
 | 20261205-late30-img3 | late30 | 5/12 | 17.03 | sore | MITOS | “Grafik bagus, pasti game-nya bagus” | | | | | |
 | 20261205-late30-img4 | late30 | 5/12 | 21.37 | malam | TIPS | Scene penuh, susah fokus ke satu objek? | | | | | |
@@ -48,7 +48,7 @@ Diisi tiap batch. Angka (views, like, komen, simpan, bagikan) diambil apa adanya
 | 20261207-late30-img2 | late30 | 7/12 | 11.52 | siang | ANALOGI | Kenapa karakter gak nembus tembok? | 7 | 1 | 0 | 0 | 0 |
 | 20261207-late30-img3 | late30 | 7/12 | 15.38 | sore | CHECKLIST | Teman kamu bengong di 10 menit pertama? | | | | | |
 | 20261207-late30-img4 | late30 | 7/12 | 19.41 | malam | MITOS | “Game kecil gak layak dirilis” | | | | | |
-| 20261207-autoaja-img1 | autoaja | 7/12 | 06.51 | pagi | MITOS | “Konten harus viral biar jualan jalan” | 12 | 0 | 0 | 0 | 0 |
+| 20261207-autoaja-img1 | autoaja | 7/12 | 06.51 | pagi | MITOS | “Konten harus viral biar jualan jalan” | 17 | 0 | 0 | 0 | 0 |
 | 20261207-autoaja-img2 | autoaja | 7/12 | 13.15 | siang | KESALAHAN | Pembeli tertarik, tapi gak tau cara pesan | | | | | |
 | 20261207-autoaja-img3 | autoaja | 7/12 | 16.17 | sore | TIPS | Mau pajang chat pujian pembeli? Udah minta izin? | | | | | |
 | 20261207-autoaja-img4 | autoaja | 7/12 | 21.46 | malam | PERTANYAAN | Pembeli paling sering pesan lewat mana? | | | | | |
@@ -67,7 +67,7 @@ Diisi tiap batch. Angka (views, like, komen, simpan, bagikan) diambil apa adanya
 | 20261209-autoaja-img1 | autoaja | 9/12 | 07.23 | pagi | KESALAHAN | Foto produkmu sering kelihatan miring? | | | | | |
 | 20261209-autoaja-img2 | autoaja | 9/12 | 12.32 | siang | DEFINISI | Apa itu carousel di Instagram? | | | | | |
 | 20261209-autoaja-img3 | autoaja | 9/12 | 17.08 | sore | TIPS | Capek ngetik jawaban yang sama tiap hari? | | | | | |
-| 20261209-autoaja-img4 | autoaja | 9/12 | 19.44 | malam | PERTANYAAN | Jam berapa chat tokomu paling rame? | | | | | |
+| 20261209-autoaja-img4 | autoaja | 9/12 | 19.44 | malam | PERTANYAAN | Jam berapa chat tokomu paling rame? | 11 | 0 | 0 | 0 | 0 |
 | 20261210-late30-img1 | late30 | 10/12 | 08.17 | pagi | DEFINISI | Gedung di kejauhan perlu detail penuh? | | | | | |
 | 20261210-late30-img2 | late30 | 10/12 | 11.27 | siang | MITOS | “Bikin game harus punya PC mahal” | | | | | |
 | 20261210-late30-img3 | late30 | 10/12 | 15.52 | sore | CHECKLIST | Masukan temanmu cuma “seru kok”? | | | | | |
@@ -82,7 +82,7 @@ Diisi tiap batch. Angka (views, like, komen, simpan, bagikan) diambil apa adanya
 | 20261211-late30-img4 | late30 | 11/12 | 19.47 | malam | PERTANYAAN | Game pertamamu, 2D atau 3D? | | | | | |
 | 20261211-autoaja-img1 | autoaja | 11/12 | 08.09 | pagi | ANALOGI | Bio Instagram itu papan nama tokomu | | | | | |
 | 20261211-autoaja-img2 | autoaja | 11/12 | 11.14 | siang | TIPS | Postingan pentingmu udah tenggelam di profil? | | | | | |
-| 20261211-autoaja-img3 | autoaja | 11/12 | 15.37 | sore | PERTANYAAN | Produk paling sering ditanya, jarang diposting? | | | | | |
+| 20261211-autoaja-img3 | autoaja | 11/12 | 15.37 | sore | PERTANYAAN | Produk paling sering ditanya, jarang diposting? | 14 | 0 | 0 | 0 | 0 |
 | 20261211-autoaja-img4 | autoaja | 11/12 | 20.53 | malam | KESALAHAN | Nomor WA di profil udah gak aktif? | | | | | |
 | 20261212-late30-img1 | late30 | 12/12 | 06.13 | pagi | ANALOGI | Ubah satu pintu, semua pintu ikut berubah? | | | | | |
 | 20261212-late30-img2 | late30 | 12/12 | 12.54 | siang | FAKTA | Bikin game dari nol dalam dua hari? | | | | | |

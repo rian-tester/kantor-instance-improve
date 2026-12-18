@@ -1,2 +1,2 @@
-0.28.1
-Diperbaiki: tim lebih jarang minta izin buat perintah baca yang aman. Perintah yang nyari berkas lewat grep -l lalu membacanya (mis. cek task manajer tiap pagi) sekarang langsung jalan, sedangkan perintah yang bisa nyerempet folder rahasia tetap ditanya atau ditahan. Yang lain tidak berubah.
+0.29.0
+Baru: VioStudio jadi pilihan selain fal, bayar pakai rupiah. Tim bisa bikin gambar, video, dan suara narator lewat akun VioStudio milikmu sendiri, dengan batas belanja harian dalam kredit dan perkiraan biaya yang selalu disebut dulu. Video tetap menunggu persetujuanmu. Gambar, suara, dan video sudah dites dengan akun asli. Pas checkout di VioStudio, isi kode referral LEMBUR biar dapat bonus kredit 10%. Yang lain tidak berubah.
